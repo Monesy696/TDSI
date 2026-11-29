@@ -1,0 +1,73 @@
+{
+  "task": "EXP-003-RA-DEV-001",
+  "branch": "research/exp003-ra-dev001",
+  "entryMain": "40984dd",
+  "date": "2026-11-29",
+  "nature": "public-development-diagnostic",
+  "confirmatory": "BLOCKED",
+  "tdsiOverallWin": false,
+  "modules": {
+    "RA-0": {
+      "status": "complete",
+      "commit": "2157891",
+      "tests": "22/22 (12 rejection negatives)",
+      "prevVerification": "7/7",
+      "findings": ["F1: PR5 test3 stale world constants 40->121 (low severity, proposed patch, PR5 untouched)"],
+      "gate": "measurement-validity (not model-win)"
+    },
+    "RA-1": {
+      "status": "complete",
+      "commit": "77a5502",
+      "role": "primary-experiment",
+      "seeds": 12,
+      "budgetPoints": [8000, 15000, 40000],
+      "primaryBudget": 15000,
+      "primaryContrast": "C2 R-shared - R-local",
+      "primaryResult": {"meanDiff": 0.069, "ci95": [-0.045, 0.184], "verdict": "insufficient-evidence (CI includes 0)"},
+      "costClaim": {"costRatio": 0.73, "verdict": "supported (>=10% reduction, 0 error)"},
+      "positiveControlC1": {"meanDiff": 0.117, "ci95": [0.051, 0.182], "costRatio": 0.019},
+      "negativeEffects": ["T16 mild negative transfer (R-local 24 > R-shared 21)", "IND R-shared 0/48 abstain (hypothesis-space budget crowding, 0 error)"],
+      "constructLimitations": ["C4 T18 mis-calibrated (simple size-3 transferable); confirmatory must re-verify pure negative-control families"],
+      "errors": 0
+    },
+    "RA-2": {
+      "status": "complete",
+      "commit": "bbe8c7b",
+      "role": "independent-mechanism",
+      "phase": "A-fixed-pool",
+      "seeds": 12,
+      "primaryContrast": "searchValue - MDL",
+      "primaryResult": {"meanDiff": 0.167, "ci95": [0.096, 0.237], "verdict": "supported (lower bound > 5pp)"},
+      "costRatio": 0.58,
+      "delayedReturnControl": {"lateDiff": 0.271, "ci95": [0.225, 0.317]},
+      "singleCandidate": {"withA_minus_withoutA": 0.26, "expanded_equals_without": true, "matched_equals_without": true},
+      "constructLimitations": ["dev/future family overlap (T4,T7,T14,T15) limits generalization claim", "searchValue independent-value approximation", "MDL forced fill to K"],
+      "phaseB": "not-done",
+      "LAU": "not-done",
+      "errors": 0
+    },
+    "RA-3": {
+      "status": "complete",
+      "commit": "4c370e8",
+      "role": "independent-mechanism",
+      "seeds": 12,
+      "maxQueries": 4,
+      "primaryContrast": "candidate - info-gain",
+      "primaryResult": {"meanDiff": 0.0, "ci95": [0.0, 0.0], "rowsIdentical": "48/48", "verdict": "merged (no new algorithm)"},
+      "activeVsPassive": {"infoGain_minus_random_IDENT": 0.833, "infoGain_minus_fixed_IND": 0.417},
+      "riskCoverage": {"IDENT_cov": 0.83, "FEW_cov": 0.67, "IND_cov": 0.42, "INDHARD_cov": 0.42},
+      "constructLimitations": ["DRIFT condition not implemented", "natural-distribution samples not generated", "small-domain budget-limited indistinguishability"],
+      "errors": 0
+    }
+  },
+  "safety": {"errorRateAll": 0, "crashes": 0, "failuresExhaustionIncluded": true, "paidCompute": false},
+  "confirmatoryPrerequisitesUnmet": [
+    "external-independent-review",
+    "sealed-final-evaluation",
+    ">=30 independent blocks / 90% power",
+    "RA-1 pure negative-control family re-verification + IND budget calibration",
+    "RA-2 disjoint dev/future families + candidate interaction modeling + phase B",
+    "RA-3 DRIFT condition + natural-distribution samples"
+  ],
+  "preserved": ["all historical experiments", "original ideas", "pending PRs #1-5 (not merged)", "main branch untouched", "theory version not bumped"]
+}
