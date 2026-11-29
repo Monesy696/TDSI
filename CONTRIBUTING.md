@@ -1,5 +1,7 @@
 # 如何更新研究档案
 
+提交前先查阅[档案规范 v1](archive/STANDARD.md)、[思想卡](archive/IDEAS.md)、[对话来源索引](archive/TRANSCRIPTS.md)与[研究任务看板](TASKS.md)。新增原始消息须标记角色、来源、覆盖与真实时间；节选和摘要不能冒充完整原文。新实验须登记任务、运行、报告与证据状态，已提交与已审查分开。
+
 从 [CURRENT_STATE.md](CURRENT_STATE.md) 与[统一同步流程](docs/RESEARCH_SYNC.md)开始。先运行 `python tools/research_sync.py start` 并读四份必读文件及最新实验报告；提交前运行 `python tools/research_sync.py check`。零效应、失败与替代解释均可提交。
 
 1. 记录原材料的来源、原始时间（时区或缺失）、作者角色和获取水平。原文件按字节存放，录入 SHA-256；旧材料纠错用追加说明。
