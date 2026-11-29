@@ -18,4 +18,6 @@
 
 | 2026-11-29 | DEV-002 结果及实验设计审查 | 固定实验室提交 `490bb2be44ca10eadcc9fac63216ec693c88afb7`，[PR #2](https://github.com/Monesy696/TDSI/pull/2)；[设计审查](../experiments/EXP-002/REVIEW-DEV-002.md)记录检索主效应、授权零效应、源码范围和候选下一步。未重跑、未合并、未发布新执行任务。 |
 
+| 2026-11-29 | EXP-003 重新设计与最小合成验证 | 用户要求重新设计并验证；源码冻结 `d319160e706d403ad329258c1c53ddd406a368d6`，实跑结果 `8514fc1bb6a73be161a6a1e69ffd69e4b988ecc1`；[报告](../experiments/EXP-003/SMOKE-REPORT.md) · [新任务](../experiments/EXP-003/PROTOCOL-DRAFT.md)。8 断言通过、负效应保留，非确认结果。 |
+
 今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
