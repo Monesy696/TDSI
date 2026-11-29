@@ -137,9 +137,13 @@ TDSI 的出发点：**信任使智能能够依赖过去；这种依赖也可能�
 | :--- | :--- | :--- |
 | EXP-001 公开 pilot | EXP-002-0 公开线审计、EXP-002-A 首轮开发 | 核对桌面原件、消除任务天花板、严格预算与独立终评；B/C/D 待开展 |
 
-[完整任务看板 →](TASKS.md) · [EXP-002 任务书 →](experiments/EXP-002/PROTOCOL-DRAFT.md) · [研究日志 →](archive/RESEARCH_LOG.md)
+**下一阶段：** [EXP-002-A-DEV-002（已发布待执行）](experiments/EXP-002/DEV-002-TASK.md) · [DEV-001 阶段性审查](experiments/EXP-002/REVIEW-DEV-001.md)。
+
+[完整任务看板 →](TASKS.md) · [EXP-002 原任务书 →](experiments/EXP-002/PROTOCOL-DRAFT.md) · [研究日志 →](archive/RESEARCH_LOG.md)
 
 ## 13 · 进入研究档案
+
+**未来研究中心：** 保留当前视觉理论导览，新增可独立导航的研究门户。[v5 版式规划](docs/design/RESEARCH-CENTER-V5.md) · [查看实际布局草图](docs/design/research-center-layout-v5.svg)（设计预览，未部署）。
 
 | 阅读方向 | 入口 |
 | :--- | :--- |
