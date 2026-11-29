@@ -7,7 +7,8 @@
 1. [理论总纲](THEORY.md)与[核心思想](theory/CORE_IDEAS.md)：保留完整研究愿景，区分实现覆盖。
 2. [思想演进](IDEA_HISTORY.md)：按问题、变化和原话接续研究。
 3. [开放问题](OPEN_QUESTIONS.md)与[理论决策](theory/DECISIONS.md)：看尚未解决什么。
-4. [EXP-001 报告](core/results/pilot/REPORT.md)、[结果登记](experiments/RESULTS.md)与[复现指南](docs/REPRODUCE.md)。
+4. [实验成果与提交登记](experiments/SUBMISSIONS.md)、[EXP-001 报告](core/results/pilot/REPORT.md)、[任务看板](TASKS.md)与[复现指南](docs/REPRODUCE.md)。
+5. [档案中心](archive/README.md)、[对话索引](archive/TRANSCRIPTS.md)及[思想卡](archive/IDEAS.md)。
 
 ## 当前可依赖的事实
 
@@ -22,7 +23,7 @@
 
 ## 下一步研究
 
-已发布 [EXP-002 任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)，尚未冻结预注册、实施或运行。先执行 EXP-002-0，核对桌面端 v0.1.0 与公开 v0.1.1 的独立工程记录；随后执行 EXP-002-A（保留原 EXP-001-R1 编号与协议），冻结新任务族、语义去重、严格累计预算、强缓存／依赖基线和消融方案，再运行确认实验。[原 R1 协议](experiments/PROTOCOL.md)仍是草案，不能将 pilot 当作确认集。EXP-002-B/C/D 分别研究关联检索、抽象去重和有界潜伏探索，逐项验证。冻结模型、完整 MRA、连续性、CART 与分布式网络按依赖推进。
+[EXP-002 任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)已发布；实验室在独立执行分支提交公开历史审计、20 种子公开 pilot 复跑及 EXP-002-A（原 EXP-001-R1）的首轮开发结果，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待审查合并，不能视为 main 已验收的结果。先核对桌面独立工程线，审查开发任务天花板、宏搜索冗余、独立性与真正同累计预算状态；修正后才冻结确认试验。B/C/D 尚未启动。冻结模型、完整 MRA、连续性、CART 与分布式网络按依赖推进。[任务看板](TASKS.md) · [成果登记](experiments/SUBMISSIONS.md) · [实验室固定版本报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)。
 
 ## 本轮结束在哪里
 
@@ -40,6 +41,15 @@
 ## 公开研究入口 v2 · 2026-11-29
 
 本轮在 `965af580f359c1bd8d61c201da3ff57112236e9e` 基线上整理中英文首页与理论总纲，使首次阅读者能沿研究起源、核心机制、思想演进、真实实验和参与入口逐层深入。[中文首页](README.md) · [English](README.en.md) · [理论总纲](THEORY.md)。原始理论、实验及生成的全景图保持不变；EXP-002 仍以任务书与实际实验提交为准。此为文档改版，不是理论版本升级或实验执行。
+
+## Research Hub v3 · 2026-11-29
+
+入场 main `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`，另读取实验室提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`。主研究室依据该报告登记 6,000 学习行、240 检查点、dynamic/cache 完成数及最终迁移覆盖持平、动态组平均逻辑开销高 5.50%，冷启动迁移覆盖 99.375%。仅作待审开发成果索引；本轮未重新运行或审查全部原始数据，不改变理论证据等级。
+
+- [中英文首页](README.md)新增紧凑概念关系与研究路线、[任务看板](TASKS.md)、[成果登记](experiments/SUBMISSIONS.md)。
+- [研究档案中心](archive/README.md)统一来源、覆盖、角色、思想卡与日志；[档案规范](archive/STANDARD.md)定义追加补档和版本治理。
+- 5 份结构化来源、28 条来源记录（存在重叠）已登记；缺失原文及助手完整回复保持缺口，不宣称恢复全部对话。
+- 此次为研究展示与档案治理改版；原理论、实验数据及旧生成图谱保留，未合并实验室 PR。
 
 ## 下一次会话怎么接
 
