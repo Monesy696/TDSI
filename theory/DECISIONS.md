@@ -33,4 +33,6 @@
 
 | D-22 | 主研究室候选诊断 | DEV-002 只覆盖有限确定性程序宏检索及布尔门控/周期复核，不能充分代表完整信任、MRA 或自生长。保留负面结果，拟分别测确定性负对照、不确定情境授权与抽象增长；新实验尚未发布。 | [审查](../experiments/EXP-002/REVIEW-DEV-002.md) |
 
+| D-23 | 用户要求重新设计／主研究室执行决定 | EXP-003 分离 T1/T2 信任授权、M1 抽象及后续 T3/M2/G1 协同；合成机制诊断保留成本劣势、普通风险基线与原语可达性反例。暂不升级理论，不重写 EXP-002，正式终评仍待独立审查。 | [实际报告](../experiments/EXP-003/SMOKE-REPORT.md) · [任务书](../experiments/EXP-003/PROTOCOL-DRAFT.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
