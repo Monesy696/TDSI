@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+*.mmd text eol=lf
+*.py text eol=lf
+*.cff.example text eol=lf
+# Transcript views retain whitespace from the source quotations.
+sources/transcripts/*.md whitespace=-blank-at-eol
+versions/4.0/originals/** -text
+LICENSES/*.txt -text whitespace=-blank-at-eof

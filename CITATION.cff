@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use the TDSI research archive or prototype, please cite this repository."
+title: "TDSI: Trust-Driven Self-Growing Intelligence"
+type: software
+authors:
+  - name: "Monesy696"
+    website: "https://github.com/Monesy696"
+repository-code: "https://github.com/Monesy696/TDSI"
+url: "https://github.com/Monesy696/TDSI"

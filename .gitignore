@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+.env.*
+model-weights/
+experiments/private-splits/
