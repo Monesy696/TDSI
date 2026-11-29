@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "hypotheses": [
+    {
+      "id": "C01-H-ORDER",
+      "mechanisms": [
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E0",
+      "status": "not-tested",
+      "source": [
+        "CONCEPT-MAP.md",
+        "W00/REPORT-002.md",
+        "../../EXP-003/M1-DEV-002-REVIEW.md"
+      ],
+      "construct": "在可见信息固定时区分命名、优先级和语义可用性",
+      "prediction": "同槽内联与命名前置逐题等输出及计量；后移使歧义对的得分互换而不改变总通过",
+      "alternatives": [
+        "普通首个一致候选与顺序效应",
+        "实际语义调用节约或扩张"
+      ],
+      "refuter": "同槽对照不同，或同观测发生未解释的不同提交",
+      "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
+      "history": []
+    },
+    {
+      "id": "C01-H-ID",
+      "mechanisms": [
+        "H6",
+        "Q2"
+      ],
+      "level": "E0",
+      "status": "not-tested",
+      "prediction": "相同观测的两个不同外部目标不能由确定性单提交同时通过；拒答提供覆盖-错误选择",
+      "alternatives": [
+        "上下文或新合法观测可破除歧义"
+      ],
+      "refuter": "同信息独立正确两题，先检查身份、反馈或随机流泄漏",
+      "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
+      "history": []
+    }
+  ]
+}

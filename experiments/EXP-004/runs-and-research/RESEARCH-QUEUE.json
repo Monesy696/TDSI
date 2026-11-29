@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "selection": "按可识别性、信息增益、风险、不重复调参排序",
+  "issues": [
+    {
+      "id": "C01",
+      "priority": 0,
+      "status": "registered",
+      "why": "一次匹配对照区分顺序与实质调用，低成本校正历史解释",
+      "deps": [
+        "W00 OS隔离构念"
+      ],
+      "hypotheses": [
+        "C01-H-ORDER",
+        "C01-H-ID"
+      ],
+      "resources": "2源、20探测，双 worktree，每次20秒"
+    },
+    {
+      "id": "RA-INTEGRATION",
+      "priority": 1,
+      "status": "planned",
+      "why": "在真实关系驱动检查独立答案、固定候选池、预算、预测和未见结构",
+      "deps": [
+        "C01",
+        "完整累计成本",
+        "同源谱系及族隔离"
+      ],
+      "question": "相同局部搜索策略在完整学习成本下能否给新结构族净增益？"
+    },
+    {
+      "id": "TRUST-DRIFT",
+      "priority": 2,
+      "status": "draft",
+      "why": "独立向下信任，判别成熟版本缓存而非证明复用更强",
+      "deps": [
+        "实际合法外评接口与累计计量"
+      ],
+      "draft": "W02/REGISTRATION-DRAFT.md"
+    },
+    {
+      "id": "OTHER",
+      "priority": 3,
+      "status": "mapped",
+      "why": "有标的才启动，不按清单刷完",
+      "deps": [
+        "MECHANISM-MATRIX 具体各包门槛"
+      ],
+      "coverage": "见 CONCEPT-MAP 对 H1–H8/Q1–Q4 的映射；E5 阻塞"
+    }
+  ]
+}

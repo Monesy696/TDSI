@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "phase": "frozen-pending-run",
+  "main": "88fe9888dcd2efb6c2f0c9362f660e13be269006",
+  "prior_results": "dce45f0779858b7914716818030f66de7b722e06",
+  "branch": "research/exp004-tirp",
+  "pr": 7,
+  "run": "C01",
+  "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
+  "actual_resource": null,
+  "next": "冻结后执行 C01 一次并在干净目录复算，不重做 W00 旧构念。E5未授权。"
+}
