@@ -133,7 +133,7 @@ TDSI 的出发点：**信任使智能能够依赖过去；这种依赖也可能�
 
 ## 12 · 当前研究任务
 
-**当前优先：[EXP-003-RA-DEV-001 · 多维关系抽象与跨表示迁移](experiments/EXP-003/RA-DEV-001-TASK.md)（已发布待执行）。** [ACG 审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)：六模块已交付待审；闭环未闭合、协同阻塞。 [上一轮 M1-DEV-002 审查](experiments/EXP-003/M1-DEV-002-REVIEW.md)：自主形成二层有开发证据，直接未知结构迁移与净收益仍未建立。 研究主线：[EXP-003 原协议](experiments/EXP-003/PROTOCOL-DRAFT.md)。 [最小合成诊断报告](experiments/EXP-003/SMOKE-REPORT.md)已登记，非确认实验；上方 EXP-001/002 实证图保留为历史快照。
+**当前总研究任务：[EXP-004 / TIRP · TDSI 综合机制验证与自生长](experiments/EXP-004/MASTER-PLAN.md)（12工作包，已发布待执行）。** [机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [科学完整性与自查](experiments/EXP-004/INTEGRITY-PROTOCOL.md)。上一轮 [RA 科学审查](experiments/EXP-003/RA-DEV-001-REVIEW.md)发现候选来源、评价及计量缺陷，纳入优先修复；本轮暂无新实验。 [ACG 审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)：六模块已交付待审；闭环未闭合、协同阻塞。 [上一轮 M1-DEV-002 审查](experiments/EXP-003/M1-DEV-002-REVIEW.md)：自主形成二层有开发证据，直接未知结构迁移与净收益仍未建立。 研究主线：[EXP-003 原协议](experiments/EXP-003/PROTOCOL-DRAFT.md)。 [最小合成诊断报告](experiments/EXP-003/SMOKE-REPORT.md)已登记，非确认实验；上方 EXP-001/002 实证图保留为历史快照。
 
 | 已归档 | 已提交／待审 | 优先待办与后续 |
 | :--- | :--- | :--- |
