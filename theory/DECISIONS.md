@@ -26,4 +26,6 @@
 
 | D-18 | 用户委托／档案与展示治理 | 首屏呈现理论关系和研究路线；分开维护任务、成果、待审、待办与原始档案。稳定来源 ID、角色、覆盖、固定 Git blob、思想卡与研究日志；保留缺失及历史原件。此为展示与治理规则，非理论升级。 | [档案规范](../archive/STANDARD.md) · [任务看板](../TASKS.md) · [成果登记](../experiments/SUBMISSIONS.md) |
 
+| D-19 | 用户委托／视觉展示设计 | 首页采用可滚动的视觉理论导览，每个核心机制配独立中英文图源、解释、出处与证据边界，保留完整总图和路线、任务及档案。仅改变展示，不升级理论。 | [视觉图源](../docs/assets/visual-v4/README.md) · [设计蓝图](../docs/design/RESEARCH-HUB-V4.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
