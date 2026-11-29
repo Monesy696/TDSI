@@ -1,0 +1,53 @@
+name: EXP-003 development
+on:
+  push:
+    branches: ['research/exp003-development']
+    paths: ['.github/workflows/exp003-development.yml','experiments/EXP-003/dev/**']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and execute
+        shell: bash
+        run: |
+          set -eo pipefail
+          base=experiments/EXP-003
+          out="$base/development-runs/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$out"
+          git rev-parse HEAD > "$out/source.txt"
+          node --version > "$out/node.txt"
+          sha256sum "$base/smoke.js" "$base/SMOKE-RESULTS.json" > "$out/smoke-inputs.sha256"
+          node "$base/smoke.js" > "$out/smoke.json"
+          node --input-type=module -e 'import assert from "node:assert/strict"; import fs from "node:fs"; const a=process.argv.slice(1).map(p=>JSON.parse(fs.readFileSync(p))); assert.deepEqual(a[0],a[1]); console.log("SMOKE: complete JSON equality");' "$base/SMOKE-RESULTS.json" "$out/smoke.json" | tee "$out/smoke-check.txt"
+          if [ -f "$base/dev/run.mjs" ]; then
+            python tools/research_sync.py start
+            node --test "$base/dev/test.mjs" | tee "$out/tests.txt"
+            node "$base/dev/run.mjs" "$out" | tee "$out/execution.txt"
+            python tools/research_sync.py check
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp003-${{ github.run_id }}
+          path: experiments/EXP-003/development-runs/
+      - name: Preserve run and failure evidence
+        if: always()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- experiments/EXP-003/development-runs
+          git diff --cached --quiet && exit 0
+          git commit -m 'Archive EXP-003 execution outputs'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

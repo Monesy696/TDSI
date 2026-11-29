@@ -1,0 +1,13 @@
+name: Verify EXP-003 archived data
+on:
+  push:
+    branches: ['research/exp003-development']
+    paths: ['.github/workflows/verify-exp003.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node experiments/EXP-003/verify-archive.mjs experiments/EXP-003/development-runs/run-46243596176-1/

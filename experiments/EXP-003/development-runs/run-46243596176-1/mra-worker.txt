@@ -1,0 +1,1 @@
+mra 432 runs {"userCPUTime":630154,"systemCPUTime":62526,"maxRSS":142700,"sharedMemorySize":0,"unsharedDataSize":0,"unsharedStackSize":0,"minorPageFault":31060,"majorPageFault":0,"swappedOut":0,"fsRead":0,"fsWrite":2192,"ipcSent":0,"ipcReceived":0,"signalsCount":0,"voluntaryContextSwitches":837,"involuntaryContextSwitches":40}

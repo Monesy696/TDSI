@@ -1,0 +1,52 @@
+{
+  "stage": "public development",
+  "trustSeeds": [
+    3300,
+    3301,
+    3302,
+    3303,
+    3304,
+    3305,
+    3306,
+    3307,
+    3308,
+    3309,
+    3310,
+    3311,
+    3312,
+    3313,
+    3314,
+    3315,
+    3316,
+    3317,
+    3318,
+    3319
+  ],
+  "mSeeds": [
+    3400,
+    3401,
+    3402,
+    3403,
+    3404,
+    3405,
+    3406,
+    3407,
+    3408,
+    3409,
+    3410,
+    3411
+  ],
+  "trustCaps": [
+    180,
+    360,
+    720,
+    1200
+  ],
+  "mCaps": [
+    3000,
+    15000,
+    60000
+  ],
+  "evaluator": "same-author independent implementations; synthetic and public",
+  "confirmation": false
+}
