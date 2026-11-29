@@ -1,0 +1,159 @@
+{
+ "poolSize": 12,
+ "poolHash": "02a4795a8fe8",
+ "selections": {
+  "random": [
+   "c0",
+   "c8",
+   "c10",
+   "c7",
+   "c11",
+   "c1"
+  ],
+  "frequency": [
+   "c1",
+   "c5",
+   "c0",
+   "c2",
+   "c4",
+   "c3"
+  ],
+  "mdl": [
+   "c0",
+   "c6",
+   "c1",
+   "c3",
+   "c10",
+   "c2"
+  ],
+  "searchValue": [
+   "c8",
+   "c0",
+   "c9",
+   "c10",
+   "c2",
+   "c1"
+  ],
+  "all": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7",
+   "c8",
+   "c9",
+   "c10",
+   "c11"
+  ],
+  "none": []
+ },
+ "contrasts": [
+  {
+   "polA": "random",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0,
+   "ci95": [
+    -0.588241993449246,
+    0.588241993449246
+   ],
+   "costA": 4720.875,
+   "costB": 6306.625,
+   "costRatio": 0.7485580639406972
+  },
+  {
+   "polA": "frequency",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.125,
+   "ci95": [
+    -0.150125,
+    0.400125
+   ],
+   "costA": 7254.125,
+   "costB": 6306.625,
+   "costRatio": 1.1502388361445306
+  },
+  {
+   "polA": "searchValue",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.125,
+   "ci95": [
+    -0.3737064136880248,
+    0.6237064136880248
+   ],
+   "costA": 3536,
+   "costB": 6306.625,
+   "costRatio": 0.5606802370523061
+  },
+  {
+   "polA": "all",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.25,
+   "ci95": [
+    -0.1102231823070644,
+    0.6102231823070644
+   ],
+   "costA": 3806.875,
+   "costB": 6306.625,
+   "costRatio": 0.6036311022139417
+  },
+  {
+   "polA": "none",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": -0.25,
+   "ci95": [
+    -0.80025,
+    0.30025
+   ],
+   "costA": 11543.75,
+   "costB": 6306.625,
+   "costRatio": 1.8304164271698413
+  },
+  {
+   "polA": "searchValue",
+   "polB": "frequency",
+   "half": "late",
+   "n": 4,
+   "meanDiff": 0.25,
+   "ci95": [
+    -0.30025,
+    0.80025
+   ],
+   "costA": 1173.75,
+   "costB": 7136,
+   "costRatio": 0.16448290358744394
+  },
+  {
+   "polA": "searchValue",
+   "polB": "frequency",
+   "half": "early",
+   "n": 4,
+   "meanDiff": -0.25,
+   "ci95": [
+    -0.80025,
+    0.30025
+   ],
+   "costA": 5898.25,
+   "costB": 7372.25,
+   "costRatio": 0.8000610397097223
+  }
+ ],
+ "physical": {
+  "wallMs": 4154,
+  "userCpuMs": 3291.412,
+  "sysCpuMs": 93.497,
+  "peakRssKB": 46712
+ }
+}

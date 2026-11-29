@@ -1,0 +1,536 @@
+{
+ "config": {
+  "srcSeed": 90000,
+  "devSeed": 90001,
+  "futSeed": 90002,
+  "policySeed": 4242,
+  "devFams": [
+   "T4",
+   "T7",
+   "T14",
+   "T15"
+  ],
+  "futureEarly": [
+   "T8",
+   "T11",
+   "T12",
+   "T13"
+  ],
+  "futureLate": [
+   "T14",
+   "T15",
+   "T4",
+   "T7"
+  ],
+  "examplesK": 6,
+  "maxSize": 7,
+  "capacity": 6,
+  "bSource": 200000,
+  "Bsource": 2000000,
+  "bDev": 12000,
+  "Bdev": 4000000,
+  "bTarget": 15000,
+  "Bfut": 4000000,
+  "discount": 1,
+  "maintainCost": 50,
+  "singleCandidate": "T1",
+  "delayedCandidate": "T6",
+  "srcFams": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9"
+  ]
+ },
+ "poolHash": "02a4795a8fe80e5947217f0868b4602c77d9d127e6046d0d76535cda13ae6769",
+ "poolSize": 12,
+ "totalSourceCost": 96372,
+ "K": 6,
+ "selections": {
+  "random": [
+   "c0",
+   "c8",
+   "c10",
+   "c7",
+   "c11",
+   "c1"
+  ],
+  "frequency": [
+   "c1",
+   "c5",
+   "c0",
+   "c2",
+   "c4",
+   "c3"
+  ],
+  "mdl": [
+   "c0",
+   "c6",
+   "c1",
+   "c3",
+   "c10",
+   "c2"
+  ],
+  "searchValue": [
+   "c8",
+   "c0",
+   "c9",
+   "c10",
+   "c2",
+   "c1"
+  ],
+  "all": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7",
+   "c8",
+   "c9",
+   "c10",
+   "c11"
+  ],
+  "none": []
+ },
+ "agg": {
+  "random|early": {
+   "n": 4,
+   "pass": 2,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 2,
+   "units": 33998,
+   "validations": 3
+  },
+  "random|all": {
+   "n": 8,
+   "pass": 6,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 2,
+   "units": 37767,
+   "validations": 14
+  },
+  "random|late": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 3769,
+   "validations": 11
+  },
+  "frequency|early": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 29489,
+   "validations": 6
+  },
+  "frequency|all": {
+   "n": 8,
+   "pass": 7,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 58033,
+   "validations": 10
+  },
+  "frequency|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 28544,
+   "validations": 4
+  },
+  "mdl|early": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 18463,
+   "validations": 5
+  },
+  "mdl|all": {
+   "n": 8,
+   "pass": 6,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 2,
+   "units": 50453,
+   "validations": 7
+  },
+  "mdl|late": {
+   "n": 4,
+   "pass": 2,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 2,
+   "units": 31990,
+   "validations": 2
+  },
+  "searchValue|early": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 23593,
+   "validations": 4
+  },
+  "searchValue|all": {
+   "n": 8,
+   "pass": 7,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 28288,
+   "validations": 14
+  },
+  "searchValue|late": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 4695,
+   "validations": 10
+  },
+  "all|early": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 18849,
+   "validations": 5
+  },
+  "all|all": {
+   "n": 8,
+   "pass": 8,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 30455,
+   "validations": 19
+  },
+  "all|late": {
+   "n": 4,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 0,
+   "units": 11606,
+   "validations": 14
+  },
+  "none|early": {
+   "n": 4,
+   "pass": 1,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 3,
+   "units": 57501,
+   "validations": 3
+  },
+  "none|all": {
+   "n": 8,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 92350,
+   "validations": 7
+  },
+  "none|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 34849,
+   "validations": 4
+  },
+  "with-a|early": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 31405,
+   "validations": 4
+  },
+  "with-a|all": {
+   "n": 8,
+   "pass": 6,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 2,
+   "units": 55243,
+   "validations": 8
+  },
+  "with-a|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 23838,
+   "validations": 4
+  },
+  "without-a|early": {
+   "n": 4,
+   "pass": 1,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 3,
+   "units": 57501,
+   "validations": 3
+  },
+  "without-a|all": {
+   "n": 8,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 92350,
+   "validations": 7
+  },
+  "without-a|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 34849,
+   "validations": 4
+  },
+  "expanded-a|early": {
+   "n": 4,
+   "pass": 1,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 3,
+   "units": 57501,
+   "validations": 3
+  },
+  "expanded-a|all": {
+   "n": 8,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 92350,
+   "validations": 7
+  },
+  "expanded-a|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 34849,
+   "validations": 4
+  },
+  "matched-cap|early": {
+   "n": 4,
+   "pass": 1,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 3,
+   "units": 57502,
+   "validations": 3
+  },
+  "matched-cap|all": {
+   "n": 8,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 92354,
+   "validations": 7
+  },
+  "matched-cap|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 34852,
+   "validations": 4
+  },
+  "with-delay|early": {
+   "n": 4,
+   "pass": 0,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 60000,
+   "validations": 2
+  },
+  "with-delay|all": {
+   "n": 8,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 5,
+   "units": 82110,
+   "validations": 8
+  },
+  "with-delay|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 22110,
+   "validations": 6
+  },
+  "without-delay|early": {
+   "n": 4,
+   "pass": 1,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 3,
+   "units": 57501,
+   "validations": 3
+  },
+  "without-delay|all": {
+   "n": 8,
+   "pass": 4,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 4,
+   "units": 92350,
+   "validations": 7
+  },
+  "without-delay|late": {
+   "n": 4,
+   "pass": 3,
+   "wrong": 0,
+   "budget": 0,
+   "exhausted": 1,
+   "units": 34849,
+   "validations": 4
+  }
+ },
+ "contrasts": [
+  {
+   "polA": "random",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0,
+   "ci95": [
+    -0.588241993449246,
+    0.588241993449246
+   ],
+   "costA": 4720.875,
+   "costB": 6306.625,
+   "costRatio": 0.7485580639406972
+  },
+  {
+   "polA": "frequency",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.125,
+   "ci95": [
+    -0.150125,
+    0.400125
+   ],
+   "costA": 7254.125,
+   "costB": 6306.625,
+   "costRatio": 1.1502388361445306
+  },
+  {
+   "polA": "searchValue",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.125,
+   "ci95": [
+    -0.3737064136880248,
+    0.6237064136880248
+   ],
+   "costA": 3536,
+   "costB": 6306.625,
+   "costRatio": 0.5606802370523061
+  },
+  {
+   "polA": "all",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": 0.25,
+   "ci95": [
+    -0.1102231823070644,
+    0.6102231823070644
+   ],
+   "costA": 3806.875,
+   "costB": 6306.625,
+   "costRatio": 0.6036311022139417
+  },
+  {
+   "polA": "none",
+   "polB": "mdl",
+   "half": "all",
+   "n": 8,
+   "meanDiff": -0.25,
+   "ci95": [
+    -0.80025,
+    0.30025
+   ],
+   "costA": 11543.75,
+   "costB": 6306.625,
+   "costRatio": 1.8304164271698413
+  },
+  {
+   "polA": "searchValue",
+   "polB": "frequency",
+   "half": "late",
+   "n": 4,
+   "meanDiff": 0.25,
+   "ci95": [
+    -0.30025,
+    0.80025
+   ],
+   "costA": 1173.75,
+   "costB": 7136,
+   "costRatio": 0.16448290358744394
+  },
+  {
+   "polA": "searchValue",
+   "polB": "frequency",
+   "half": "early",
+   "n": 4,
+   "meanDiff": -0.25,
+   "ci95": [
+    -0.80025,
+    0.30025
+   ],
+   "costA": 5898.25,
+   "costB": 7372.25,
+   "costRatio": 0.8000610397097223
+  }
+ ],
+ "failures": [],
+ "physical": {
+  "wallMs": 4154,
+  "userCpuMs": 3291.412,
+  "sysCpuMs": 93.497,
+  "peakRssKB": 46712
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "poolHash": "02a4795a8fe80e5947217f0868b4602c77d9d127e6046d0d76535cda13ae6769",
+ "K": 6,
+ "selections": {
+  "random": [
+   "c0",
+   "c8",
+   "c10",
+   "c7",
+   "c11",
+   "c1"
+  ],
+  "frequency": [
+   "c1",
+   "c5",
+   "c0",
+   "c2",
+   "c4",
+   "c3"
+  ],
+  "mdl": [
+   "c0",
+   "c6",
+   "c1",
+   "c3",
+   "c10",
+   "c2"
+  ],
+  "searchValue": [
+   "c8",
+   "c0",
+   "c9",
+   "c10",
+   "c2",
+   "c1"
+  ],
+  "all": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7",
+   "c8",
+   "c9",
+   "c10",
+   "c11"
+  ],
+  "none": []
+ },
+ "devMeasurements": {
+  "c0": {
+   "savings": 2186
+  },
+  "c1": {
+   "savings": 0
+  },
+  "c2": {
+   "savings": 17
+  },
+  "c3": {
+   "savings": 0
+  },
+  "c4": {
+   "savings": 0
+  },
+  "c5": {
+   "savings": 436
+  },
+  "c6": {
+   "savings": 0
+  },
+  "c7": {
+   "savings": 0
+  },
+  "c8": {
+   "savings": 5045
+  },
+  "c9": {
+   "savings": 3420
+  },
+  "c10": {
+   "savings": 2280
+  },
+  "c11": {
+   "savings": 2069
+  }
+ }
+}
