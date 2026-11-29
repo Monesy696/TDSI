@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "program": "EXP-004/TIRP",
+  "identity": "published-initial-plan-not-execution-results",
+  "date": "2026-11-29",
+  "entryMain": "8d9a58d81e387d3e983f107894d04f932ec271c2",
+  "latestHistoricalLab": "5b0558f035328523003099b2b219292497dede37",
+  "readme": "Copy to execution directory EVIDENCE-LEDGER.json. Preserve initial plan. Each record is a new work package, not a claim about all historical evidence. Dependencies mean credible measurement/availability, not a positive result; conditional subtasks follow the matrix. Add append-only per-run evidence and corrections.",
+  "evidenceLevels": {
+    "E0": "hypothesis or plan",
+    "E1": "executed mechanism",
+    "E2": "external-contract capability within stated domain",
+    "E3": "bounded held-out development transfer",
+    "E4": "development causal increment with strong controls and complete cost plus fresh replication",
+    "E5": "independent preregistered confirmation"
+  },
+  "executionStatus": [
+    "planned",
+    "running",
+    "submitted",
+    "reviewed",
+    "blocked",
+    "superseded"
+  ],
+  "scientificVerdict": [
+    "supported",
+    "limited",
+    "not-supported",
+    "negative",
+    "equivalent",
+    "inconclusive",
+    "not-tested"
+  ],
+  "modules": {
+    "W00": {
+      "title": "理论溯源、历史审计与科学基础修复",
+      "priority": "P0",
+      "dependsOn": [],
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "RA-DEV-001 S1–S5 必须修复与实际驱动回归",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W01": {
+      "title": "真实能力基准与能力卡",
+      "priority": "P0",
+      "dependsOn": [
+        "W00"
+      ],
+      "hypotheses": [
+        "H1",
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "已有程序/合同执行证据不等于冻结未见族能力",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W02": {
+      "title": "向下信任、TAU 与可撤销依赖",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H1",
+        "H4"
+      ],
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "历史额外门控/验证存在风险成本权衡，持久许可净增量未知",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W03": {
+      "title": "自主 MRA、跨表示关系、再抽象",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "历史二层形成、给定映射迁移与隐藏式候选池问题",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W04": {
+      "title": "功能价值、组合检索与稀疏路由",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H2",
+        "H6"
+      ],
+      "questions": [
+        "Q3",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "固定池和真实MDL、估值全成本需修复；局部搜索价值待复验",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W05": {
+      "title": "注意力证据、主动反例与双循环",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H3"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "RA-3与标准信息增益在本构造等价；关系代理与真实注意力分开",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W06": {
+      "title": "向上信任、有界探索与 LAU",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H2",
+        "H4",
+        "H8"
+      ],
+      "questions": [
+        "Q2",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "LAU未获得可区分唤醒测试；上下共享机制未验证",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W07": {
+      "title": "多批次成长、自主目标和问题空间",
+      "priority": "P1",
+      "dependsOn": [
+        "W01",
+        "W03"
+      ],
+      "hypotheses": [
+        "H6",
+        "H8"
+      ],
+      "questions": [
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "有限任务覆盖和新问题/表示分开；连续复利未证明",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W08": {
+      "title": "信任×抽象及探索协同",
+      "priority": "P1",
+      "dependsOn": [
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "hypotheses": [
+        "H1",
+        "H4",
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "以因子可识别而非正效应作为前置",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W09": {
+      "title": "认知连续性与隔离 CART",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H7"
+      ],
+      "questions": [],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "须真正进程中断；备份恢复不等于再生",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W10": {
+      "title": "分布式局部学习、融合与稀疏",
+      "priority": "P2",
+      "dependsOn": [
+        "W00",
+        "W01",
+        "W02"
+      ],
+      "hypotheses": [
+        "H5"
+      ],
+      "questions": [
+        "Q1",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "先有限消息网络；同总资源；神经权重稀疏另计",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W11": {
+      "title": "冻结模型接入、外部复验与确认准备",
+      "priority": "P2",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H1",
+        "H3",
+        "H5",
+        "H6"
+      ],
+      "questions": [
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "真实模型、许可、资源与外部独立评审条件；E5未授权",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    }
+  },
+  "formalConfirmation": {
+    "status": "blocked",
+    "authorized": false,
+    "missing": [
+      "external independent design and review",
+      "sealed final assessment",
+      "frozen statistical and risk protocol with justified sample size",
+      "user approval to initiate confirmation"
+    ]
+  },
+  "originalTheoryVersion": "4.0 checkpoint / 4.1–4.3+ discussions unchanged",
+  "executionEvidence": [
+    {
+      "id": "W00-GATE-001",
+      "level": "E1",
+      "verdict": "limited",
+      "source": "cc74e2ff3c856b971c84ee7fe843d19795253ac8",
+      "report": "W00/gate/REPORT-001.md",
+      "raw": "W00/gate/results/W00-GATE-001.json",
+      "scope": "single fixed Z7 integration fixture; not RA reproduction, generalization, or confirmed ability"
+    }
+  ]
+}
