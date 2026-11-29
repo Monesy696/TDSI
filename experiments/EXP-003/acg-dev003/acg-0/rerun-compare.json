@@ -1,0 +1,28 @@
+{
+ "cells": 36,
+ "cellDeterministicDiffs": 0,
+ "records": 432,
+ "recordDeterministicDiffs": 0,
+ "rawRuns": 432,
+ "rawDeterministicDiffs": 0,
+ "cpuMeanRelDiff": -0.12336977261572007,
+ "cpuRelDiffRange": [
+  -0.328869599944946,
+  0.3136963307069692
+ ],
+ "wallMeanRelDiff": 0.025620601995676544,
+ "rerunCompleted": 432,
+ "rerunFailures": 0,
+ "rerunNode": "v22.23.4",
+ "origNode": "v22.23.5",
+ "rerunWallSeconds": 236.4,
+ "rerunHashes": {
+  "failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "manifest.json": "00579ae854793411554ad96a8e832735d198e3e00fbf4b80bd515789f3f802af",
+  "original.jsonl.gz": "29bff30422b61860204174ebfff11fc80d983bb110e13316f0192e8a3cc48315",
+  "overlap.json": "cfbfb5e411280f95f2b2fa266e0849f9e2493ec05800b38e375afd147f15fcc0",
+  "summary.json": "30ebe6a7b48e53b81891298cf87997873b55b8029d649bf8941f67a8357a162c"
+ },
+ "rerunArchiveSha256": "29bff30422b61860204174ebfff11fc80d983bb110e13316f0192e8a3cc48315",
+ "note": "raw diffs include only cpu/wallMs/rss fields if rawDeterministicDiffs==0; gz bytes differ because those fields are embedded"
+}
