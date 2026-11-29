@@ -22,3 +22,19 @@ timeout 30s /usr/bin/python3 "$d/gate/run.py" > /tmp/g02.json
 ```
 
 两套构念的源身份、时间日志与核验散列都在对应报告与 results 目录。历史复跑及原始 Git 证据入口见 HISTORY-AUDIT。
+
+### C01
+
+从 `6ba9081fcba8678c4aae3e3f3e3243641575d4bc` 的两个干净 worktree 各执行一次（环境同 GATE，bash）：
+
+```sh
+export PYTHONDONTWRITEBYTECODE=1
+set -o pipefail
+c=experiments/EXP-004/runs-and-research/cycles/C01-order-identifiability
+timeout 20s /usr/bin/python3 "$c/controller.py" | head -c 409600 > /tmp/c01-primary.json
+test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
+# 第二个 worktree 写 c01-replay.json，再执行：
+/usr/bin/python3 "$c/audit.py" /tmp/c01-primary.json /tmp/c01-replay.json
+```
+
+凡退出非零或触及输出上限均计失败，不把残缺记录解释成正常结果；已保留首次启动失败。

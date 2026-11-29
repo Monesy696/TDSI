@@ -422,6 +422,15 @@
       "scope": "fixed synthetic exact MDL, equivalent slot and unfavorable full-acquisition comparator",
       "report": "W00/REPORT-002.md",
       "raw": "W00/mdl/results/W00-S4-DEV001.json"
+    },
+    {
+      "id": "C01",
+      "level": "E1",
+      "verdict": "limited",
+      "source": "6ba9081fcba8678c4aae3e3f3e3243641575d4bc",
+      "scope": "one constructed paired search-order fixture, no held-out family",
+      "report": "cycles/C01-order-identifiability/CYCLE-REPORT.md",
+      "raw": "cycles/C01-order-identifiability/results/primary.json"
     }
   ]
 }

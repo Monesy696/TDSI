@@ -1,0 +1,70 @@
+{
+  "logical_replay_equal": true,
+  "arms": {
+    "named-first": {
+      "codes": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "correct": 3,
+      "wrong": 1,
+      "refused_or_capped": 0,
+      "learner_total": 95,
+      "final_points": 17
+    },
+    "inline-first": {
+      "codes": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "correct": 3,
+      "wrong": 1,
+      "refused_or_capped": 0,
+      "learner_total": 95,
+      "final_points": 17
+    },
+    "inline-late": {
+      "codes": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "correct": 3,
+      "wrong": 1,
+      "refused_or_capped": 0,
+      "learner_total": 114,
+      "final_points": 17
+    },
+    "flat": {
+      "codes": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "correct": 3,
+      "wrong": 1,
+      "refused_or_capped": 0,
+      "learner_total": 42,
+      "final_points": 17
+    },
+    "guard": {
+      "codes": [
+        null,
+        null,
+        true,
+        true
+      ],
+      "correct": 2,
+      "wrong": 0,
+      "refused_or_capped": 2,
+      "learner_total": 280,
+      "final_points": 10
+    }
+  }
+}

@@ -8,8 +8,8 @@
         "Q1",
         "Q3"
       ],
-      "level": "E0",
-      "status": "not-tested",
+      "level": "E1",
+      "status": "limited",
       "source": [
         "CONCEPT-MAP.md",
         "W00/REPORT-002.md",
@@ -23,7 +23,15 @@
       ],
       "refuter": "同槽对照不同，或同观测发生未解释的不同提交",
       "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
-      "history": []
+      "history": [
+        {
+          "level": "E0",
+          "status": "not-tested",
+          "stage": "registration"
+        }
+      ],
+      "scope": "fixed synthetic comparison only",
+      "evidence": "cycles/C01-order-identifiability/results/audit.json"
     },
     {
       "id": "C01-H-ID",
@@ -31,15 +39,23 @@
         "H6",
         "Q2"
       ],
-      "level": "E0",
-      "status": "not-tested",
+      "level": "E1",
+      "status": "limited",
       "prediction": "相同观测的两个不同外部目标不能由确定性单提交同时通过；拒答提供覆盖-错误选择",
       "alternatives": [
         "上下文或新合法观测可破除歧义"
       ],
       "refuter": "同信息独立正确两题，先检查身份、反馈或随机流泄漏",
       "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
-      "history": []
+      "history": [
+        {
+          "level": "E0",
+          "status": "not-tested",
+          "stage": "registration"
+        }
+      ],
+      "scope": "fixed synthetic comparison only",
+      "evidence": "cycles/C01-order-identifiability/results/audit.json"
     }
   ]
 }
