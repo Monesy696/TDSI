@@ -467,6 +467,15 @@
       "report": "cycles/C05-two-stage/CYCLE-REPORT.md",
       "raw": "cycles/C05-two-stage/results/primary.json.gz.b64",
       "scope": "ordinary compact-fit retention saves rebuilding, not necessary for new contract; fallback stronger coverage"
+    },
+    {
+      "id": "C06",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "report": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "raw": "cycles/C06-evidence-reach/results/primary.json.gz.b64",
+      "scope": "ordinary planning changes evidence and learnability in synthetic contract, high overhead, no independent novelty"
     }
   ]
 }

@@ -90,8 +90,8 @@
     },
     {
       "id": "EVIDENCE-REACH",
-      "status": "planned",
-      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "priority": 2,
       "question": "在相同合法查询能力和预算下，已验收的中间能力是否让系统找到普通规则没找到的新证据？",
       "comparators": [
         "同动作空间的普通主动学习/选实验",
@@ -103,7 +103,21 @@
         "都能接触相同基础动作",
         "统计证据是否改变可学习结果，不能把节点/探测次数当能力"
       ],
-      "prior": "cycles/C05-two-stage/CYCLE-REPORT.md"
+      "prior": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "result": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "next": "等权限等物理采样额度下 exact 12/18、同解码贪心6/18，差异完全随证据流；普通组合设计解释且代理成本差距大。不要把压过同域低价贪心当作新发明。"
+    },
+    {
+      "id": "PUBLIC-ANCHOR",
+      "status": "planned",
+      "priority": 0,
+      "question": "当经验和目标不来自同一实验脚本，这些保留、抽象和证据机制还能否相对与普通强方法显示有效成本/可解域变化？",
+      "controls": [
+        "可公开复核的原始数据与许可",
+        "任务族事前分割、目标标签隔离",
+        "配对强基线、全成本、拒答与漂移"
+      ],
+      "prior": "cycles/C06-evidence-reach/CYCLE-REPORT.md"
     }
   ]
 }

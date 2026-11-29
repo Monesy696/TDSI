@@ -50,3 +50,6 @@ test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
 
 ## C05-A02
 从冻结 `ddaea854b7d7e0f303b826cc28aa4e319ff92276` 在两个独立工作树分别执行 `timeout 50s python experiments/EXP-004/runs-and-research/cycles/C05-two-stage/controller.py | gzip -n | head -c 524288`，启用 pipefail，验证压缩完整性，复原有界 JSON（4 MiB，达到上限拒绝）。运行目录 `python audit.py primary.json replay.json`。保留工件可用 `base64 -d | gzip -cd` 复原并对照 `results/metadata.json`。复用 W00 受限执行工具。
+
+## C06
+从冻结 `7892f0c0de18269cd2d6c7e2a281f8338b4928af` 在两个洁净工作树分别执行 `timeout 50s python experiments/EXP-004/runs-and-research/cycles/C06-evidence-reach/controller.py | gzip -n | head -c 524288`，启用 pipefail，验证压缩完整性，复原至 4 MiB 有界文件。然后在运行目录 `python audit.py primary.json replay.json`。归档 `*.json.gz.b64` 可用 `base64 -d | gzip -cd` 还原并核对事实记录的 SHA-256。需要已有 W00 隔离通道。

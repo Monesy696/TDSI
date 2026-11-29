@@ -146,6 +146,23 @@
       "freeze": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
       "prediction": "同时保留原始证据、隔离终评旧模型，检查恢复后的覆盖及成本。",
       "result_summary": "retain/rebuild 同一 5/18，工作 26321 对 37031（低 28.92%）；普通 hybrid 11/18，跨结构超出固定旧表示。"
+    },
+    {
+      "id": "C06-H-EVIDENCE",
+      "mechanisms": [
+        "H4",
+        "H5",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C06-evidence-reach/REGISTRATION.md",
+      "result": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "freeze": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "prediction": "匹配探测许可与费用，联合规划在启动费条件中可买到有更高可验证性的数据；交叉回放隔离原因。",
+      "result_summary": "exact 12/18 vs greedy 6/18 at common acquisition quota; changes follow the stream, not retained-vs-rebuilt fitting. Ordinary method; additional proxies 275491."
     }
   ]
 }
