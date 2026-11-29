@@ -43,13 +43,13 @@ def schedule(seed):
     return [('stable',p) for p in stable+stable]+[('novel',p) for p in novel]+[('drift',p) for p in stable+novel]
 
 def probe(agent,world,seed,budget):
-    wins=0; work=0; eval_work=0
+    wins=0; unseen_wins=0; work=0; eval_work=0
     for j,p in enumerate(PROBE):
         # Clone state separately for each problem; probe has no learning or persistence.
         a=Agent.restore(agent.snapshot()); problem,hidden=make_case(p,seed*10000+5000+j)
         sol,m=a.solve(problem,world,budget,learn=False); ok,ec=exact_hidden(a,sol,hidden,world)
-        wins+=int(ok);work+=m.used;eval_work+=ec
-    return wins,len(PROBE),work,eval_work
+        wins+=int(ok); unseen_wins+=int(ok and p not in STABLE and p not in NOVEL);work+=m.used;eval_work+=ec
+    return wins,len(PROBE),unseen_wins,work,eval_work
 
 def run(out:Path,seeds:int,budget:int,probe_budget:int):
     out.mkdir(parents=True,exist_ok=True); rows=[]; snapshots=[]; checks=[]; events=[]; elapsed=[]
@@ -57,8 +57,8 @@ def run(out:Path,seeds:int,budget:int,probe_budget:int):
         for arm in 'ABCD':
             start=time.perf_counter(); a=Agent(arm); w=World(); total=0; stage=None
             def checkpoint(label):
-                wins,n,pc,ec=probe(a,w,seed,probe_budget)
-                checks.append({'seed':seed,'arm':arm,'checkpoint':label,'wins':wins,'n':n,'growth_work':total,'probe_work':pc,'hidden_work':ec,'nodes':len(a.nodes),'tau':sum(n.status=='TAU' for n in a.nodes.values())})
+                wins,n,unseen,pc,ec=probe(a,w,seed,probe_budget)
+                checks.append({'seed':seed,'arm':arm,'checkpoint':label,'wins':wins,'n':n,'unseen_wins':unseen,'growth_work':total,'probe_work':pc,'hidden_work':ec,'nodes':len(a.nodes),'tau':sum(n.status=='TAU' for n in a.nodes.values())})
             checkpoint('initial')
             for j,(phase,p) in enumerate(schedule(seed)):
                 if stage and stage!=phase: checkpoint(stage)
@@ -80,7 +80,7 @@ def run(out:Path,seeds:int,budget:int,probe_budget:int):
     for arm in 'ABCD':
         r=[x for x in rows if x['arm']==arm]; c=[x for x in checks if x['arm']==arm]; ini=[x for x in c if x['checkpoint']=='initial']; last=[x for x in c if x['checkpoint']=='drift']; stable=[x for x in c if x['checkpoint']=='stable']; novel=[x for x in c if x['checkpoint']=='novel']
         avg=lambda xs,k:statistics.mean(x[k] for x in xs)
-        summary.append({'arm':arm,'tasks':len(r),'solved':sum(x['solved'] for x in r),'accuracy':avg(r,'solved'),'mean_growth_work':avg(last,'growth_work'),'initial_probe':avg(ini,'wins'),'stable_probe':avg(stable,'wins'),'novel_probe':avg(novel,'wins'),'final_probe':avg(last,'wins'),'mean_final_nodes':avg(last,'nodes'),'growth_efficiency_per_1000_work':statistics.mean((b['wins']-a['wins'])*1000/max(b['growth_work'],1) for a,b in zip(ini,last)),**{p+'_accuracy':avg([x for x in r if x['phase']==p],'solved') for p in ('stable','novel','drift')}})
+        summary.append({'arm':arm,'tasks':len(r),'solved':sum(x['solved'] for x in r),'accuracy':avg(r,'solved'),'mean_growth_work':avg(last,'growth_work'),'initial_probe':avg(ini,'wins'),'stable_probe':avg(stable,'wins'),'novel_probe':avg(novel,'wins'),'final_probe':avg(last,'wins'),'mean_final_nodes':avg(last,'nodes'),'predrift_growth_efficiency_per_1000_work':statistics.mean((b['wins']-a['wins'])*1000/max(b['growth_work'],1) for a,b in zip(ini,novel)), 'mean_predrift_work':avg(novel,'growth_work'), 'predrift_unseen_probe':avg(novel,'unseen_wins'), 'drift_unseen_probe':avg(last,'unseen_wins'),**{p+'_accuracy':avg([x for x in r if x['phase']==p],'solved') for p in ('stable','novel','drift')}})
     writecsv('summary.csv',summary)
     paired=[{'seed':s,'D_minus_C_solved':sum(x['solved'] for x in rows if x['seed']==s and x['arm']=='D')-sum(x['solved'] for x in rows if x['seed']==s and x['arm']=='C'),'D_minus_C_final_probe':next(x['wins'] for x in checks if x['seed']==s and x['arm']=='D' and x['checkpoint']=='drift')-next(x['wins'] for x in checks if x['seed']==s and x['arm']=='C' and x['checkpoint']=='drift'),'D_minus_C_work':next(x['growth_work'] for x in checks if x['seed']==s and x['arm']=='D' and x['checkpoint']=='drift')-next(x['growth_work'] for x in checks if x['seed']==s and x['arm']=='C' and x['checkpoint']=='drift')} for s in range(seeds)]
     writecsv('paired_D_C.csv',paired)

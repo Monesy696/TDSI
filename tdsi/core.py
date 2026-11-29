@@ -121,17 +121,19 @@ class Agent:
         for n in self.nodes.values():
             meter.charge('dependency_check')
             if any(d in affected for d in n.deps): affected.add(n.id)
+        meter.charge('revoke',len(affected))
         for i in sorted(affected):
             n=self.nodes[i]
-            meter.charge('revoke'); n.status='LAU'; n.evidence={}; n.last_audit=self.tick
+            n.status='LAU'; n.evidence={}; n.last_audit=self.tick
             self.log('revoke',node=i)
     def prepare(self, world, meter):
         self.tick+=1
         current=int(world.drift)
         if current!=self.epoch:
             if self.arm=='C':
+                meter.charge('context_reset',len(self.nodes))
                 for n in self.nodes.values():
-                    meter.charge('context_reset'); n.evidence={}; n.status='LAU'; n.last_audit=-AUDIT_INTERVAL
+                    n.evidence={}; n.status='LAU'; n.last_audit=-AUDIT_INTERVAL
             if self.arm=='D':
                 changed=[]
                 for n in self.nodes.values():
@@ -147,7 +149,11 @@ class Agent:
             for n in self.nodes.values():
                 meter.charge('policy_check')
                 if self.tick-n.last_audit>=AUDIT_INTERVAL:
-                    # Both C and D get the same audit data; D can cheaply identify stale dependencies.
+                    # D does not re-authorize a composite while its declared dependencies are not authorized.
+                    if self.arm=='D' and any(self.nodes[d].status!='TAU' for d in n.deps):
+                        meter.charge('defer_audit'); n.status='LAU'; n.evidence={}; n.last_audit=self.tick
+                        self.log('defer_audit',node=n.id); continue
+                    # Both C and D get the same underlying audit data.
                     ok=self.audit(n,world,meter)
                     if ok and self.arm=='D':
                         n.primitive_versions={p:world.versions[p] for p in n.primitive_versions}
@@ -156,10 +162,11 @@ class Agent:
                         if children: self.invalidate(children,meter)
         symbols=list(PRIMS)
         if self.arm=='A': return symbols
+        authorized=set()
         for n in self.nodes.values():
             meter.charge('library_scan')
-            if self.arm=='B' or (n.status=='TAU' and n.q>=Q_MIN and n.context==self.epoch and (self.arm!='D' or all(world.versions[p]==v for p,v in n.primitive_versions.items()))):
-                symbols.append(n.id)
+            if self.arm=='B' or (n.status=='TAU' and n.q>=Q_MIN and n.context==self.epoch and (self.arm!='D' or (all(world.versions[p]==v for p,v in n.primitive_versions.items()) and all(d in authorized for d in n.deps)))):
+                symbols.append(n.id); authorized.add(n.id)
         return symbols
     def promote(self, program, problem, world, meter):
         if self.arm=='A' or len(program)<2 or len(self.nodes)>=MAX_NODES: return
