@@ -23,9 +23,11 @@
 
 ## 下一步研究
 
+**当前优先任务：** [EXP-003 信任与递归抽象独立机制验证](experiments/EXP-003/PROTOCOL-DRAFT.md) 已发布开发任务。已实际执行 [SMOKE-001 最小机制检查](experiments/EXP-003/SMOKE-REPORT.md)，672 个合成策略运行、403,200 次决策、8 项断言通过；结果仅为合成设计诊断。隐藏漂移下候选双时标策略相对情境 EWMA 错误损失下降而总模拟成本增加 9.21；参数化与二层抽象缩短结构化目标的表示，但无超出原语空间的新语义或等预算优势证据。优先开展 T1/T2（确定性负对照、不确定性授权）与 M1（独立参数化/递归抽象），后续 T3/M2/G1 须另行登记。EXP-002 历史试跑、零效应及待审 PR #1/#2 保留，确认性 R1 未运行。原理论检查点不升级。
+
 **最新核对：DEV-002 开发成果已提交，待审（PR #2）。** [主研究室设计与实现审查](experiments/EXP-002/REVIEW-DEV-002.md)发现：64k 预算下相关检索组覆盖 23%，全库枚举组 6.5%，平坦搜索 19%；动态授权覆盖主效应为零。当前实现以布尔授权、版本与周期复核为主，未完整检验风险和不确定性驱动的信任决策。桌面独立工程线也已由实验室提交[溯源报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DESKTOP-LINEAGE.md)。不合并待审 PR，不启动确认性 R1；下一实验任务待主研究室决定。下面的历史交接段保留原发布状态。
 
-**当前已发布的执行任务：** [EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)，等待实验室执行。先完成 DEV-001 归档核验、任务区分力、搜索/授权因子拆解、共同累计预算前沿与独立资源边界；不启动确认性 R1。主研究室[阶段性审查](experiments/EXP-002/REVIEW-DEV-001.md)不等同确认验收，PR #1 保持待审；桌面线溯源可并行。用户确认保留 v4 风格，[研究中心 v5 规划](docs/design/RESEARCH-CENTER-V5.md)为独立导航门户的候选方案，不是已上线网站。
+**历史任务交接（DEV-002 已提交待审）：** [EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)，保留当时发布任务。先完成 DEV-001 归档核验、任务区分力、搜索/授权因子拆解、共同累计预算前沿与独立资源边界；不启动确认性 R1。主研究室[阶段性审查](experiments/EXP-002/REVIEW-DEV-001.md)不等同确认验收，PR #1 保持待审；桌面线溯源可并行。用户确认保留 v4 风格，[研究中心 v5 规划](docs/design/RESEARCH-CENTER-V5.md)为独立导航门户的候选方案，不是已上线网站。
 
 [EXP-002 任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)已发布；实验室在独立执行分支提交公开历史审计、20 种子公开 pilot 复跑及 EXP-002-A（原 EXP-001-R1）的首轮开发结果，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待审查合并，不能视为 main 已验收的结果。先核对桌面独立工程线，审查开发任务天花板、宏搜索冗余、独立性与真正同累计预算状态；修正后才冻结确认试验。B/C/D 尚未启动。冻结模型、完整 MRA、连续性、CART 与分布式网络按依赖推进。[任务看板](TASKS.md) · [成果登记](experiments/SUBMISSIONS.md) · [实验室固定版本报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)。
 
@@ -62,6 +64,10 @@
 ## DEV-002 研究交接 · 2026-11-29
 
 入场 main `888ef67ab6d0102154e0a8700976fb9d032943a5`；读取实验室提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad` 的报告、开发登记、汇总、复算记录及部分源码。动态授权与强缓存完成数及最终覆盖持平，十个种子代理成本均高，平坦搜索更优；冷启动天花板与计费/搜索混杂仍待解释。下一轮以检索和授权的独立消融、难度区分力、共同资源前沿与外部评价为重点。未重跑实验、未合并 PR、未改动原数据或理论版本。
+
+## EXP-003 重新设计与最小验证 · 2026-11-29
+
+入场 main `e54fd3a60976a1733b6cbb873b3e0f9355a4dc68`，DEV-002 分支 `490bb2be44ca10eadcc9fac63216ec693c88afb7`；用户要求重新设计并验证。新实验编号为本轮研究管理选择，并非版本晋升。登记、源码先提交后执行同一 JS 函数；[结果 JSON](experiments/EXP-003/SMOKE-RESULTS.json)已读取复核。仅合成检查，未进行独立确认性实验或 CI/Node 重跑，未合并旧 PR。[报告](experiments/EXP-003/SMOKE-REPORT.md) · [开发任务书](experiments/EXP-003/PROTOCOL-DRAFT.md)。
 
 ## 下一次会话怎么接
 
