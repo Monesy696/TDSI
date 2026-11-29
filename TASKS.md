@@ -17,12 +17,24 @@
 
 **[EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)**：搜索效率、证据授权与成长区分力，已提交开发结果待审。主研究室 [DEV-001 审查](experiments/EXP-002/REVIEW-DEV-001.md)为任务依据。开发诊断不要求 TDSI 获胜，不解封确认集，不以大模型替代可区分的基线；桌面原件溯源并行。状态更新依据 main 入场 `888ef67ab6d0102154e0a8700976fb9d032943a5` 与实验室原报告提交。
 
-## 优先任务 · Next / blocked
+## EXP-003 · 重新设计任务
+
+[任务书](experiments/EXP-003/PROTOCOL-DRAFT.md) · [已执行的合成诊断报告](experiments/EXP-003/SMOKE-REPORT.md)
+
+| 优先级 | 任务 | 状态 | 验收门槛 |
+| --- | --- | --- | --- |
+| P0 | EXP-003-SMOKE-001 | 合成诊断已执行、已登记 | 8 项断言、配对与结果汇总核对；不是确认实验 |
+| P0 | EXP-003-T1/T2 | 开发任务已发布 | 可撤销授权、风险与验证成本；确定性负对照、不确定/未知漂移；同信息强风险基线 |
+| P0 | EXP-003-M1 | 独立开发任务已发布 | 真实结构归纳、两层再抽象、未见结构族和强技能/常规抽象基线；全成本 |
+| P1 | EXP-003-T3/M2 | 规划 | 向上信任、新表示及新问题独立外评 |
+| P2 | EXP-003-G1 | 阻塞待单机制开发 | 2×2 因子、共同资源、独立终评与预注册 |
+
+## EXP-002 历史任务与独立支线 · Next / blocked
 
 | 优先级 | 任务 | 状态 | 下一交付物与依赖 |
 | --- | --- | --- | --- |
 | P0 | EXP-002-0（桌面工程线） | 已提交溯源待审 | [溯源报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DESKTOP-LINEAGE.md)；独立原件与历史已归档，主研究室尚未完整复核 |
-| P0 | EXP-002-A-DEV-002 | 开发结果已提交待审 | [报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DEV-002-REPORT.md) · [审查](experiments/EXP-002/REVIEW-DEV-002.md)；下一任务待决定 |
+| P0 | EXP-002-A-DEV-002 | 开发结果已提交待审 | [报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DEV-002-REPORT.md) · [审查](experiments/EXP-002/REVIEW-DEV-002.md)；下一主线 EXP-003 已发布 |
 | P0 | EXP-002-A / EXP-001-R1 确认试验 | 阻塞 | 独立评审通过、密封任务、共同累计预算、正式样本量及分析协议冻结后才启动 |
 | P1 | EXP-002-B 关联与稀疏检索 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；全库/等 K 随机/类型过滤/检索＋探索消融 |
 | P1 | EXP-002-C 结构去重与递归抽象 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；语义等价、局部共性、原语展开及迁移成本 |
