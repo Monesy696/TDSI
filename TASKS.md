@@ -4,25 +4,27 @@
 
 **任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
 
-## 当前优先 · ACG 大任务（EXP-003-M1-DEV-003）
+## 当前研究 · ACG 大任务（EXP-003-M1-DEV-003）
 
-[完整执行任务书](experiments/EXP-003/ACG-DEV-003-TASK.md)；已发布，等待用户交接专项 Agent。开发验收不要求正面效果；按前置条件推进，缺条件记录阻塞并继续独立模块。
+[完整执行任务书](experiments/EXP-003/ACG-DEV-003-TASK.md)；已获 [PR #5](https://github.com/Monesy696/TDSI/pull/5) 开发结果提交，等待审查。[总报告](https://github.com/Monesy696/TDSI/blob/660410f4058653f8a385721524a5c64497a79559/experiments/EXP-003/acg-dev003/FINAL-REPORT.md) · [主研究室审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。开发验收不要求正面效果；按前置条件推进，缺条件记录阻塞并继续独立模块。
 
 | 模块 | 优先级 | 当前状态 | 阶段门槛 |
 | --- | --- | --- | --- |
-| ACG-0 历史审计 | P0 | 已发布待执行 | 固定源、原始数据、哈希、运行与词典可恢复 |
-| ACG-1 冻结库干预 | P0 | 待 ACG-0 | 二层调用、展开等价、顺序与候选池控制 |
-| ACG-2 适用契约 | P0 | 已发布待执行 | 外部行为验证、参数/条件、反例与隔离 |
-| ACG-3 动态路由 | P0 | 待 ACG-1/2 | 同K、同库、同求解器，原语回退及完整开销 |
-| ACG-4 价值/保留 | P1 | 待合法候选及调用计量 | 全生命周期成本、同容量、LAU 条件支线 |
-| ACG-5 两域递归成长 | P1 | 待前四机制可审查 | 强外部基线、跨结构、连续批次、预算与反例 |
-| ACG-6 信任协同 | P2 | 条件性，待前置设计 | T/M 各自可区分及公平 2×2 因子开发；不可自封确认 |
+| ACG-0 历史审计 | P0 | 已完成复跑，待审 | 固定源、原始数据、哈希、运行与词典可恢复 |
+| ACG-1 冻结库干预 | P0 | 已完成开发，待审 | 二层调用、展开等价、顺序与候选池控制 |
+| ACG-2 适用契约 | P0 | 已完成开发，待审 | 外部行为验证、参数/条件、反例与隔离 |
+| ACG-3 动态路由 | P0 | 已完成开发，待审 | 同K、同库、同求解器，原语回退及完整开销 |
+| ACG-4 价值/保留 | P1 | 已完成开发，LAU 阻塞 | 全生命周期成本、同容量、LAU 条件支线 |
+| ACG-5 两域递归成长 | P1 | 已完成开发，待审 | 强外部基线、跨结构、连续批次、预算与反例 |
+| ACG-6 信任协同 | P2 | 阻塞，未执行 | T/M 各自可区分及公平 2×2 因子开发；不可自封确认 |
 
-专项 Agent 提交独立分支/PR、阶段报告、真实数据及可复现命令；未开始执行，不等于已完成。
+专项 Agent 提交独立分支/PR、阶段报告、真实数据及可复现命令；已提交执行结果，不等于已验收或已确认。
 
 ## 已提交成果 · Submitted for review
 
-**最新：** [PR #4](https://github.com/Monesy696/TDSI/pull/4) 提交 M1-DEV-002；[阶段审查](experiments/EXP-003/M1-DEV-002-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/2432cadf133688f6ef9bfd42d607cab060908ae5/experiments/EXP-003/m1-dev002/REPORT.md)。自主形成可运行，独立迁移与成本优势未建立。下一任务 [ACG-DEV-003](experiments/EXP-003/ACG-DEV-003-TASK.md) 已发布。
+**最新：** [PR #5](https://github.com/Monesy696/TDSI/pull/5) ACG 六模块开发完成、一模块阻塞；[审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。下一任务待研究决定。
+
+**此前：** [PR #4](https://github.com/Monesy696/TDSI/pull/4) 提交 M1-DEV-002；[阶段审查](experiments/EXP-003/M1-DEV-002-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/2432cadf133688f6ef9bfd42d607cab060908ae5/experiments/EXP-003/m1-dev002/REPORT.md)。自主形成可运行，独立迁移与成本优势未建立。下一任务 [ACG-DEV-003](experiments/EXP-003/ACG-DEV-003-TASK.md) 已发布。
 
 **此前：** [PR #3](https://github.com/Monesy696/TDSI/pull/3) 提交 EXP-003 T1/T2/M1 开发结果；[主研究室审查](experiments/EXP-003/DEVELOPMENT-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/aa62cd8250636dde488378fa728a292414f1ab44/experiments/EXP-003/DEVELOPMENT-REPORT.md)。下一任务 [M1-DEV-002](experiments/EXP-003/M1-DEV-002-TASK.md) 已发布待执行。
 
@@ -47,7 +49,7 @@
 | P0 | EXP-003-T1/T2 | 首轮开发已提交待审 | 可撤销授权、风险与验证成本；确定性负对照、不确定/未知漂移；同信息强风险基线 |
 | P0 | EXP-003-M1 | 首轮开发已提交待审 | 真实结构归纳、两层再抽象、未见结构族和强技能/常规抽象基线；全成本 |
 | P0 | EXP-003-M1-DEV-002 | 开发结果已提交待审 | [自主抽象形成任务书](experiments/EXP-003/M1-DEV-002-TASK.md)；[结果审查](experiments/EXP-003/M1-DEV-002-REVIEW.md)，后续干预纳入 ACG |
-| P0 | EXP-003-M1-DEV-003 / ACG | 已发布待执行 | [七模块大任务](experiments/EXP-003/ACG-DEV-003-TASK.md)；阶段门槛见本页首表 |
+| P0 | EXP-003-M1-DEV-003 / ACG | 开发结果已提交待审 | [七模块大任务](experiments/EXP-003/ACG-DEV-003-TASK.md)；阶段门槛见本页首表 |
 | P1 | EXP-003-T3/M2 | 规划 | 向上信任、新表示及新问题独立外评 |
 | P2 | EXP-003-G1 | 阻塞待单机制开发 | 2×2 因子、共同资源、独立终评与预注册 |
 
