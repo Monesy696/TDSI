@@ -1,89 +1,112 @@
-<p align="center"><img src="docs/assets/hero.svg" alt="TDSI — Trust-Driven Self-Growing Intelligence" width="100%"></p>
-<p align="center"><b>Trust · Multidimensional Recursive Abstraction · Self-Growth</b></p>
-<p align="center"><a href="README.md">简体中文</a> · <a href="THEORY.md">Theory</a> · <a href="IDEA_HISTORY.md">Idea history</a> · <a href="experiments/RESULTS.md">Evidence</a> · <a href="OPEN_QUESTIONS.md">Open questions</a></p>
+<p align="center"><b>OPEN RESEARCH　/　TRUST · ABSTRACTION · GROWTH</b></p>
 
-# TDSI: How can intelligence grow itself?
+# TDSI · Trust-Driven Self-Growing Intelligence
 
-A practiced action no longer requires conscious planning of every muscle contraction. Existing capabilities can support higher-level thought and new behavior. **Can an artificial agent turn verified capabilities into reusable abstractions, recursively recombine them, and expand its problem space within finite resources?**
+Can an intelligent system turn past computation into trusted capabilities, recursively abstract and recombine them, and expand its problem space under finite resources?
 
-TDSI is an open research project initiated by [Monesy696](https://github.com/Monesy696). It studies trust as **revocable, context-bound permission to depend on a capability**, not as an assertion of permanent truth. It builds on existing computation, learning and verification methods rather than requiring their replacement.
+[简体中文](README.md) · [Theory](THEORY.md) · [Evolution](IDEA_HISTORY.md) · [Tasks](TASKS.md) · [Results](experiments/SUBMISSIONS.md) · [Archive](archive/README.md)
 
-> Research status: a theoretical hypothesis, a centralized symbolic prototype and reproducible pilots. Open-ended problem-space expansion and distributed self-growth remain unverified.
+[![TDSI core relationships: candidate MRA and association, independent evaluation, revocable node trust, TAU and LAU, downward compression, upward expansion and renewed innovation.](docs/assets/hub-framework.en.svg)](THEORY.md)
 
-## 01 / Start here
+[Full theory map](docs/assets/theory-panorama.svg) · [Concepts](theory/CONCEPTS.md) · [Architecture](architecture/DIAGRAMS.md)
 
-| Path | Explore |
-| :--- | :--- |
-| Understand the idea | [Core ideas](theory/CORE_IDEAS.md) · [Full theory](THEORY.md) |
-| Trace its origin | [Idea history](IDEA_HISTORY.md) · [Original sources](sources/README.md) |
-| Study the mechanism | [Concepts](theory/CONCEPTS.md) · [Mathematics](theory/MATHEMATICS.md) · [Architecture](architecture/README.md) |
-| Test or contribute | [Reproduction](docs/REPRODUCE.md) · [Open questions](OPEN_QUESTIONS.md) |
-| Continue research | [Current checkpoint](CURRENT_STATE.md) · [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+> **Research status:** an open hypothesis with a centralized symbolic prototype and preliminary runs. Full MRA, autonomous goals, open-ended problem-space expansion and distributed self-growth remain unverified.
 
-The detailed research archive is primarily in Chinese; this page provides an English entry point.
+## 01 / Research roadmap
 
-## 02 / How the proposed mechanism works
+[![Six-stage evidence-gated roadmap, from symbolic Core to validation, recursive abstraction, frozen models, open growth and distributed growth.](docs/assets/hub-roadmap.en.svg)](ROADMAP.md)
 
-- **Node trust.** Capabilities are the objects of trust; nodes are the minimum units of authorization. Evidence, context, risks and dependencies determine whether a version can be used. A relationship between trusted nodes requires its own validation. Attention proposes relevance; it is not proof.
-- **MRA — Multidimensional Recursive Abstraction.** Downward compression turns complex processes into usable units. Upward expansion recombines and re-abstracts across functional, temporal, spatial, relational and causal dimensions, potentially creating new representations and problems. Abstraction may reduce planning cost without reducing primitive execution cost.
-- **TAU / LAU.** Trusted Abstraction Units carry validated, revocable permissions; Latent Abstraction Units preserve unfinished structures, counterexamples and conditions for later reactivation. Their future value is uncertain.
-- **Dual loops and reality grounding.** Innovation proposes candidates and goals; evaluation independently checks outcomes, rejects invalid claims and revokes authorization when necessary. Human-auditable external evaluation cannot be changed merely to declare progress.
-- **Cognitive continuity and long-term plasticity.** Preserve incomplete thought and restartable state. CART is a controlled ablation and regeneration test in isolated copies, not a requirement for routine self-destruction. The longer-term proposal is a dynamic sparse network of locally learning nodes, with independently validated branching and fusion.
+[Roadmap](ROADMAP.md) · [Current research checkpoint](CURRENT_STATE.md) · [Open questions](OPEN_QUESTIONS.md)
 
-```mermaid
-flowchart TD
-    A["Capabilities + latent connections"] --> B["Innovation: associate, imagine, propose"]
-    B --> C["Evaluation: practice, verify, challenge"]
-    C -->|"Within validated scope"| D["TAU: revocable authorization"]
-    C -->|"Insufficient or invalid evidence"| E["LAU: preserve with reactivation conditions"]
-    D --> F["MRA: compress, recombine, re-abstract"]
-    F --> G["Candidate capabilities, representations and problems"]
-    G --> B
-    E -->|"New knowledge or evidence"| B
-    R["Counterexamples, drift, dependency changes"] --> C
-    D --> A
-```
+| Theory checkpoint | Engineering baseline | Current study |
+| :--- | :--- | :--- |
+| **TDSI 4.0**; 4.1–4.3+ discussion | **Core v0.1.1**; symbolic prototype | **EXP-002-A** first development run submitted for review |
 
-*Conceptual relationships, not demonstrated causality. Candidate abstractions may precede validation; authorization requires evidence.*
+## 02 / Research tasks
 
-[Full theory map](docs/assets/theory-panorama.svg) · [Theory](THEORY.md) · [Diagram sources](architecture/DIAGRAMS.md) · [Offline interactive atlas](docs/index.html) (download the repository and open the HTML file; GitHub shows its source).
+| Task | Status | Protocol / submission |
+| :--- | :--- | :--- |
+| EXP-001 public pilot | 🟢 Archived | [Report](core/results/pilot/REPORT.md) · [Synthesis](experiments/EXP-001-SYNTHESIS.md) |
+| EXP-002-0 version audit | 🟠 Public line submitted; desktop unresolved | [Audit](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/audits/2026-11-29-version-reconciliation/REPORT.md) |
+| EXP-002-A / R1 | 🟠 Development submitted; confirmation not run | [Protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) · [PR #1](https://github.com/Monesy696/TDSI/pull/1) |
+| EXP-002-B retrieval | ⚪ Pending | [Protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| EXP-002-C deduplication and abstraction | ⚪ Pending | [Protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| EXP-002-D latent exploration | ⚪ Pending | [Protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) |
 
-## 03 / How the idea developed
+Priority: recover the separate desktop source archive, fix the development-task ceiling and macro-search redundancy, implement actual matched cumulative budgets and independent review, then freeze a confirmatory study.
 
-| Stage | Research question |
-| :--- | :--- |
-| [Origin / 1.0](versions/README.md) | Can trust in practiced actions support exploration before detailed computation? |
-| [2.0](versions/README.md) | Can latent connections, recombination and regeneration support growth? |
-| [3.0](versions/README.md) | Can abstraction expand the problem space and preserve thought across interruptions? |
-| [4.0](versions/4.0/README.md) | How can MRA, TAU/LAU, dual loops and grounding form a common checkpoint? |
-| [4.1–4.3](IDEA_HISTORY.md) | What is the mathematical and engineering meaning of node-based trust? |
-| [Post-4.3](versions/post-4.3/PROPOSAL.md) | How can centralized validation lead to locally learning, distributed nodes? |
-| [Engineering](CURRENT_STATE.md) | Which mechanisms work under fair, reproducible tests? |
+[Full task board](TASKS.md) · [Research log](archive/RESEARCH_LOG.md)
 
-4.0 is the confirmed theory checkpoint; 4.1–4.3 are discussion labels. The post-4.3 proposal is awaiting review. Code versions are independent of theory versions. [Original records and source limitations](sources/README.md).
+## 03 / Evidence
 
-## 04 / What has actually been measured?
+### Archived: EXP-001 public pilot
 
-**Public EXP-001 pilot — [Core v0.1.1](core/README.md):** 20 paired seeds, four arms, 3,200 learning tasks.
+20 paired seeds, four arms, 3,200 learning tasks.
 
-| Arm | Solved / 800 | Final probe / 12 | Mean proxy work |
+| Arm | Solved / 800 | Final probe / 12 | Mean logical work |
 | :--- | ---: | ---: | ---: |
 | A primitive search | 620 | 5.00 | 13,777.25 |
-| B macros | 646 | 4.00 | 24,794.25 |
+| B macro library | 646 | 4.00 | 24,794.25 |
 | C contextual reliability | 642 | 6.00 | 27,378.35 |
 | D dependency trust | 647 | 6.00 | 26,823.95 |
 
-D solved five more tasks than C at about 2% lower proxy work, but final probes tied. All arms failed two additional held-out high-order templates; A had the lowest cost and more drift-stage successes, and B had higher pre-drift growth efficiency. **The pilot does not establish sustained growth under equal cumulative budgets.** Template overlap, known drift and proxy costs limit the interpretation.
+D solved five more tasks than C at roughly 2% lower proxy work, with equal final probes. All arms failed two extra held-out high-order templates. A separate desktop delivery report (5,120 rounds, 53 tests) describes a 9.31% increase in D's total work. The two engineering lines must not be pooled; desktop source identity remains unresolved.
 
-A separate desktop v0.1.0 delivery report describes 5,120 task rounds and a 9.31% increase in D's total work relative to C despite reduced calibration work. Its source/configuration mapping remains unresolved; the two records must not be pooled.
+[Public report](core/results/pilot/REPORT.md) · [Cross-line synthesis](experiments/EXP-001-SYNTHESIS.md)
 
-[Cross-version synthesis](experiments/EXP-001-SYNTHESIS.md) · [Public pilot report](core/results/pilot/REPORT.md) · [Raw tasks](core/results/pilot/tasks.csv) · [Counterexamples](experiments/COUNTEREXAMPLES.md)
+### Submitted, awaiting review: EXP-002-A development run
 
-**Next: [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md).** Proposed, not yet run. Reconcile engineering versions, perform the stricter EXP-001-R1 (EXP-002-A), then independently test retrieval, structural deduplication and latent exploration. Use independent evaluation, strong controls and matched budgets.
+10 paired development seeds, 6 arms, 6,000 learning rows and 240 checkpoints.
 
-## 05 / Reproduce and contribute
+| Arm | Solved / 1,000 | Final transfer coverage | Mean learning work |
+| :--- | ---: | ---: | ---: |
+| Flat search | 843 | 74.375% | 86,354.2 |
+| Selective cache | 810 | 62.500% | 108,524.1 |
+| Dynamic authorization | 810 | 62.500% | 114,492.1 |
 
-Python 3.10+ standard library. No GPU or model weights required.
+Dynamic authorization ties the strong cache on task count and coverage while costing about 5.50% more proxy work. Cold-start transfer coverage was already 99.375%, indicating a severe ceiling. Actual cumulative costs were not strictly matched; this is a development run, not a sealed confirmatory experiment. Logical work is not FLOPs or runtime. **No incremental advantage was demonstrated in this setting.**
+
+[All six arms and submissions](experiments/SUBMISSIONS.md) · [Pinned laboratory report](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md) · [CI run](https://github.com/Monesy696/TDSI/actions/runs/46232219637) · [PR #1](https://github.com/Monesy696/TDSI/pull/1)
+
+## 04 / Core theory
+
+| Concept | Function |
+| :--- | :--- |
+| **Node trust** | A capability is the object of trust; a node is the minimum unit of authorization. Evidence, applicability, risk and dependencies determine revocable permission. |
+| **MRA** | Multidimensional Recursive Abstraction: downward compression and upward expansion across dimensions, with recombination and re-abstraction. |
+| **TAU / LAU** | Trusted Abstraction Units carry authorized capabilities; Latent Abstraction Units preserve incomplete ideas and reactivation conditions. |
+| **Dual loops** | Innovation proposes candidates; independent evaluation validates, authorizes or revokes. Attention proposes associations, not proof. |
+| **Open growth** | Internal imagination, autonomous goals, meta-innovation and recursive problem-space expansion are research directions. |
+| **Continuity and plasticity** | Cognitive checkpoints, CART isolated ablation/regeneration tests, branching and fusion, and locally learning nodes in a dynamic sparse network. |
+
+Candidate abstractions can precede verification; authorized dependence requires evidence. CART is an experimental method rather than a routine self-destructive mechanism. The underlying human-cognition analogy is motivation, not neural evidence.
+
+[Idea cards](archive/IDEAS.md) · [Full theory](THEORY.md) · [Definitions](theory/CONCEPTS.md) · [Mathematics](theory/MATHEMATICS.md) · [Architecture](architecture/README.md)
+
+## 05 / Evolution and research archive
+
+| Stage | Development |
+| :--- | :--- |
+| Origin / 1.0 | [Practiced actions, prior trust](sources/transcripts/origin-recovered.md#origin-01), downward compression and upward exploration |
+| 2.0 | [Latent connections, recombination and plasticity](sources/transcripts/origin-recovered.md#origin-04) |
+| 3.0 | [Problem-space expansion, CART and continuity](sources/transcripts/origin-recovered.md#origin-05) |
+| 4.0 | [Confirmed theory checkpoint](versions/4.0/README.md) with MRA, TAU/LAU and dual loops |
+| 4.1–4.3 | [Mathematical refinement and node authorization](IDEA_HISTORY.md) |
+| Post-4.3 | [Dynamic sparse, locally learning networks](versions/post-4.3/PROPOSAL.md) |
+| Engineering | [Symbolic Core and experiments](CURRENT_STATE.md) |
+
+| Archive | Entry point |
+| :--- | :--- |
+| Original user thoughts, assistant replies, and gaps | [Transcript index](archive/TRANSCRIPTS.md) · [JSON index](archive/TRANSCRIPT_INDEX.json) |
+| Ideas, versions, concepts and provenance | [16 idea cards](archive/IDEAS.md) · [Theory evolution](IDEA_HISTORY.md) |
+| Protocols, submitted and pending results | [Task board](TASKS.md) · [Submission ledger](experiments/SUBMISSIONS.md) |
+| Governance and handoff | [Archive center](archive/README.md) · [Archive standard](archive/STANDARD.md) · [Research log](archive/RESEARCH_LOG.md) |
+
+Five structured transcript sources contain 28 source records, including overlaps, excerpts and missing text. This is not a complete historical chat export. The full research archive is primarily in Chinese; this page is its English entry point.
+
+## 06 / Reproduce and contribute
+
+Python 3.10+ standard library; no GPU or weights required for the public pilot.
 
 ```sh
 git clone https://github.com/Monesy696/TDSI.git
@@ -92,10 +115,10 @@ python -B -m unittest discover -s tests -v
 python -B -m tdsi.experiment --seeds 2 --budget 1800 --probe-budget 650 --out results/smoke
 ```
 
-[Full reproduction instructions](docs/REPRODUCE.md) · [P0 mathematical toy example](prototype/README.md)
+[Reproduction](docs/REPRODUCE.md) · [Open questions](OPEN_QUESTIONS.md) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/Monesy696/TDSI/issues)
 
-Help by [reproducing results](https://github.com/Monesy696/TDSI/issues/new?template=reproduction.yml), [providing counterexamples](https://github.com/Monesy696/TDSI/issues/new?template=counterexample.yml), or [proposing experiments](https://github.com/Monesy696/TDSI/issues/new?template=research-proposal.yml). Null and negative results are welcome. [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Research synchronization](docs/RESEARCH_SYNC.md)
+[Offline interactive theory atlas](docs/index.html) (download and open locally; GitHub shows its source, not a deployed website).
 
 ---
 
-<p align="center"><b>Open research · Reproducible · Falsifiable</b><br>Initiator: Monesy696 · Code Apache 2.0 · Original research documents CC BY 4.0<br><a href="LICENSE.md">License scope</a> · <a href="CITATION.cff">Citation</a> · <a href="README.md">简体中文</a></p>
+<p align="center"><b>OPEN SOURCE　·　REPRODUCIBLE　·　FALSIFIABLE</b><br>Initiator: Monesy696 · Code Apache 2.0 · Original research documents CC BY 4.0<br><a href="LICENSE.md">License</a> · <a href="CITATION.cff">Citation</a> · <a href="CHANGELOG.md">Changelog</a></p>
