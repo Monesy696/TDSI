@@ -2,6 +2,8 @@
 
 更新于 2026-11-29。GitHub 主分支是公开研究入口，[研究档案](README.md)连接历史、代码、实验和讨论。新对话或协作者可以从该页接续。
 
+[研究导读](docs/RESEARCH_GUIDE.md) · [版本演化](versions/README.md) · [分步复现](docs/REPRODUCE.md)
+
 | 领域 | 当前状态 |
 | --- | --- |
 | 理论 | 4.0 为认知检查点，4.1–4.3 为讨论标签。[4.3 后八点](versions/post-4.3/PROPOSAL.md)仍待审查。 |

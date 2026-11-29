@@ -1,32 +1,59 @@
 # TDSI · 信任驱动的自生长智能
 
-**Trust-Driven Self-Growing Intelligence** 是一个开放研究项目，发起人为 [Monesy696](https://github.com/Monesy696)。它研究一个可以被检验的问题：在基础模型和计算预算固定时，依据实践授予并撤回对能力的依赖权限，能否让系统持续获得更多经过独立验证的新能力、新表示和新问题？
+**Trust-Driven Self-Growing Intelligence**
 
-> 信任不是对真理的永久确认，而是在现有证据、适用条件与风险约束下，对某种能力授予可撤销的依赖权限。
+一个开放研究项目，探索智能系统如何把经过验证的能力变成可以依赖的积木，并在环境变化后撤回失效的依赖。核心问题是：**在同等计算预算下，这套机制能否帮助系统持续获得更多可验证的新能力？**
 
-项目保留从最初的信任思考到 **4.0 认知检查点**、4.1–4.3 的讨论和 **4.3 后待审查提案**的演化。[研究检查点](RESEARCH_STATE.md)连接理论、当前代码、证据边界和下一步。
+[研究导读](docs/RESEARCH_GUIDE.md) · [理论演化](versions/README.md) · [快速复现](#快速复现) · [实验与原始数据](experiments/RESULTS.md) · [English](README.en.md)
 
-## 阅读与复现
+![TDSI 研究闭环。提出带有任务目标的组合，检验它的契约，按证据和上下文授予调用权，再将已授权的能力用于后续组合。反例或依赖变化时重新验证或撤回。](docs/assets/dependency-loop.svg)
 
-| 内容 | 入口 |
+## 一个例子
+
+令 `I(x) = x + 1`，`D(x) = 2x`。两项能力各自可靠，但 `D(I(3)) = 8`，`I(D(3)) = 7`。如果目标是 `2x + 2`，系统必须验证 **有顺序的组合** 才能把它作为一个可复用节点。以后 `I` 的行为若改变，依赖它的节点也需要复查。可以用 [4.0 合成算例](prototype/README.md)复现组合顺序的反例。
+
+TDSI 将**信任**定义为在证据、适用条件与风险约束下授予的**可撤销依赖权限**。可靠性回答“过去表现如何”，授权回答“当前能否沿这条依赖行动”。成熟能力可以服务于下一轮探索，尚不可靠但有价值的线索可以保留，等出现新证据再试。
+
+| 研究对象 | 当前实现与待验证边界 |
 | --- | --- |
-| 思想演化、可取得的原话及其缺口 | [发展链](versions/README.md) · [来源索引](sources/README.md) · [变更记录](CHANGELOG.md) |
-| 理论与数学 | [4.0 草案原件](versions/4.0/README.md) · [4.3 后待审查提案](versions/post-4.3/PROPOSAL.md) · [概念](theory/CONCEPTS.md) · [公式](theory/MATHEMATICS.md) |
-| 架构、动态授权与组合 | [架构说明](architecture/README.md) · [四张架构图与可编辑源](architecture/DIAGRAMS.md) · [设计决策](theory/DECISIONS.md) |
-| TDSI-Core v0.1.1 | [源码](core/tdsi/core.py) · [运行入口](core/README.md) · [EXP-001 试运行报告](core/results/pilot/REPORT.md) · [原始任务数据](core/results/pilot/tasks.csv) · [早期运行与修正](core/results/archive/pilot_v0/NOTE.md) |
-| 实验、结果与反例 | [后续对照协议](experiments/PROTOCOL.md) · [结果登记](experiments/RESULTS.md) · [反例登记](experiments/COUNTEREXAMPLES.md) |
-| 开放研究 | [未解问题](theory/OPEN-QUESTIONS.md) · [研究路线](ROADMAP.md) · [文献依据](sources/LITERATURE.md) · [参与方式](CONTRIBUTING.md) |
+| **能力节点与组合** | TDSI-Core 搜索有顺序的程序组合，并为节点保存接口样例、证据、版本和依赖 |
+| **动态授信与撤回** | 符号原型实现信任下界、情境检查和依赖失效处理。独立贡献仍需更强对照 |
+| **多维递归抽象（MRA）** | 当前实现复用程序宏。自动形成新表示、提出新问题和分布式节点成长属于研究方向 |
 
-使用 Python 3.10+ 标准库运行第一代集中式符号原型，无需模型和外部数据。
+## EXP-001 已观察到什么
+
+首个试运行在可控整数环境中完成 **4 组、20 个配对种子、3,200 个学习任务**。关键比较是普通动态可靠性 C 与加入依赖授信的 D。
+
+| 试运行指标 | C · 动态可靠性 | D · 依赖信任 |
+| --- | ---: | ---: |
+| 全程解决任务 | 642 / 800 | 647 / 800 |
+| 最终固定预算探测 | 6.00 / 12 | 6.00 / 12 |
+| 平均累计逻辑工作单位 | 27,378.35 | 26,823.95 |
+
+D 多解了 5 题，最终探测与 C 持平。所有组都未解出两类保留的高阶组合任务。工作单位是搜索、执行和审计的代理计量。下一轮 **EXP-001-R1** 会换用新任务族、强对照和严格匹配的累计预算，检验这一差异是否能转化为持续成长。
+
+[原始报告](core/results/pilot/REPORT.md) · [任务数据](core/results/pilot/tasks.csv) · [配对差值](core/results/pilot/paired_D_C.csv) · [反例](experiments/COUNTEREXAMPLES.md)
+
+## 快速复现
+
+使用 Python 3.10+ 标准库，无需 GPU、模型权重或安装依赖。
 
 ```sh
-cd core
+git clone https://github.com/Monesy696/TDSI.git
+cd TDSI/core
 python -B -m unittest discover -s tests -v
-python -B -m tdsi.experiment --seeds 20 --budget 1800 --probe-budget 650 --out results/reproduction
+python -B -m tdsi.experiment --seeds 2 --budget 1800 --probe-budget 650 --out results/smoke
 ```
 
-EXP-001 的 20 个配对种子覆盖 4 组共 3,200 个学习任务。公开入库前已复跑，确定性结果一致。D 组比 C 组多完成 5 题，两组最终探测均为 6/12。严格预算匹配的后续验证、冻结大模型及分布式架构仍待开展。最早的 P0 演算可独立复现。[复算与局限](experiments/RESULTS.md)
+两种子运行写出任务、汇总、证据事件和检查点。[复现指南](docs/REPRODUCE.md)提供完整 20 种子命令、预期结果与核对方法。
 
-新理论可以在分支上与当前方案做同预算比较，并通过 pull request 提交结果与反例。
+## 沿哪条线继续读
 
-项目代码采用 **Apache 2.0**，原创研究文档采用 **CC BY 4.0**，引用请使用 [CITATION.cff](CITATION.cff)。[许可范围及原文](LICENSE.md)
+| 想了解 | 推荐入口 |
+| --- | --- |
+| **为什么会有 TDSI** | [从人的熟练动作到可检验的假说](versions/README.md) · [早期原话](sources/transcripts/origin-recovered.md) |
+| **完整理论和工程边界** | [研究导读](docs/RESEARCH_GUIDE.md) · [4.0 原件](versions/4.0/README.md) · [4.3 后八点](versions/post-4.3/PROPOSAL.md) |
+| **机制如何计算** | [数学](theory/MATHEMATICS.md) · [架构图和图源](architecture/DIAGRAMS.md) · [源码](core/tdsi/core.py) |
+| **从哪里加入** | [当前研究检查点](RESEARCH_STATE.md) · [开放问题](theory/OPEN-QUESTIONS.md) · [贡献方式](CONTRIBUTING.md) |
+
+由 [Monesy696](https://github.com/Monesy696) 发起。代码 **Apache 2.0**，原创研究文档 **CC BY 4.0**。[许可范围](LICENSE.md) · [引用](CITATION.cff)
