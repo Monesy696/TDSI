@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="456" viewBox="0 0 840 456" role="img" aria-labelledby="title desc">
+<title id="title">TDSI 核心概念与关系</title><desc id="desc">已有节点与潜伏连接支持创新和 MRA 候选；独立评价验证，授予可撤销信任并形成 TAU，或保留 LAU。向下压缩、向上扩展，回流到创新。</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#94abc2"/></marker></defs>
+<rect width="840" height="456" rx="18" fill="#0d1827"/>
+<g font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+<text x="26" y="31" font-size="17" fill="#8fe0c2" font-weight="700" letter-spacing="1.5">TDSI / 核心机制</text>
+<text x="814" y="31" text-anchor="end" font-size="14" fill="#a9bcd0">理论关系 · 尚待验证</text>
+<g><rect x="26" y="48" width="246" height="70" rx="10" fill="#18283a" stroke="#5d738a" stroke-width="1.4"/><text x="149" y="78" text-anchor="middle" font-size="23" font-weight="700" fill="#e4edf6">已有能力与连接</text><text x="149" y="101" text-anchor="middle" font-size="16" fill="#d2ddeb">可信节点 + 潜伏结构</text></g>
+<g><rect x="310" y="48" width="504" height="70" rx="10" fill="#251f3d" stroke="#b6a0fb" stroke-width="1.4"/><text x="562" y="78" text-anchor="middle" font-size="23" font-weight="700" fill="#e2d9ff">创新循环 · MRA</text><text x="562" y="101" text-anchor="middle" font-size="16" fill="#d2ddeb">注意力关联 / 想象 / 候选抽象</text></g>
+<path d="M272 83 H308" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<g><rect x="310" y="144" width="504" height="70" rx="10" fill="#18283a" stroke="#5d738a" stroke-width="1.4"/><text x="562" y="174" text-anchor="middle" font-size="23" font-weight="700" fill="#e4edf6">评价循环 · 现实锚定</text><text x="562" y="197" text-anchor="middle" font-size="16" fill="#d2ddeb">实践 / 独立验证 / 反例 / 风险</text></g>
+<path d="M562 118 V142" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M310 179 H149 V237" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="149" y="170" text-anchor="middle" font-size="14" fill="#bbcad9">保留有潜在价值</text>
+<path d="M562 214 V224 H433 V237" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="502" y="234" text-anchor="middle" font-size="14" fill="#a4f5e3">通过</text>
+<g><rect x="26" y="240" width="246" height="70" rx="10" fill="#362c24" stroke="#e6b36b" stroke-width="1.4"/><text x="149" y="270" text-anchor="middle" font-size="23" font-weight="700" fill="#ffe2b9">LAU · 潜伏抽象</text><text x="149" y="293" text-anchor="middle" font-size="16" fill="#d2ddeb">证据不足 / 等待唤醒</text></g>
+<g><rect x="310" y="240" width="246" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="433" y="270" text-anchor="middle" font-size="23" font-weight="700" fill="#a4f5e3">动态节点信任</text><text x="433" y="293" text-anchor="middle" font-size="16" fill="#d2ddeb">情境授权 / 可撤销</text></g>
+<g><rect x="574" y="240" width="240" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="694" y="270" text-anchor="middle" font-size="23" font-weight="700" fill="#a4f5e3">TAU · 可信抽象</text><text x="694" y="293" text-anchor="middle" font-size="16" fill="#d2ddeb">经验证的可依赖结构</text></g>
+<path d="M556 275 H572" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M149 240 V221 H12 V83 H24" fill="none" stroke="#b8a2fd" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M694 310 V322 H433 V334" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M694 310 V334" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
+<g><rect x="310" y="336" width="246" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="433" y="366" text-anchor="middle" font-size="23" font-weight="700" fill="#a4f5e3">向下压缩</text><text x="433" y="389" text-anchor="middle" font-size="16" fill="#d2ddeb">稳定接口 / 减少细节</text></g>
+<g><rect x="574" y="336" width="240" height="70" rx="10" fill="#251f3d" stroke="#b6a0fb" stroke-width="1.4"/><text x="694" y="366" text-anchor="middle" font-size="23" font-weight="700" fill="#e2d9ff">向上扩展</text><text x="694" y="389" text-anchor="middle" font-size="16" fill="#d2ddeb">再组合 / 再抽象</text></g>
+<text x="26" y="353" font-size="19" fill="#e2d9ff" font-weight="700">新的能力与问题</text>
+<text x="26" y="377" font-size="15" fill="#a9bcd0">回流到下一轮创新</text>
+<path d="M574 371 H560 M310 371 H285" stroke="#94abc2" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="26" y="421" width="788" height="22" rx="5" fill="#152638"/>
+<text x="420" y="437" text-anchor="middle" font-size="15" fill="#c6d5e4">环境变化 · 反例 · 依赖版本变化 → 复核授权并撤销失效能力</text>
+</g></svg>
