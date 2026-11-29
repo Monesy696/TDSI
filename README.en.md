@@ -123,9 +123,13 @@ Neither study establishes sustained growth under matched budgets. Logical work i
 | :--- | :--- | :--- |
 | EXP-001 public pilot | EXP-002-0 public audit and A development | Desktop-source identity; task ceiling; matched budgets and independent assessment; B/C/D pending |
 
-[Task board](TASKS.md) · [EXP-002 protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) · [Research log](archive/RESEARCH_LOG.md)
+**Next development task:** [EXP-002-A-DEV-002 (published, pending execution)](experiments/EXP-002/DEV-002-TASK.md) · [DEV-001 review](experiments/EXP-002/REVIEW-DEV-001.md).
+
+[Task board](TASKS.md) · [Original EXP-002 protocol](experiments/EXP-002/PROTOCOL-DRAFT.md) · [Research log](archive/RESEARCH_LOG.md)
 
 ## 13 · Explore the archive
+
+**Future research center:** retain the visual-first guide and add a navigable research portal. [V5 layout plan (Chinese)](docs/design/RESEARCH-CENTER-V5.md) · [Layout mockup](docs/design/research-center-layout-v5.svg) (design preview, not deployed).
 
 | Purpose | Links |
 | :--- | :--- |
