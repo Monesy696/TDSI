@@ -8,13 +8,13 @@
 
 ## 当前总任务 · EXP-004 / TIRP
 
-[总计划](experiments/EXP-004/MASTER-PLAN.md) · [12包机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [完整性与纠错协议](experiments/EXP-004/INTEGRITY-PROTOCOL.md) · [初始机器账本](experiments/EXP-004/MECHANISM-LEDGER.json)。已发布，等待用户交接小荔枝；下列为新工作包的发布状态，不抹去历史实验。可在范围内连续执行、逐阶段提交；门槛是可识别和可信，不要求先获胜。
+[总计划](experiments/EXP-004/MASTER-PLAN.md) · [12包机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [完整性与纠错协议](experiments/EXP-004/INTEGRITY-PROTOCOL.md) · [初始机器账本](experiments/EXP-004/MECHANISM-LEDGER.json)。已发布，小荔枝已提交 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 进行中草稿；[阶段检查](experiments/EXP-004/W00-C01-PROGRESS-REVIEW.md)。下列为新工作包的发布状态，不抹去历史实验。可在范围内连续执行、逐阶段提交；门槛是可识别和可信，不要求先获胜。
 
 | 工作包 | 优先级 | 状态 | 研究方向 |
 | --- | --- | --- | --- |
-| W00 | P0 | 已发布待执行 | 概念/历史、RA修复、科学基础 |
-| W01 | P0 | 待W00有效性；可先设计 | 真实能力基准、盲测、能力卡 |
-| W02 | P0 | 待W00/01 | 向下信任、TAU、可撤销依赖 |
+| W00 | P0 | 进行中；部分构念实跑 | 概念/历史、RA修复、科学基础 |
+| W01 | P0 | 草案，未运行；待有效性门 | 真实能力基准、盲测、能力卡 |
+| W02 | P0 | 草案，未运行；待共享测量门 | 向下信任、TAU、可撤销依赖 |
 | W03 | P0 | 待W00/01 | 自主MRA、关系跨表示、再抽象 |
 | W04 | P0 | 待合法固定池 | 功能价值、组合路由、全成本 |
 | W05 | P1 | 待合法评价/查询 | 注意力证据、反例、双循环 |
