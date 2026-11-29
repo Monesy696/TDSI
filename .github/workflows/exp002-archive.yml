@@ -1,0 +1,42 @@
+name: EXP-002 preserve original artifact bytes
+on:
+  push:
+    branches: ['research/exp002-20261129']
+    paths:
+      - '.github/workflows/exp002-archive.yml'
+      - 'experiments/EXP-002/archive_results.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/research_sync.py start
+      - uses: actions/download-artifact@v4
+        with:
+          name: exp002-development-46232219637-1
+          run-id: 46232219637
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/exp002-original-artifact
+      - name: Check original artifact and restore byte fidelity
+        run: python experiments/EXP-002/archive_results.py --artifact-root "${RUNNER_TEMP}/exp002-original-artifact"
+      - name: Verify research freshness and preserve exact originals
+        run: |
+          python tools/research_sync.py check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- experiments/EXP-002/results experiments/EXP-002/analysis/archival.json experiments/EXP-002/analysis/archive-file-hashes.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact EXP-002 artifact bytes and record all file digests'
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
