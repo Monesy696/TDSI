@@ -6,21 +6,23 @@
 
 ## 已提交成果 · Submitted for review
 
+**最新：** [PR #2](https://github.com/Monesy696/TDSI/pull/2) 提交 DEV-002 开发结果与桌面原件溯源，实验分支 `490bb2be44ca10eadcc9fac63216ec693c88afb7`。见[主研究室审查](experiments/EXP-002/REVIEW-DEV-002.md)；仍未验收或启动确认性实验。
+
 | 任务 | 状态 | 已提交的证据 | 验收门槛 |
 | --- | --- | --- | --- |
 | EXP-002-0（公开工程线） | 已提交待审 | [公开历史审计](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/audits/2026-11-29-version-reconciliation/REPORT.md)；20 种子复跑八份确定性文件一致 | 核对数据、运行身份和提交来源 |
 | EXP-002-A-DEV-001（原 R1 开发阶段） | 已提交待审 | [开发报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)；6,000 学习行、240 检查点 | 审查零效应、成本劣势、天花板及独立性，不作为确认实验 |
 
-## 下一阶段已发布 · Ready
+## 已发布并获执行提交 · Submitted
 
-**[EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)**：搜索效率、证据授权与成长区分力，等待执行。主研究室 [DEV-001 审查](experiments/EXP-002/REVIEW-DEV-001.md)为任务依据。开发诊断不要求 TDSI 获胜，不解封确认集，不以大模型替代可区分的基线；桌面原件溯源并行。状态更新依据 main 入场 `888ef67ab6d0102154e0a8700976fb9d032943a5` 与实验室原报告提交。
+**[EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)**：搜索效率、证据授权与成长区分力，已提交开发结果待审。主研究室 [DEV-001 审查](experiments/EXP-002/REVIEW-DEV-001.md)为任务依据。开发诊断不要求 TDSI 获胜，不解封确认集，不以大模型替代可区分的基线；桌面原件溯源并行。状态更新依据 main 入场 `888ef67ab6d0102154e0a8700976fb9d032943a5` 与实验室原报告提交。
 
 ## 优先任务 · Next / blocked
 
 | 优先级 | 任务 | 状态 | 下一交付物与依赖 |
 | --- | --- | --- | --- |
-| P0 | EXP-002-0（桌面工程线） | 部分阻塞 | 取得独立 5,120 回合/53 测试 ZIP 原件；核对源码、Git、数据、哈希及配置。不能以公开 v0.1.0 替代 |
-| P0 | EXP-002-A-DEV-002 | 已发布待执行 | [新任务书](experiments/EXP-002/DEV-002-TASK.md)；改善区分力、独立拆解检索/授权、共同累计预算及硬限制 |
+| P0 | EXP-002-0（桌面工程线） | 已提交溯源待审 | [溯源报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DESKTOP-LINEAGE.md)；独立原件与历史已归档，主研究室尚未完整复核 |
+| P0 | EXP-002-A-DEV-002 | 开发结果已提交待审 | [报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DEV-002-REPORT.md) · [审查](experiments/EXP-002/REVIEW-DEV-002.md)；下一任务待决定 |
 | P0 | EXP-002-A / EXP-001-R1 确认试验 | 阻塞 | 独立评审通过、密封任务、共同累计预算、正式样本量及分析协议冻结后才启动 |
 | P1 | EXP-002-B 关联与稀疏检索 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；全库/等 K 随机/类型过滤/检索＋探索消融 |
 | P1 | EXP-002-C 结构去重与递归抽象 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；语义等价、局部共性、原语展开及迁移成本 |
