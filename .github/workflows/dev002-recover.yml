@@ -1,0 +1,29 @@
+name: Preserve concurrent DEV-002 run
+on:
+  push:
+    branches: ['research/exp002-a-dev-002']
+    paths: ['.github/workflows/dev002-recover.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: dev002-46240453992-1
+          run-id: 46240453992
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: experiments/EXP-002/dev002-runs
+      - run: |
+          root=experiments/EXP-002
+          python3 -B "$root/dev002/inspect_saved.py" "$root/dev002-runs/run-46240453992-1" > "$root/dev002-runs/run-46240453992-1/recovery-verification.json"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$root/dev002-runs/run-46240453992-1"
+          git commit -m 'Recover and verify raw artifact from concurrent repeat of DEV-002'
+          git push origin "HEAD:${GITHUB_REF_NAME}"

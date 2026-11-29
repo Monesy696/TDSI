@@ -1,0 +1,13 @@
+name: Verify saved DEV-002
+on:
+  push:
+    branches: ['research/exp002-a-dev-002']
+    paths: ['.github/workflows/dev002-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B experiments/EXP-002/dev002/inspect_saved.py experiments/EXP-002/dev002-runs/run-46239493799-1//

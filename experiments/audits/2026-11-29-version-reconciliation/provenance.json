@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "source_repository": "https://github.com/Monesy696/TDSI",
+  "source_main_commit": "af6aebc6df56dd3411588969a080d32900c7dba9",
+  "date_local": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "acquisition": {
+    "method": "GitHub connector, pinned commit; local UTF-8 materialization verified against Git blob SHA-1",
+    "local_git_clone_succeeded": false,
+    "python_available": false,
+    "binary_originals_materialized": false,
+    "verified_text_files": 86
+  },
+  "versions": {
+    "v010": {
+      "label": "TDSI-Core v0.1.0 historical draft",
+      "commit": "03c23059723810fa969f1c08826c497427ebabd5",
+      "tree": "f0b41c0899d67585da7367c18e5cc962f068d62a",
+      "results_path": "core/results/archive/pilot_v0",
+      "desktop_identity": "unverified: user does not know desktop commit"
+    },
+    "v011": {
+      "label": "TDSI-Core v0.1.1",
+      "commit": "a81779498fe789ff57e9a66669c5139fcac23fe4",
+      "tree": "f590963c708dacfa9d31fc524c9a1a750f47f71b",
+      "results_path": "core/results/pilot"
+    }
+  },
+  "history": [
+    {
+      "sha": "af6aebc6df56dd3411588969a080d32900c7dba9",
+      "tree": "c3fb69e91d80848d734789d0cc5339139e8ba813",
+      "parents": [
+        "adf4b0212107b55cb79dfc9b1f8fe2c190c31bd9"
+      ],
+      "author_time_utc": "2026-11-29T05:08:50Z",
+      "message": "Explain the TDSI research, recover its origins, and improve reproduction docs"
+    },
+    {
+      "sha": "adf4b0212107b55cb79dfc9b1f8fe2c190c31bd9",
+      "tree": "a48e8bdebdd2d567ce906a0abf9f301fc18cee51",
+      "parents": [
+        "abe1a6a55f280024268d1d3950ed42e5fd24b33c"
+      ],
+      "author_time_utc": "2026-11-29T04:45:47Z",
+      "message": "Index the original engineering pilot and document its reproduction"
+    },
+    {
+      "sha": "abe1a6a55f280024268d1d3950ed42e5fd24b33c",
+      "tree": "84e2c05ac3aac624d82a286c07f707d919947e27",
+      "parents": [
+        "58ac968a012ad73338d801d678d53e722a16bc1c",
+        "a81779498fe789ff57e9a66669c5139fcac23fe4"
+      ],
+      "author_time_utc": "2026-11-29T04:42:20Z",
+      "message": "Import verified TDSI-Core v0.1.1 and both original EXP-001 runs\n\ngit-subtree-dir: core\ngit-subtree-mainline: 58ac968a012ad73338d801d678d53e722a16bc1c\ngit-subtree-split: a81779498fe789ff57e9a66669c5139fcac23fe4"
+    },
+    {
+      "sha": "58ac968a012ad73338d801d678d53e722a16bc1c",
+      "tree": "c652b97a8c7f512a37697f677d1e9dd37f31e6e3",
+      "parents": [
+        "f45877de8bf13353adff522f63d7987c400906a9"
+      ],
+      "author_time_utc": "2026-11-29T04:35:57Z",
+      "message": "Publish the research timeline, post-4.3 proposal and replication records"
+    },
+    {
+      "sha": "f45877de8bf13353adff522f63d7987c400906a9",
+      "tree": "134d8ff4c263c3a50cf803cab7ef2c0d12115cf5",
+      "parents": [],
+      "author_time_utc": "2026-11-29T04:35:56Z",
+      "message": "Publish recovered TDSI 4.0 research checkpoint"
+    },
+    {
+      "sha": "a81779498fe789ff57e9a66669c5139fcac23fe4",
+      "tree": "f590963c708dacfa9d31fc524c9a1a750f47f71b",
+      "parents": [
+        "03c23059723810fa969f1c08826c497427ebabd5"
+      ],
+      "author_time_utc": "2026-11-29T04:34:51Z",
+      "message": "Refine node authorization and retain reproducible pilot plus research checkpoint"
+    },
+    {
+      "sha": "03c23059723810fa969f1c08826c497427ebabd5",
+      "tree": "f0b41c0899d67585da7367c18e5cc962f068d62a",
+      "parents": [],
+      "author_time_utc": "2026-11-29T04:30:01Z",
+      "message": "Record executable EXP-001 pilot draft and original observations"
+    }
+  ],
+  "subtree": {
+    "merge_commit": "abe1a6a55f280024268d1d3950ed42e5fd24b33c",
+    "core_tree": "f590963c708dacfa9d31fc524c9a1a750f47f71b",
+    "original_engineering_tree": "f590963c708dacfa9d31fc524c9a1a750f47f71b",
+    "all_v010_archived_blobs_unchanged": true
+  },
+  "artifacts": [
+    {
+      "path": "core/results/archive/pilot_v0/NOTE.md",
+      "git_blob_sha1": "34e38f595e45f7439f60858146e29e16b07e78e9",
+      "bytes": 587
+    },
+    {
+      "path": "core/results/archive/pilot_v0/checkpoints.csv",
+      "git_blob_sha1": "c3cd127a6e6cbcb911dc1118ac0ce3353e86e8a5",
+      "bytes": 11823
+    },
+    {
+      "path": "core/results/archive/pilot_v0/config.json",
+      "git_blob_sha1": "4f05328cbdbb3f9a92cc08188584b65a18978235",
+      "bytes": 467
+    },
+    {
+      "path": "core/results/archive/pilot_v0/events.jsonl",
+      "git_blob_sha1": "42ac1b050ee716f99b1b07fc953fe3160d48558e",
+      "bytes": 499897
+    },
+    {
+      "path": "core/results/archive/pilot_v0/paired_D_C.csv",
+      "git_blob_sha1": "f6b269b5bee2ec3f7c2e447669c3f68b7691b988",
+      "bytes": 286
+    },
+    {
+      "path": "core/results/archive/pilot_v0/states.json",
+      "git_blob_sha1": "2239196f3125bfe9c732cf8c440640be470219cf",
+      "bytes": 1069374
+    },
+    {
+      "path": "core/results/archive/pilot_v0/stdout.json",
+      "git_blob_sha1": "bb92c461571bf2bb0c4e1549c930e635e0f28e44",
+      "bytes": 1527
+    },
+    {
+      "path": "core/results/archive/pilot_v0/summary.csv",
+      "git_blob_sha1": "867afb2b178aead37d4d7d95e1fde8ae75427660",
+      "bytes": 474
+    },
+    {
+      "path": "core/results/archive/pilot_v0/tasks.csv",
+      "git_blob_sha1": "c3d58437c47e0867fffbc990bdd374776d4bbb75",
+      "bytes": 652811
+    },
+    {
+      "path": "core/results/archive/pilot_v0/timing.csv",
+      "git_blob_sha1": "9c3c3e1ff7b2b6119785de0897885b2caf73a699",
+      "bytes": 2102
+    },
+    {
+      "path": "core/results/pilot/REPORT.md",
+      "git_blob_sha1": "b2d4c0f3ef4d281a178e402ab69c1f201867fea5",
+      "bytes": 3273
+    },
+    {
+      "path": "core/results/pilot/checkpoints.csv",
+      "git_blob_sha1": "251a67b61347b2dc55f40717062bc9ebb0efbdf3",
+      "bytes": 12475
+    },
+    {
+      "path": "core/results/pilot/config.json",
+      "git_blob_sha1": "cb0ee540a19eaefdbcf0dda8113debc4105864a7",
+      "bytes": 467
+    },
+    {
+      "path": "core/results/pilot/events.jsonl",
+      "git_blob_sha1": "503339efc13f7a4ff0a3ee5b05a9ed17bd93e1fb",
+      "bytes": 486569
+    },
+    {
+      "path": "core/results/pilot/paired_D_C.csv",
+      "git_blob_sha1": "41e3580ce20175415b411c5515f228b9cf9229d0",
+      "bytes": 309
+    },
+    {
+      "path": "core/results/pilot/states.json",
+      "git_blob_sha1": "4462253769640e40346c32d77abf4fc99bf4e741",
+      "bytes": 1051382
+    },
+    {
+      "path": "core/results/pilot/stdout.json",
+      "git_blob_sha1": "0a74064b1738df9b742aabd93e9aa2dfda883411",
+      "bytes": 1964
+    },
+    {
+      "path": "core/results/pilot/summary.csv",
+      "git_blob_sha1": "4fe9285f52bf7509d87d2172518841bfca52456b",
+      "bytes": 608
+    },
+    {
+      "path": "core/results/pilot/tasks.csv",
+      "git_blob_sha1": "f7182bf5944259091af7c7c32fdc29f9e4adb92e",
+      "bytes": 654059
+    },
+    {
+      "path": "core/results/pilot/timing.csv",
+      "git_blob_sha1": "99686e529d5802149a19f7c6b7f2ac50fcc389ba",
+      "bytes": 2112
+    },
+    {
+      "path": "core/results/pilot/unit_tests.txt",
+      "git_blob_sha1": "44789baa1fa302e85016cf1de3a8cbe55a92d41f",
+      "bytes": 823
+    },
+    {
+      "path": "core/tdsi/__init__.py",
+      "git_blob_sha1": "e1f7d096d7737cbed5ac0db7c2d7254343e2a95f",
+      "bytes": 42
+    },
+    {
+      "path": "core/tdsi/core.py",
+      "git_blob_sha1": "e0596a6ffa9ff9a133d37b212a450b26b5ac51b9",
+      "bytes": 9088
+    },
+    {
+      "path": "core/tdsi/experiment.py",
+      "git_blob_sha1": "168e0a5908d272645b707eb8731bc8aa3ea22f41",
+      "bytes": 7873
+    },
+    {
+      "path": "core/tests/test_core.py",
+      "git_blob_sha1": "f86f0402f66c5a37c039d186da04c8909ebc2521",
+      "bytes": 2937
+    }
+  ],
+  "historical_source": [
+    {
+      "path": "tdsi/__init__.py",
+      "git_blob_sha1": "e1f7d096d7737cbed5ac0db7c2d7254343e2a95f",
+      "bytes": 42
+    },
+    {
+      "path": "tdsi/core.py",
+      "git_blob_sha1": "e534a592b8c100a912a2c227148ae56edc7e4810",
+      "bytes": 8602
+    },
+    {
+      "path": "tdsi/experiment.py",
+      "git_blob_sha1": "d3c6b93d2a541cea8cd786710ae44ffad61454aa",
+      "bytes": 7604
+    },
+    {
+      "path": "tests/test_core.py",
+      "git_blob_sha1": "13bcd923c8c331c8bd822add2ff9e6fed238bd03",
+      "bytes": 2213
+    }
+  ]
+}

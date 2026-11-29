@@ -1,0 +1,40 @@
+{
+  "stage": "public-development",
+  "seeds": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109
+  ],
+  "caps": [
+    0,
+    8000,
+    24000,
+    64000
+  ],
+  "fixed_tasks": 100,
+  "fixed_cap": 500000,
+  "per_task": 2600,
+  "probe": 1200,
+  "conditions": [
+    "static",
+    "announced"
+  ],
+  "drift_at": 50,
+  "cpu_s": 15,
+  "wall_s": 25,
+  "address_space_bytes": 268435456,
+  "file_bytes": 4194304,
+  "run_storage_bytes": 134217728,
+  "cold_target": [
+    0.1,
+    0.7
+  ],
+  "confirmatory": false
+}

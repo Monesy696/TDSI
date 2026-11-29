@@ -1,0 +1,138 @@
+{
+  "arms": [
+    {
+      "arm": "flat",
+      "learning_solved": 843,
+      "mean_cpu_seconds_including_probes": 0.16853568579999983,
+      "mean_final_transfer_coverage": 0.74375,
+      "mean_learning_work": 86354.2,
+      "mean_net": -8.0,
+      "seeds": 10
+    },
+    {
+      "arm": "global",
+      "learning_solved": 810,
+      "mean_cpu_seconds_including_probes": 0.2737540649000001,
+      "mean_final_transfer_coverage": 0.625,
+      "mean_learning_work": 108588.8,
+      "mean_net": -10.3,
+      "seeds": 10
+    },
+    {
+      "arm": "cache",
+      "learning_solved": 810,
+      "mean_cpu_seconds_including_probes": 0.2734539528,
+      "mean_final_transfer_coverage": 0.625,
+      "mean_learning_work": 108524.1,
+      "mean_net": -10.3,
+      "seeds": 10
+    },
+    {
+      "arm": "dynamic",
+      "learning_solved": 810,
+      "mean_cpu_seconds_including_probes": 0.2746667626000002,
+      "mean_final_transfer_coverage": 0.625,
+      "mean_learning_work": 114492.1,
+      "mean_net": -10.3,
+      "seeds": 10
+    },
+    {
+      "arm": "dynamic_no_gate",
+      "learning_solved": 810,
+      "mean_cpu_seconds_including_probes": 0.27086001270000004,
+      "mean_final_transfer_coverage": 0.625,
+      "mean_learning_work": 116246.1,
+      "mean_net": -10.3,
+      "seeds": 10
+    },
+    {
+      "arm": "dynamic_no_transfer",
+      "learning_solved": 810,
+      "mean_cpu_seconds_including_probes": 0.2741161033,
+      "mean_final_transfer_coverage": 0.625,
+      "mean_learning_work": 114703.0,
+      "mean_net": -10.3,
+      "seeds": 10
+    }
+  ],
+  "checkpoint_count": 240,
+  "confirmatory": false,
+  "discovery_semantic_functions": 48,
+  "learning_rows": 6000,
+  "limitations": [
+    "Public development tasks and same-author evaluator implementations; no independent curator/reviewer sign-off.",
+    "All arms have the same maximum expanded primitive depth; candidate ordering still differs with macro representation.",
+    "Logical proxy does not individually meter every Python allocation or arithmetic instruction.",
+    "Fixed task batches and cumulative caps are enforced; exact matched-budget state interpolation/frontier is not yet confirmation-ready.",
+    "Runtime CPU/wall include probes; RSS is process-wide high-water across serial arms, not isolated per-arm memory.",
+    "No physical CPU/RSS kill guard in development, no calibrated probabilistic interpretation of deterministic Beta evidence.",
+    "Only announced single-primitive drift. No hidden drift, new representation generation, full MRA, LAU regeneration, CART or distributed growth."
+  ],
+  "max_expanded_depth_all_arms": 5,
+  "paired": [
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 6614,
+      "seed": 1000
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 5027,
+      "seed": 1001
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 7373,
+      "seed": 1002
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 5673,
+      "seed": 1003
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 4689,
+      "seed": 1004
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 5938,
+      "seed": 1005
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 8460,
+      "seed": 1006
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 6152,
+      "seed": 1007
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 4629,
+      "seed": 1008
+    },
+    {
+      "dynamic_minus_cache_net": 0,
+      "dynamic_minus_cache_transfer_coverage": 0.0,
+      "dynamic_minus_cache_work": 5125,
+      "seed": 1009
+    }
+  ],
+  "semantic_split_disjoint": true,
+  "status": "development_completed",
+  "task_generation_cpu_seconds": 0.393139099,
+  "transfer_semantic_functions": 16
+}

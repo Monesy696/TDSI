@@ -1,0 +1,57 @@
+test_audit_remains_pending_when_budget_ends_before_callback (test_controller.ControllerTests.test_audit_remains_pending_when_budget_ends_before_callback) ... ok
+test_budget_ledger_includes_search_calibration_and_management (test_controller.ControllerTests.test_budget_ledger_includes_search_calibration_and_management) ... ok
+test_checkpoint_restores_the_next_learning_steps_exactly (test_controller.ControllerTests.test_checkpoint_restores_the_next_learning_steps_exactly) ... ok
+test_deferred_invalidation_blocks_nested_capability_after_restore (test_controller.ControllerTests.test_deferred_invalidation_blocks_nested_capability_after_restore) ... ok
+test_every_treatment_receives_the_same_change_notification (test_controller.ControllerTests.test_every_treatment_receives_the_same_change_notification) ... ok
+test_interrupted_audit_cannot_be_skipped_by_next_direct_reuse (test_controller.ControllerTests.test_interrupted_audit_cannot_be_skipped_by_next_direct_reuse) ... ok
+test_only_demonstrations_and_calibration_drive_candidate_repair (test_controller.ControllerTests.test_only_demonstrations_and_calibration_drive_candidate_repair) ... ok
+test_partial_budget_consumption_is_accounted_when_fit_stops (test_controller.ControllerTests.test_partial_budget_consumption_is_accounted_when_fit_stops) ... ok
+test_partial_counterexample_survives_and_prevents_reauthorization (test_controller.ControllerTests.test_partial_counterexample_survives_and_prevents_reauthorization) ... ok
+test_prediction_is_read_only_for_cached_and_unseen_tasks (test_controller.ControllerTests.test_prediction_is_read_only_for_cached_and_unseen_tasks) ... ok
+test_repeated_audit_does_not_recount_identical_evidence (test_controller.ControllerTests.test_repeated_audit_does_not_recount_identical_evidence) ... ok
+test_task_context_and_implementation_version_do_not_share_evidence (test_controller.ControllerTests.test_task_context_and_implementation_version_do_not_share_evidence) ... ok
+test_budget_rejects_without_overspending (test_dsl.DSLTests.test_budget_rejects_without_overspending) ... ok
+test_composition_is_ordered (test_dsl.DSLTests.test_composition_is_ordered) ... ok
+test_domain_overflow_is_charged_and_rejected (test_dsl.DSLTests.test_domain_overflow_is_charged_and_rejected) ... ok
+test_macro_is_not_free_computation (test_dsl.DSLTests.test_macro_is_not_free_computation) ... ok
+test_no_python_eval_or_implicit_type_conversion (test_dsl.DSLTests.test_no_python_eval_or_implicit_type_conversion) ... ok
+test_primitive_shift_and_identity (test_dsl.DSLTests.test_primitive_shift_and_identity) ... ok
+test_deep_linear_graph_does_not_depend_on_python_recursion (test_graph.GraphTests.test_deep_linear_graph_does_not_depend_on_python_recursion) ... ok
+test_definitions_cannot_be_silently_rewritten (test_graph.GraphTests.test_definitions_cannot_be_silently_rewritten) ... ok
+test_expansion_bound_and_invalid_status (test_graph.GraphTests.test_expansion_bound_and_invalid_status) ... ok
+test_invalidation_follows_transitive_dependencies_only (test_graph.GraphTests.test_invalidation_follows_transitive_dependencies_only) ... ok
+test_json_roundtrip_can_read_non_topological_order (test_graph.GraphTests.test_json_roundtrip_can_read_non_topological_order) ... ok
+test_missing_dependencies_and_cycles_are_rejected (test_graph.GraphTests.test_missing_dependencies_and_cycles_are_rejected) ... ok
+test_node_invalidation_includes_self (test_graph.GraphTests.test_node_invalidation_includes_self) ... ok
+test_noop_macro_explosion_has_a_structural_bound (test_graph.GraphTests.test_noop_macro_explosion_has_a_structural_bound) ... ok
+test_recursive_expansion_preserves_order_and_depth (test_graph.GraphTests.test_recursive_expansion_preserves_order_and_depth) ... ok
+test_checkpoint_retains_graph_and_thinking_frontier (test_memory.MemoryTests.test_checkpoint_retains_graph_and_thinking_frontier) ... ok
+test_corruption_is_detected (test_memory.MemoryTests.test_corruption_is_detected) ... ok
+test_failed_serialization_preserves_previous_checkpoint (test_memory.MemoryTests.test_failed_serialization_preserves_previous_checkpoint) ... ok
+test_unsupported_schema_and_duplicate_keys_rejected (test_memory.MemoryTests.test_unsupported_schema_and_duplicate_keys_rejected) ... ok
+test_budget_exhaustion_and_no_budget_leak (test_search.SearchTests.test_budget_exhaustion_and_no_budget_leak) ... ok
+test_deterministic_and_expansion_limit (test_search.SearchTests.test_deterministic_and_expansion_limit) ... ok
+test_finds_program_and_generalizes_to_disjoint_inputs (test_search.SearchTests.test_finds_program_and_generalizes_to_disjoint_inputs) ... ok
+test_finite_examples_do_not_certify_a_general_rule (test_search.SearchTests.test_finite_examples_do_not_certify_a_general_rule) ... ok
+test_invalid_evidence_and_unknown_macro_are_rejected (test_search.SearchTests.test_invalid_evidence_and_unknown_macro_are_rejected) ... ok
+test_macro_can_extend_reachable_programs_without_hiding_cost (test_search.SearchTests.test_macro_can_extend_reachable_programs_without_hiding_cost) ... ok
+test_renaming_identical_archives_preserves_search_order_and_cost (test_search.SearchTests.test_renaming_identical_archives_preserves_search_order_and_cost) ... ok
+test_untrusted_and_suspended_macros_are_not_silently_used (test_search.SearchTests.test_untrusted_and_suspended_macros_are_not_silently_used) ... ok
+test_analytic_beta_two_two (test_trust.TrustTests.test_analytic_beta_two_two) ... ok
+test_counterexample_reduces_bound (test_trust.TrustTests.test_counterexample_reduces_bound) ... ok
+test_duplicate_evidence_cannot_inflate_trust (test_trust.TrustTests.test_duplicate_evidence_cannot_inflate_trust) ... ok
+test_invalid_values_fail_explicitly (test_trust.TrustTests.test_invalid_values_fail_explicitly) ... ok
+test_numerical_cache_never_becomes_persistent_evidence (test_trust.TrustTests.test_numerical_cache_never_becomes_persistent_evidence) ... ok
+test_roundtrip_retains_evidence_and_conflicts (test_trust.TrustTests.test_roundtrip_retains_evidence_and_conflicts) ... ok
+test_uniform_prior_and_closed_form_quantiles (test_trust.TrustTests.test_uniform_prior_and_closed_form_quantiles) ... ok
+test_actuator_drift_does_not_change_the_reference_target (test_world.WorldTests.test_actuator_drift_does_not_change_the_reference_target) ... ok
+test_all_tasks_and_probes_are_inside_the_declared_integer_domain (test_world.WorldTests.test_all_tasks_and_probes_are_inside_the_declared_integer_domain) ... ok
+test_demonstration_calibration_and_final_inputs_are_disjoint (test_world.WorldTests.test_demonstration_calibration_and_final_inputs_are_disjoint) ... ok
+test_oracle_matches_hand_calculated_results (test_world.WorldTests.test_oracle_matches_hand_calculated_results) ... ok
+test_repeated_target_keeps_opaque_id_without_adding_a_new_discovery (test_world.WorldTests.test_repeated_target_keeps_opaque_id_without_adding_a_new_discovery) ... ok
+test_seed_reproducibility_and_paired_arm_inputs (test_world.WorldTests.test_seed_reproducibility_and_paired_arm_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 0.131s
+
+OK

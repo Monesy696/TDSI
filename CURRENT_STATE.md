@@ -23,7 +23,7 @@
 
 ## 下一步研究
 
-**当前已发布的执行任务：** [EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)，等待实验室执行。先完成 DEV-001 归档核验、任务区分力、搜索/授权因子拆解、共同累计预算前沿与独立资源边界；不启动确认性 R1。主研究室[阶段性审查](experiments/EXP-002/REVIEW-DEV-001.md)不等同确认验收，PR #1 保持待审；桌面线溯源可并行。用户确认保留 v4 风格，[研究中心 v5 规划](docs/design/RESEARCH-CENTER-V5.md)为独立导航门户的候选方案，不是已上线网站。
+**当前已发布的执行任务：** [EXP-002-A-DEV-002](experiments/EXP-002/DEV-002-TASK.md)，开发结果已提交待审。确认性 R1 仍待独立审查与冻结。主研究室[阶段性审查](experiments/EXP-002/REVIEW-DEV-001.md)不等同确认验收，PR #1 保持待审；桌面线溯源可并行。用户确认保留 v4 风格，[研究中心 v5 规划](docs/design/RESEARCH-CENTER-V5.md)为独立导航门户的候选方案，不是已上线网站。
 
 [EXP-002 任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)已发布；实验室在独立执行分支提交公开历史审计、20 种子公开 pilot 复跑及 EXP-002-A（原 EXP-001-R1）的首轮开发结果，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待审查合并，不能视为 main 已验收的结果。先核对桌面独立工程线，审查开发任务天花板、宏搜索冗余、独立性与真正同累计预算状态；修正后才冻结确认试验。B/C/D 尚未启动。冻结模型、完整 MRA、连续性、CART 与分布式网络按依赖推进。[任务看板](TASKS.md) · [成果登记](experiments/SUBMISSIONS.md) · [实验室固定版本报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)。
 
@@ -64,3 +64,7 @@
 ## 下一次会话怎么接
 
 执行 `python tools/research_sync.py start`，读取以上文件，再在同一 Git 基线继续。结束前执行 `python tools/research_sync.py check`，更新适用文档并提交、推送或合并。脚本只检查版本并生成本地会话记录，不会代替提交、推送和冲突处理。完整约定见[研究同步](docs/RESEARCH_SYNC.md)。
+
+## DEV-002 与桌面工程线提交待审
+
+从 `36a2baaca5da5e6fa3f389839455f8e20b430754` 及 DEV-001 原始提交链创建独立分支。DEV-002 通过 630 次开发子进程和 6 项回归测试。静态冷启动迁移覆盖 19%，共同 64k 上限下检索主效应 +16.5 个百分点，动态授权覆盖差为零。桌面原件闭环核验完成，桌面冻结与发布版分别通过 52/53 项测试，四提交独立归档。独立设计与确认评审仍待完成。[开发报告](experiments/EXP-002/DEV-002-REPORT.md) · [溯源报告](experiments/EXP-002/DESKTOP-LINEAGE.md)。

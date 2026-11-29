@@ -1,0 +1,54 @@
+name: DEV-002
+on:
+  push:
+    branches: ['research/exp002-a-dev-002']
+    paths: ['experiments/EXP-002/dev002/config.json', 'experiments/EXP-002/dev002/run.py', 'experiments/EXP-002/dev002/engine.py', 'experiments/EXP-002/dev002/world.py', 'experiments/EXP-002/dev002/analysis.py', 'experiments/EXP-002/dev002/test_dev002.py']
+permissions:
+  contents: write
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/research_sync.py start
+      - name: DEV-001 archive gate
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/dev001" be49bc751fd44549c8314c11b42324b1cb1e08ad
+          cd "$RUNNER_TEMP/dev001"
+          python -B experiments/EXP-002/analyze_results.py --result experiments/EXP-002/results/development-46232219637-1 | tee "$RUNNER_TEMP/dev001.json"
+        shell: bash
+      - name: Execute development diagnostic
+        shell: bash
+        run: |
+          d=experiments/EXP-002/dev002
+          [ -f "$d/run.py" ] || exit 0
+          out="experiments/EXP-002/dev002-runs/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$out"
+          cp "$RUNNER_TEMP/dev001.json" "$out/"
+          set -o pipefail
+          python -B -m unittest discover -s "$d" -v 2>&1 | tee "$out/tests.txt"
+          python -B "$d/run.py" "$out" 2>&1 | tee "$out/execution.txt"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dev002-${{ github.run_id }}-${{ github.run_attempt }}
+          path: experiments/EXP-002/dev002-runs/
+      - name: Commit logs and raw results
+        if: always()
+        shell: bash
+        run: |
+          dir=experiments/EXP-002/dev002-runs
+          [ -d "$dir" ] || exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$dir"
+          git commit -m 'Archive DEV-002 execution, tests and raw outputs'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

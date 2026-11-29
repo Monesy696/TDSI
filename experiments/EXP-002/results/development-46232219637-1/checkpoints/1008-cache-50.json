@@ -1,0 +1,1641 @@
+{
+  "scores": [
+    {
+      "candidate": [
+        "add",
+        "add"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 34,
+        "candidate_expand": 12,
+        "expansion_and_length_check": 12,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 14,
+        "validation_case": 4
+      },
+      "solver_work": 172,
+      "status": "selected",
+      "task_id": "f4c8a8bb12ce440bd9edd73128221e9630909e289afde2a7bee9744828f27494"
+    },
+    {
+      "candidate": [
+        "add",
+        "mul"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 39,
+        "candidate_expand": 14,
+        "expansion_and_length_check": 16,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 17,
+        "validation_case": 4
+      },
+      "solver_work": 186,
+      "status": "selected",
+      "task_id": "ff2669379874b09a74363d34f60fffdae4ab1a4e6312f9a7eac2ffd517764806"
+    },
+    {
+      "candidate": [
+        "add",
+        "neg"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 42,
+        "candidate_expand": 15,
+        "expansion_and_length_check": 18,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 18,
+        "validation_case": 4
+      },
+      "solver_work": 193,
+      "status": "selected",
+      "task_id": "52a02d69677f87fc346e94d193eaf8ba01c1dba8a0a1d0dbec15130ed0abfaad"
+    },
+    {
+      "candidate": [
+        "add",
+        "sq"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 25,
+        "candidate_expand": 8,
+        "expansion_and_length_check": 8,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 10,
+        "validation_case": 4
+      },
+      "solver_work": 151,
+      "status": "selected",
+      "task_id": "6847cdd6737fea2d852912f6b29892048e7e9f97a1010520db411fb33b4b8130"
+    },
+    {
+      "candidate": [
+        "mul",
+        "add"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 78,
+        "candidate_expand": 25,
+        "expansion_and_length_check": 38,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 31,
+        "validation_case": 4
+      },
+      "solver_work": 272,
+      "status": "selected",
+      "task_id": "6007ee6838e06ce2dfa8942bdaf2bf72b44fb0bd17eb19ba4fd338c0b3ecc531"
+    },
+    {
+      "candidate": [
+        "mul",
+        "mul"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 21,
+        "candidate_expand": 6,
+        "expansion_and_length_check": 6,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 8,
+        "validation_case": 4
+      },
+      "solver_work": 141,
+      "status": "selected",
+      "task_id": "a9105a3442d14053d99490bc8a953139afb3330091edd6e2e49a40a67c058149"
+    },
+    {
+      "candidate": [
+        "mul",
+        "neg"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 28,
+        "candidate_expand": 7,
+        "expansion_and_length_check": 7,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 13,
+        "validation_case": 4
+      },
+      "solver_work": 155,
+      "status": "selected",
+      "task_id": "e0866cf0464e9e366b72e051f1c0cf71c116523e3a271ffadf99e25fefe9f0dd"
+    },
+    {
+      "candidate": [
+        "mul",
+        "sq"
+      ],
+      "family": "scalar-minimal-depth-2",
+      "kind": "scalar",
+      "oracle_atomic_work": 22,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 29,
+        "candidate_expand": 10,
+        "expansion_and_length_check": 10,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 12,
+        "validation_case": 4
+      },
+      "solver_work": 161,
+      "status": "selected",
+      "task_id": "c8ea3d6562cff67b28082d32d44b254b5169ea4611197d2233110d535c6c3192"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_add"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 40,
+        "candidate_expand": 13,
+        "expansion_and_length_check": 14,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 15,
+        "validation_case": 4
+      },
+      "solver_work": 182,
+      "status": "selected",
+      "task_id": "f8bebd435b0c2adcd713c133edb6b4b09756d0472b9fb3b7432bcc733c1142df"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_mul"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 52,
+        "candidate_expand": 14,
+        "expansion_and_length_check": 16,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 19,
+        "validation_case": 4
+      },
+      "solver_work": 201,
+      "status": "selected",
+      "task_id": "d997cfab551b2d574547224a989460e5a598ca0ffe3887a91258999ff368e0c7"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "reverse"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 44,
+        "candidate_expand": 15,
+        "expansion_and_length_check": 18,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 17,
+        "validation_case": 4
+      },
+      "solver_work": 194,
+      "status": "selected",
+      "task_id": "b73b943d94832c6471fda766363350f6442b000491bc44d3d5f7ae88754430c8"
+    },
+    {
+      "candidate": [
+        "sort",
+        "map_add"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 0,
+      "solver_costs": {
+        "atomic_execution": 18,
+        "candidate_expand": 5,
+        "expansion_and_length_check": 5,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 7,
+        "validation_case": 4
+      },
+      "solver_work": 135,
+      "status": "selected",
+      "task_id": "e5d745b9025816f44f3b836508e4558ddbbbae2a9c6d41a957edf1fe911f5651"
+    },
+    {
+      "candidate": [
+        "map_mul",
+        "map_add"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 20,
+        "candidate_expand": 6,
+        "expansion_and_length_check": 6,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 8,
+        "validation_case": 4
+      },
+      "solver_work": 140,
+      "status": "selected",
+      "task_id": "d8c76d3710bc5de740e360f414b0695003c0053b6acdf61a39cbcc3965f9c839"
+    },
+    {
+      "candidate": [
+        "map_mul",
+        "map_mul"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 80,
+        "candidate_expand": 26,
+        "expansion_and_length_check": 40,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 28,
+        "validation_case": 4
+      },
+      "solver_work": 274,
+      "status": "selected",
+      "task_id": "d7effc726c2bac651a329b2ec86949bc3c9bb7a2a5cb9a9a289dc0658f99208b"
+    },
+    {
+      "candidate": [
+        "map_mul",
+        "reverse"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 82,
+        "candidate_expand": 27,
+        "expansion_and_length_check": 42,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 29,
+        "validation_case": 4
+      },
+      "solver_work": 280,
+      "status": "selected",
+      "task_id": "0f15b989785fca622998ee30c838962f8b0352425bae909ed660e52a9cbe5e3c"
+    },
+    {
+      "candidate": [
+        "map_mul",
+        "sort"
+      ],
+      "family": "pair-minimal-depth-2",
+      "kind": "pair",
+      "oracle_atomic_work": 242,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 88,
+        "candidate_expand": 28,
+        "expansion_and_length_check": 44,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 32,
+        "validation_case": 4
+      },
+      "solver_work": 292,
+      "status": "selected",
+      "task_id": "692149f63a992bba6530d40a87a891987e8084d9bad5a859a341087823d2d364"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "add",
+        "add"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 580,
+        "candidate_expand": 156,
+        "expansion_and_length_check": 300,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 163,
+        "validation_case": 4
+      },
+      "solver_work": 1299,
+      "status": "selected",
+      "task_id": "5b7fa1a564db3b4dba4a8cf1b84ba6d4aee87b776c9c2da21dfde5ccb73130f1"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "add",
+        "mul"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 1066,
+        "candidate_expand": 290,
+        "expansion_and_length_check": 702,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 277,
+        "validation_case": 4
+      },
+      "solver_work": 2435,
+      "status": "selected",
+      "task_id": "b4f07cf1fbea98d0e2d32c56c65b0c6b9aa9666bf46a0d5c4c254444e2b9d472"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "add",
+        "neg"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 1125,
+        "candidate_expand": 291,
+        "expansion_and_length_check": 705,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 290,
+        "validation_case": 4
+      },
+      "solver_work": 2511,
+      "status": "selected",
+      "task_id": "7ba245351b003a74a8a61a40c2d2413422d79ea7936641c91d2fd3a3fcce0532"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "add",
+        "sq"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 587,
+        "candidate_expand": 152,
+        "expansion_and_length_check": 292,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 164,
+        "validation_case": 4
+      },
+      "solver_work": 1295,
+      "status": "selected",
+      "task_id": "56bbb366d0afa7134d451d02e4964ec591ad7bc6486de9d74e53e7a488433a1d"
+    },
+    {
+      "candidate": [],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 0,
+      "solved": 0,
+      "solver_costs": {
+        "atomic_execution": 2136,
+        "candidate_expand": 602,
+        "expansion_and_length_check": 1638,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 528
+      },
+      "solver_work": 5000,
+      "status": "cumulative_budget",
+      "task_id": "babb6d1a4dfa7c4758459de8524daf844fc3ff9b3775444b0e150b69703dc116"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "mul",
+        "mul"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 604,
+        "candidate_expand": 150,
+        "expansion_and_length_check": 288,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 172,
+        "validation_case": 4
+      },
+      "solver_work": 1314,
+      "status": "selected",
+      "task_id": "66184e7acbb601a866c45265a217a7b7d7d95649fc20aff4b104b73820ee12c4"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "mul",
+        "neg"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 603,
+        "candidate_expand": 151,
+        "expansion_and_length_check": 290,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 169,
+        "validation_case": 4
+      },
+      "solver_work": 1313,
+      "status": "selected",
+      "task_id": "67496638d89389fc9f029cd3fd41ab9a1a96b05a3d90bb238ffe93ce63fdc464"
+    },
+    {
+      "candidate": [
+        "add",
+        "add",
+        "mul",
+        "sq"
+      ],
+      "family": "scalar-minimal-depth-4",
+      "kind": "scalar",
+      "oracle_atomic_work": 44,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 62,
+        "candidate_expand": 17,
+        "expansion_and_length_check": 22,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 21,
+        "validation_case": 4
+      },
+      "solver_work": 222,
+      "status": "selected",
+      "task_id": "0bf4a81f3d11b2af712968c8961f3f34c35250d1d0c445d64490ac2115f4934d"
+    },
+    {
+      "candidate": [],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 0,
+      "solved": 0,
+      "solver_costs": {
+        "atomic_execution": 1799,
+        "candidate_expand": 709,
+        "expansion_and_length_check": 1958,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 438
+      },
+      "solver_work": 5000,
+      "status": "cumulative_budget",
+      "task_id": "b713e988bdca3428dd206cf582b5f989e6674408095d30206516179abda6ea86"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_add",
+        "map_add",
+        "map_mul"
+      ],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 484,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 85,
+        "candidate_expand": 23,
+        "expansion_and_length_check": 34,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 25,
+        "validation_case": 4
+      },
+      "solver_work": 267,
+      "status": "selected",
+      "task_id": "f33d406de5e9cf63e88fbaa08f8299f5d606b5505f41525c9d5da4ac4903cdfc"
+    },
+    {
+      "candidate": [],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 0,
+      "solved": 0,
+      "solver_costs": {
+        "atomic_execution": 1799,
+        "candidate_expand": 709,
+        "expansion_and_length_check": 1958,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 438
+      },
+      "solver_work": 5000,
+      "status": "cumulative_budget",
+      "task_id": "83e29676d8b01bcae6a3412e05c3465aaa97b58569a12886e3fb1d9d4ba6a018"
+    },
+    {
+      "candidate": [],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 0,
+      "solved": 0,
+      "solver_costs": {
+        "atomic_execution": 1923,
+        "candidate_expand": 669,
+        "expansion_and_length_check": 1836,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 473,
+        "validation_case": 3
+      },
+      "solver_work": 5000,
+      "status": "cumulative_budget",
+      "task_id": "cdf3d8531a8edf1aec269b784addf4add74a0d0fbba3ed02ee618393db7b6b3e"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_add",
+        "map_mul",
+        "map_add"
+      ],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 484,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 407,
+        "candidate_expand": 133,
+        "expansion_and_length_check": 254,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 110,
+        "validation_case": 4
+      },
+      "solver_work": 1004,
+      "status": "selected",
+      "task_id": "d916224968d52f89d439e787bd41d2110d9749b9f145666418c8dd5b8da9f4cb"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_add",
+        "map_mul",
+        "map_mul"
+      ],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 484,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 411,
+        "candidate_expand": 134,
+        "expansion_and_length_check": 256,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 111,
+        "validation_case": 4
+      },
+      "solver_work": 1012,
+      "status": "selected",
+      "task_id": "2fd1eaab77b4dc9e24fafd7ae83bf910b80602f0fec402973bb065dd4bbd68bc"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "map_add",
+        "map_mul",
+        "reverse"
+      ],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 484,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 76,
+        "candidate_expand": 20,
+        "expansion_and_length_check": 28,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 23,
+        "validation_case": 4
+      },
+      "solver_work": 247,
+      "status": "selected",
+      "task_id": "39c65508e704bdf62d4148f337859685df05217e0749b2d5988048958a65e30f"
+    },
+    {
+      "candidate": [
+        "map_add",
+        "sort",
+        "map_add",
+        "map_mul",
+        "sort"
+      ],
+      "family": "pair-minimal-depth-4",
+      "kind": "pair",
+      "oracle_atomic_work": 605,
+      "solved": 1,
+      "solver_costs": {
+        "atomic_execution": 111,
+        "candidate_expand": 22,
+        "expansion_and_length_check": 32,
+        "index_query": 16,
+        "restore_64bytes": 80,
+        "train_case": 30,
+        "validation_case": 4
+      },
+      "solver_work": 295,
+      "status": "selected",
+      "task_id": "16e9bfc5afe380f1e70ddc2584ee24b6802c4985eceec19c0aeefa6c131df9cd"
+    }
+  ],
+  "state": {
+    "arm": "cache",
+    "counts": {
+      "admission_calibration": 640,
+      "atomic_execution": 6945,
+      "candidate_expand": 1996,
+      "checkpoint_64bytes": 140,
+      "dedup_compare": 140,
+      "expansion_and_length_check": 3610,
+      "index_query": 659,
+      "store_and_index": 92,
+      "train_case": 2145,
+      "validation_case": 249
+    },
+    "epoch": 0,
+    "limit": 150000,
+    "max_depth": 5,
+    "max_nodes": 16,
+    "next_id": 16,
+    "nodes": [
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "sort",
+          "map_add"
+        ],
+        "id": "n000",
+        "kind": "pair",
+        "program": [
+          "sort",
+          "map_add"
+        ],
+        "versions": {
+          "map_add": 0,
+          "sort": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              8
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "map_mul",
+          "map_add"
+        ],
+        "id": "n001",
+        "kind": "pair",
+        "program": [
+          "map_mul",
+          "map_add"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            1,
+            5
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "add",
+          "mul",
+          "sq"
+        ],
+        "id": "n002",
+        "kind": "scalar",
+        "program": [
+          "add",
+          "mul",
+          "sq"
+        ],
+        "versions": {
+          "add": 0,
+          "mul": 0,
+          "sq": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            4,
+            5
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "mul",
+          "mul"
+        ],
+        "id": "n003",
+        "kind": "scalar",
+        "program": [
+          "mul",
+          "mul"
+        ],
+        "versions": {
+          "mul": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              7,
+              4
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [
+          "n000"
+        ],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "sort",
+          "map_add",
+          "map_mul"
+        ],
+        "id": "n004",
+        "kind": "pair",
+        "program": [
+          "n000",
+          "map_mul"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0,
+          "sort": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            8,
+            6
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "mul",
+          "neg"
+        ],
+        "id": "n005",
+        "kind": "scalar",
+        "program": [
+          "mul",
+          "neg"
+        ],
+        "versions": {
+          "mul": 0,
+          "neg": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            8,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "add",
+          "sq"
+        ],
+        "id": "n006",
+        "kind": "scalar",
+        "program": [
+          "add",
+          "sq"
+        ],
+        "versions": {
+          "add": 0,
+          "sq": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "map_add",
+          "map_mul",
+          "reverse"
+        ],
+        "id": "n007",
+        "kind": "pair",
+        "program": [
+          "map_add",
+          "map_mul",
+          "reverse"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0,
+          "reverse": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              0,
+              6
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              5,
+              6
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              10,
+              8
+            ],
+            [
+              0,
+              7
+            ]
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            [
+              10,
+              1
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "map_add",
+          "sort",
+          "map_mul"
+        ],
+        "id": "n008",
+        "kind": "pair",
+        "program": [
+          "map_add",
+          "sort",
+          "map_mul"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0,
+          "sort": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "neg",
+          "neg"
+        ],
+        "id": "n009",
+        "kind": "scalar",
+        "program": [
+          "neg",
+          "neg"
+        ],
+        "versions": {
+          "neg": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              3,
+              10
+            ],
+            [
+              0,
+              8
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          [
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          [
+            [
+              7,
+              4
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [
+          "n004"
+        ],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "sort",
+          "map_add",
+          "map_mul",
+          "sort"
+        ],
+        "id": "n010",
+        "kind": "pair",
+        "program": [
+          "n004",
+          "sort"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0,
+          "sort": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              3,
+              7
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              8,
+              7
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "map_add",
+          "map_add",
+          "map_mul"
+        ],
+        "id": "n011",
+        "kind": "pair",
+        "program": [
+          "map_add",
+          "map_add",
+          "map_mul"
+        ],
+        "versions": {
+          "map_add": 0,
+          "map_mul": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            10,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "mul",
+          "sq"
+        ],
+        "id": "n012",
+        "kind": "scalar",
+        "program": [
+          "mul",
+          "sq"
+        ],
+        "versions": {
+          "mul": 0,
+          "sq": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            3,
+            6
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "context": 0,
+        "dependencies": [
+          "n006"
+        ],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "add",
+          "sq",
+          "add"
+        ],
+        "id": "n013",
+        "kind": "scalar",
+        "program": [
+          "n006",
+          "add"
+        ],
+        "versions": {
+          "add": 0,
+          "sq": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            0,
+            2
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "add",
+          "add"
+        ],
+        "id": "n014",
+        "kind": "scalar",
+        "program": [
+          "add",
+          "add"
+        ],
+        "versions": {
+          "add": 0
+        }
+      },
+      {
+        "authorized": true,
+        "cases": [
+          [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              9
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        ],
+        "context": 0,
+        "dependencies": [],
+        "evidence": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "flat": [
+          "sort",
+          "map_mul"
+        ],
+        "id": "n015",
+        "kind": "pair",
+        "program": [
+          "sort",
+          "map_mul"
+        ],
+        "versions": {
+          "map_mul": 0,
+          "sort": 0
+        }
+      }
+    ],
+    "per_task": 5000
+  }
+}
