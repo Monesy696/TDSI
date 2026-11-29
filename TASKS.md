@@ -6,7 +6,7 @@
 
 ## 已提交成果 · Submitted for review
 
-**最新：** [PR #3](https://github.com/Monesy696/TDSI/pull/3) 提交 EXP-003 T1/T2/M1 开发结果；[主研究室审查](experiments/EXP-003/DEVELOPMENT-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/aa62cd8250636dde488378fa728a292414f1ab44/experiments/EXP-003/DEVELOPMENT-REPORT.md)。下一任务待决定。
+**最新：** [PR #3](https://github.com/Monesy696/TDSI/pull/3) 提交 EXP-003 T1/T2/M1 开发结果；[主研究室审查](experiments/EXP-003/DEVELOPMENT-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/aa62cd8250636dde488378fa728a292414f1ab44/experiments/EXP-003/DEVELOPMENT-REPORT.md)。下一任务 [M1-DEV-002](experiments/EXP-003/M1-DEV-002-TASK.md) 已发布待执行。
 
 **此前：** [PR #2](https://github.com/Monesy696/TDSI/pull/2) 提交 DEV-002 开发结果与桌面原件溯源，实验分支 `490bb2be44ca10eadcc9fac63216ec693c88afb7`。见[主研究室审查](experiments/EXP-002/REVIEW-DEV-002.md)；仍未验收或启动确认性实验。
 
@@ -28,6 +28,7 @@
 | P0 | EXP-003-SMOKE-001 | 合成诊断已执行、已登记 | 8 项断言、配对与结果汇总核对；不是确认实验 |
 | P0 | EXP-003-T1/T2 | 首轮开发已提交待审 | 可撤销授权、风险与验证成本；确定性负对照、不确定/未知漂移；同信息强风险基线 |
 | P0 | EXP-003-M1 | 首轮开发已提交待审 | 真实结构归纳、两层再抽象、未见结构族和强技能/常规抽象基线；全成本 |
+| P0 | EXP-003-M1-DEV-002 | 已发布待执行 · 当前优先 | [自主抽象形成任务书](experiments/EXP-003/M1-DEV-002-TASK.md)；先验证多解、结构提名与递归谱系，再做独立等资源开发对照 |
 | P1 | EXP-003-T3/M2 | 规划 | 向上信任、新表示及新问题独立外评 |
 | P2 | EXP-003-G1 | 阻塞待单机制开发 | 2×2 因子、共同资源、独立终评与预注册 |
 
