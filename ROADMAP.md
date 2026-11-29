@@ -1,6 +1,10 @@
 # 研究路线
 
-集中式 [TDSI-Core 试运行](core/results/pilot/REPORT.md)已经完成。当前 [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md) 已发布，先核对工程版本，再执行 EXP-002-A（原 EXP-001-R1）。后续关联检索、抽象去重与 LAU 试验分别验证。详见[当前研究断点](CURRENT_STATE.md)。
+集中式 [TDSI-Core 试运行](core/results/pilot/REPORT.md)已经完成。当前 [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md) 已发布并有实验室首轮开发提交，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 待审，确认性 R1 尚未启动。先解决任务区分力、检索冗余、独立验证与等累计预算门槛，再继续各支线。详见[当前研究断点](CURRENT_STATE.md)与[任务看板](TASKS.md)。
+
+[![六阶段研究路线](docs/assets/hub-roadmap.zh.svg)](docs/assets/hub-roadmap.zh.svg)
+
+图中阶段是候选研究次序，而非结果曲线或正式理论版本号；下表列出原有研究里程碑及退出条件。
 
 | 阶段 | 进入条件与工作 | 退出证据 |
 | --- | --- | --- |
@@ -9,5 +13,16 @@
 | 2 冻结模型实验 | 固定模型权重和提示。使用独立终评检验 B2/T，按分析计划报告增长、遗忘、校准 | 逐次运行的证据、配对差值、成本与置信区间 |
 | 3 探索、描述与再生 | 留出新问题族，进行 LAU 试验、CART 隔离克隆、连续性和注意力特征对照 | 外部可验证的新问题／预测、独立复算与边界反例 |
 | 4 分布式研究 | 局部学习、稀疏路由、分支融合、证据传播与撤回 | 等预算集中式对照、风险与通信成本、部署边界 |
+
+## 六阶段展示路线与实验入口
+
+| 阶段 | 主要研究任务 | 当前身份 |
+| --- | --- | --- |
+| 01 集中式 Core | [EXP-001](core/results/pilot/REPORT.md) | 已归档试运行 |
+| 02 严格验证 | [EXP-002-A / R1](experiments/EXP-002/PROTOCOL-DRAFT.md) | 开发结果待审；确认受门槛约束 |
+| 03 递归抽象 | EXP-002-B/C/D：关联检索、结构去重与 LAU | 待开展 |
+| 04 冻结模型 | 冻结轻量模型与注意力信任信息 | 规划 |
+| 05 开放成长 | 自主目标、元创新、问题空间、连续性与 CART | 规划 |
+| 06 分布式成长 | 局部学习、动态稀疏网络、分叉融合 | 长期愿景 |
 
 归档后，遗缺原始资料可独立追加。正式理论更新引用用户审查记录，并连到证据、反例和代码版本。[待审查提案](versions/post-4.3/PROPOSAL.md) · [正式实验前核对项](experiments/PROTOCOL.md)
