@@ -1,0 +1,48 @@
+{
+  "source": "d0810c571c9ab124a05bd81b2930efacd72784db",
+  "command": [
+    "/opt/hostedtoolcache/node/22.23.5/x64/bin/node",
+    "/home/runner/work/TDSI/TDSI/experiments/EXP-003/m1-dev002/src/run.mjs",
+    "experiments/EXP-003/m1-dev002/runs/run-46246215070-1"
+  ],
+  "node": "v22.23.5",
+  "platform": "linux",
+  "arch": "x64",
+  "config": {
+    "phase": "mechanism",
+    "seeds": [
+      5091,
+      5092,
+      5093
+    ],
+    "caps": [
+      220000
+    ],
+    "arms": [
+      "F",
+      "E",
+      "A",
+      "R0",
+      "R1",
+      "K1",
+      "raw",
+      "random",
+      "frequency"
+    ],
+    "trainPerTask": 26000,
+    "probeBudget": 18000,
+    "inductionCap": 70000,
+    "workerDeadlineMs": 8000,
+    "workerMemoryMb": 160,
+    "fixedTasks": 10
+  },
+  "sourceHashes": {
+    "config.json": "958facb71e57c1406760cca5f7d5ec5543607a7edcc2c3f1a757f6326dc8b65d",
+    "engine.mjs": "998181377900fce1ba371dc0690862a8168f5295c3be31ec1640dd09faed040e",
+    "old-control.mjs": "f8e6edb147354c51fd52b06099758cf3b62b449b71eb74f8a1340c0afb4db5e1",
+    "oracle.mjs": "8152cbb9e0805989993857950360bc65a2271d54700c7212d655a1193b81c22b",
+    "run.mjs": "4011f5a586fab627efb7875bae333eb54ddc318e0fab1a78ffac24e0afd5b43e",
+    "test.mjs": "a42c039ed221c73a6a16662df1f7db1a95ff3ceac32cd1f0b60adfc15416d24a",
+    "world.mjs": "54a67615176508f0e783dda10162ef800099fa328f5a8da918ad3e2d7b7d8de1"
+  }
+}

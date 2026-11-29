@@ -1,0 +1,263 @@
+[
+  [
+    "7d88dd680553b35684b8",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "a71f0e128ced021f405c",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "59c3f0d40983ce42286d",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "b00b9b3e7c6b8cdc6693",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "2c50f2a13ba2768fee25",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_local"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "72ac831bc8ac050af3fe",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "336d0228f568c1ef821c",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "129e4811d9aa07c4317f",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "c4059e10bdd84572e15a",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "0f064dd74482b7c8c59f",
+    [
+      {
+        "seed": 5091,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "695fa1b4114b867d39b3",
+    [
+      {
+        "seed": 5091,
+        "kind": "new_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "new_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "new_composition"
+      }
+    ]
+  ],
+  [
+    "be2827c315694254448a",
+    [
+      {
+        "seed": 5091,
+        "kind": "new_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "new_composition"
+      }
+    ]
+  ],
+  [
+    "debe31940c7d54dc7949",
+    [
+      {
+        "seed": 5091,
+        "kind": "new_composition"
+      },
+      {
+        "seed": 5092,
+        "kind": "new_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "new_composition"
+      }
+    ]
+  ],
+  [
+    "04712849de973d828fa5",
+    [
+      {
+        "seed": 5091,
+        "kind": "heldout_structure"
+      },
+      {
+        "seed": 5092,
+        "kind": "heldout_structure"
+      }
+    ]
+  ],
+  [
+    "0edfbcf5fad882c0ac0e",
+    [
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_composition"
+      }
+    ]
+  ],
+  [
+    "15d295f66db55121610e",
+    [
+      {
+        "seed": 5092,
+        "kind": "train_composition"
+      },
+      {
+        "seed": 5093,
+        "kind": "train_local"
+      }
+    ]
+  ],
+  [
+    "6b31be7ceea04f0f379e",
+    [
+      {
+        "seed": 5092,
+        "kind": "new_parameter"
+      },
+      {
+        "seed": 5093,
+        "kind": "new_parameter"
+      }
+    ]
+  ]
+]

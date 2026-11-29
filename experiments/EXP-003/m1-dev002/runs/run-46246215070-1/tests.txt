@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: independent primitive semantics and legal depth
+ok 1 - independent primitive semantics and legal depth
+  ---
+  duration_ms: 1.935053
+  type: 'test'
+  ...
+# Subtest: private fields stay outside the learner and all witnesses check
+ok 2 - private fields stay outside the learner and all witnesses check
+  ---
+  duration_ms: 4.885844
+  type: 'test'
+  ...
+# Subtest: multi-solution budget, observed versus full-domain equivalence
+ok 3 - multi-solution budget, observed versus full-domain equivalence
+  ---
+  duration_ms: 1.228737
+  type: 'test'
+  ...
+# Subtest: generic boundary discovery and level two provenance on positive mechanism control
+ok 4 - generic boundary discovery and level two provenance on positive mechanism control
+  ---
+  duration_ms: 2.9139
+  type: 'test'
+  ...
+# Subtest: transaction abort cannot mutate the library
+ok 5 - transaction abort cannot mutate the library
+  ---
+  duration_ms: 0.554591
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.846417
