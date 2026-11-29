@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-c05/repo/experiments/EXP-004/runs-and-research/cycles/C05-two-stage/controller.py", line 149, in <module>
+    main()
+  File "/tmp/tdsi-c05/repo/experiments/EXP-004/runs-and-research/cycles/C05-two-stage/controller.py", line 142, in main
+    for w in worlds: grade(w)
+                     ^^^^^^^^
+  File "/tmp/tdsi-c05/repo/experiments/EXP-004/runs-and-research/cycles/C05-two-stage/controller.py", line 124, in grade
+    bad+=eval_terms(e["terms"],x,2)!=downstream(x,c,s,b,tag=="shift")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-c05/repo/experiments/EXP-004/runs-and-research/cycles/C05-two-stage/controller.py", line 33, in eval_terms
+    assert terms==sorted(set(terms))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

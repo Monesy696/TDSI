@@ -46,7 +46,7 @@ def fit(examples,masks):
     for p,(row,rhs) in sorted(rows.items()):
         if ((row&result).bit_count()%2)!=rhs:
             result|=1<<p
-    return [m for j,m in enumerate(masks) if (result>>j)&1],"fit",len(rows)
+    return sorted(m for j,m in enumerate(masks) if (result>>j)&1),"fit",len(rows)
 
 def source(raw):
     return [fit([(x,ys[j]) for x,ys in raw],LINEAR)[0] for j in range(2)]
