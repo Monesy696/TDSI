@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP-001",
+  "version": "0.1.0",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "groups": ["search", "skill", "confidence", "tdsi"],
+  "repeats": 2,
+  "work_budget_per_task": 12000,
+  "max_calls": 3,
+  "max_expanded": 9,
+  "trust_threshold": 0.80,
+  "credible_confidence": 0.95,
+  "audit_interval": 8,
+  "max_macros": 24,
+  "probe_budget_per_task": 1500,
+  "description": "Paired synthetic programs; same search, examples, calibration and announced shift; pure Python; no language model."
+}
