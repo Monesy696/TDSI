@@ -119,7 +119,7 @@ Neither study establishes sustained growth under matched budgets. Logical work i
 
 ## 12 · Current work
 
-**New research track: [EXP-003 independent trust and recursive abstraction mechanisms](experiments/EXP-003/PROTOCOL-DRAFT.md).** [Executed synthetic diagnostic](experiments/EXP-003/SMOKE-REPORT.md); not confirmatory. Earlier EXP-001/002 evidence graphics remain historical snapshots.
+**Current priority: [EXP-003-M1-DEV-002: autonomous abstraction formation and recursive growth](experiments/EXP-003/M1-DEV-002-TASK.md) (published, not yet run).** [Original EXP-003 protocol](experiments/EXP-003/PROTOCOL-DRAFT.md). [Executed synthetic diagnostic](experiments/EXP-003/SMOKE-REPORT.md); not confirmatory. Earlier EXP-001/002 evidence graphics remain historical snapshots.
 
 | Archived | Submitted for review | Next / pending |
 | :--- | :--- | :--- |
