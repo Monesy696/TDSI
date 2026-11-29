@@ -1,5 +1,7 @@
 # TDSI 研究任务看板
 
+> EXP-004 自主研究补充：[自主研究协议](experiments/EXP-004/AUTONOMOUS-RESEARCH.md)。工作包为覆盖地图；专项 Agent 在授权范围和累计资源上限内自主选题、设计、实验、验证、纠错及迭代，提交可复查的研究状态，不等待逐项指令。同题超过两次实质修正须审查；正式确认仍未授权。
+
 [首页](README.md) · [当前断点](CURRENT_STATE.md) · [成果登记](experiments/SUBMISSIONS.md) · [发展路线](ROADMAP.md) · [档案](archive/README.md)
 
 **任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
