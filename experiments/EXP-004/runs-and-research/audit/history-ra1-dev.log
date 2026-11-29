@@ -1,0 +1,58 @@
++ timeout 180 node --max-old-space-size=800 run.mjs dev-config.json ../../../../audit-run-ra1-dev
+seed 6000 done (9s)
+seed 6001 done (19s)
+seed 6002 done (30s)
+seed 6003 done (41s)
+seed 6004 done (50s)
+seed 6005 done (60s)
+seed 6006 done (68s)
+seed 6007 done (77s)
+seed 6008 done (86s)
+seed 6009 done (95s)
+seed 6010 done (104s)
+seed 6011 done (114s)
+{
+ "contrasts": [
+  {
+   "armA": "R-shared",
+   "armB": "R-local",
+   "cond": "C2",
+   "n": 12,
+   "meanDiff": 0.06944444444444443,
+   "ci95": [
+    -0.04530670714989836,
+    0.1841955960387872
+   ],
+   "sd": 0.18060411157513864,
+   "costA": 5480.013888888889,
+   "costB": 7550.902777777777,
+   "costRatio": 0.7257428747482365,
+   "diffs": [
+    0,
+    0,
+    -0.33333333333333337,
+    0.16666666666666663,
+    0,
+    0.16666666666666663,
+    0.16666666666666663,
+    0,
+    0.33333333333333337,
+    0,
+    0.33333333333333337,
+    0
+   ]
+  }
+ ],
+ "physical": {
+  "wallMs": 113715,
+  "userCpuMs": 28981.247,
+  "sysCpuMs": 2667.674,
+  "peakRssKB": 195284
+ }
+}
+
+real	1m53.935s
+user	1m43.963s
+sys	0m29.288s
++ echo run_status=0
+run_status=0

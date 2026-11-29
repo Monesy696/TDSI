@@ -1,0 +1,277 @@
++ /usr/bin/time -f '%e seconds; %M maxrss KiB' timeout 120 node --max-old-space-size=800 run.mjs dev-config.json ../../../..//audit-run-ra3-dev
+/bin/bash: line 1: /usr/bin/time: No such file or directory
++ s=127
++ echo run_status=127
+run_status=127
++ '[' 127 = 0 ']'
++ timeout 120 node --max-old-space-size=800 run.mjs dev-config.json ../../../../audit-run-ra3-dev
+seed 8000 done (0s)
+seed 8001 done (0s)
+seed 8002 done (1s)
+seed 8003 done (1s)
+seed 8004 done (1s)
+seed 8005 done (1s)
+seed 8006 done (2s)
+seed 8007 done (2s)
+seed 8008 done (2s)
+seed 8009 done (2s)
+seed 8010 done (2s)
+seed 8011 done (2s)
+{
+ "agg": {
+  "fixed|IDENT": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 27636
+  },
+  "random|IDENT": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 27636
+  },
+  "info-gain|IDENT": {
+   "pass": 10,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 12,
+   "q": "3.3",
+   "u": 27634
+  },
+  "candidate|IDENT": {
+   "pass": 10,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 12,
+   "q": "3.3",
+   "u": 27634
+  },
+  "fixed|FEW": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 27177
+  },
+  "random|FEW": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 11,
+   "n": 12,
+   "q": "3.8",
+   "u": 27176
+  },
+  "info-gain|FEW": {
+   "pass": 8,
+   "wrong": 0,
+   "abstain": 4,
+   "n": 12,
+   "q": "3.3",
+   "u": 27174
+  },
+  "candidate|FEW": {
+   "pass": 8,
+   "wrong": 0,
+   "abstain": 4,
+   "n": 12,
+   "q": "3.3",
+   "u": 27174
+  },
+  "fixed|IND": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 26801
+  },
+  "random|IND": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 26801
+  },
+  "info-gain|IND": {
+   "pass": 5,
+   "wrong": 0,
+   "abstain": 7,
+   "n": 12,
+   "q": "3.8",
+   "u": 26800
+  },
+  "candidate|IND": {
+   "pass": 5,
+   "wrong": 0,
+   "abstain": 7,
+   "n": 12,
+   "q": "3.8",
+   "u": 26800
+  },
+  "fixed|INDHARD": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 26654
+  },
+  "random|INDHARD": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 12,
+   "n": 12,
+   "q": "4.0",
+   "u": 26654
+  },
+  "info-gain|INDHARD": {
+   "pass": 5,
+   "wrong": 0,
+   "abstain": 7,
+   "n": 12,
+   "q": "3.9",
+   "u": 26654
+  },
+  "candidate|INDHARD": {
+   "pass": 5,
+   "wrong": 0,
+   "abstain": 7,
+   "n": 12,
+   "q": "3.9",
+   "u": 26654
+  }
+ },
+ "contrasts": [
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "pass",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "wrong",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "pass",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "wrong",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "pass",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "wrong",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "pass",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "wrong",
+   "n": 12,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  }
+ ],
+ "physical": {
+  "wallMs": 2467,
+  "userCpuMs": 1041.882,
+  "sysCpuMs": 119.68,
+  "peakRssKB": 69168
+ }
+}
+
+real	0m2.647s
+user	0m2.443s
+sys	0m0.712s
++ s=0
++ echo run_status=0
+run_status=0
++ '[' 0 = 0 ']'
++ orig=runs/ra3-dev/ra3-raw.json.gz
++ rerun=../../../../audit-run-ra3-dev/ra3-raw.json.gz
++ gzip -t runs/ra3-dev/ra3-raw.json.gz ../../../../audit-run-ra3-dev/ra3-raw.json.gz
++ gzip -dc runs/ra3-dev/ra3-raw.json.gz
++ sha256sum
+17b84f6347aae1d2242194c19b955f02a7d1cf3b8b360fbb4afc4e583ee4a28c  -
++ gzip -dc ../../../../audit-run-ra3-dev/ra3-raw.json.gz
++ sha256sum
+17b84f6347aae1d2242194c19b955f02a7d1cf3b8b360fbb4afc4e583ee4a28c  -
++ cmp /dev/fd/63 /dev/fd/62
+++ gzip -dc runs/ra3-dev/ra3-raw.json.gz
+++ gzip -dc ../../../../audit-run-ra3-dev/ra3-raw.json.gz
++ echo raw_cmp_status=0
+raw_cmp_status=0

@@ -69,13 +69,16 @@ def child_limits():
     resource.setrlimit(resource.RLIMIT_AS, (256*2**20,)*2)
     resource.setrlimit(resource.RLIMIT_FSIZE, (2**20,)*2)
 
-def child(inp, handle):
+def child(inp, handle, snapshot=None):
     with filter_fd() as f:
         args = ["/usr/bin/bwrap","--unshare-user","--unshare-pid","--die-with-parent",
                 "--clearenv","--ro-bind","/usr","/usr","--symlink","usr/lib","/lib",
                 "--symlink","usr/lib64","/lib64","--dev","/dev","--dir","/tmp",
                 "--ro-bind",str(HERE/"learner.py"),"/learner.py","--seccomp",str(f.fileno()),
-                "--chdir","/","/usr/bin/python3","-IS","/learner.py"]
+                "--chdir","/"]
+        if snapshot is not None:
+            args.extend(["--ro-bind",str(snapshot),"/snapshot.json"])
+        args.extend(["/usr/bin/python3","-IS","/learner.py"])
         with subprocess.Popen(args, stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
             pass_fds=(f.fileno(),), text=True, bufsize=1, preexec_fn=child_limits) as p:
             row = lambda x: p.stdin.write(encoded(x).decode()+"\n") or p.stdin.flush()
@@ -92,7 +95,7 @@ def child(inp, handle):
             if code or error:
                 raise RuntimeError(f"child {code}: {error}")
 
-def task(task_id, form, xs, mode, ledger, cap=60, illicit=False):
+def task(task_id, form, xs, mode, ledger, cap=60, illicit=False, snapshot=None):
     table = truth(form)
     inp = dict(observations=[[x,table[x]] for x in xs], mode=mode)
     if illicit:
@@ -133,7 +136,7 @@ def task(task_id, form, xs, mode, ledger, cap=60, illicit=False):
         if op == "abstain":
             return
         raise AssertionError(f"unsupported {msg!r}")
-    child(inp,handle)
+    child(inp,handle,snapshot)
     return dict(id=task_id, mode=mode, public=inp, outcome=outcome,
                 trace=trace, accepted=accepted, submission=submit)
 
@@ -155,15 +158,26 @@ def run():
     assert left["accepted"]["program"] == [1,4]
     assert left["accepted"] == right["accepted"] and left["trace"] == right["trace"]
     frozen = tuple(tuple(s["accepted"]["program"]) for s in [left,right])
-    before = sha(frozen)
     form = [["mul",0]]
-    legit = task("B1",form,[0,1],BLIND,primary)
-    wrong = task("B2",form,[0],BLIND,primary)
-    illicit = task("B3",form,[0],BLIND,primary,illicit=True)
-    assert sha(frozen)==before
-    independent = [{"id":rec["id"],"verdict":accepts(truth(form),rec["submission"])}
-                   for rec in (legit,wrong)]
-    assert independent == [{"id":"B1","verdict":True},{"id":"B2","verdict":False}]
+    with tempfile.TemporaryDirectory(prefix="tdsi-snapshot-") as root:
+        snapshot = Path(root, "frozen.json")
+        snapshot.write_bytes(encoded(frozen))
+        before = hashlib.sha256(snapshot.read_bytes()).hexdigest()
+        frozen_test = []
+        child({"mode":"probe","paths":["/snapshot.json"],"snapshot":True},
+              lambda message: frozen_test.append(message), snapshot)
+        assert frozen_test == [{"access":{"/snapshot.json":"readable","snapshot_write":errno.EROFS,"socket":errno.EPERM}}]
+        legit = task("B1",form,[0,1],BLIND,primary,snapshot=snapshot)
+        wrong = task("B2",form,[0],BLIND,primary,snapshot=snapshot)
+        illicit = task("B3",form,[0],BLIND,primary,illicit=True,snapshot=snapshot)
+        replay = task("B4",[["add",4]],[0,1],BLIND,primary,snapshot=snapshot)
+        after = hashlib.sha256(snapshot.read_bytes()).hexdigest()
+    assert after == before
+    assert replay["trace"] == [{"op":"charge","kind":"search","units":1},{"op":"submit","program":[1,4]}]
+    external_cases = (("B1",legit,form),("B2",wrong,form),("B4",replay,[["add",4]]))
+    independent = [{"id":task_id,"verdict":accepts(truth(target),rec["submission"]),
+                    "reserved_max_points":7} for task_id,rec,target in external_cases]
+    assert [x["verdict"] for x in independent] == [True,False,True]
     assert wrong["trace"][-1]["op"] == "submit" and illicit["outcome"] == "forbidden"
     one = task("I1",form,[0],INTERACTIVE,primary)
     assert one["outcome"] == "budget" and one["accepted"] is None
@@ -173,8 +187,8 @@ def run():
     assert bad1["outcome"] == bad2["outcome"] == "budget" and low.spent==2
     assert low.events[-1]["charged"] == 0
     assert sum(event["charged"] for event in primary.events)==primary.spent
-    return dict(format=1, access=access, rows=[left,right,legit,wrong,illicit,one,bad1,bad2],
-                external=independent, frozen_before=before, frozen_after=sha(frozen),
+    return dict(format=1, access=access, rows=[left,right,legit,wrong,illicit,replay,one,bad1,bad2],
+                external=independent, frozen_before=before, frozen_after=after, readonly_probe=frozen_test,
                 primary_ledger=primary.events, primary_cap=primary.cap,
                 low_ledger=low.events, low_cap=low.cap)
 
