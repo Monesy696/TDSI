@@ -1,0 +1,48 @@
+{
+ "source": "f9cc7cdf5eef662e4e4a22e480c827fbb8a5b4d7",
+ "node": "v22.23.4",
+ "platform": "linux",
+ "arch": "x64",
+ "arms": [
+  "F",
+  "K3-none",
+  "random",
+  "frequency",
+  "mdl",
+  "mdl-noexplore",
+  "lifecycle",
+  "lifecycle-noexplore",
+  "lau-structured",
+  "lau-random",
+  "lau-logcache"
+ ],
+ "seeds": [
+  5200,
+  5201,
+  5202,
+  5203,
+  5204,
+  5205,
+  5206,
+  5207,
+  5208,
+  5209,
+  5210,
+  5211
+ ],
+ "cap": 3000000,
+ "probe": 65000,
+ "induction": 140000,
+ "perTask": 26000,
+ "pool": 16,
+ "capacity": 8,
+ "perBatch": 4,
+ "horizon": 2,
+ "minSupport": 2,
+ "thirdBatchSeedOffset": 23505,
+ "libHashes": {
+  "engine.mjs": "cbaa4042a8d7887c1be9a68384f4e2c23a63cab326ada8daf07c46598a33bfb3",
+  "worlds.mjs": "c5eff132ed49b49bbedf6341806e5ab6d069060beaa49c0f1e95956ffdb4200b",
+  "contract.mjs": "7b239c499b0248cb081ac9ebb22bb5753cee5ac328fabc8babcc9e938bfcd0e3"
+ }
+}

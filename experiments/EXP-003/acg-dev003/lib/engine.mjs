@@ -47,7 +47,7 @@ export function tokenList(library,world,meter,policy,{seed=0,K=null,entries=null
 export function rngLocal(seed){let x=seed>>>0;return ()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296;};}
 
 // BFS over token counts; returns first k observation-consistent words passing `verify`.
-export function search(task,library,world,meter,verify,{k=1,limit=65000,tokens=null,policy='all',seed=0,K=null,entries=null,onToken=null}={}){
+export function search(task,library,world,meter,verify,{k=1,limit=65000,tokens=null,policy='all',seed=0,K=null,entries=null,onToken=null,canonical=true}={}){
   const {charge}=meter;meter.local=meter.used+limit;
   const list=tokens??tokenList(library,world,meter,policy,{seed,K,entries});
   const results=[],seenWords=new Set(),rejected=[],seen=new Map(),events=[];
@@ -63,8 +63,8 @@ export function search(task,library,world,meter,verify,{k=1,limit=65000,tokens=n
         const sig=q.sig.map(x=>item.word.reduce((y,t)=>world.step(y,t),x));
         const state=world.signature(sig),length=q.length+item.word.length;
         charge('semantic_index');
-        const old=seen.get(state)??{min:Infinity,count:0};
-        if(length>old.min||old.count>=1&&length>=old.min)continue;
+        const old=seen.get(state)??{min:Infinity,count:0},diversity=k===1?1:3;
+        if(canonical&&(length>old.min+(k>1?1:0)||old.count>=diversity&&length>=old.min))continue;
         seen.set(state,{min:Math.min(length,old.min),count:length<old.min?1:old.count+1});
         const next={sig,length,word:[...q.word,...item.word],plan:[...q.plan,item.token]};
         queue.push(next);
