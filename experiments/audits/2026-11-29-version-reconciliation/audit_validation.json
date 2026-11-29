@@ -1,0 +1,20 @@
+[
+  {
+    "case": "modified_raw_artifact",
+    "expected": "reject",
+    "result": "rejected",
+    "reason": "Git blob mismatch: core/results/pilot/tasks.csv"
+  },
+  {
+    "case": "inconsistent_cost_with_updated_fixture_hash",
+    "expected": "reject",
+    "result": "rejected",
+    "reason": "Task cost mismatch or cap violation"
+  },
+  {
+    "case": "existing_output_directory",
+    "expected": "reject",
+    "result": "rejected",
+    "reason": "Output already exists; use a new directory."
+  }
+]

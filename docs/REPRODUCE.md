@@ -41,3 +41,15 @@ python -B -m tdsi.experiment --seeds 20 --budget 1800 --probe-budget 650 --out r
 | `config.json` 和 `timing.csv` | 代码哈希、任务额度和耗时 |
 
 首次公开时已经复跑 20 个种子，并核对了七个确定性文件与标准输出 JSON。严格的确认性试验另见 [EXP-001-R1 协议草案](../experiments/PROTOCOL.md)。
+
+## EXP-002 开发与版本审计
+
+新 A 开发运行器、Linux/Python 环境、测试和输出约定见 [EXP-002 执行说明](../experiments/EXP-002/README.md)。它先复跑公开 pilot，再做开发校准；不能作为密封确认实验。
+
+公开两提交的只读原始数据复算可使用 PowerShell 7.2+，完整 clone 必须包含历史对象，输出目录须不存在：
+
+```powershell
+pwsh -NoProfile -File tools/Audit-HistoricalPilots.ps1 -Repository . -Out ../tdsi-version-audit-new
+```
+
+[真实审计结果与限制](../experiments/audits/2026-11-29-version-reconciliation/REPORT.md)。该审计不覆盖尚未取得内容的桌面 ZIP。

@@ -1,0 +1,55 @@
+name: EXP-002 development
+on:
+  push:
+    branches: ['research/exp002-20261129']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: exp002-development-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Record actual Git research baseline
+        run: python tools/research_sync.py start
+      - name: Validate repository links and original generated artifacts
+        run: python tools/check_repository.py
+      - name: Test research continuity and EXP-002 evaluator/accounting
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B -m unittest discover -s experiments/EXP-002/tests -v
+      - name: Independently reaggregate preserved public pilots
+        shell: pwsh
+        run: ./tools/Audit-HistoricalPilots.ps1 -Repository . -Out "$env:RUNNER_TEMP/tdsi-historical-audit"
+      - name: Reproduce public pilot then run EXP-002-A development
+        run: python -B experiments/EXP-002/run_development.py --out "experiments/EXP-002/results/development-${{ github.run_id }}-${{ github.run_attempt }}" --source-commit "$(git rev-parse HEAD)"
+      - name: Preserve complete raw output even after a failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exp002-development-${{ github.run_id }}-${{ github.run_attempt }}
+          path: experiments/EXP-002/results/
+          if-no-files-found: warn
+      - name: Check research freshness and commit only new experiment output
+        if: always()
+        run: |
+          if [ -d experiments/EXP-002/results ]; then
+            python tools/research_sync.py check
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- experiments/EXP-002/results
+            if ! git diff --cached --quiet; then
+              git commit -m 'Record EXP-002 development raw results and public reproduction'
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            fi
+          fi

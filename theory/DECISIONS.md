@@ -23,3 +23,7 @@
 | D-16 | 工程覆盖边界 | Git 同步脚本只能检验可访问的文件与 Git 版本，不能证明模型已阅读，也不能保证两个客户端的聊天自动同步；失败获取与离线场景不得认证最新状态。 | [脚本](../tools/research_sync.py)与 [Q-SYNC](../OPEN_QUESTIONS.md) |
 
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
+
+| D-17 | 用户明确；执行约定 | 从最新 main 启动 EXP-002，先核对两条工程线，再做 A 的开发校准/冻结与确认；B/C 独立消融，D 后续。不得将公开历史初版等同桌面 ZIP。 | 本轮用户执行指令；[主研究室任务书](../experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| D-18 | 工程候选；已登记待实跑 | A 使用共同最大展开深度的平坦搜索、全局复核、选择性缓存、动态授权及门控/证据迁移消融。独立语义后端避免共用 Agent 执行器；同作者实现仍不等同独立审查。 | [开发代码](../experiments/EXP-002/src/exp002/engine.py)、[开发登记](../experiments/EXP-002/DEVELOPMENT-REGISTRATION.json) |
+| D-19 | 证据与运行边界 | 本地无 Python 且网络受限，开发代码先提交后在 GitHub 运行，原始输出保留到执行分支。开发任务公开，不把开发结果作密封确认；缺失门槛保留。 | [执行说明](../experiments/EXP-002/README.md) |
