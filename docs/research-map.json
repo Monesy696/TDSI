@@ -1,0 +1,62 @@
+{
+  "title": "TDSI 研究图谱",
+  "updated": "2026-11-29",
+  "groups": [
+    {"id":"anchors","label":"01 / 研究锚点","caption":"从人的行为启发，到可审查的工程约束"},
+    {"id":"loops","label":"02 / 双循环与授权","caption":"提出可能性，让独立证据决定依赖权限"},
+    {"id":"mra","label":"03 / 多维递归抽象 MRA","caption":"时间 · 功能 · 空间 · 关系 · 因果；输出再次成为输入"},
+    {"id":"memory","label":"04 / 可信与潜伏结构","caption":"已成熟的能力可以依赖，未成熟的连接保留机会"},
+    {"id":"agency","label":"05 / 主动成长","caption":"想象、目标和成长规则本身也成为研究对象"},
+    {"id":"continuity","label":"06 / 连续性与再生","caption":"保存未完思想，受控检验重构与选择性融合"},
+    {"id":"architecture","label":"07 / 两阶段架构","caption":"集中式先验证；局部可学习节点与分布式网络后检验"},
+    {"id":"metrics","label":"08 / 如何判断成长","caption":"独立评价效率、能力与问题空间，保留失败与零效应"}
+  ],
+  "nodes": [
+    {"id":"stable","group":"anchors","title":"局部稳定，整体可塑","en":"STABILITY & PLASTICITY","status":"idea","summary":"成熟接口支持执行；关系、表示与组织方式持续演化。","detail":"用户从熟练动作与能力重构提出这个原则。保留神经启发，但当前符号原型没有证明人脑采取同一机制。","source":"../sources/transcripts/origin-recovered.md#origin-04","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"grounding","group":"anchors","title":"实践与现实锚定","en":"INDEPENDENT GROUNDING","status":"idea","summary":"预测、执行、反例与证明；外部成功标准可读、可复核。","detail":"内部评价策略可以更新，成功标准独立版本化。系统不能通过改写成功定义证明成长。","source":"../sources/transcripts/early-through-4.0.md#turn-04","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"node","group":"anchors","title":"能力节点是授信载体","en":"CAPABILITY NODE","status":"idea","summary":"记录接口、证据、适用域、风险、版本与依赖。","detail":"节点是逻辑能力单元，可由程序或大量普通神经元组成。可信节点的特定组合仍需独立证据。","source":"../versions/4.3.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"nomination","group":"loops","title":"创新循环：关联与提名","en":"PROPOSE & EXPLORE","status":"partial","summary":"搜索、注意力或检索提出关系、组合与新候选。","detail":"Core 使用有限程序搜索。注意力是否提供额外可靠性信息，冻结模型实验尚未运行。","source":"RESEARCH_GUIDE.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"evaluation","group":"loops","title":"评价循环：独立检验","en":"VERIFY & CHALLENGE","status":"partial","summary":"组合顺序、边界与反例分别验证，保留证据来源。","detail":"Core 有训练／验证和隐藏输入检查；pilot 的任务模板仍存在重叠。完整独立终评需要新任务族。","source":"../core/docs/EXPERIMENT_PROTOCOL.md","question":"../experiments/PROTOCOL.md"},
+    {"id":"permission","group":"loops","title":"节点信任：可撤销授权","en":"REVOCABLE DEPENDENCY","status":"partial","summary":"证据 × 情境 × 风险 × 依赖；失效则阻断并复核。","detail":"信任是当前有条件的依赖权限。Core 实现可靠性估计、情境检查与依赖撤回；一般风险政策尚需研究。","source":"../theory/MATHEMATICS.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"compression","group":"mra","title":"向下压缩","en":"COMPRESS COMPLEXITY","status":"partial","summary":"长链与可复用子结构，封装为稳定处理单元。","detail":"Core 的程序宏缩短搜索表示；底层执行和维护成本仍须计量，描述变短不等于实际加速。","source":"../theory/CORE_IDEAS.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"recursive","group":"mra","title":"再组合 · 再抽象","en":"RECOMBINE & RE-ABSTRACT","status":"hypothesis","summary":"跨维提取共性与关系；抽象本身成为下一轮输入。","detail":"保留用户的多维抽象、潜伏连接与新组织方式。程序宏不是完整 MRA 的验证。","source":"../sources/transcripts/origin-recovered.md#origin-04","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"expansion","group":"mra","title":"向上扩展","en":"EXPAND REPRESENTATION","status":"hypothesis","summary":"产生新表示、新目标，以及可检验的新问题类别。","detail":"问题空间递归扩张是核心愿景。需要把表达、求解和独立验证分别测量，并与既有问题语义去重。","source":"../sources/transcripts/origin-recovered.md#origin-05","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"tau","group":"memory","title":"TAU · 可信抽象单元","en":"TRUSTED ABSTRACTION UNIT","status":"partial","summary":"可依赖的能力版本，连同证据、边界与撤回条件。","detail":"Core 的授权宏提供有限工程对应。TAU 是否支持跨维迁移和更高层生长，仍需独立实验。","source":"../theory/CONCEPTS.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"lau","group":"memory","title":"LAU · 潜伏抽象单元","en":"LATENT ABSTRACTION UNIT","status":"partial","summary":"潜伏连接、部分成果、失败路径和重新激活条件。","detail":"当前只有限保留失效节点。通用未完成思想压缩、长期价值与有界恢复策略尚未实现。","source":"../theory/CONCEPTS.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"wake","group":"memory","title":"撤回 · 重验 · 唤醒","en":"REVOKE & REACTIVATE","status":"partial","summary":"反例与依赖更新触发撤回；新证据触发重新提名。","detail":"Core 实现依赖失效与重新审查。潜伏思想因新知识而创造性唤醒属于后续研究。","source":"../core/tdsi/core.py","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"imagination","group":"agency","title":"内部想象","en":"SIMULATE POSSIBILITIES","status":"hypothesis","summary":"预演尚未出现的能力与环境，形成待检验候选。","detail":"想象与世界模型可以产生研究方向；内部模拟结果不直接当作外部现实证据。","source":"../versions/4.0/README.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"goals","group":"agency","title":"自主阶段目标","en":"SELF-GENERATED GOALS","status":"hypothesis","summary":"从失败、反例和探索中形成目标，附预算与停止条件。","detail":"用户提出无固定最终任务、学习目标随成长形成。目标仍需可独立判断的合同。","source":"../sources/transcripts/origin-recovered.md#origin-04","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"meta","group":"agency","title":"元学习与探索份额","en":"LEARN HOW TO GROW","status":"hypothesis","summary":"成长策略可改进；给无即时收益的候选保留有限机会。","detail":"元创新可提出新的表示或抽象规则。策略版本接受冻结的外部评价，长期探索需报告全部成本。","source":"../versions/4.2.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"state","group":"continuity","title":"认知连续性","en":"COGNITIVE CONTINUITY","status":"partial","summary":"觉醒、思考、沉淀、休眠；保存目标、前沿与随机状态。","detail":"Core 有序列化和恢复测试。保存完整发展轨迹与未完成推理的价值仍待配对实验。","source":"../architecture/continuity.mmd","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"cart","group":"continuity","title":"CART · 剥夺与再生","en":"ABLATION & REGENERATION","status":"hypothesis","summary":"隔离克隆受控受损，比较替代、重构和创造性再生。","detail":"CART 是检验塑性的实验方法。必须对照备份恢复、随机剥夺和等预算重新搜索；不是常规运行必需机制。","source":"../sources/transcripts/origin-recovered.md#origin-05","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"fusion","group":"continuity","title":"分叉成长与选择性融合","en":"BRANCH & MERGE","status":"hypothesis","summary":"同源断点在不同环境成长，独立验证后合并结构。","detail":"接口、证据去重、依赖版本、回归与回滚共同决定能否融合；不能直接拼接全部知识。","source":"../versions/4.0/README.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"central","group":"architecture","title":"阶段 I · 集中式验证","en":"CENTRALIZED PROTOTYPE","status":"implemented","summary":"Core v0.1.1：符号搜索、宏、信任、依赖与检查点。","detail":"已运行 EXP-001。集中式工程可运行，不意味着总体成长假说已经成立。","source":"../core/README.md","question":"../experiments/PROTOCOL.md"},
+    {"id":"neural","group":"architecture","title":"可学习的微型能力节点","en":"LOCALLY LEARNING NODES","status":"hypothesis","summary":"程序或神经子网承载能力，局部学习并产生新版本。","detail":"短期冻结模型提名与长期节点内部学习是不同实验。新版本须重验，尚无本项目运行结果。","source":"../versions/post-4.3/PROPOSAL.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"distributed","group":"architecture","title":"阶段 II · 分布式自生长","en":"DISTRIBUTED SELF-GROWTH","status":"hypothesis","summary":"动态稀疏底座，局部关联、验证、重构与产生节点。","detail":"需要解决异步版本、冲突、通信成本与撤回传播。能力图稀疏与底层神经权重稀疏分层验证。","source":"../architecture/README.md","question":"../theory/OPEN-QUESTIONS.md"},
+    {"id":"efficiency","group":"metrics","title":"执行与维护效率","en":"TOTAL RESOURCE COST","status":"evidence","summary":"记录搜索、执行、审计、存储和维护的全部开销。","detail":"EXP-001 使用逻辑工作单位代理成本；D 相对 C 约低 2%。没有证明真实运行速度或一般资源优势。","source":"../core/results/pilot/REPORT.md","question":"../experiments/PROTOCOL.md"},
+    {"id":"capability","group":"metrics","title":"能力积累与保持","en":"GAIN & RETENTION","status":"evidence","summary":"D 647/800，C 642/800；最终探测同为 6/12。","detail":"20 配对种子。额外两类高阶模板全部未通过；有限模板重叠与预算口径限制因果解释。","source":"../core/results/pilot/REPORT.md","question":"../experiments/COUNTEREXAMPLES.md"},
+    {"id":"problemspace","group":"metrics","title":"问题空间递归扩张","en":"RECURSIVE PROBLEM SPACE","status":"hypothesis","summary":"可表达、可独立验证、可正确处理的新问题类别增加。","detail":"在冻结领域、预算、语义去重和独立判定下检验。现有 pilot 没有验证开放式扩张。","source":"../theory/MATHEMATICS.md","question":"../theory/OPEN-QUESTIONS.md"}
+  ],
+  "edges": [
+    ["stable","node","稳定接口承载能力"],["grounding","evaluation","独立判定"],["node","permission","以节点版本授信"],
+    ["nomination","evaluation","提交候选"],["evaluation","permission","证据决定授权"],["permission","tau","在适用域授权"],
+    ["evaluation","lau","证据不足时保留"],["permission","wake","失效时撤回"],["tau","compression","封装稳定接口"],
+    ["compression","recursive","处理单元可再组合"],["recursive","expansion","产生新表示"],["expansion","nomination","新问题触发下一轮"],
+    ["tau","nomination","成熟能力支持探索"],["lau","wake","新证据触发"],["wake","nomination","重验与重新提名"],
+    ["imagination","goals","预演形成目标"],["goals","nomination","提出阶段任务"],["meta","nomination","改进探索策略"],
+    ["state","lau","保存未完思想"],["state","cart","冻结隔离克隆"],["state","fusion","同源检查点分叉"],
+    ["cart","evaluation","独立检验再生"],["fusion","evaluation","验收融合与回归"],
+    ["central","neural","后续验证节点学习"],["neural","distributed","局部生长与稀疏路由"],["fusion","distributed","选择性共享结构"],
+    ["evaluation","efficiency","记录全部资源"],["evaluation","capability","测新增与保持"],["expansion","problemspace","检验新问题类别"],
+    ["problemspace","recursive","新问题促进再抽象"]
+  ],
+  "timeline": [
+    {"tag":"起点 / 1.0","title":"为什么能放心依赖熟练能力？","change":"熟练行为 → 先验尝试 → 向下压缩与向上扩展","source":"../sources/transcripts/origin-recovered.md#origin-01"},
+    {"tag":"2.0","title":"结构能否重组，连接能否潜伏？","change":"再组合与再抽象 · 局部稳定、整体可塑 · 自主目标","source":"../sources/transcripts/origin-recovered.md#origin-04"},
+    {"tag":"3.0","title":"增长的是问题空间，如何保存思维？","change":"问题空间递归扩张 · CART · 想象与认知连续性","source":"../sources/transcripts/origin-recovered.md#origin-05"},
+    {"tag":"4.0","title":"把分散思想保存为共同检查点","change":"MRA · TAU / LAU · 双循环 · 现实锚定 · 分叉融合","source":"../versions/4.0/README.md"},
+    {"tag":"4.1 → 4.3","title":"把信任收敛为可检验的节点授权","change":"提名与验证分离 · 探索份额 · 组合独立验证","source":"../versions/README.md"},
+    {"tag":"4.3 后提案","title":"从集中式验证走向分布式自生长","change":"局部可学习节点 · 动态稀疏底座 · 选择性融合","source":"../versions/post-4.3/PROPOSAL.md"},
+    {"tag":"Core v0.1.1","title":"让真实结果检验研究愿景","change":"20 配对种子 · 最终探测持平 · 下一步强对照与等预算","source":"../core/results/pilot/REPORT.md"}
+  ]
+}

@@ -2,6 +2,8 @@
 
 [项目首页](../README.md) · [原话与版本链](../versions/README.md) · [复现指南](REPRODUCE.md)
 
+[完整可视化理论全景](../THEORY.md) · [八个核心思想](../theory/CORE_IDEAS.md) · [思想发展过程](../IDEA_HISTORY.md) · [当前研究断点](../CURRENT_STATE.md)
+
 TDSI（Trust-Driven Self-Growing Intelligence）研究一种成长方式：**对验证过的能力授予有条件、可撤销的依赖权限，并用这些能力继续搜索更高层的能力。** 这个想法来自对熟练动作的观察。一个人拿起杯子时，高层意图可以依赖熟练的动作链路，仍会在杯子突然滑动时纠错。对 TDSI 来说，这提供了一个工程问题，神经科学解释需要自己的证据。[最初讨论](../sources/transcripts/origin-recovered.md#origin-01)
 
 ## 核心闭环

@@ -1,0 +1,30 @@
+name: 研究提案 / Research proposal
+description: 提出带强基线、预算与证伪条件的研究方案。
+title: "[研究] "
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: 假说、来源与变化
+      description: 引用 H/Q 编号、思想来源及提交；区分原始思想、假说与实现。
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: 任务、划分、基线与累计预算
+      description: 明确语义去重、独立终评、强基线、全部工作成本和资源上限。
+    validations:
+      required: true
+  - type: textarea
+    id: falsification
+    attributes:
+      label: 判定与证伪条件
+      description: 哪种结果支持、削弱或不能区分假说？如何报告零效应与失败？
+    validations:
+      required: true
+  - type: textarea
+    id: artifact
+    attributes:
+      label: 复现材料与开放边界
+      description: 准备公开的代码、配置、数据、许可与尚未解决的问题。

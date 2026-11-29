@@ -1,0 +1,30 @@
+name: 复现记录 / Reproduction
+description: 报告复现成功、输出差异、失败或零效应。
+title: "[复现] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: 来源版本
+      description: 仓库、分支与完整提交 SHA。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境、命令与配置
+      description: Python、系统、种子、预算、数据划分、输出目录和完整命令。
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: 实际结果与预期差异
+      description: 附可公开的输出、配置、哈希或数据链接；保留失败与计时差异。
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: 解释与限制
+      description: 区分实际测量、推测原因和下一步核查；不要附凭据或私人数据。

@@ -1,5 +1,7 @@
 # TDSI 架构图
 
+[完整理论全景](../THEORY.md) · [可筛选交互图谱](../docs/index.html) · [图谱与关系数据](../docs/research-map.json)
+
 这些图表现研究候选机制。图与可编辑 Mermaid 源同步，在支持 Mermaid 的 Markdown 查看器中可直接渲染。
 
 ## 早期集中式验证

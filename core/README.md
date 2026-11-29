@@ -56,4 +56,6 @@ flowchart TD
 
 ## Publication / 发布
 
+> **历史发布说明。** 下段保留随原始工程包附带的时间状态。Core 现已整合进本公开仓库，署名和最终许可见根目录 [LICENSE.md](../LICENSE.md)；当前研究入口为 [CURRENT_STATE.md](../CURRENT_STATE.md)。
+
 用户已明确希望研究公开、完全开源。本包尚未上传 GitHub，且没有最终 LICENSE；建议代码 Apache-2.0、原创文档 CC BY 4.0，由研究发起人明确许可和署名后添加。不得把未获授权的第三方内容或私人对话当成开源材料。贡献规范见 `CONTRIBUTING.md`。

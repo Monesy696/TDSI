@@ -1,0 +1,30 @@
+name: 反例与边界 / Counterexample
+description: 给出可复算的失败条件或更简单的替代解释。
+title: "[反例] "
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: 针对哪条主张
+      description: H/Q 编号、来源文件及提交 SHA。
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 最小反例与复算步骤
+      description: 输入、节点或环境版本、命令、预期和实际输出。
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: 影响边界与替代解释
+      description: 哪种条件下失败？普通缓存、预算或数据重叠能否解释？
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: 可以怎样区分两种解释
+      description: 建议的对照、消融、预算和判定标准。
