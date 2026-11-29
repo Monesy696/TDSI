@@ -1,0 +1,28 @@
+{
+  "phase": "mechanism",
+  "seeds": [
+    5091,
+    5092,
+    5093
+  ],
+  "caps": [
+    220000
+  ],
+  "arms": [
+    "F",
+    "E",
+    "A",
+    "R0",
+    "R1",
+    "K1",
+    "raw",
+    "random",
+    "frequency"
+  ],
+  "trainPerTask": 26000,
+  "probeBudget": 18000,
+  "inductionCap": 70000,
+  "workerDeadlineMs": 8000,
+  "workerMemoryMb": 160,
+  "fixedTasks": 10
+}
