@@ -12,5 +12,10 @@
   "W10": "planned",
   "W11": "planned",
   "E5": "blocked",
-  "latest": "W00-GATE-001"
+  "latest": [
+    "W00-GATE-002",
+    "EXP004-W00-S4-DEV001"
+  ],
+  "W01Draft": "W01/REGISTRATION-DRAFT.md",
+  "W02Draft": "W02/REGISTRATION-DRAFT.md"
 }

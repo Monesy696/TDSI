@@ -404,6 +404,24 @@
       "report": "W00/gate/REPORT-001.md",
       "raw": "W00/gate/results/W00-GATE-001.json",
       "scope": "single fixed Z7 integration fixture; not RA reproduction, generalization, or confirmed ability"
+    },
+    {
+      "id": "W00-GATE-002",
+      "level": "E1",
+      "source": "cbbc08009c610e7c0244ef0f0425b3b0cb15a1ee",
+      "verdict": "limited",
+      "scope": "read-only real invocation; file/network negative controls; no family transfer",
+      "report": "W00/REPORT-002.md",
+      "raw": "W00/gate/results/W00-GATE-002-gate2.json"
+    },
+    {
+      "id": "EXP004-W00-S4-DEV001",
+      "level": "E1",
+      "source": "cbbc08009c610e7c0244ef0f0425b3b0cb15a1ee",
+      "verdict": "limited",
+      "scope": "fixed synthetic exact MDL, equivalent slot and unfavorable full-acquisition comparator",
+      "report": "W00/REPORT-002.md",
+      "raw": "W00/mdl/results/W00-S4-DEV001.json"
     }
   ]
 }

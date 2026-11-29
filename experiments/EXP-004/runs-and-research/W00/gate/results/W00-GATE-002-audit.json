@@ -1,0 +1,19 @@
+{
+  "blind_verdicts": {
+    "B1": true,
+    "B2": false,
+    "B4": true
+  },
+  "ledger_total": {
+    "low_ledger": 2,
+    "primary_ledger": 41
+  },
+  "logical_record_replay_equal": true,
+  "opportunities": 9,
+  "outcomes": {
+    "accepted": 2,
+    "budget": 3,
+    "forbidden": 1,
+    "submitted": 3
+  }
+}
