@@ -17,7 +17,7 @@ test('private fields stay outside the learner and all witnesses check',()=>{
  assert.ok(!check({truth:oracle([['A',0]])},[['B',0]]));
 });
 test('multi-solution budget, observed versus full-domain equivalence',()=>{
- const truth=oracle([['A',0]]);
+ const truth=oracle([['A',2]]);
  const t={id:'test',examples:[[0,truth[0]],[1,truth[1]]]};
  const meter=new Meter(35000);
  const r=search(t,[],meter,w=>check({truth},w),{k:3,limit:35000});
@@ -39,7 +39,7 @@ test('generic boundary discovery and level two provenance on positive mechanism 
 });
 test('transaction abort cannot mutate the library',()=>{
  const source=[{id:'z',paths:[{word:[['A',1],['B',2]]}]}];
- const lib=[];const meter=new Meter(1);
+ const lib=[];const meter=new Meter(0);
  assert.throws(()=>induce(source,lib,meter,'R1',0,()=>true,1),/budget/);
- assert.deepEqual(lib,[]);assert.equal(meter.used,1);
+ assert.deepEqual(lib,[]);assert.equal(meter.used,0);
 });
