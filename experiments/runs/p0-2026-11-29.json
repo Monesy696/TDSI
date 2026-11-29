@@ -1,0 +1,11 @@
+{
+  "experiment_id": "P0",
+  "date_local": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "kind": "deterministic_synthetic_reproduction",
+  "command": "python -B prototype/verify_4_0.py",
+  "python": "3.12.14",
+  "exit_code": 0,
+  "stdout": "p=0.90 q05=0.7169 families=11->18\n[-8, 0, 24, 28] [-9, -1, 23, 27] 233472\n",
+  "stderr": ""
+}

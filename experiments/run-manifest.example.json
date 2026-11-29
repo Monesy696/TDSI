@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "status": "draft",
+  "experiment_id": "P1",
+  "protocol_commit": null,
+  "task_generator_commit": null,
+  "evaluator_commit": null,
+  "task_split_fingerprints": {
+    "discovery": null,
+    "development": null,
+    "sealed": null
+  },
+  "branches": ["B0", "B1", "B2", "T", "T-R"],
+  "pilot_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "pilot_checkpoints_batches": [0, 25, 50, 100],
+  "budget_limits_per_run": {
+    "candidate_expansions": null,
+    "atomic_executions": null,
+    "development_checks": null,
+    "wall_clock_seconds": null,
+    "storage_bytes": null,
+    "model_calls": null,
+    "model_input_tokens": null,
+    "model_output_tokens": null
+  },
+  "model": {
+    "name": null,
+    "revision": null,
+    "weights_sha256": null,
+    "tokenizer_sha256": null,
+    "prompt_template_sha256": null,
+    "decode_config": null
+  },
+  "analysis": {
+    "primary_comparison": "T vs B2",
+    "primary_checkpoint_batch": 100,
+    "minimum_meaningful_gain": null,
+    "maximum_forgetting_rate": null,
+    "maximum_false_authorization_rate": null,
+    "confirmatory_seed_count": null
+  },
+  "runtime": {
+    "python_version": null,
+    "operating_system": null,
+    "hardware": null
+  },
+  "seal_opened_at": null,
+  "evidence_paths": []
+}
