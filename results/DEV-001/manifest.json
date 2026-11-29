@@ -1,0 +1,23 @@
+{
+  "experiment": "EXP-001",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "git_commit": "6ebba409f7889d69b6350208bf93f4b2463f2f87",
+  "config_sha256": "c720d8916fc9c20f963db1de48b40d4aa633b69591d3f0d1edc0c7d2712e16af",
+  "source_sha256": {
+    "__init__.py": "4bdaa83cb45524908c174e82e7c1c4d560456e7baccfd9b6b02bc56c695170f5",
+    "__main__.py": "ad165383a77622a77cd93f831be73773fa2a29f0157e23cdda290bcb415963c9",
+    "controller.py": "b78dd5108e189c90e95edf8b64de16c6ff9994ade45ae7b776fb188a87148eb6",
+    "demo.py": "b10f5e5bc14fd7ad943add3fa6b6e6c45f472a19b1f52154f4138521b8e78bf2",
+    "dsl.py": "fe4bcb6a463f6839ef67459b46f25b1fac40451403587888fb87ca88566a22d3",
+    "experiment.py": "9980976fd327f068196320efe97f920a5e29d964ef5f21f782f19fc1fa4b3550",
+    "graph.py": "382987012277f97caca07199e8e6028c7fe5e55aa743c8a321e21c9c2618d97f",
+    "memory.py": "9d1704dd8fdd4e1784d116f09555f51e36e44999a413d15b31c998d5cf6c2b62",
+    "search.py": "351a5f1cd03bae1a1a52349329533e3c5e0c0ee2f5f40a6dfa6e28a76e98bc21",
+    "trust.py": "8d5990c81217407b0149dfcf3ca36e9eaa25d519d05e38554c8baaafb0dfc405",
+    "world.py": "2bd2171c283ad69cc6bbbceb6e5fbb3af201537972a49251c95d99de91f9b578"
+  },
+  "started_at_utc": "2026-11-29T04:42:21Z",
+  "evaluator_feedback": "final tests never update learner",
+  "cost_unit": "synthetic operations, not FLOPs; I/O bytes separately"
+}

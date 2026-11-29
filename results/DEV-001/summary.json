@@ -1,0 +1,331 @@
+{
+  "groups": {
+    "search": {
+      "n_seeds": 1,
+      "task_success": {
+        "mean": 0.6875,
+        "sd": 0
+      },
+      "learning_work": {
+        "mean": 36603,
+        "sd": 0
+      },
+      "evaluation_work": {
+        "mean": 38814,
+        "sd": 0
+      },
+      "total_work": {
+        "mean": 75417,
+        "sd": 0
+      },
+      "calibration_work": {
+        "mean": 3072,
+        "sd": 0
+      },
+      "management_work": {
+        "mean": 65,
+        "sd": 0
+      },
+      "final_probe_coverage": {
+        "mean": 0.6875,
+        "sd": 0
+      },
+      "final_base_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_transfer_coverage": {
+        "mean": 0.375,
+        "sd": 0
+      },
+      "direct_reuse": {
+        "mean": 0,
+        "sd": 0
+      },
+      "trusted_nodes": {
+        "mean": 0,
+        "sd": 0
+      },
+      "distinct_probe_behaviors": {
+        "mean": 0,
+        "sd": 0
+      },
+      "max_depth": {
+        "mean": 0,
+        "sd": 0
+      },
+      "latent_tasks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "invalidated_by_change": {
+        "mean": 0,
+        "sd": 0
+      },
+      "wall_seconds": {
+        "mean": 0.06615310600000157,
+        "sd": 0
+      },
+      "checkpoint_bytes": {
+        "mean": 26912,
+        "sd": 0
+      },
+      "phase_success": {
+        "changed": 0.6875,
+        "stable": 1,
+        "transfer": 0.375
+      }
+    },
+    "skill": {
+      "n_seeds": 1,
+      "task_success": {
+        "mean": 0.96875,
+        "sd": 0
+      },
+      "learning_work": {
+        "mean": 55766,
+        "sd": 0
+      },
+      "evaluation_work": {
+        "mean": 23552,
+        "sd": 0
+      },
+      "total_work": {
+        "mean": 79318,
+        "sd": 0
+      },
+      "calibration_work": {
+        "mean": 6320,
+        "sd": 0
+      },
+      "management_work": {
+        "mean": 1810,
+        "sd": 0
+      },
+      "final_probe_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_base_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_transfer_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "direct_reuse": {
+        "mean": 0,
+        "sd": 0
+      },
+      "trusted_nodes": {
+        "mean": 32,
+        "sd": 0
+      },
+      "distinct_probe_behaviors": {
+        "mean": 25,
+        "sd": 0
+      },
+      "max_depth": {
+        "mean": 4,
+        "sd": 0
+      },
+      "latent_tasks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "invalidated_by_change": {
+        "mean": 0,
+        "sd": 0
+      },
+      "wall_seconds": {
+        "mean": 0.11031601900003807,
+        "sd": 0
+      },
+      "checkpoint_bytes": {
+        "mean": 85422,
+        "sd": 0
+      },
+      "phase_success": {
+        "changed": 0.9375,
+        "stable": 1,
+        "transfer": 1
+      }
+    },
+    "confidence": {
+      "n_seeds": 1,
+      "task_success": {
+        "mean": 0.953125,
+        "sd": 0
+      },
+      "learning_work": {
+        "mean": 35953,
+        "sd": 0
+      },
+      "evaluation_work": {
+        "mean": 22305,
+        "sd": 0
+      },
+      "total_work": {
+        "mean": 58258,
+        "sd": 0
+      },
+      "calibration_work": {
+        "mean": 4224,
+        "sd": 0
+      },
+      "management_work": {
+        "mean": 1934,
+        "sd": 0
+      },
+      "final_probe_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_base_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_transfer_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "direct_reuse": {
+        "mean": 25,
+        "sd": 0
+      },
+      "trusted_nodes": {
+        "mean": 16,
+        "sd": 0
+      },
+      "distinct_probe_behaviors": {
+        "mean": 16,
+        "sd": 0
+      },
+      "max_depth": {
+        "mean": 3,
+        "sd": 0
+      },
+      "latent_tasks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "invalidated_by_change": {
+        "mean": 16,
+        "sd": 0
+      },
+      "wall_seconds": {
+        "mean": 0.07372199800011003,
+        "sd": 0
+      },
+      "checkpoint_bytes": {
+        "mean": 78026,
+        "sd": 0
+      },
+      "phase_success": {
+        "changed": 0.90625,
+        "stable": 1,
+        "transfer": 1
+      }
+    },
+    "tdsi": {
+      "n_seeds": 1,
+      "task_success": {
+        "mean": 0.96875,
+        "sd": 0
+      },
+      "learning_work": {
+        "mean": 58052,
+        "sd": 0
+      },
+      "evaluation_work": {
+        "mean": 22399,
+        "sd": 0
+      },
+      "total_work": {
+        "mean": 80451,
+        "sd": 0
+      },
+      "calibration_work": {
+        "mean": 3696,
+        "sd": 0
+      },
+      "management_work": {
+        "mean": 1631,
+        "sd": 0
+      },
+      "final_probe_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_base_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "final_transfer_coverage": {
+        "mean": 1,
+        "sd": 0
+      },
+      "direct_reuse": {
+        "mean": 32,
+        "sd": 0
+      },
+      "trusted_nodes": {
+        "mean": 16,
+        "sd": 0
+      },
+      "distinct_probe_behaviors": {
+        "mean": 16,
+        "sd": 0
+      },
+      "max_depth": {
+        "mean": 3,
+        "sd": 0
+      },
+      "latent_tasks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "invalidated_by_change": {
+        "mean": 10,
+        "sd": 0
+      },
+      "wall_seconds": {
+        "mean": 0.09467657799996232,
+        "sd": 0
+      },
+      "checkpoint_bytes": {
+        "mean": 71743,
+        "sd": 0
+      },
+      "phase_success": {
+        "changed": 0.9375,
+        "stable": 1,
+        "transfer": 1
+      }
+    }
+  },
+  "paired_tdsi_minus_confidence": {
+    "task_success": {
+      "n_pairs": 1,
+      "mean_difference": 0.015625,
+      "bootstrap_95_interval": null
+    },
+    "total_work": {
+      "n_pairs": 1,
+      "mean_difference": 22193,
+      "bootstrap_95_interval": null
+    },
+    "learning_work": {
+      "n_pairs": 1,
+      "mean_difference": 22099,
+      "bootstrap_95_interval": null
+    },
+    "final_probe_coverage": {
+      "n_pairs": 1,
+      "mean_difference": 0,
+      "bootstrap_95_interval": null
+    }
+  },
+  "interpretation": "Finite synthetic DSL pilot; not general self-growth evidence."
+}
