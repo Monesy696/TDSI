@@ -12,4 +12,6 @@
 | 2026-11-29 | 实验室首轮开发成果提交 | [PR #1](https://github.com/Monesy696/TDSI/pull/1)，`be49bc751fd44549c8314c11b42324b1cb1e08ad`；[报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)，提交待审，不是确认性结果 |
 | 2026-11-29 | Research Hub v3 档案与门户重构 | 增加首屏机制图、路线图、任务看板、成果登记、5 份来源的逐条索引、16 张思想卡及标准。未改写实验数据或已生成理论全景；未补造缺失的助手全文 |
 
+| 2026-11-29 | Research Hub v4 视觉化理论导览 | 用户希望首页滚动时直观理解理论，而非以研究目录和表格为主。新增 24 份独立 SVG 图源；中英文各嵌入 14 图，原始思想、旧档案、实验成果和待审身份保留。[图源](../docs/assets/visual-v4/README.md) · [设计记录](../docs/design/RESEARCH-HUB-V4.md) |
+
 今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
