@@ -11,3 +11,6 @@
 ## 自主研究接续：C01
 
 已读最新 main 的自主协议。新增 [假说账本](HYPOTHESIS-LEDGER.json)、[研究队列](RESEARCH-QUEUE.json)、[恢复断点](RESEARCH-STATE.json)。[C01](cycles/C01-order-identifiability/CYCLE-REPORT.md) 实跑与干净目录复算显示：同槽命名/内联无差异，换序只交换少观测两题的正确结果；未增加总通过。下一步按该负控修真实 RA 共同驱动；既有 W00 部分未闭合，W01/W02 仍非运行结果。
+
+## C02-A02
+[实测与反向审查](cycles/C02-relational-composition/CYCLE-REPORT.md)：有限带类型关系合同 E2；热态实际引用已接受源路径，但三臂均正确 3/4，物化比普通按需缓存多 191 代理单位。独立 SQLite 复算与隔离工作树重放一致。A01 输出限额失败保留。下一步转向表示对齐和有成本真实性的信任探测；W02 推导为 E0，不等抽象胜出。

@@ -14,8 +14,11 @@
   "E5": "blocked",
   "latest": [
     "W00-GATE-002",
-    "EXP004-W00-S4-DEV001"
+    "EXP004-W00-S4-DEV001",
+    "C01",
+    "C02-A02"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
-  "W02Draft": "W02/REGISTRATION-DRAFT.md"
+  "W02Draft": "W02/REGISTRATION-DRAFT.md",
+  "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md"
 }

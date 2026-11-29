@@ -1,0 +1,68 @@
+{
+  "costs": {
+    "cold": {
+      "cache_write": 297,
+      "candidate": 40,
+      "edge_lookup": 204,
+      "edge_visit": 256,
+      "enumerate": 40,
+      "grammar": 16,
+      "intersection": 276,
+      "lookup": 184,
+      "output": 59,
+      "packet": 1131,
+      "protocol_message": 879
+    },
+    "demand": {
+      "actual_common_acquisition": 1447,
+      "cache_write": 297,
+      "candidate": 40,
+      "edge_lookup": 204,
+      "edge_visit": 256,
+      "enumerate": 40,
+      "grammar": 16,
+      "intersection": 276,
+      "load_bytes": 868,
+      "lookup": 184,
+      "output": 59,
+      "packet": 1139,
+      "protocol_message": 887
+    },
+    "indexed": {
+      "actual_common_acquisition": 1447,
+      "cache_write": 82,
+      "candidate": 40,
+      "edge_lookup": 237,
+      "edge_visit": 284,
+      "enumerate": 40,
+      "grammar": 16,
+      "intersection": 276,
+      "load_bytes": 868,
+      "lookup": 184,
+      "make_view": 261,
+      "output": 59,
+      "packet": 1143,
+      "protocol_message": 967
+    }
+  },
+  "counts": {
+    "cold": {
+      "abstain": 1,
+      "valid": 3
+    },
+    "demand": {
+      "abstain": 1,
+      "valid": 3
+    },
+    "indexed": {
+      "abstain": 1,
+      "valid": 3
+    }
+  },
+  "terminal_external_points": 729,
+  "totals": {
+    "cold": 3382,
+    "demand": 5713,
+    "indexed": 5904
+  }
+}

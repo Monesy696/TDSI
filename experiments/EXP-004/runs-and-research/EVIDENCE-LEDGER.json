@@ -431,6 +431,15 @@
       "scope": "one constructed paired search-order fixture, no held-out family",
       "report": "cycles/C01-order-identifiability/CYCLE-REPORT.md",
       "raw": "cycles/C01-order-identifiability/results/primary.json"
+    },
+    {
+      "id": "C02-A02",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "report": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "raw": "cycles/C02-relational-composition/results/primary-a02.json.gz.b64",
+      "scope": "Synthetic typed composed contract; no benefit vs cold; eager proxy +191 vs ordinary demand memo."
     }
   ]
 }

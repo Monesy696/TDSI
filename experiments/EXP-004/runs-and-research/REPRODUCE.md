@@ -38,3 +38,6 @@ test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
 ```
 
 凡退出非零或触及输出上限均计失败，不把残缺记录解释成正常结果；已保留首次启动失败。
+
+## C02-A02
+在冻结 `a9de49e134fb5669647e9eee4a939c29d478bb69` 的两个独立工作树分别运行 `timeout 25s python experiments/EXP-004/runs-and-research/cycles/C02-relational-composition/controller.py | gzip -n | head -c 524288`（启用 pipefail，达到上限即无效）；每个压缩流校验后最多解压 2097152 字节且拒绝等于上限。保存为 primary.json/replay.json 后运行同目录的 `python audit.py primary.json replay.json`。要求 Linux 有登记对应的 bubblewrap、libseccomp、隔离 Python；不要用取消隔离凑通过。检查历史成品时用 `base64 -d results/primary-a02.json.gz.b64 | gzip -cd > primary.json`，replay 类似，然后复算并核对结果元数据中的 SHA-256。

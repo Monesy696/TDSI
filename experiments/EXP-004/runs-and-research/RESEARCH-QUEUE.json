@@ -19,25 +19,29 @@
     {
       "id": "RA-INTEGRATION",
       "priority": 0,
-      "status": "planned",
-      "why": "在真实关系驱动检查独立答案、固定候选池、预算、预测和未见结构",
+      "status": "partial-E2",
+      "why": "C02 已在实际带类型关系域连接来源、预算、隔离终评和组合执行；历史 RA 公平性/族隔离/完整生命周期未结。不要重复无新增价值的小构念。",
       "deps": [
         "C01",
         "完整累计成本",
         "同源谱系及族隔离"
       ],
       "question": "相同局部搜索策略在完整学习成本下能否给新结构族净增益？",
-      "next": "实施预定 RA 共同实际驱动，在配对的未见关系族加入前移/同槽/后移和歧义控制，不放行未完成的 G0–G4。"
+      "next": "在新机制研究中验证跨语义族和不泄漏的表示对齐",
+      "result": "cycles/C02-relational-composition/CYCLE-REPORT.md"
     },
     {
       "id": "TRUST-DRIFT",
-      "priority": 2,
-      "status": "draft",
+      "priority": 0,
+      "status": "analysis-complete-run-planned",
       "why": "独立向下信任，判别成熟版本缓存而非证明复用更强",
       "deps": [
-        "实际合法外评接口与累计计量"
+        "W02 合同输入/请求与合法反馈等信息",
+        "已验证的独立计量与终评路径"
       ],
-      "draft": "W02/REGISTRATION-DRAFT.md"
+      "draft": "W02/REGISTRATION-DRAFT.md",
+      "next": "比较普通缓存/租约的行为等价，分别评估定期探测与信息价值探测；分别记成本、独立正确、误用、拒绝。",
+      "derivation": "W02/TRUST-AND-OBSERVABILITY.md"
     },
     {
       "id": "OTHER",
@@ -48,6 +52,19 @@
         "MECHANISM-MATRIX 具体各包门槛"
       ],
       "coverage": "见 CONCEPT-MAP 对 H1–H8/Q1–Q4 的映射；E5 阻塞"
+    },
+    {
+      "id": "ALIGN-COMPOSE",
+      "priority": 1,
+      "status": "planned",
+      "question": "只从合法对齐见证学习跨不同图编码的角色映射，能否比普通关系连接/视图缓存，在固定预算内完成训练未见的再抽象合同？",
+      "why": "C02 同语法热冷覆盖完全相同；真正的新信息可能隐藏在跨表示协议而非预计算",
+      "deps": [
+        "事前冻结错配/有歧义映射负控",
+        "独立评估器",
+        "等信息的普通对齐算法与完整获取账"
+      ],
+      "prior": "cycles/C02-relational-composition/CYCLE-REPORT.md"
     }
   ]
 }

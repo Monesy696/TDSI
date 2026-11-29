@@ -56,6 +56,48 @@
       ],
       "scope": "fixed synthetic comparison only",
       "evidence": "cycles/C01-order-identifiability/results/audit.json"
+    },
+    {
+      "id": "C02-H-STRUCTURED-REUSE",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "prediction": "同源两条独立验收路径能作为合取程序的子表达式，并独立核对完整输出。",
+      "evidence": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "scope": "固定有限合同，3/4/臂；没有测得增量能力，有冷态普通解释，没有新持续节点/第三层。"
+    },
+    {
+      "id": "C02-H-EAGER-NET",
+      "mechanisms": [
+        "H6",
+        "Q1"
+      ],
+      "level": "E2",
+      "status": "not-supported",
+      "prediction": "同覆盖且按登记口径 indexed 至少低 10% 代理总账。",
+      "refuter": "在相同合法任务上代理成本未达到门槛或正确覆盖下降",
+      "evidence": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "observed": "indexed 5904 vs demand 5713；相同 3/4，+191 而非节省。非 E4。"
+    },
+    {
+      "id": "TRUST-OBSERVABILITY-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2"
+      ],
+      "level": "E0",
+      "status": "planned",
+      "source": [
+        "W02/TRUST-AND-OBSERVABILITY.md"
+      ],
+      "prediction": "键与反馈一一相同时缓存与租约行动等价。改变合法观测才可能打破沉默漂移下不可区分性；比较探测净值。"
     }
   ]
 }

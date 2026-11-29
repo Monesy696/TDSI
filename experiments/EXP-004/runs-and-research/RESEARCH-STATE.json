@@ -1,45 +1,36 @@
 {
   "version": 1,
-  "phase": "reviewed-E1",
-  "main": "88fe9888dcd2efb6c2f0c9362f660e13be269006",
-  "prior_results": "dce45f0779858b7914716818030f66de7b722e06",
   "branch": "research/exp004-tirp",
   "pr": 7,
-  "run": "C01",
-  "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
-  "actual_resource": {
-    "runs": 2,
-    "launch_failures_before_solver": 1,
-    "opportunities_per_run": 20,
-    "logical_training_units_per_run": 72,
-    "learner_by_arm": [
-      95,
-      95,
-      114,
-      42,
-      280
-    ],
-    "independently_charged_probe_points_by_arm": [
-      17,
-      17,
-      17,
-      17,
-      10
-    ],
-    "wall_s": [
-      0.848,
-      0.708
-    ],
-    "child_rss_peak_kib": 9308,
-    "cap_per_arm": 620
-  },
-  "next": "实施预定 RA 共同实际驱动，在配对的未见关系族加入前移/同槽/后移和歧义控制，不放行未完成的 G0–G4。",
-  "frozen_code": "6ba9081fcba8678c4aae3e3f3e3243641575d4bc",
-  "config_sha256": "b8dd8207f31553c500ed92631e48b370384cb7f2e51dc0913b38d326f0219064",
+  "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
+  "run": "C02-A02",
+  "phase": "reviewed-E2-local-contract",
+  "prior_checkpoint": "074ba6acc06e5e68bb0f24d1d3f4b423dfa9fa15",
+  "frozen_code": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+  "transport_freeze": "a9de49e134fb5669647e9eee4a939c29d478bb69",
   "data_sha256": {
-    "primary.json": "c88d5b9168ff44f11d818e1cdf321f4a3549e29fd009f750a5fac6d640e8f898",
-    "replay.json": "e1e2cc2e3dcb09a9fe470270e0659c986ddb643ca6af175a0ee18f5288814da9",
-    "audit.json": "4226a722c020abad7a7ca1c721058b36f4d4a642bf787bfb2e55bfd5bede7891"
+    "primary.json": "03cafadff2c6c9f2356b0ae75378b76c644fbfeb0f4d8de7eb48fca7c1d1b496",
+    "replay.json": "aaeed1108d1b9cd7599c67947ead2222e4647c2d4610fc137c4403df2500c557",
+    "audit.json": "3c9660c0e5a3422eae94b0714bd3f95aec6affa69d266b3db56d7e435e1236ce"
   },
-  "result": "cycles/C01-order-identifiability/CYCLE-REPORT.md"
+  "snapshot_sha256": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802",
+  "actual_resource": {
+    "attempts": 3,
+    "valid_runs": 2,
+    "failed_output": 1,
+    "outcomes_per_valid_run": 12,
+    "external_points_per_valid_run": 729,
+    "physical_seconds": [
+      1.3593546209999658,
+      1.2445506949999299
+    ],
+    "per_arm_model_cost": {
+      "cold": 3382,
+      "demand": 5713,
+      "indexed": 5904
+    },
+    "note": "Model arms share actual training; do not sum modeled virtual arms as physical consumption."
+  },
+  "result": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+  "next": "独立推进信任：先盲测等价版本缓存和租约在公开变更/静默漂移的行为，再以固定成本检验合法探测能否支持安全向上探索。抽象改测跨关系编码的对齐与再次组合，不重做急切物化。"
 }

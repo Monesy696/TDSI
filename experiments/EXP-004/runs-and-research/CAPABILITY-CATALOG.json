@@ -1,4 +1,21 @@
 {
-  "capabilities": [],
+  "capabilities": [
+    {
+      "id": "C02-TYPED-AND-OF-PATHS",
+      "version": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "status": "contract-demonstrated-not-incremental",
+      "level": "E2",
+      "applicability": "three 9-node-type layers with candidate typed two-path grammar, finite 9x9 output, adequate legal observations",
+      "dependency": "Actually accepted paths T0 and T1; both appear in B0/B2 outputs, existing grammar and index/memo policies supplied by researcher.",
+      "counterexample": "B3 (all edges empty) has identical observations across candidate programs and rejects; no achievement against cold.",
+      "independent_evaluation": "terminal controller predicate after child exit, SQLite independent recomputation; no external auditor",
+      "reference": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "incremental_gain": 0,
+      "opportunities_per_arm": 4,
+      "valid_per_arm": 3,
+      "code_freeze": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "snapshot": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802"
+    }
+  ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities."
 }
