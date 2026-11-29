@@ -114,6 +114,22 @@
       "freeze": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
       "prediction": "等查询机会且不增加错数下，条件决策价值分配降低综合目标至少 5%。",
       "result_summary": "少错 13/648，但综合目标 +790（+11.38%）；匹配缓存/租约轨迹完全一致。未发现能力扩张。"
+    },
+    {
+      "id": "C04-H-TRANSFER-QUOTIENT",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C04-cross-code/REGISTRATION.md",
+      "result": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "prediction": "足够见证下两带源策略应形成可执行的合成；假说要求固定折叠同覆盖且总账至少低10%。",
+      "result_summary": "常态同 4/4，但折叠成本 +222 代理单位（本条件 3566 对 3344）。普通方法另有碎片 4/4，折叠 0/4。零见证 7 个不同预测并拒答。"
     }
   ]
 }

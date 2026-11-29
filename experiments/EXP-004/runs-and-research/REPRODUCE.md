@@ -44,3 +44,6 @@ test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
 
 ## C03
 在冻结 `bcb6ead88ea2f19c783b08a4ea91b95336b61660` 的两个干净工作树分别运行 `timeout 40s python experiments/EXP-004/runs-and-research/cycles/C03-trust-probes/controller.py | gzip -n | head -c 524288`（启用 pipefail）。校验 gzip，撤掉压缩后写入 4 MiB 有界文件并拒绝达到上限；运行 `python audit.py primary.json replay.json`。或将归档各 `*.json.gz.b64` 用 `base64 -d | gzip -cd` 复原并对照元数据 SHA-256。需要 W00 已登记版本的隔离工具。不把重放当独立世界。
+
+## C04
+在冻结 `a9deb5094c40adc455b86fd761b12706d0e4dbc1` 的两个干净工作树分别运行 `timeout 40s python experiments/EXP-004/runs-and-research/cycles/C04-cross-code/controller.py | gzip -n | head -c 524288`（启用 pipefail）；gzip 校验后解压 4 MiB 上限并拒绝达到上限。运行目录中的 `python audit.py primary.json replay.json`。也可将 `results/*.json.gz.b64` 用 `base64 -d | gzip -cd` 复原后核 SHA-256；环境要求与 W00 隔离工具相同。两个工件逻辑字段一致，物理开销不同。

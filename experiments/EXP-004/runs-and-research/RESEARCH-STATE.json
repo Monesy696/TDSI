@@ -3,81 +3,70 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
-  "run": "C03",
+  "run": "C04",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
-  "prior_result_checkpoint": "e68693dd313413c03e4e40b5b1fb6660c637565b",
-  "result": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+  "frozen_code": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+  "prior_result_checkpoint": "7c65404bb271ed2b01f72973d589cc409e62bee6",
+  "result": "cycles/C04-cross-code/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "370e47e1a88bb25dc5493b6057526aafa075b00ba1f7e45455643866e1bb5788",
-    "replay.json": "75cd671ab9660fd6693646889bc54427f2c3a7d38fac0a975f414958ebe493d9",
-    "audit.json": "aa1984d5f1d17528fe0ffb8d40cc47b6a9d5de117f9245e3a90e5a92f5442dcd"
+    "primary.json": "624850a31761d3ee9e29dbcc8ae59c62dbb2e597da5371d66049f128e20d2922",
+    "replay.json": "fc76ad5c8d494e47c2169b1677973a4cb2dcbfcd0f1669a02b28769b54002ee6",
+    "audit.json": "8fd2a1576e7c76c729d0a06cea4671468afa2b91b2b0eef337d60dc3f859d624"
   },
   "resource": {
     "actual_runs": 2,
-    "paired_worlds_per_run": 12,
-    "opportunities_per_arm": 648,
-    "max_budget_per_world_arm": 1250,
+    "paired_worlds_per_run": 4,
+    "opportunities_per_arm": 16,
+    "max_budget_per_world_arm": 22000,
     "physical": {
       "primary": {
-        "started_utc": "2026-11-29T16:06:31Z",
+        "started_utc": "2026-11-29T18:12:55Z",
         "pipeline_code": 0,
         "stderr_bytes": 0,
-        "child_rss_kib": 11244,
-        "controller_rss_kib": 16128,
-        "cpu_s": 0.484201,
-        "wall_s": 1.9406523570000331
+        "child_rss_kib": 12668,
+        "cpu": 0.48803199999999997,
+        "self_rss_kib": 16640,
+        "wall": 2.1325662790000024
       },
       "replay": {
-        "started_utc": "2026-11-29T16:06:33Z",
+        "started_utc": "2026-11-29T18:12:57Z",
         "pipeline_code": 0,
         "stderr_bytes": 0,
-        "child_rss_kib": 11244,
-        "controller_rss_kib": 16000,
-        "cpu_s": 0.401427,
-        "wall_s": 1.7606492319999916
+        "child_rss_kib": 12672,
+        "cpu": 0.439415,
+        "self_rss_kib": 16768,
+        "wall": 2.060864938000009
       }
     },
     "outcomes": {
-      "cache": {
-        "correct": 578,
-        "fast": 432,
-        "loss": 1950,
-        "safe": 216,
-        "total_objective": 6654,
-        "work": 4704,
-        "wrong": 70
+      "nosource": {
+        "anchored_refused": 4,
+        "drift_refused": 4,
+        "fragmented_refused": 4,
+        "marker_reads": 36,
+        "native_valid": 16,
+        "no_marker_refused": 4,
+        "proxy": 3384
       },
-      "lease": {
-        "correct": 578,
-        "fast": 432,
-        "loss": 1950,
-        "safe": 216,
-        "total_objective": 6654,
-        "work": 4704,
-        "wrong": 70
+      "ordinary": {
+        "anchored_valid": 4,
+        "drift_refused": 4,
+        "fragmented_valid": 4,
+        "marker_reads": 24,
+        "native_valid": 16,
+        "no_marker_refused": 4,
+        "proxy": 17413
       },
-      "periodic": {
-        "correct": 593,
-        "fast": 423,
-        "loss": 1620,
-        "probe": 72,
-        "safe": 225,
-        "total_objective": 6945,
-        "work": 5325,
-        "wrong": 55
-      },
-      "value": {
-        "correct": 606,
-        "fast": 351,
-        "loss": 1258,
-        "probe": 72,
-        "safe": 297,
-        "total_objective": 7735,
-        "work": 6477,
-        "wrong": 42
+      "quotient": {
+        "anchored_valid": 4,
+        "drift_refused": 4,
+        "fragmented_refused": 4,
+        "marker_reads": 12,
+        "native_valid": 16,
+        "no_marker_refused": 4,
+        "proxy": 17363
       }
     }
   },
-  "next": "下一批推进 ALIGN-COMPOSE 的跨编码见证与抽象合同；信任的结果保留，后续只在能分离真实证据寿命/选择成本和独立探索收益时登记新预测。"
+  "next": "结束相同七相位折叠的调参。本研究尚未形成递归增长证据。下批优先建立可反驳的两阶段合同：独立判定的第一阶段能力作为下一阶段输入，和等信息/同预算普通流式学习比较；加入移除节点后是否能局部再生的成本与新生成族。冻结之前不称已有结果。"
 }

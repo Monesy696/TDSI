@@ -449,6 +449,15 @@
       "report": "cycles/C03-trust-probes/CYCLE-REPORT.md",
       "raw": "cycles/C03-trust-probes/results/primary.json.gz.b64",
       "scope": "fixed synthetic operating contract, ordinary cache and lease equivalent; fewer wrong outputs, larger proxy total objective"
+    },
+    {
+      "id": "C04",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "report": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "raw": "cycles/C04-cross-code/results/primary.json.gz.b64",
+      "scope": "finite same-family cross-encoding executable contract; ordinary solver strong; quotient not an increment"
     }
   ]
 }

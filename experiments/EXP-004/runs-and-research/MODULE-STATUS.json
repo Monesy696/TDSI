@@ -17,10 +17,12 @@
     "EXP004-W00-S4-DEV001",
     "C01",
     "C02-A02",
-    "C03"
+    "C03",
+    "C04"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
   "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
-  "W02LatestDiagnostic": "cycles/C03-trust-probes/CYCLE-REPORT.md"
+  "W02LatestDiagnostic": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+  "W03LatestDiagnostic": "cycles/C04-cross-code/CYCLE-REPORT.md"
 }

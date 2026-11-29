@@ -15,6 +15,21 @@
       "valid_per_arm": 3,
       "code_freeze": "72b7015c0494be7760ea72331dd56d6877e87b5f",
       "snapshot": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802"
+    },
+    {
+      "id": "C04-WITNESSED-CROSS-CODE",
+      "level": "E2",
+      "status": "executed-known-contract-not-incremental",
+      "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "report": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "domain": "known cyclic finite semigroup and full tagged source supervision, seeded target encodings, lawful marker, fixed composite",
+      "evidence": "4 anchored tests passed both source-trained systems, ordinary adds 4 fragmented, source-free negative control none",
+      "counterexamples": [
+        "zero markers: 7 distinct outputs",
+        "drift: inconsistent transitions",
+        "fragmented n: strict N-only partition wrongly excludes solvable tasks"
+      ],
+      "license": "repository experiment; a supplied grammar and known primitive family are not new learned capacity"
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities."

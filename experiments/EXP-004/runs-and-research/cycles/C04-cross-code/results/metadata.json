@@ -1,0 +1,63 @@
+{
+  "run": "C04",
+  "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+  "tree": "e8e879321db83b5b0ae3960a492d01fc8ad86248",
+  "sha256": {
+    "primary.json": "624850a31761d3ee9e29dbcc8ae59c62dbb2e597da5371d66049f128e20d2922",
+    "replay.json": "fc76ad5c8d494e47c2169b1677973a4cb2dcbfcd0f1669a02b28769b54002ee6",
+    "audit.json": "8fd2a1576e7c76c729d0a06cea4671468afa2b91b2b0eef337d60dc3f859d624"
+  },
+  "raw_bytes": {
+    "primary.json": 608672,
+    "replay.json": 608660,
+    "audit.json": 3850
+  },
+  "attempts": {
+    "primary": {
+      "started_utc": "2026-11-29T18:12:55Z",
+      "pipeline_code": 0,
+      "stderr_bytes": 0,
+      "child_rss_kib": 12668,
+      "cpu": 0.48803199999999997,
+      "self_rss_kib": 16640,
+      "wall": 2.1325662790000024
+    },
+    "replay": {
+      "started_utc": "2026-11-29T18:12:57Z",
+      "pipeline_code": 0,
+      "stderr_bytes": 0,
+      "child_rss_kib": 12672,
+      "cpu": 0.439415,
+      "self_rss_kib": 16768,
+      "wall": 2.060864938000009
+    }
+  },
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.57",
+  "arch": "x86_64",
+  "python": "3.12.14",
+  "isolated_python": "Python 3.13.5",
+  "bwrap": "bubblewrap 0.12.0",
+  "cost_by_registered_condition": {
+    "nosource": {
+      "anchored": 856,
+      "no_marker": 820,
+      "drift": 856,
+      "fragmented": 852
+    },
+    "ordinary": {
+      "acquisition": 2595,
+      "anchored": 3344,
+      "no_marker": 5752,
+      "drift": 2388,
+      "fragmented": 3334
+    },
+    "quotient": {
+      "acquisition": 2595,
+      "anchored": 3566,
+      "no_marker": 5974,
+      "drift": 2784,
+      "fragmented": 2444
+    }
+  }
+}
