@@ -119,7 +119,7 @@ Neither study establishes sustained growth under matched budgets. Logical work i
 
 ## 12 · Current work
 
-**Current priority: [EXP-003-M1-DEV-002: autonomous abstraction formation and recursive growth](experiments/EXP-003/M1-DEV-002-TASK.md) (published, not yet run).** [Original EXP-003 protocol](experiments/EXP-003/PROTOCOL-DRAFT.md). [Executed synthetic diagnostic](experiments/EXP-003/SMOKE-REPORT.md); not confirmatory. Earlier EXP-001/002 evidence graphics remain historical snapshots.
+**Current priority: [EXP-003-M1-DEV-003 / ACG: Autonomous Abstraction Growth](experiments/EXP-003/ACG-DEV-003-TASK.md) (seven-module development package, published, not yet run).** [M1-DEV-002 review](experiments/EXP-003/M1-DEV-002-REVIEW.md): autonomous two-level formation was observed in development; direct held-out structural transfer and net benefit remain unestablished. [Original EXP-003 protocol](experiments/EXP-003/PROTOCOL-DRAFT.md). [Executed synthetic diagnostic](experiments/EXP-003/SMOKE-REPORT.md); not confirmatory. Earlier EXP-001/002 evidence graphics remain historical snapshots.
 
 | Archived | Submitted for review | Next / pending |
 | :--- | :--- | :--- |
