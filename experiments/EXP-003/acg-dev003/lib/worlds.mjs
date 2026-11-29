@@ -22,21 +22,21 @@ export const z11={
 };
 z11.publicStep=(x,t)=>z11.step(x,t);
 
-// ---------- Domain 2: strings over {a,b,c}, length <= 3 (40 states) ----------
+// ---------- Domain 2: strings over {a,b,c}, length <= 4 (121 states) ----------
 const L='abc';
 export const strings={
-  name:'strings', defs:[['R',1],['T',2],['P',3],['X',1],['S',2],['D',1],['L',1]], MAX:5,
+  name:'strings', defs:[['R',1],['T',2],['P',3],['X',1],['S',2],['D',1],['L',1]], MAX:6,
   counts:{R:1,T:2,P:3,X:1,S:2,D:1,L:1},
   domain:[],
   signature:sig=>JSON.stringify(sig),
   describe:x=>JSON.stringify(x),
 };
-{ // build domain: all strings of length 0..3
+{ // build domain: all strings of length 0..4
   let prev=['']; strings.domain.push('');
-  for(let n=1;n<=3;n++){const next=[];for(const s of prev)for(const c of L)next.push(s+c);strings.domain.push(...next);prev=next;}
+  for(let n=1;n<=4;n++){const next=[];for(const s of prev)for(const c of L)next.push(s+c);strings.domain.push(...next);prev=next;}
   strings.atoms=strings.defs.flatMap(([op,n])=>Array.from({length:n},(_,k)=>[op,k]));
   strings.step=function(x,[op,k]){
-    const cap=3;
+    const cap=4;
     switch(op){
       case 'R':return [...x].reverse().join('');
       case 'T':{const n=k+1;if(x.length<=n)return x;return x.slice(n)+x.slice(0,n);}
