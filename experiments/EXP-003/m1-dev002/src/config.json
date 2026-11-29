@@ -1,12 +1,23 @@
 {
-  "phase": "mechanism",
+  "phase": "development",
   "seeds": [
-    5091,
-    5092,
-    5093
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211
   ],
   "caps": [
-    220000
+    80000,
+    260000,
+    720000
   ],
   "arms": [
     "F",
@@ -20,7 +31,7 @@
     "frequency"
   ],
   "trainPerTask": 26000,
-  "probeBudget": 18000,
+  "probeBudget": 65000,
   "inductionCap": 70000,
   "workerDeadlineMs": 8000,
   "workerMemoryMb": 160,

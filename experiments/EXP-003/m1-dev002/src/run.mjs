@@ -39,7 +39,7 @@ function worker(seed,arm,cap,fixed){
     if(pass)for(const t of r.results[0].plan)if(t[0].startsWith('s'))candidatesUsed[t[0]]=(candidatesUsed[t[0]]??0)+1;
    }
    results.push({id:task.id,kind:task.kind,answer,pass,status:r.status,units:m.used,counts:m.count,
-    plan:r.results[0]?.plan??null});
+    plan:r.results[0]?.plan??null,expanded:r.results[0]?.length??null});
   }
   probeCost.oracle=(probeCost.oracle??0)+outer;
   return results;
@@ -82,6 +82,7 @@ function worker(seed,arm,cap,fixed){
   checkpoint('batch'+stage);stage++;
   if(meter.used>=cap||stop==='checkpoint_budget')break;
  }
+ if(exposed<training.length&&stop==='tasks_complete')stop='budget';
  const end=checkpoints.at(-1),old=checkpoints[0];
  const metrics={};
  for(const set of frames){
@@ -115,7 +116,8 @@ function main(out){
  const fixtures=config.seeds.map(seed=>({seed,data:split(seed)}));
  const bySignature=new Map();
  for(const {seed,data} of fixtures)for(const row of Object.values(data).flat()){
-  const bucket=bySignature.get(row.id)??[];bucket.push({seed,kind:row.kind});bySignature.set(row.id,bucket);
+  const sig=signature(row.truth),bucket=bySignature.get(sig)??[];
+  bucket.push({seed,kind:row.kind,id:row.id});bySignature.set(sig,bucket);
  }
  save('overlap.json',[...bySignature].filter(([,rows])=>new Set(rows.map(r=>r.seed)).size>1));
  for(const seed of config.seeds){

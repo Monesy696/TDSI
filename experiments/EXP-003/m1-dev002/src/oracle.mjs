@@ -1,5 +1,4 @@
 // Truth is owned by the harness. The learner only sees examples and a Boolean query.
-import {createHash} from 'node:crypto';
 import {N,MAX,domain,atoms,counts,random,signature} from './world.mjs';
 const mod=x=>((x%N)+N)%N;
 const rules={
@@ -11,11 +10,11 @@ export function oracle(word){
  if(word.length>MAX||word.some(([op,k])=>!Number.isInteger(k)||k<0||!(k<counts[op])))return null;
  return domain.map(x=>word.reduce((y,[op,k])=>rules[op](y,k),x));
 }
-const ident=x=>createHash('sha256').update(x).digest('hex').slice(0,20);
 const block=(p,q)=>[['A',p],['C',q],['B',p]];
 const echo=(p,q)=>[['M',p],['A',q]];
 export function split(seed){
  const rng=random(seed),pick=a=>a[Math.floor(rng()*a.length)], seen=new Set();
+ const randomId=random(seed^2677103);
  const make=(kind,n,builder)=>{
   const rows=[];
   for(let attempt=0;rows.length<n&&attempt<20000;attempt++){
@@ -24,7 +23,7 @@ export function split(seed){
    if(seen.has(sig)||new Set(truth).size<3)continue;
    seen.add(sig);
    const keys=[...domain].map(x=>[rng(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).slice(0,5);
-   rows.push({id:ident(sig),kind,witness,truth,examples:keys.map(x=>[x,truth[x]])});
+   rows.push({id:'task-'+Math.floor(randomId()*4294967296).toString(36),kind,witness,truth,examples:keys.map(x=>[x,truth[x]])});
   }
   if(rows.length!==n)throw Error('insufficient distinct '+kind);
   return rows;
