@@ -22,4 +22,6 @@
 | D-15 | 同步设计决定 | `CURRENT_STATE.md` 为唯一当前状态入口；其余三份统一必读文件负责理论、发展和问题。旧 `RESEARCH_STATE.md` 为兼容入口，Core 状态保留为历史快照。每次记录 Git 基线，结束后更新并提交。 | 用户本轮 AGENTS.md 约定；[同步说明](../docs/RESEARCH_SYNC.md) |
 | D-16 | 工程覆盖边界 | Git 同步脚本只能检验可访问的文件与 Git 版本，不能证明模型已阅读，也不能保证两个客户端的聊天自动同步；失败获取与离线场景不得认证最新状态。 | [脚本](../tools/research_sync.py)与 [Q-SYNC](../OPEN_QUESTIONS.md) |
 
+| D-17 | 用户委托／展示设计 | 首页提供分层阅读路径，完整长图与细节留在理论总纲；中英文同步揭示实验边界与 EXP-002 任务。此为公开叙事改版，非理论结论。 | [首页](../README.md) · [理论总纲](../THEORY.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
