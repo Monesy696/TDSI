@@ -2,13 +2,17 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新 · EXP-003 首轮开发提交待审
+## 最新 · M1-DEV-002 开发提交待审
+
+[PR #4](https://github.com/Monesy696/TDSI/pull/4) · [固定报告](https://github.com/Monesy696/TDSI/blob/2432cadf133688f6ef9bfd42d607cab060908ae5/experiments/EXP-003/m1-dev002/REPORT.md) · [主研究室审查](EXP-003/M1-DEV-002-REVIEW.md)。432/432运行、12/12种子自主形成二层共33个；R1 720k留出72/228（结构族0/60），A 260k逐种子通过相同集合且训练代理量更少。6次二层调用均在开发诊断，留出未直接使用。开发证据非确认，原始数据及负面结果保留。
+
+## EXP-003 首轮开发提交待审
 
 [PR #3](https://github.com/Monesy696/TDSI/pull/3) · [固定开发报告](https://github.com/Monesy696/TDSI/blob/aa62cd8250636dde488378fa728a292414f1ab44/experiments/EXP-003/DEVELOPMENT-REPORT.md) · [主研究室审查](EXP-003/DEVELOPMENT-REVIEW.md)。T 7,040、M 432 运行，6 项测试通过；SMOKE-001 Node 复跑一致。T2 突变高上限下有效率提高、实际资源增加，低上限劣势；M1 二层缩短高层计划，自发现二层失败，强逆推基线满覆盖且成本低。仅开发证据，正式确认未启动。
 
 ## 下一任务 · M1-DEV-002
 
-[自主抽象形成与递归生长](EXP-003/M1-DEV-002-TASK.md) 已发布；尚无本轮实验结果。首轮 M1 自发现 0/12 二层形成及平坦逆推反例保持可查；固定信任与评价规则，分离候选生成、结构选择、递归再抽象及实际成本。
+[自主抽象形成与递归生长](EXP-003/M1-DEV-002-TASK.md) 已获实验室开发结果提交；见上方最新审查。首轮 M1 自发现 0/12 二层形成及平坦逆推反例保持可查；固定信任与评价规则，分离候选生成、结构选择、递归再抽象及实际成本。
 
 ## EXP-003-SMOKE-001 主研究室合成诊断
 
