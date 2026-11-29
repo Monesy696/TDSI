@@ -1,0 +1,48 @@
+# TDSI 研究任务看板
+
+[首页](README.md) · [当前断点](CURRENT_STATE.md) · [成果登记](experiments/SUBMISSIONS.md) · [发展路线](ROADMAP.md) · [档案](archive/README.md)
+
+**任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
+
+## 已提交成果 · Submitted for review
+
+| 任务 | 状态 | 已提交的证据 | 验收门槛 |
+| --- | --- | --- | --- |
+| EXP-002-0（公开工程线） | 已提交待审 | [公开历史审计](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/audits/2026-11-29-version-reconciliation/REPORT.md)；20 种子复跑八份确定性文件一致 | 核对数据、运行身份和提交来源 |
+| EXP-002-A-DEV-001（原 R1 开发阶段） | 已提交待审 | [开发报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)；6,000 学习行、240 检查点 | 审查零效应、成本劣势、天花板及独立性，不作为确认实验 |
+
+## 优先任务 · Next / blocked
+
+| 优先级 | 任务 | 状态 | 下一交付物与依赖 |
+| --- | --- | --- | --- |
+| P0 | EXP-002-0（桌面工程线） | 部分阻塞 | 取得独立 5,120 回合/53 测试 ZIP 原件；核对源码、Git、数据、哈希及配置。不能以公开 v0.1.0 替代 |
+| P0 | EXP-002-A 下一开发版本 | 待审查／待完善 | 改善任务区分力；分解宏冗余、搜索顺序、独立任务设计与实际累计预算，明确硬资源上限 |
+| P0 | EXP-002-A / EXP-001-R1 确认试验 | 阻塞 | 独立评审通过、密封任务、共同累计预算、正式样本量及分析协议冻结后才启动 |
+| P1 | EXP-002-B 关联与稀疏检索 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；全库/等 K 随机/类型过滤/检索＋探索消融 |
+| P1 | EXP-002-C 结构去重与递归抽象 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；语义等价、局部共性、原语展开及迁移成本 |
+| P2 | EXP-002-D LAU 与保留探索 | 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)；有界存储、随机探索与延迟收益对照 |
+
+## 已归档 · Recorded on main
+
+| 记录 | 状态 | 入口 |
+| --- | --- | --- |
+| P0 合成算例 | 实测复算归档 | [结果登记](experiments/RESULTS.md) |
+| EXP-001 公共 pilot | 真实试运行归档，非确认实验 | [原报告](core/results/pilot/REPORT.md) · [跨线总结](experiments/EXP-001-SYNTHESIS.md) |
+| EXP-001 桌面交付记录 | 报告归档，原件映射未完成 | [跨线总结](experiments/EXP-001-SYNTHESIS.md) |
+| EXP-002 任务 | 任务书已发布，开发结果另见待审区 | [协议草案](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+
+## 后续研究储备 · Backlog
+
+| 方向 | 前置证据 | 开放问题 |
+| --- | --- | --- |
+| 冻结轻量模型、注意力与显式信任 | 集中式机制与公平基线可复现 | H1/H3/H4 |
+| 完整 MRA 与问题空间 | 新任务族、表示生成和独立验收 | H2/H6 |
+| 认知连续性、CART 与分叉融合 | 隔离副本、等预算再生、恢复对照 | H7 |
+| 局部学习与分布式动态稀疏网络 | 版本、证据冲突、撤销传播、通信预算 | H5 |
+| 非即时收益探索、自主目标、元创新 | 有界资源、独立成功标准与长期收益对照 | H8 |
+
+这些是计划而非承诺的日期，也不是已取得的实验结果。[完整 H1–H8](theory/OPEN-QUESTIONS.md)
+
+## 状态治理
+
+任务书是方案，提交记录是运行事实，审查是证据判断；不要将三者合并。每次执行新增运行 ID、源码 SHA、配置、原始报告及失败记录；每次审查明确 accepted、需要修正或证据不足，并更新 CURRENT_STATE.md。若执行分支与 main 同时改变，必须先整合再发布。
