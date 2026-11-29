@@ -1,0 +1,10 @@
+{
+  "status": "blocked_before_artifact_download",
+  "workflow_run_id": 46232764272,
+  "job_id": 141252023354,
+  "error": "Git merge-base --is-ancestor failed (exit 1); freshness is unverified.",
+  "reason": "main advanced from 965af580f359c1bd8d61c201da3ff57112236e9e to 2b7170f886b5dc0e9fecf590cfbe91ef10a0eded",
+  "data_changed": false,
+  "experiment_reexecuted": false,
+  "reconciled_in_merge_commit": "40b02797eea69142f555812b54cb01611a517494"
+}

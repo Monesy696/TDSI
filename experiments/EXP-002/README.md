@@ -37,3 +37,11 @@ python -B experiments/EXP-002/run_development.py --out experiments/EXP-002/resul
 现阶段 CPU/墙钟包括探测，RSS 是同进程串行组的高水位，不能作每组隔离内存比较；逻辑代理没有逐一计量每次 Python 分配。批检查点不能冒充实际累计消耗完全匹配。上述限制不得从最终报告删除。
 
 EXP-002-B 的 K 随机/类型过滤/相关检索/探索份额，C 的结构规范化与语义/子程序消融，D 的 LAU 唤醒尚未运行；先完成 A 的开发审查与确认设计。完整 MRA、CART、认知连续性和分布式自生长继续保留为开放研究，不由当前宏程序结论替代。
+
+## 首轮实际结果（2026-11-29）
+
+[完整开发报告](REPORT-DEVELOPMENT-001.md)与[原始数据](results/development-46232219637-1/summary.json)已发布于执行分支：6,000 学习行、240 检查点，公开 pilot 20 种子复跑八个确定性文件完全一致。新增 11 测试通过。
+
+动态授权与强缓存完成数及最终迁移覆盖相同，平均逻辑成本高 5.50%；平坦搜索在本设置表现更好。冷启动迁移覆盖已经 99.375%，任务存在严重天花板，尚不适合作为确认集。**确认性 R1、B/C/D 继续保持未启动**，下一步先修正任务区分力、搜索候选排序及严格同累计预算/资源边界，再独立审查与冻结。
+
+完整原始字节已经从 CI artifact 恢复并对 262 文件登记 SHA-256，见 [归档证明](analysis/archival.json)。可运行 `python -B experiments/EXP-002/analyze_results.py --result experiments/EXP-002/results/development-46232219637-1` 只核验保存数据，不重跑实验。

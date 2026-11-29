@@ -29,3 +29,6 @@
 | D-18 | 用户明确；执行约定 | 从最新 main 启动 EXP-002，先核对两条工程线，再做 A 的开发校准/冻结与确认；B/C 独立消融，D 后续。不得将公开历史初版等同桌面 ZIP。 | 本轮用户执行指令；[主研究室任务书](../experiments/EXP-002/PROTOCOL-DRAFT.md) |
 | D-19 | 工程候选；已登记待实跑 | A 使用共同最大展开深度的平坦搜索、全局复核、选择性缓存、动态授权及门控/证据迁移消融。独立语义后端避免共用 Agent 执行器；同作者实现仍不等同独立审查。 | [开发代码](../experiments/EXP-002/src/exp002/engine.py)、[开发登记](../experiments/EXP-002/DEVELOPMENT-REGISTRATION.json) |
 | D-20 | 证据与运行边界 | 本地无 Python 且网络受限，开发代码先提交后在 GitHub 运行，原始输出保留到执行分支。开发任务公开，不把开发结果作密封确认；缺失门槛保留。 | [执行说明](../experiments/EXP-002/README.md) |
+
+| D-21 | 开发观测后的设计决定 | 首轮 A 开发有天花板（冷启动迁移 99.375%）及宏库搜索退化；dynamic/cache 覆盖持平，动态代理成本更高。暂停确认启封及 B/C/D 叠加，先独立审查任务区分力与严格预算。不能为获得优势而反复调终评。 | [真实开发报告](../experiments/EXP-002/REPORT-DEVELOPMENT-001.md) |
+| D-22 | 归档修复；保留历史 | Git 对新 CSV 的换行规范化影响字节哈希；从原始 CI artifact 校验恢复，新增 -text 规则和逐文件 SHA-256。最初数据提交保留，实验不重算，内容值不改写。 | [归档核验](../experiments/EXP-002/analysis/archival.json) |
