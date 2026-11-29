@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "per_task_budget": 1800,
+  "per_probe_budget": 650,
+  "tasks_per_arm_seed": 40,
+  "probe_count": 12,
+  "code_sha256": {
+    "experiment.py": "a4b810ea39f2716a7bd45a8752cdb048967d2535538abde8988cf3917fa87a39",
+    "core.py": "8bc74f23ffa3f47491cbc4f156d9fb00c655c78ada508a9f5807182071caf66d"
+  }
+}
