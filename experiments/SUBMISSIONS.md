@@ -31,9 +31,13 @@
 
 来源提交：`be49bc751fd44549c8314c11b42324b1cb1e08ad`；原始运行源码先登记于 `837c7c454c0f2ed619864fcf43c021bf081d540b`；结果归档 `110df39c5f5b2ec9ba867272d4884ce1d8ad3be1`。实验室报告称公开 pilot 八份确定性文件复跑一致，262 文件保存原始字节及 SHA-256；本次门户只读取报告和提交，不冒认重新运行或独立验证全部原始数据。
 
+## DEV-002 新提交 · 待审
+
+[PR #2](https://github.com/Monesy696/TDSI/pull/2) · [DEV-002 固定报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DEV-002-REPORT.md) · [桌面溯源报告](https://github.com/Monesy696/TDSI/blob/490bb2be44ca10eadcc9fac63216ec693c88afb7/experiments/EXP-002/DESKTOP-LINEAGE.md)。10 配对种子、9 组、630 隔离运行；静态冷启动 19%，64k 共同预算相关检索组 23%、全库枚举组 6.5%、平坦 19%。检索覆盖主效应 +16.5 个百分点、授权主效应 0。桌面 5,120 条独立任务与四原始提交的归档证据已提交。见[主研究室设计审查](EXP-002/REVIEW-DEV-002.md)，不等同重跑或独立终评；PR 保持待审。
+
 ## 主研究室审查与下一阶段
 
-[DEV-001 阶段性审查](EXP-002/REVIEW-DEV-001.md)基于固定提交的报告与汇总、开发登记和独立复算，不冒认重跑或完整审核。下一任务 [DEV-002](EXP-002/DEV-002-TASK.md) 已发布，待执行；PR #1 仍待审，正式确认性实验尚未启动。保留所有不利结果。
+[DEV-001 阶段性审查](EXP-002/REVIEW-DEV-001.md)基于固定提交的报告与汇总、开发登记和独立复算，不冒认重跑或完整审核。下一任务 [DEV-002](EXP-002/DEV-002-TASK.md) 已发布并获 PR #2 开发结果；PR #1 仍待审，正式确认性实验尚未启动。保留所有不利结果。
 
 ## C. 尚未提交／未完成
 
