@@ -4,9 +4,29 @@
 
 **任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
 
-## 当前研究 · RA-DEV-001 科学机制验证
+## 当前总任务 · EXP-004 / TIRP
 
-[完整任务书](experiments/EXP-003/RA-DEV-001-TASK.md)；已提交 [PR #6](https://github.com/Monesy696/TDSI/pull/6)，待审。[科学审查](experiments/EXP-003/RA-DEV-001-REVIEW.md)：发现隐藏表达式与计量缺陷，原结果保留，下一任务待决定。先修复测量，再验证关系抽象；RA-2/3 独立进行，不叠加收益或以胜出作门槛。
+[总计划](experiments/EXP-004/MASTER-PLAN.md) · [12包机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [完整性与纠错协议](experiments/EXP-004/INTEGRITY-PROTOCOL.md) · [初始机器账本](experiments/EXP-004/MECHANISM-LEDGER.json)。已发布，等待用户交接小荔枝；下列为新工作包的发布状态，不抹去历史实验。可在范围内连续执行、逐阶段提交；门槛是可识别和可信，不要求先获胜。
+
+| 工作包 | 优先级 | 状态 | 研究方向 |
+| --- | --- | --- | --- |
+| W00 | P0 | 已发布待执行 | 概念/历史、RA修复、科学基础 |
+| W01 | P0 | 待W00有效性；可先设计 | 真实能力基准、盲测、能力卡 |
+| W02 | P0 | 待W00/01 | 向下信任、TAU、可撤销依赖 |
+| W03 | P0 | 待W00/01 | 自主MRA、关系跨表示、再抽象 |
+| W04 | P0 | 待合法固定池 | 功能价值、组合路由、全成本 |
+| W05 | P1 | 待合法评价/查询 | 注意力证据、反例、双循环 |
+| W06 | P1 | 待合法候选/评价 | 向上信任、探索、LAU |
+| W07 | P1 | 待可测成长机制 | 连续批次、目标、新问题/表示 |
+| W08 | P1 | 条件性 | T×M及探索协同，因子可区分 |
+| W09 | P1 | 待可复现状态/能力 | 连续性、隔离CART再生 |
+| W10 | P2 | 条件性 | 分叉融合、局部学习、分布式 |
+| W11 | P2 | 条件性 | 冻结模型、外部复验、确认准备 |
+| 正式确认E5 | P2 | 阻塞/未授权 | 外部独立审查、密封终评、功效与用户授权 |
+
+## 上一阶段 · RA-DEV-001 科学机制验证
+
+[完整任务书](experiments/EXP-003/RA-DEV-001-TASK.md)；已提交 [PR #6](https://github.com/Monesy696/TDSI/pull/6)，待审。[科学审查](experiments/EXP-003/RA-DEV-001-REVIEW.md)：发现隐藏表达式与计量缺陷，原结果保留，后续修复复验纳入 EXP-004/TIRP。先修复测量，再验证关系抽象；RA-2/3 独立进行，不叠加收益或以胜出作门槛。
 
 | 模块 | 优先级 | 当前状态 | 验收门槛 |
 | --- | --- | --- | --- |
@@ -34,7 +54,7 @@
 
 ## 已提交成果 · Submitted for review
 
-**最新：** [PR #6](https://github.com/Monesy696/TDSI/pull/6) RA-DEV-001 开发交付；[审查](experiments/EXP-003/RA-DEV-001-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/5b0558f035328523003099b2b219292497dede37/experiments/EXP-003/ra-dev001/FINAL-REPORT.md)。未确认自主抽象及全成本独立增量，需修复复验。
+**最新：** [PR #6](https://github.com/Monesy696/TDSI/pull/6) RA-DEV-001 开发交付；[审查](experiments/EXP-003/RA-DEV-001-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/5b0558f035328523003099b2b219292497dede37/experiments/EXP-003/ra-dev001/FINAL-REPORT.md)。未确认自主抽象及全成本独立增量，修复复验纳入 [TIRP](experiments/EXP-004/MASTER-PLAN.md)。
 
 **此前：** [PR #5](https://github.com/Monesy696/TDSI/pull/5) ACG 六模块开发完成、一模块阻塞；[审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。下一任务 [RA-DEV-001](experiments/EXP-003/RA-DEV-001-TASK.md) 已发布。
 
