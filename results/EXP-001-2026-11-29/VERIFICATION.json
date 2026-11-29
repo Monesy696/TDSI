@@ -1,0 +1,29 @@
+{
+  "unit_tests_passed": 53,
+  "complete_runs": 80,
+  "task_rounds": 5120,
+  "checkpoint_integrity_verified": 80,
+  "source_files_match_run_commit": {
+    "__init__.py": true,
+    "__main__.py": true,
+    "controller.py": true,
+    "demo.py": true,
+    "dsl.py": true,
+    "experiment.py": true,
+    "graph.py": true,
+    "memory.py": true,
+    "search.py": true,
+    "trust.py": true,
+    "world.py": true
+  },
+  "resume_test": {
+    "seed": 7,
+    "group": "tdsi",
+    "pause_after_rounds": 27,
+    "resume_to_rounds": 64,
+    "complete_experiment_state_exact_match": true,
+    "note": "After a graph deserialization order fix. State and decisions match; interruption overhead and elapsed wall times are not claimed identical."
+  },
+  "post_run_fix": "CapabilityGraph.from_dict now preserves the serialized node order after validation. Formal fresh runs never call this restoration path during learning.",
+  "manifest_dirty_note": "Output directory/config was created before git status. Recorded source hashes were independently matched to frozen commit 385f9896e8b3b6fe30bc717a910999277342c286"
+}
