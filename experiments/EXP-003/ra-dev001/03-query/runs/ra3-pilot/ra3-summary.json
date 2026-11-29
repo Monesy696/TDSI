@@ -1,0 +1,701 @@
+{
+ "config": {
+  "seeds": [
+   8000,
+   8001
+  ],
+  "querySeed": 99,
+  "kIdent": 10,
+  "kFew": 6,
+  "kInd": 2,
+  "maxSize": 5,
+  "maxQueries": 4,
+  "bCollect": 60000,
+  "bQuery": 20000,
+  "Btotal": 4000000,
+  "kIndHard": 1
+ },
+ "agg": {
+  "fixed|IDENT": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 54862,
+   "vsSize": 9,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 29098,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25764,
+     "queries": 4
+    }
+   ]
+  },
+  "random|IDENT": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 54862,
+   "vsSize": 9,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 29098,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25764,
+     "queries": 4
+    }
+   ]
+  },
+  "info-gain|IDENT": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 6,
+   "units": 54854,
+   "vsSize": 9,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 29090,
+     "queries": 2
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25764,
+     "queries": 4
+    }
+   ]
+  },
+  "candidate|IDENT": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 6,
+   "units": 54854,
+   "vsSize": 9,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 29090,
+     "queries": 2
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25764,
+     "queries": 4
+    }
+   ]
+  },
+  "fixed|FEW": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 53949,
+   "vsSize": 20,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28600,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25349,
+     "queries": 4
+    }
+   ]
+  },
+  "random|FEW": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 53949,
+   "vsSize": 20,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28600,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25349,
+     "queries": 4
+    }
+   ]
+  },
+  "info-gain|FEW": {
+   "n": 2,
+   "pass": 2,
+   "wrong": 0,
+   "abstain": 0,
+   "queries": 7,
+   "units": 53945,
+   "vsSize": 20,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 28600,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 25345,
+     "queries": 3
+    }
+   ]
+  },
+  "candidate|FEW": {
+   "n": 2,
+   "pass": 2,
+   "wrong": 0,
+   "abstain": 0,
+   "queries": 7,
+   "units": 53945,
+   "vsSize": 20,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 28600,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 25345,
+     "queries": 3
+    }
+   ]
+  },
+  "fixed|IND": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 53202,
+   "vsSize": 47,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28185,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25017,
+     "queries": 4
+    }
+   ]
+  },
+  "random|IND": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 53202,
+   "vsSize": 47,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28185,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 25017,
+     "queries": 4
+    }
+   ]
+  },
+  "info-gain|IND": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 8,
+   "units": 53202,
+   "vsSize": 47,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28185,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 25017,
+     "queries": 4
+    }
+   ]
+  },
+  "candidate|IND": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 8,
+   "units": 53202,
+   "vsSize": 47,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28185,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 25017,
+     "queries": 4
+    }
+   ]
+  },
+  "fixed|INDHARD": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 52870,
+   "vsSize": 54,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28019,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 24851,
+     "queries": 4
+    }
+   ]
+  },
+  "random|INDHARD": {
+   "n": 2,
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "queries": 8,
+   "units": 52870,
+   "vsSize": 54,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28019,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 24851,
+     "queries": 4
+    }
+   ]
+  },
+  "info-gain|INDHARD": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 8,
+   "units": 52870,
+   "vsSize": 54,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28019,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 24851,
+     "queries": 4
+    }
+   ]
+  },
+  "candidate|INDHARD": {
+   "n": 2,
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "queries": 8,
+   "units": 52870,
+   "vsSize": 54,
+   "targetInVS": 2,
+   "seeds": [
+    {
+     "seed": 8000,
+     "pass": 0,
+     "wrong": 0,
+     "abstain": 1,
+     "n": 1,
+     "units": 28019,
+     "queries": 4
+    },
+    {
+     "seed": 8001,
+     "pass": 1,
+     "wrong": 0,
+     "abstain": 0,
+     "n": 1,
+     "units": 24851,
+     "queries": 4
+    }
+   ]
+  }
+ },
+ "contrasts": [
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "random",
+   "cond": "IDENT",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "fixed",
+   "cond": "IDENT",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "random",
+   "cond": "FEW",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "fixed",
+   "cond": "FEW",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "random",
+   "cond": "IND",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "fixed",
+   "cond": "IND",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "random",
+   "cond": "INDHARD",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  },
+  {
+   "sA": "info-gain",
+   "sB": "fixed",
+   "cond": "INDHARD",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0.5,
+   "ci95": [
+    -0.5,
+    1.5
+   ]
+  }
+ ],
+ "failures": [],
+ "physical": {
+  "wallMs": 597,
+  "userCpuMs": 180.96,
+  "sysCpuMs": 19.588,
+  "peakRssKB": 21440
+ }
+}

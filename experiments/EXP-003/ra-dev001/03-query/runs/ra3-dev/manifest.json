@@ -1,0 +1,41 @@
+{
+ "source": "bbe8c7bfdfc68ca8ae91fa9457f756d4e2612824",
+ "node": "v22.23.4",
+ "config": {
+  "seeds": [
+   8000,
+   8001,
+   8002,
+   8003,
+   8004,
+   8005,
+   8006,
+   8007,
+   8008,
+   8009,
+   8010,
+   8011
+  ],
+  "querySeed": 99,
+  "kIdent": 10,
+  "kFew": 6,
+  "kInd": 2,
+  "maxSize": 5,
+  "maxQueries": 4,
+  "bCollect": 60000,
+  "bQuery": 20000,
+  "Btotal": 4000000,
+  "kIndHard": 1
+ },
+ "hashes": {
+  "run.mjs": "f2d192e7a77e2f5ca1ef1926458dca04a8306ec9151da5801d3cd16a0208ab35",
+  "../01-relations/worlds.mjs": "138c7ca2c42dad022494f69a5bb630af14a65bb3fe45eee559a53c84a00ca2d4",
+  "../01-relations/search.mjs": "d7467d596d7892c0df00b689070c24e81ee0b0b63cc1a8a4f371c6e0dfbbb58d",
+  "../lib/relsem.mjs": "7067dc06d33438a3ddbef6a3ab1c5255d65560ede9987588c4238178629c7038",
+  "../lib/relsem-alt.mjs": "00a0d327da0b370eb6fdc4da31311d70b4b5868729f1894b91b8f29a030ec0b0",
+  "../lib/evaluator.mjs": "2ae837cc49c19fab40da1f0712f430a2f7ae74b23b02572aa06a8a9a9dd50a26",
+  "../lib/evaluator-host.mjs": "86320ff8c70062b830af77419433ab00c9e456cc924a1eedfe1fc02e49ee3d89",
+  "../lib/resources.mjs": "9f94287e6aad3428a0a3dde93fb999e5b2699a395d64f82a63e8a9478479e8e6",
+  "../lib/freeze.mjs": "64eb68eaa3d06451de3b4079433aeb19db6bf600804e6db131ddd471950c67d9"
+ }
+}
