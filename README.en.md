@@ -10,6 +10,10 @@ TDSI is open research initiated by Monesy696. It studies dynamic trust and capab
 
 > **Research status:** a hypothesis, centralized symbolic prototypes and preliminary experiments. Full MRA, autonomous goals, open-ended innovation and distributed self-growth remain unverified.
 
+[![Core relationships: existing capability, innovation, candidate abstraction, independent evaluation, TAU/LAU, compression and expansion](docs/assets/hub-framework.en.svg)](THEORY.md)
+
+**Start with the system map:** the chapters below expand each mechanism. [Full theory](THEORY.md)
+
 ---
 
 ## 01 · Origin: practiced action
