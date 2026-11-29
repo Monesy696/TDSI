@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "experiment": "EXP-002-A",
+  "alias": "EXP-001-R1",
+  "stage": "development_only",
+  "base_main_commit": "965af580f359c1bd8d61c201da3ff57112236e9e",
+  "batches": 100,
+  "tasks_per_batch": 1,
+  "development_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009
+  ],
+  "arms": [
+    "flat",
+    "global",
+    "cache",
+    "dynamic",
+    "dynamic_no_gate",
+    "dynamic_no_transfer"
+  ],
+  "max_expanded_primitive_depth": 5,
+  "max_library_nodes": 16,
+  "cumulative_logical_budget": 150000,
+  "per_task_budget": 5000,
+  "per_probe_budget": 5000,
+  "checkpoints": [
+    0,
+    25,
+    50,
+    100
+  ],
+  "announced_drift_after_batch": 50,
+  "unknown_drift_included": false,
+  "model_calls": 0,
+  "model_tokens": 0,
+  "primary_development_comparison": "dynamic minus strong selective cache; no superiority assumption",
+  "cost_unit": "explicit logical operation proxy; all listed costs plus actual CPU/wall/RSS, not FLOPs",
+  "confirmation_status": "not_started_requires_external_task_curator_independent_review_budget_curve_resource_guard_sample_size_and_freeze",
+  "limitations": [
+    "Public development tasks and same-author evaluator implementations; no independent curator/reviewer sign-off.",
+    "All arms have the same maximum expanded primitive depth; candidate ordering still differs with macro representation.",
+    "Logical proxy does not individually meter every Python allocation or arithmetic instruction.",
+    "Fixed task batches and cumulative caps are enforced; exact matched-budget state interpolation/frontier is not yet confirmation-ready.",
+    "Runtime CPU/wall include probes; RSS is process-wide high-water across serial arms, not isolated per-arm memory.",
+    "No physical CPU/RSS kill guard in development, no calibrated probabilistic interpretation of deterministic Beta evidence.",
+    "Only announced single-primitive drift. No hidden drift, new representation generation, full MRA, LAU regeneration, CART or distributed growth."
+  ]
+}

@@ -21,3 +21,8 @@ jobs:
         run: python -B -m unittest discover -s tests -v
       - name: Recompute the original synthetic example
         run: python -B prototype/verify_4_0.py
+
+      - name: Verify preserved EXP-002 artifact digests and cumulative accounting
+        run: python -B experiments/EXP-002/analyze_results.py --result experiments/EXP-002/results/development-46232219637-1
+      - name: Confirm tracked files remain byte-stable
+        run: git diff --exit-code

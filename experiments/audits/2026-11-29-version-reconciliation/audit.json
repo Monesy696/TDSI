@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "evidence_type": "artifact_integrity_and_independent_reaggregation",
+  "source_commit": "af6aebc6df56dd3411588969a080d32900c7dba9",
+  "desktop_identity": "unverified",
+  "pilot_reexecuted_in_this_audit": false,
+  "runtime": {
+    "powershell": "7.6.6",
+    "os": "Microsoft Windows 10.0.26100"
+  },
+  "verified_files": 29,
+  "runs": {
+    "v010": {
+      "commit": "03c23059723810fa969f1c08826c497427ebabd5",
+      "learning_rows": 3200,
+      "checkpoints": 320,
+      "states": 80,
+      "event_count": 4380,
+      "arms": {
+        "A": {
+          "solved": 620,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 80,
+            "drift": 220
+          },
+          "mean_cumulative_work": 13777.25,
+          "mean_final_probe": 5.0,
+          "selected_but_hidden_failed": 0
+        },
+        "B": {
+          "solved": 646,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 128,
+            "drift": 198
+          },
+          "mean_cumulative_work": 24794.25,
+          "mean_final_probe": 4.0,
+          "selected_but_hidden_failed": 0
+        },
+        "C": {
+          "solved": 642,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 127,
+            "drift": 195
+          },
+          "mean_cumulative_work": 27378.35,
+          "mean_final_probe": 6.0,
+          "selected_but_hidden_failed": 0
+        },
+        "D": {
+          "solved": 646,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 127,
+            "drift": 199
+          },
+          "mean_cumulative_work": 27380.0,
+          "mean_final_probe": 6.0,
+          "selected_but_hidden_failed": 0
+        }
+      },
+      "D_revoke_events": 187,
+      "D_defer_audit_events": 0
+    },
+    "v011": {
+      "commit": "a81779498fe789ff57e9a66669c5139fcac23fe4",
+      "learning_rows": 3200,
+      "checkpoints": 320,
+      "states": 80,
+      "event_count": 4380,
+      "arms": {
+        "A": {
+          "solved": 620,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 80,
+            "drift": 220
+          },
+          "mean_cumulative_work": 13777.25,
+          "mean_final_probe": 5.0,
+          "selected_but_hidden_failed": 0
+        },
+        "B": {
+          "solved": 646,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 128,
+            "drift": 198
+          },
+          "mean_cumulative_work": 24794.25,
+          "mean_final_probe": 4.0,
+          "selected_but_hidden_failed": 0
+        },
+        "C": {
+          "solved": 642,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 127,
+            "drift": 195
+          },
+          "mean_cumulative_work": 27378.35,
+          "mean_final_probe": 6.0,
+          "selected_but_hidden_failed": 0
+        },
+        "D": {
+          "solved": 647,
+          "tasks": 800,
+          "phase_solved": {
+            "stable": 320,
+            "novel": 127,
+            "drift": 200
+          },
+          "mean_cumulative_work": 26823.95,
+          "mean_final_probe": 6.0,
+          "selected_but_hidden_failed": 0
+        }
+      },
+      "D_revoke_events": 187,
+      "D_defer_audit_events": 321
+    }
+  },
+  "changed_task_rows": 66,
+  "changed_task_rows_by_arm": [
+    {
+      "arm": "D",
+      "count": 66
+    }
+  ],
+  "limitations": [
+    "No Python agent rerun in this audit.",
+    "No independent desktop snapshot was supplied.",
+    "Artifact agreement does not validate hidden evaluator semantics or prove TDSI.",
+    "Historical byte identities are checked against pinned GitHub metadata; ordinary Git line-ending conversion can cause rejection."
+  ]
+}

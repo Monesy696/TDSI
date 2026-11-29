@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "source_commit": "837c7c454c0f2ed619864fcf43c021bf081d540b",
+  "data_commit": "b5d21c01964b7aa1a6b61d373ec588c58e2d8246",
+  "workflow_run_id": 46232219637,
+  "workflow_job_id": 141250331943,
+  "workflow_url": "https://github.com/Monesy696/TDSI/actions/runs/46232219637",
+  "checks": {
+    "existing_research_continuity_tests": 9,
+    "new_exp002_tests": 11,
+    "original_core_tests": 10,
+    "original_public_pilot_seeds": 20,
+    "deterministic_files_byte_identical": 8,
+    "new_learning_rows": 6000,
+    "new_checkpoints": 240
+  },
+  "repository_check": {
+    "concepts": 24,
+    "relations": 30,
+    "local_references": 401,
+    "reproducible_generated_artifacts": 5
+  },
+  "confirmation_executed": false,
+  "archive_data_commit": "110df39c5f5b2ec9ba867272d4884ce1d8ad3be1",
+  "original_artifact_files_verified": 262,
+  "csv_line_endings_restored": 10,
+  "archive_workflow_run_id": 46232951812
+}

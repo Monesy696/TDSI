@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "type": "independent_powershell_reaggregation",
+  "learning_rows": 6000,
+  "seed_arm_runs": 60,
+  "checkpoints": 240,
+  "task_costs_sum_exact": true,
+  "task_plus_checkpoint_cost_matches_run": true,
+  "final_checkpoint_matches_run": true,
+  "failures": [
+    {
+      "arm": "flat",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 23
+        },
+        {
+          "status": "task_budget",
+          "count": 134
+        }
+      ]
+    },
+    {
+      "arm": "global",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 32
+        },
+        {
+          "status": "task_budget",
+          "count": 158
+        }
+      ]
+    },
+    {
+      "arm": "cache",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 32
+        },
+        {
+          "status": "task_budget",
+          "count": 158
+        }
+      ]
+    },
+    {
+      "arm": "dynamic",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 32
+        },
+        {
+          "status": "task_budget",
+          "count": 158
+        }
+      ]
+    },
+    {
+      "arm": "dynamic_no_gate",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 32
+        },
+        {
+          "status": "task_budget",
+          "count": 158
+        }
+      ]
+    },
+    {
+      "arm": "dynamic_no_transfer",
+      "failure_statuses": [
+        {
+          "status": "selected",
+          "count": 32
+        },
+        {
+          "status": "task_budget",
+          "count": 158
+        }
+      ]
+    }
+  ]
+}
