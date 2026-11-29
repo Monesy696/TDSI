@@ -19,7 +19,7 @@ const summary=read('summary.json'),seen=new Set(), fixtures=new Map();
 const byArm={},byCondition={},examples={};let inducedBudgetStops=0,actualMultiple=0;
 
 let paths=0,probes=0,rejected=0,accepted=0,recursive=0,coldPass=0,coldTotal=0,stops={};
-const lookup=new Map();
+const lookup=new Map(),recursiveProbeEvents=[];
 for await(const line of createInterface({input:fs.createReadStream(path.join(root,'original.jsonl.gz')).pipe(createGunzip())})){
  const x=JSON.parse(line);
  if(x.fixture){
@@ -90,6 +90,14 @@ for await(const line of createInterface({input:fs.createReadStream(path.join(roo
  }
  const aborts=r.candidates.filter(c=>c.status==='induction_budget_no_commit').length;
  stats.aborts+=aborts;inducedBudgetStops+=aborts;
+ const recursiveIds=new Set(r.library.filter(s=>s.parents.length).map(s=>s.id));
+ for(const cp of r.checkpoints){
+  for(const name of ['development','held','retained'])for(const p of cp[name]){
+   const called=(p.plan??[]).filter(([token])=>recursiveIds.has(token));
+   if(called.length)recursiveProbeEvents.push({seed:r.seed,arm:r.arm,cap:r.cap,fixed:r.fixed,
+    label:cp.label,name,id:p.id,kind:p.kind,called,pass:p.pass});
+  }
+ }
  for(const p of r.checkpoints.at(-1).held)if(p.pass){
   stats.probePlans+=p.plan.length;stats.probePrimitives+=p.expanded;stats.probePasses++;
  }
@@ -104,4 +112,16 @@ for(const entry of summary.records){
  const r=lookup.get([entry.seed,entry.arm,entry.cap,entry.fixed].join(':'));
  assert.deepEqual(entry.metrics,r.metrics);
 }
-console.log(JSON.stringify({runs:seen.size,paths,probes,rejected,accepted,recursive,coldPass,coldTotal,stops,byArm,byCondition,examples,inducedBudgetStops,actualMultiple,hashedFiles:Object.keys(hashes).length},null,2));
+const finalSet=r=>r.checkpoints.at(-1).held.filter(p=>p.pass).map(p=>p.id);
+let equalCoverageSets=0;
+for(const seed of manifest.config.seeds){
+ const a=lookup.get([seed,'A',260000,false].join(':'));
+ const b=lookup.get([seed,'R1',720000,false].join(':'));
+ if(JSON.stringify(finalSet(a))===JSON.stringify(finalSet(b)))equalCoverageSets++;
+}
+const pairedRecursiveEvents=recursiveProbeEvents.map(event=>{
+ const other=lookup.get([event.seed,'R0',event.cap,event.fixed].join(':'));
+ const counterpart=other.checkpoints.find(cp=>cp.label===event.label)?.[event.name].find(p=>p.id===event.id);
+ return {...event,r0Pass:counterpart?.pass??null};
+});
+console.log(JSON.stringify({runs:seen.size,paths,probes,rejected,accepted,recursive,coldPass,coldTotal,stops,byArm,byCondition,examples,pairedRecursiveEvents,equalCoverageSets,inducedBudgetStops,actualMultiple,hashedFiles:Object.keys(hashes).length},null,2));

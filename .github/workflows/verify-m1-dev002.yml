@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Audit archived paths, contracts, ledgers and provenance
+      - name: Audit archived paths, contracts, ledgers, provenance and recursive probe calls
         run: node experiments/EXP-003/m1-dev002/verify-archive.mjs experiments/EXP-003/m1-dev002/runs/run-46246335371-1 | tee "$RUNNER_TEMP/m1-audit.json"
       - name: Check the published chart
         run: |
