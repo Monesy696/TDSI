@@ -1,0 +1,2514 @@
+{
+  "phase": "mechanism",
+  "records": [
+    {
+      "seed": 5091,
+      "arm": "raw",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15588,
+        "primitive": 171402,
+        "semantic_index": 15582,
+        "observation": 17197,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 572
+      },
+      "cpu": {
+        "user": 298515,
+        "system": 28344
+      },
+      "wallMs": 164.51337900000001,
+      "rss": 86958080,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "random",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15717,
+        "primitive": 172810,
+        "semantic_index": 15708,
+        "observation": 15534,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 572
+      },
+      "cpu": {
+        "user": 297684,
+        "system": 26952
+      },
+      "wallMs": 176.119958,
+      "rss": 83525632,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "frequency",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15717,
+        "primitive": 172810,
+        "semantic_index": 15708,
+        "observation": 15534,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 572
+      },
+      "cpu": {
+        "user": 309570,
+        "system": 33399
+      },
+      "wallMs": 176.544755,
+      "rss": 86147072,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "F",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15821,
+        "primitive": 173932,
+        "semantic_index": 15812,
+        "observation": 14153,
+        "contract": 231,
+        "checkpoint_bytes": 51
+      },
+      "exposed": 16,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 858
+      },
+      "cpu": {
+        "user": 407589,
+        "system": 33669
+      },
+      "wallMs": 227.815424,
+      "rss": 91758592,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "E",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15613,
+        "primitive": 174449,
+        "semantic_index": 14889,
+        "observation": 13633,
+        "contract": 539,
+        "index_update": 5,
+        "library_store": 20,
+        "checkpoint_bytes": 770,
+        "binding": 41,
+        "expansion": 41
+      },
+      "exposed": 19,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.15789473684210525,
+          "gained": 2,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s2": 4,
+        "s1": 4,
+        "s0": 2,
+        "s3": 2
+      },
+      "probeCost": {
+        "oracle": 968
+      },
+      "cpu": {
+        "user": 376337,
+        "system": 21810
+      },
+      "wallMs": 215.322177,
+      "rss": 86175744,
+      "persistentBytes": 721,
+      "learned": 5,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 12,
+      "cold": 0.05263157894736842,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0.4,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "A",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 13267,
+        "primitive": 177232,
+        "semantic_index": 13262,
+        "observation": 11868,
+        "contract": 242,
+        "fragment": 15,
+        "pair": 30,
+        "anti_unify": 70,
+        "variable_binding": 70,
+        "mdl_scan": 110,
+        "rewrite_match": 230,
+        "rewrite_binding": 230,
+        "selection_compare": 70,
+        "retention": 17,
+        "expansion": 121,
+        "schema_contract": 957,
+        "library_store": 15,
+        "checkpoint_bytes": 2102,
+        "binding": 92
+      },
+      "exposed": 14,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.10526315789473684,
+          "gained": 1,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s1": 6,
+        "s2": 4,
+        "s0": 2
+      },
+      "probeCost": {
+        "oracle": 792
+      },
+      "cpu": {
+        "user": 327795,
+        "system": 27656
+      },
+      "wallMs": 183.750935,
+      "rss": 84860928,
+      "persistentBytes": 2053,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 0.5,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "R0",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15717,
+        "primitive": 172810,
+        "semantic_index": 15708,
+        "observation": 15534,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 572
+      },
+      "cpu": {
+        "user": 313965,
+        "system": 17993
+      },
+      "wallMs": 163.649535,
+      "rss": 86249472,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "R1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15717,
+        "primitive": 172810,
+        "semantic_index": 15708,
+        "observation": 15534,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 572
+      },
+      "cpu": {
+        "user": 327976,
+        "system": 34853
+      },
+      "wallMs": 189.548792,
+      "rss": 90800128,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 3,
+      "byFamily": {
+        "new_parameter": 0.25,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5091,
+      "arm": "K1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 13267,
+        "primitive": 177232,
+        "semantic_index": 13262,
+        "observation": 11868,
+        "contract": 242,
+        "fragment": 15,
+        "pair": 30,
+        "anti_unify": 70,
+        "variable_binding": 70,
+        "mdl_scan": 110,
+        "rewrite_match": 230,
+        "rewrite_binding": 230,
+        "selection_compare": 70,
+        "retention": 17,
+        "expansion": 121,
+        "schema_contract": 957,
+        "library_store": 15,
+        "checkpoint_bytes": 2102,
+        "binding": 92
+      },
+      "exposed": 14,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.10526315789473684,
+          "gained": 1,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s1": 6,
+        "s2": 4,
+        "s0": 2
+      },
+      "probeCost": {
+        "oracle": 792
+      },
+      "cpu": {
+        "user": 330161,
+        "system": 28984
+      },
+      "wallMs": 185.23410900000002,
+      "rss": 85327872,
+      "persistentBytes": 2053,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 0.5,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "random",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15715,
+        "primitive": 172755,
+        "semantic_index": 15705,
+        "observation": 15590,
+        "contract": 231,
+        "fragment": 4
+      },
+      "exposed": 10,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 396
+      },
+      "cpu": {
+        "user": 358176,
+        "system": 17915
+      },
+      "wallMs": 193.798749,
+      "rss": 86896640,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "frequency",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15715,
+        "primitive": 172755,
+        "semantic_index": 15705,
+        "observation": 15590,
+        "contract": 231,
+        "fragment": 4
+      },
+      "exposed": 10,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 396
+      },
+      "cpu": {
+        "user": 283053,
+        "system": 24650
+      },
+      "wallMs": 174.955642,
+      "rss": 85135360,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "F",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15832,
+        "primitive": 174075,
+        "semantic_index": 15825,
+        "observation": 14052,
+        "contract": 165,
+        "checkpoint_bytes": 51
+      },
+      "exposed": 12,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 594
+      },
+      "cpu": {
+        "user": 404466,
+        "system": 18304
+      },
+      "wallMs": 237.350384,
+      "rss": 88010752,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "E",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15812,
+        "primitive": 173954,
+        "semantic_index": 15342,
+        "observation": 13895,
+        "contract": 319,
+        "index_update": 4,
+        "library_store": 16,
+        "checkpoint_bytes": 626,
+        "binding": 16,
+        "expansion": 16
+      },
+      "exposed": 14,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.10526315789473684,
+          "gained": 2,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s1": 4,
+        "s2": 4,
+        "s0": 2,
+        "s3": 2
+      },
+      "probeCost": {
+        "oracle": 836
+      },
+      "cpu": {
+        "user": 370952,
+        "system": 25050
+      },
+      "wallMs": 217.09988700000002,
+      "rss": 86933504,
+      "persistentBytes": 577,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 7,
+      "cold": 0,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0.4,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "A",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 14557,
+        "primitive": 174944,
+        "semantic_index": 14343,
+        "observation": 12718,
+        "contract": 165,
+        "fragment": 12,
+        "pair": 18,
+        "anti_unify": 42,
+        "variable_binding": 42,
+        "mdl_scan": 72,
+        "rewrite_match": 146,
+        "rewrite_binding": 146,
+        "selection_compare": 50,
+        "retention": 9,
+        "expansion": 54,
+        "schema_contract": 561,
+        "library_store": 15,
+        "checkpoint_bytes": 2069,
+        "binding": 37
+      },
+      "exposed": 13,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.21052631578947367,
+          "gained": 4,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s0": 10,
+        "s2": 4,
+        "s1": 2
+      },
+      "probeCost": {
+        "oracle": 902
+      },
+      "cpu": {
+        "user": 311266,
+        "system": 18953
+      },
+      "wallMs": 174.870502,
+      "rss": 85463040,
+      "persistentBytes": 2020,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 1,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "R0",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15715,
+        "primitive": 172755,
+        "semantic_index": 15705,
+        "observation": 15590,
+        "contract": 231,
+        "fragment": 4
+      },
+      "exposed": 10,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 396
+      },
+      "cpu": {
+        "user": 285230,
+        "system": 25815
+      },
+      "wallMs": 174.89180199999998,
+      "rss": 87289856,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "R1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15715,
+        "primitive": 172755,
+        "semantic_index": 15705,
+        "observation": 15590,
+        "contract": 231,
+        "fragment": 4
+      },
+      "exposed": 10,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 396
+      },
+      "cpu": {
+        "user": 291576,
+        "system": 23818
+      },
+      "wallMs": 178.504094,
+      "rss": 91082752,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "K1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 14557,
+        "primitive": 174944,
+        "semantic_index": 14343,
+        "observation": 12718,
+        "contract": 165,
+        "fragment": 12,
+        "pair": 18,
+        "anti_unify": 42,
+        "variable_binding": 42,
+        "mdl_scan": 72,
+        "rewrite_match": 146,
+        "rewrite_binding": 146,
+        "selection_compare": 50,
+        "retention": 9,
+        "expansion": 54,
+        "schema_contract": 561,
+        "library_store": 15,
+        "checkpoint_bytes": 2069,
+        "binding": 37
+      },
+      "exposed": 13,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.21052631578947367,
+          "gained": 4,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {
+        "s0": 10,
+        "s2": 4,
+        "s1": 2
+      },
+      "probeCost": {
+        "oracle": 902
+      },
+      "cpu": {
+        "user": 327712,
+        "system": 24113
+      },
+      "wallMs": 188.75896899999998,
+      "rss": 89350144,
+      "persistentBytes": 2020,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 1,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5092,
+      "arm": "raw",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15583,
+        "primitive": 171325,
+        "semantic_index": 15575,
+        "observation": 17286,
+        "contract": 231
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 0,
+          "lost": 0,
+          "retained": 4
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 396
+      },
+      "cpu": {
+        "user": 273892,
+        "system": 18969
+      },
+      "wallMs": 167.797585,
+      "rss": 82903040,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 4,
+      "cold": 0,
+      "oracleReject": 2,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "frequency",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15680,
+        "primitive": 172403,
+        "semantic_index": 15673,
+        "observation": 15760,
+        "contract": 484
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 330
+      },
+      "cpu": {
+        "user": 340674,
+        "system": 25374
+      },
+      "wallMs": 187.730777,
+      "rss": 89292800,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 1,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "F",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15793,
+        "primitive": 173668,
+        "semantic_index": 15788,
+        "observation": 14381,
+        "contract": 319,
+        "checkpoint_bytes": 51
+      },
+      "exposed": 13,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 495
+      },
+      "cpu": {
+        "user": 406162,
+        "system": 31939
+      },
+      "wallMs": 246.43892,
+      "rss": 85553152,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 5,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "E",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15193,
+        "primitive": 174834,
+        "semantic_index": 14721,
+        "observation": 13805,
+        "contract": 572,
+        "index_update": 5,
+        "library_store": 19,
+        "checkpoint_bytes": 762,
+        "binding": 45,
+        "expansion": 44
+      },
+      "exposed": 19,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.10526315789473684,
+          "gained": 2,
+          "lost": 1,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 2,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {
+        "s1": 4,
+        "s2": 4,
+        "s0": 2,
+        "s3": 2
+      },
+      "probeCost": {
+        "oracle": 693
+      },
+      "cpu": {
+        "user": 384708,
+        "system": 20079
+      },
+      "wallMs": 222.629389,
+      "rss": 83935232,
+      "persistentBytes": 713,
+      "learned": 5,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 11,
+      "cold": 0.05263157894736842,
+      "oracleReject": 1,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0.4,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "A",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 13619,
+        "primitive": 176473,
+        "semantic_index": 13614,
+        "observation": 12402,
+        "contract": 374,
+        "fragment": 13,
+        "pair": 22,
+        "anti_unify": 50,
+        "variable_binding": 50,
+        "mdl_scan": 78,
+        "rewrite_match": 157,
+        "rewrite_binding": 157,
+        "selection_compare": 50,
+        "retention": 11,
+        "expansion": 131,
+        "schema_contract": 627,
+        "library_store": 13,
+        "checkpoint_bytes": 2052,
+        "binding": 107
+      },
+      "exposed": 15,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.21052631578947367,
+          "gained": 4,
+          "lost": 1,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 2,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {
+        "s0": 16
+      },
+      "probeCost": {
+        "oracle": 781
+      },
+      "cpu": {
+        "user": 340369,
+        "system": 22915
+      },
+      "wallMs": 191.928538,
+      "rss": 83255296,
+      "persistentBytes": 2003,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 7,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 1,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "R0",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15680,
+        "primitive": 172403,
+        "semantic_index": 15673,
+        "observation": 15760,
+        "contract": 484
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 330
+      },
+      "cpu": {
+        "user": 364155,
+        "system": 22046
+      },
+      "wallMs": 197.194277,
+      "rss": 85393408,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 1,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "R1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15680,
+        "primitive": 172403,
+        "semantic_index": 15673,
+        "observation": 15760,
+        "contract": 484
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 330
+      },
+      "cpu": {
+        "user": 321460,
+        "system": 20256
+      },
+      "wallMs": 180.599474,
+      "rss": 83664896,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 1,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "K1",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 13619,
+        "primitive": 176473,
+        "semantic_index": 13614,
+        "observation": 12402,
+        "contract": 374,
+        "fragment": 13,
+        "pair": 22,
+        "anti_unify": 50,
+        "variable_binding": 50,
+        "mdl_scan": 78,
+        "rewrite_match": 157,
+        "rewrite_binding": 157,
+        "selection_compare": 50,
+        "retention": 11,
+        "expansion": 131,
+        "schema_contract": 627,
+        "library_store": 13,
+        "checkpoint_bytes": 2052,
+        "binding": 107
+      },
+      "exposed": 15,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.21052631578947367,
+          "gained": 4,
+          "lost": 1,
+          "retained": 0
+        },
+        "retained": {
+          "coverage": 1,
+          "gained": 2,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {
+        "s0": 16
+      },
+      "probeCost": {
+        "oracle": 781
+      },
+      "cpu": {
+        "user": 333032,
+        "system": 28514
+      },
+      "wallMs": 190.881397,
+      "rss": 85966848,
+      "persistentBytes": 2003,
+      "learned": 4,
+      "recursive": 0,
+      "multi": 0,
+      "sourcePaths": 7,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 1,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "raw",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15550,
+        "primitive": 170973,
+        "semantic_index": 15541,
+        "observation": 17443,
+        "contract": 484,
+        "fragment": 9
+      },
+      "exposed": 10,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 330
+      },
+      "cpu": {
+        "user": 302425,
+        "system": 27950
+      },
+      "wallMs": 179.61866,
+      "rss": 87425024,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 1,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    },
+    {
+      "seed": 5093,
+      "arm": "random",
+      "cap": 220000,
+      "fixed": false,
+      "used": 220000,
+      "left": 0,
+      "counts": {
+        "candidate": 15680,
+        "primitive": 172403,
+        "semantic_index": 15673,
+        "observation": 15760,
+        "contract": 484
+      },
+      "exposed": 9,
+      "stop": "checkpoint_budget",
+      "metrics": {
+        "development": {
+          "coverage": 0,
+          "gained": 0,
+          "lost": 0,
+          "retained": 0
+        },
+        "held": {
+          "coverage": 0.05263157894736842,
+          "gained": 0,
+          "lost": 0,
+          "retained": 1
+        },
+        "retained": {
+          "coverage": 0.5,
+          "gained": 0,
+          "lost": 0,
+          "retained": 2
+        }
+      },
+      "candidatesUsed": {},
+      "probeCost": {
+        "oracle": 330
+      },
+      "cpu": {
+        "user": 360974,
+        "system": 16828
+      },
+      "wallMs": 192.383177,
+      "rss": 90251264,
+      "persistentBytes": 2,
+      "learned": 0,
+      "recursive": 0,
+      "multi": 1,
+      "sourcePaths": 6,
+      "cold": 0.05263157894736842,
+      "oracleReject": 0,
+      "byFamily": {
+        "new_parameter": 0,
+        "new_composition": 0,
+        "heldout_structure": 0,
+        "low_shared_control": 0.2
+      }
+    }
+  ],
+  "cells": [
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "F",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 13.666666666666666,
+      "multi": 0,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 434043,
+      "rss": 88440832,
+      "wallMs": 237.20157600000002,
+      "persistentBytes": 2
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "E",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.12280701754385964,
+      "gains": 2,
+      "losses": 0.3333333333333333,
+      "heldOracleReject": 1.3333333333333333,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 17.333333333333332,
+      "multi": 0,
+      "learned": 4.666666666666667,
+      "recursive": 0,
+      "cpuUs": 399645.3333333333,
+      "rss": 85681493.33333333,
+      "wallMs": 218.35048433333336,
+      "persistentBytes": 670.3333333333334
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "A",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.17543859649122806,
+      "gains": 3,
+      "losses": 0.3333333333333333,
+      "heldOracleReject": 0.6666666666666666,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 14,
+      "multi": 0,
+      "learned": 4,
+      "recursive": 0,
+      "cpuUs": 349651.3333333333,
+      "rss": 84526421.33333333,
+      "wallMs": 183.51665833333334,
+      "persistentBytes": 2025.3333333333333
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "R0",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 9.333333333333334,
+      "multi": 0.3333333333333333,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 343068,
+      "rss": 86310912,
+      "wallMs": 178.57853799999998,
+      "persistentBytes": 2
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "R1",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 9.333333333333334,
+      "multi": 0.3333333333333333,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 339979.6666666667,
+      "rss": 88515925.33333333,
+      "wallMs": 182.88412000000002,
+      "persistentBytes": 2
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "K1",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.17543859649122806,
+      "gains": 3,
+      "losses": 0.3333333333333333,
+      "heldOracleReject": 0.6666666666666666,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 14,
+      "multi": 0,
+      "learned": 4,
+      "recursive": 0,
+      "cpuUs": 357505.3333333333,
+      "rss": 86881621.33333333,
+      "wallMs": 188.29149166666664,
+      "persistentBytes": 2025.3333333333333
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "raw",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 9.333333333333334,
+      "multi": 0.3333333333333333,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 316698.3333333333,
+      "rss": 85762048,
+      "wallMs": 170.643208,
+      "persistentBytes": 2
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "random",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 9.333333333333334,
+      "multi": 0.3333333333333333,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 359509.6666666667,
+      "rss": 86891178.66666667,
+      "wallMs": 187.43396133333331,
+      "persistentBytes": 2
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "arm": "frequency",
+      "n": 3,
+      "cold": 0.03508771929824561,
+      "coverage": 0.03508771929824561,
+      "gains": 0,
+      "losses": 0,
+      "heldOracleReject": 1.6666666666666667,
+      "oldRetention": 3.3333333333333335,
+      "used": 220000,
+      "exposed": 9.333333333333334,
+      "multi": 0.3333333333333333,
+      "learned": 0,
+      "recursive": 0,
+      "cpuUs": 338906.6666666667,
+      "rss": 86858410.66666667,
+      "wallMs": 179.74372466666668,
+      "persistentBytes": 2
+    }
+  ],
+  "contrasts": [
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R1",
+      "b": "R0",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R1",
+      "b": "F",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R1",
+      "b": "A",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -0.05263157894736842
+          },
+          {
+            "seed": 5092,
+            "d": -0.21052631578947367
+          },
+          {
+            "seed": 5093,
+            "d": -0.15789473684210525
+          }
+        ],
+        "mean": -0.14035087719298245,
+        "ci95": [
+          -0.21052631578947367,
+          -0.05263157894736842
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -1
+          },
+          {
+            "seed": 5092,
+            "d": -4
+          },
+          {
+            "seed": 5093,
+            "d": -3
+          }
+        ],
+        "mean": -2.6666666666666665,
+        "ci95": [
+          -4,
+          -1
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R1",
+      "b": "E",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -0.10526315789473684
+          },
+          {
+            "seed": 5092,
+            "d": -0.10526315789473684
+          },
+          {
+            "seed": 5093,
+            "d": -0.05263157894736842
+          }
+        ],
+        "mean": -0.08771929824561403,
+        "ci95": [
+          -0.10526315789473684,
+          -0.05263157894736842
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -2
+          },
+          {
+            "seed": 5092,
+            "d": -2
+          },
+          {
+            "seed": 5093,
+            "d": -1
+          }
+        ],
+        "mean": -1.6666666666666667,
+        "ci95": [
+          -2,
+          -1
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R0",
+      "b": "K1",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -0.05263157894736842
+          },
+          {
+            "seed": 5092,
+            "d": -0.21052631578947367
+          },
+          {
+            "seed": 5093,
+            "d": -0.15789473684210525
+          }
+        ],
+        "mean": -0.14035087719298245,
+        "ci95": [
+          -0.21052631578947367,
+          -0.05263157894736842
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": -1
+          },
+          {
+            "seed": 5092,
+            "d": -4
+          },
+          {
+            "seed": 5093,
+            "d": -3
+          }
+        ],
+        "mean": -2.6666666666666665,
+        "ci95": [
+          -4,
+          -1
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R0",
+      "b": "random",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R0",
+      "b": "frequency",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cap": 220000,
+      "fixed": false,
+      "a": "R0",
+      "b": "raw",
+      "coverage": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "net": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "work": {
+        "differences": [
+          {
+            "seed": 5091,
+            "d": 0
+          },
+          {
+            "seed": 5092,
+            "d": 0
+          },
+          {
+            "seed": 5093,
+            "d": 0
+          }
+        ],
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "attempted": 27,
+  "completed": 27
+}

@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: paired fixture is reproducible and visible state excludes latent outcomes
+ok 1 - paired fixture is reproducible and visible state excludes latent outcomes
+  ---
+  duration_ms: 3.78601
+  type: 'test'
+  ...
+# Subtest: certified stable reaches direct parity without redundant verification
+ok 2 - certified stable reaches direct parity without redundant verification
+  ---
+  duration_ms: 5.861676
+  type: 'test'
+  ...
+# Subtest: audit can miss, fallback can fail and caps hold
+ok 3 - audit can miss, fallback can fail and caps hold
+  ---
+  duration_ms: 5.425171
+  type: 'test'
+  ...
+# Subtest: contextual grant uses evidence and stale grants are revoked
+ok 4 - contextual grant uses evidence and stale grants are revoked
+  ---
+  duration_ms: 1.680117
+  type: 'test'
+  ...
+# Subtest: M1 independent executors agree and inverse search respects depth
+ok 5 - M1 independent executors agree and inverse search respects depth
+  ---
+  duration_ms: 1.198999
+  type: 'test'
+  ...
+# Subtest: M1 higher-order input is actually composed of learned schemas
+ok 6 - M1 higher-order input is actually composed of learned schemas
+  ---
+  duration_ms: 29.206321
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 114.25785

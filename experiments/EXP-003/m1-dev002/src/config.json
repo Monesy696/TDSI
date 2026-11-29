@@ -1,0 +1,39 @@
+{
+  "phase": "development",
+  "seeds": [
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211
+  ],
+  "caps": [
+    80000,
+    260000,
+    720000
+  ],
+  "arms": [
+    "F",
+    "E",
+    "A",
+    "R0",
+    "R1",
+    "K1",
+    "raw",
+    "random",
+    "frequency"
+  ],
+  "trainPerTask": 26000,
+  "probeBudget": 65000,
+  "inductionCap": 70000,
+  "workerDeadlineMs": 8000,
+  "workerMemoryMb": 160,
+  "fixedTasks": 10
+}

@@ -9,3 +9,5 @@ sources/transcripts/*.md whitespace=-blank-at-eol
 versions/4.0/originals/** -text
 LICENSES/*.txt -text whitespace=-blank-at-eof
 core/** -text
+
+experiments/EXP-003/m1-dev002/runs/** -text

@@ -1,0 +1,18 @@
+{
+  "observed_at_utc": "2026-11-29T09:12:12.816829+00:00",
+  "branch": "research/exp003-m1-dev002",
+  "head": "d0810c571c9ab124a05bd81b2930efacd72784db",
+  "origin_main": "1eea72d9c03bd68f9760521dca3fd37e05dd8f26",
+  "freshness_verified": true,
+  "working_tree": "?? experiments/EXP-003/m1-dev002/runs/run-46246215070-1/",
+  "documents": {
+    "CURRENT_STATE.md": "7cfe4e2d90472ed1b88580a3fb8d52706b027ac08a62c96c33e63944d7ba9a0a",
+    "THEORY.md": "e1546a6f08a36f1e5eb15c87b0c0124c4cdcca8fa526b21a57654744e417ae55",
+    "IDEA_HISTORY.md": "0ed7bfea5c685203d62d7e006615f9b750b65fc415372b662f2048cb596908fa",
+    "OPEN_QUESTIONS.md": "ba2691e064a36163b99f5a96d477d6550840cf758c464ae7dbce712720a076bf",
+    "theory/DECISIONS.md": "80dabbe9a4cb260fa73d9f4ec9ef5888679f7246ab6c0840c0968879ea041fe1",
+    "core/results/pilot/REPORT.md": "bfca37e2c3140ed5128b0f9ae82f4d951be320c6381cfa3ee3c1ff919dcc9100",
+    "experiments/RESULTS.md": "c528407fff089bc389cf5e28f18d72d677c5c5716894567eebab0caacfb4d7d3"
+  },
+  "next": "Read the required files and linked reports. Re-run check before committing."
+}

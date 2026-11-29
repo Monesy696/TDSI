@@ -1,0 +1,51 @@
+name: M1 DEV-002 mechanism and development
+on:
+  push:
+    branches: ['research/exp003-m1-dev002']
+    paths: ['.github/workflows/m1-dev002.yml','experiments/EXP-003/m1-dev002/src/**']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and run
+        shell: bash
+        run: |
+          set -eo pipefail
+          root=experiments/EXP-003/m1-dev002
+          out="$root/runs/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$out"
+          git rev-parse HEAD > "$out/source.txt"
+          node -v > "$out/node.txt"
+          python tools/research_sync.py start | tee "$out/sync.json"
+          git worktree add --detach "$RUNNER_TEMP/m1-old" aa62cd8250636dde488378fa728a292414f1ab44
+          (cd "$RUNNER_TEMP/m1-old" && node --test experiments/EXP-003/dev/test.mjs) | tee "$out/old-tests.txt"
+          (cd "$RUNNER_TEMP/m1-old" && node experiments/EXP-003/verify-archive.mjs experiments/EXP-003/development-runs/run-46243596176-1) | tee "$out/old-archive.json"
+          OLD_MRA="$RUNNER_TEMP/m1-old/experiments/EXP-003/dev/mra.mjs" node "$root/src/old-control.mjs" > "$out/old-insertion-control.json"
+          node --test "$root/src/test.mjs" | tee "$out/tests.txt"
+          node "$root/src/run.mjs" "$out" | tee "$out/execution.txt"
+          python tools/research_sync.py check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m1-dev002-${{ github.run_id }}
+          path: experiments/EXP-003/m1-dev002/runs/
+      - if: always()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- experiments/EXP-003/m1-dev002/runs
+          git diff --cached --quiet && exit 0
+          git commit -m 'Archive M1 DEV-002 run and original traces'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

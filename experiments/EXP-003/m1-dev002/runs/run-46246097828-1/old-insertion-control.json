@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 3400,
+    "mode": "flat",
+    "used": 577,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 2067,
+      "system": 1040
+    }
+  },
+  {
+    "seed": 3400,
+    "mode": "hierarchical",
+    "used": 1840,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 2733,
+      "system": 805
+    }
+  },
+  {
+    "seed": 3401,
+    "mode": "flat",
+    "used": 577,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 1153,
+      "system": 1104
+    }
+  },
+  {
+    "seed": 3401,
+    "mode": "hierarchical",
+    "used": 1836,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 3833,
+      "system": 881
+    }
+  },
+  {
+    "seed": 3402,
+    "mode": "flat",
+    "used": 577,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 1536,
+      "system": 0
+    }
+  },
+  {
+    "seed": 3402,
+    "mode": "hierarchical",
+    "used": 1834,
+    "solved": 30,
+    "total": 30,
+    "schemas": [],
+    "cpu": {
+      "user": 2403,
+      "system": 0
+    }
+  }
+]

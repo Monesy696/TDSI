@@ -1,0 +1,1997 @@
+[
+  [
+    "2,4,6,5,9,2,6,10,3,7,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-12os58y"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-12nsgw5"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-12mssjc"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-12lt46j"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-12ktftq"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-12jtrgx"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-12iu344"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-12huerb"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-12guqei"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-12fv21p"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-12evdow"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-12dvpc3"
+      }
+    ]
+  ],
+  [
+    "6,9,2,8,3,9,4,10,5,0,3",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-16y5mmh"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-10i7sps"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-u29yt3"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-nmc4we"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-h6eazp"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-aqgh30"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-4ain6b"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-1wvov8q"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-1qfr1c1"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-1jzt7fc"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-1djvdin"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-173xjly"
+      }
+    ]
+  ],
+  [
+    "2,4,6,8,0,4,8,1,5,9,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-730pzo"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-th98fz"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-1fvhqwa"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-38m7dh"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-pmupts"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-1c138a3"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-1yfbqqe"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-lsg77l"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-186opnw"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-1ukx847"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-hy1ole"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-14ca71p"
+      }
+    ]
+  ],
+  [
+    "6,9,1,0,6,1,7,2,8,0,3",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-1kwbu1v"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-1i9o95e"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-1fn0o8x"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-1d0d3cg"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-1adpifz"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-17r1xji"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-154ecn1"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-12hqrqk"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-zv36u3"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-x8flxm"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-uls115"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-rz4g4o"
+      }
+    ]
+  ],
+  [
+    "1,7,1,0,1,1,3,2,5,0,3",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-1mrt78m"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-1nnn9ni"
+      }
+    ]
+  ],
+  [
+    "2,8,2,6,3,8,4,10,0,0,3",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-1in7tal"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-11dhzhe"
+      }
+    ]
+  ],
+  [
+    "5,7,9,0,3,7,0,4,8,1,3",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-2vbua0"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-hysvid"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-2saojc"
+      }
+    ]
+  ],
+  [
+    "1,7,2,0,1,2,3,4,5,0,6",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_local",
+        "id": "task-1qae8i9"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-1j8i1g"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-z4gqwc"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-mgpoc4"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-binn17"
+      }
+    ]
+  ],
+  [
+    "6,7,5,0,2,7,0,3,5,6,2",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-1ni1td7"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-bfky2x"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-19ihgv2"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-pbdrnv"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-tdog3a"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-1muvw6w"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-ko2zih"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_composition",
+        "id": "task-a3ffxi"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-bqli7d"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-q4xv49"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-z92sbr"
+      }
+    ]
+  ],
+  [
+    "5,6,6,0,0,6,7,3,5,2,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-1vz6zpq"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-1hludji"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-nx7i3o"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-34iadw"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-1hp8n27"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-1bwg6nm"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-11okfez"
+      }
+    ]
+  ],
+  [
+    "1,3,10,10,1,1,10,6,0,3,4",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-1xg4lx"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-13qzuc2"
+      }
+    ]
+  ],
+  [
+    "6,7,5,5,6,6,5,3,0,7,2",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-1bb32cw"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-1m7hr60"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-1rmwray"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-c72kei"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-26ney8"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-1frne85"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_composition",
+        "id": "task-yy6bt3"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-1l8jh47"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-1010zo2"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-13kqeiq"
+      }
+    ]
+  ],
+  [
+    "6,7,4,3,6,4,8,7,1,3,1",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-fol7in"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-y3zbb"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-1alcqyv"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-169vmjn"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-smge1d"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_composition",
+        "id": "task-7exwl8"
+      }
+    ]
+  ],
+  [
+    "5,6,3,2,5,3,7,6,0,2,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-1cr3b6h"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-osf8rm"
+      },
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-8f2ac"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-1vl4k7"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-e3fbg3"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-8g9dnn"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_composition",
+        "id": "task-pih8ir"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-1fusffa"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-10vj80m"
+      }
+    ]
+  ],
+  [
+    "5,6,4,4,5,5,4,2,10,6,1",
+    [
+      {
+        "seed": 5200,
+        "kind": "train_composition",
+        "id": "task-z0to84"
+      },
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-17vf8i5"
+      },
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-7irndp"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-3ir6u2"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-u4s1qh"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-4t75al"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-1jy1n45"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-y6gdtk"
+      }
+    ]
+  ],
+  [
+    "7,4,7,6,8,6,6,8,6,7,4",
+    [
+      {
+        "seed": 5200,
+        "kind": "development",
+        "id": "task-k6xaql"
+      },
+      {
+        "seed": 5210,
+        "kind": "development",
+        "id": "task-11465eu"
+      }
+    ]
+  ],
+  [
+    "4,8,1,4,1,9,6,3,3,7,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_parameter",
+        "id": "task-cub11o"
+      },
+      {
+        "seed": 5204,
+        "kind": "new_parameter",
+        "id": "task-3snpue"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_parameter",
+        "id": "task-4pqajd"
+      }
+    ]
+  ],
+  [
+    "4,6,4,0,8,0,0,8,0,4,6",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_composition",
+        "id": "task-1d5aplq"
+      },
+      {
+        "seed": 5202,
+        "kind": "new_composition",
+        "id": "task-19p1ldi"
+      }
+    ]
+  ],
+  [
+    "5,9,10,4,3,6,6,3,4,10,9",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_composition",
+        "id": "task-wkyztx"
+      },
+      {
+        "seed": 5204,
+        "kind": "new_composition",
+        "id": "task-1mdsl7f"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_composition",
+        "id": "task-1dppvwq"
+      }
+    ]
+  ],
+  [
+    "1,0,7,6,2,1,1,2,6,7,0",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_composition",
+        "id": "task-1m52i9s"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_composition",
+        "id": "task-sn47w9"
+      }
+    ]
+  ],
+  [
+    "2,8,4,6,10,9,9,10,6,4,8",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_composition",
+        "id": "task-vfcbq7"
+      },
+      {
+        "seed": 5201,
+        "kind": "new_composition",
+        "id": "task-1qniw2p"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_composition",
+        "id": "task-qfmj54"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_composition",
+        "id": "task-1e3jc4d"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_composition",
+        "id": "task-1ixcii8"
+      }
+    ]
+  ],
+  [
+    "0,6,2,9,8,7,7,8,9,2,6",
+    [
+      {
+        "seed": 5200,
+        "kind": "new_composition",
+        "id": "task-sv7diq"
+      },
+      {
+        "seed": 5203,
+        "kind": "new_composition",
+        "id": "task-1xegjbw"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_composition",
+        "id": "task-1qjk90n"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_composition",
+        "id": "task-10cgoyh"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_composition",
+        "id": "task-1gbj77h"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_composition",
+        "id": "task-kaa2gb"
+      },
+      {
+        "seed": 5211,
+        "kind": "new_composition",
+        "id": "task-1ga90b8"
+      }
+    ]
+  ],
+  [
+    "4,4,5,5,4,0,4,5,2,1,4",
+    [
+      {
+        "seed": 5200,
+        "kind": "heldout_structure",
+        "id": "task-ykpuy1"
+      },
+      {
+        "seed": 5201,
+        "kind": "heldout_structure",
+        "id": "task-1wmcxki"
+      }
+    ]
+  ],
+  [
+    "2,3,4,0,2,4,6,8,10,0,1",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_local",
+        "id": "task-17a8bs3"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-z603dh"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-bk6zic"
+      }
+    ]
+  ],
+  [
+    "9,2,5,7,4,2,7,8,5,9,4",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-auwpiy"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-f0xmr3"
+      }
+    ]
+  ],
+  [
+    "7,8,6,1,3,8,1,4,6,7,3",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-1xmd1zl"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-1dv1yht"
+      }
+    ]
+  ],
+  [
+    "5,7,3,3,5,5,3,4,1,7,3",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-5cnlvg"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-mgp073"
+      }
+    ]
+  ],
+  [
+    "3,5,5,1,1,5,7,4,3,3,1",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-v387mz"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-wqbfzo"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-xtebn9"
+      }
+    ]
+  ],
+  [
+    "4,5,2,1,4,2,6,5,10,1,10",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-mcgzrp"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-w9eld6"
+      }
+    ]
+  ],
+  [
+    "7,8,8,2,2,8,9,5,7,4,2",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-1bo812o"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-ayvse1"
+      }
+    ]
+  ],
+  [
+    "4,3,5,10,8,3,10,7,5,4,8",
+    [
+      {
+        "seed": 5201,
+        "kind": "train_composition",
+        "id": "task-dtb6rz"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-l7vseo"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-dayj"
+      }
+    ]
+  ],
+  [
+    "1,0,8,1,8,2,3,0,0,4,6",
+    [
+      {
+        "seed": 5201,
+        "kind": "new_parameter",
+        "id": "task-1mx9xca"
+      },
+      {
+        "seed": 5202,
+        "kind": "new_parameter",
+        "id": "task-kh225s"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_parameter",
+        "id": "task-15jh6by"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_parameter",
+        "id": "task-1d7yxs2"
+      }
+    ]
+  ],
+  [
+    "6,5,6,2,10,2,2,10,2,6,5",
+    [
+      {
+        "seed": 5201,
+        "kind": "new_composition",
+        "id": "task-1nrjq30"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_composition",
+        "id": "task-15w9y0h"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_composition",
+        "id": "task-1b3wklz"
+      }
+    ]
+  ],
+  [
+    "9,2,9,3,4,3,3,4,3,9,2",
+    [
+      {
+        "seed": 5201,
+        "kind": "new_composition",
+        "id": "task-gei0u3"
+      },
+      {
+        "seed": 5203,
+        "kind": "new_composition",
+        "id": "task-3yh3xt"
+      }
+    ]
+  ],
+  [
+    "8,0,1,4,5,8,8,5,4,1,0",
+    [
+      {
+        "seed": 5201,
+        "kind": "new_composition",
+        "id": "task-vh0oth"
+      },
+      {
+        "seed": 5203,
+        "kind": "new_composition",
+        "id": "task-10onbez"
+      },
+      {
+        "seed": 5204,
+        "kind": "new_composition",
+        "id": "task-w53dii"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_composition",
+        "id": "task-1bd4n2y"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_composition",
+        "id": "task-1n5jqgg"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_composition",
+        "id": "task-eb4spj"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_composition",
+        "id": "task-3agul2"
+      }
+    ]
+  ],
+  [
+    "3,3,4,4,7,3,4,7,2,5,6",
+    [
+      {
+        "seed": 5201,
+        "kind": "heldout_structure",
+        "id": "task-1qj7tfk"
+      },
+      {
+        "seed": 5204,
+        "kind": "heldout_structure",
+        "id": "task-1bd0ezk"
+      }
+    ]
+  ],
+  [
+    "3,3,4,4,2,2,4,2,1,4,3",
+    [
+      {
+        "seed": 5201,
+        "kind": "heldout_structure",
+        "id": "task-al14ok"
+      },
+      {
+        "seed": 5211,
+        "kind": "heldout_structure",
+        "id": "task-1lzr6ee"
+      }
+    ]
+  ],
+  [
+    "4,5,3,3,4,4,3,1,9,5,0",
+    [
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-co0rb2"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-12obtay"
+      }
+    ]
+  ],
+  [
+    "8,0,3,2,8,3,9,4,10,2,5",
+    [
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-7qkxeo"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-120wwe6"
+      }
+    ]
+  ],
+  [
+    "8,5,2,9,3,8,2,7,1,6,0",
+    [
+      {
+        "seed": 5202,
+        "kind": "train_local",
+        "id": "task-1i4l9tr"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-2u2bv0"
+      }
+    ]
+  ],
+  [
+    "4,6,4,4,4,4,4,10,1,6,5",
+    [
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-bgu7yg"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-1570cfu"
+      }
+    ]
+  ],
+  [
+    "4,6,4,1,5,6,1,10,4,4,5",
+    [
+      {
+        "seed": 5202,
+        "kind": "train_composition",
+        "id": "task-wtxrgx"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-55x93x"
+      }
+    ]
+  ],
+  [
+    "4,6,8,7,0,4,8,0,8,5,2",
+    [
+      {
+        "seed": 5202,
+        "kind": "development",
+        "id": "task-b9lqy3"
+      },
+      {
+        "seed": 5204,
+        "kind": "development",
+        "id": "task-1780shu"
+      }
+    ]
+  ],
+  [
+    "1,7,0,0,3,8,8,3,0,0,7",
+    [
+      {
+        "seed": 5202,
+        "kind": "new_composition",
+        "id": "task-54n0kk"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_composition",
+        "id": "task-9rnxo6"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_composition",
+        "id": "task-1uy1zri"
+      }
+    ]
+  ],
+  [
+    "6,1,8,1,0,2,2,0,1,8,1",
+    [
+      {
+        "seed": 5202,
+        "kind": "new_composition",
+        "id": "task-fx0ecz"
+      },
+      {
+        "seed": 5203,
+        "kind": "new_composition",
+        "id": "task-173l4m2"
+      },
+      {
+        "seed": 5211,
+        "kind": "new_composition",
+        "id": "task-1bguspe"
+      }
+    ]
+  ],
+  [
+    "2,6,7,5,0,3,3,0,5,7,6",
+    [
+      {
+        "seed": 5202,
+        "kind": "new_composition",
+        "id": "task-9e0fh9"
+      },
+      {
+        "seed": 5203,
+        "kind": "new_composition",
+        "id": "task-imv71j"
+      },
+      {
+        "seed": 5204,
+        "kind": "new_composition",
+        "id": "task-x90oh8"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_composition",
+        "id": "task-1rawyfp"
+      }
+    ]
+  ],
+  [
+    "6,8,8,2,1,4,4,1,2,8,8",
+    [
+      {
+        "seed": 5202,
+        "kind": "new_composition",
+        "id": "task-y2u048"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_composition",
+        "id": "task-pbsqu0"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_composition",
+        "id": "task-1s4te6c"
+      }
+    ]
+  ],
+  [
+    "1,1,2,2,5,1,2,5,9,1,4",
+    [
+      {
+        "seed": 5202,
+        "kind": "heldout_structure",
+        "id": "task-jglpxz"
+      },
+      {
+        "seed": 5207,
+        "kind": "heldout_structure",
+        "id": "task-few5um"
+      },
+      {
+        "seed": 5209,
+        "kind": "heldout_structure",
+        "id": "task-14p7uwc"
+      }
+    ]
+  ],
+  [
+    "2,2,3,3,6,6,3,6,1,4,2",
+    [
+      {
+        "seed": 5202,
+        "kind": "heldout_structure",
+        "id": "task-ws5q16"
+      },
+      {
+        "seed": 5203,
+        "kind": "heldout_structure",
+        "id": "task-8kbpow"
+      }
+    ]
+  ],
+  [
+    "5,5,6,6,4,5,6,4,3,6,2",
+    [
+      {
+        "seed": 5202,
+        "kind": "heldout_structure",
+        "id": "task-32san5"
+      },
+      {
+        "seed": 5206,
+        "kind": "heldout_structure",
+        "id": "task-1pxv3xy"
+      }
+    ]
+  ],
+  [
+    "3,3,4,4,3,6,3,4,7,0,3",
+    [
+      {
+        "seed": 5202,
+        "kind": "heldout_structure",
+        "id": "task-d7l6fg"
+      },
+      {
+        "seed": 5203,
+        "kind": "heldout_structure",
+        "id": "task-zvctqa"
+      },
+      {
+        "seed": 5205,
+        "kind": "heldout_structure",
+        "id": "task-jjejse"
+      }
+    ]
+  ],
+  [
+    "2,4,3,7,0,4,7,1,5,9,0",
+    [
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-1mtcjpr"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-15sfdvl"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-z7jfum"
+      }
+    ]
+  ],
+  [
+    "3,4,0,0,3,0,3,1,4,0,1",
+    [
+      {
+        "seed": 5203,
+        "kind": "train_local",
+        "id": "task-1h2x8t5"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-6i0d6u"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-40v8r6"
+      }
+    ]
+  ],
+  [
+    "6,7,7,1,1,7,8,4,6,3,1",
+    [
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-1jmulso"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-118wuqf"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-1szzua5"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_composition",
+        "id": "task-lna0y8"
+      }
+    ]
+  ],
+  [
+    "7,8,6,6,7,7,6,4,1,8,3",
+    [
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-1mf8nm4"
+      },
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-fma1o1"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-r6qn3y"
+      }
+    ]
+  ],
+  [
+    "5,7,5,5,5,5,5,0,2,7,6",
+    [
+      {
+        "seed": 5203,
+        "kind": "train_composition",
+        "id": "task-14vga68"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-1gwb6gu"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-i3fcey"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-1u1milm"
+      }
+    ]
+  ],
+  [
+    "0,2,4,0,4,3,1,0,0,2,4",
+    [
+      {
+        "seed": 5203,
+        "kind": "new_parameter",
+        "id": "task-c4uw03"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_parameter",
+        "id": "task-g4qnok"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_parameter",
+        "id": "task-oskqvc"
+      }
+    ]
+  ],
+  [
+    "1,0,0,6,0,2,10,4,0,4,6",
+    [
+      {
+        "seed": 5203,
+        "kind": "new_parameter",
+        "id": "task-r6w3ot"
+      },
+      {
+        "seed": 5204,
+        "kind": "new_parameter",
+        "id": "task-11j0aif"
+      }
+    ]
+  ],
+  [
+    "2,0,8,5,2,10,7,4,1,5,9",
+    [
+      {
+        "seed": 5203,
+        "kind": "new_parameter",
+        "id": "task-kze5go"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_parameter",
+        "id": "task-dbikje"
+      }
+    ]
+  ],
+  [
+    "7,10,2,1,7,2,8,3,9,1,4",
+    [
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-bh4ak2"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-zu0raa"
+      },
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-1n70w5"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-1mwf8o1"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-kr72kz"
+      }
+    ]
+  ],
+  [
+    "2,3,8,10,1,3,5,7,9,0,1",
+    [
+      {
+        "seed": 5204,
+        "kind": "train_local",
+        "id": "task-tvm4oz"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-15ea42h"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-pk9wg0"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-jcgv0"
+      }
+    ]
+  ],
+  [
+    "5,6,4,10,1,6,10,2,4,5,1",
+    [
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-18fm6r9"
+      },
+      {
+        "seed": 5205,
+        "kind": "train_composition",
+        "id": "task-1r8mxoq"
+      },
+      {
+        "seed": 5206,
+        "kind": "train_local",
+        "id": "task-59fsz0"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-1319s88"
+      }
+    ]
+  ],
+  [
+    "4,5,5,10,10,5,6,2,4,1,10",
+    [
+      {
+        "seed": 5204,
+        "kind": "train_composition",
+        "id": "task-1cwysvj"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-105ix97"
+      }
+    ]
+  ],
+  [
+    "1,10,0,5,10,2,9,3,0,8,5",
+    [
+      {
+        "seed": 5204,
+        "kind": "new_parameter",
+        "id": "task-1n7ns3h"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_parameter",
+        "id": "task-1i2mfk6"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_parameter",
+        "id": "task-1trl2tt"
+      }
+    ]
+  ],
+  [
+    "2,9,3,8,2,7,1,6,0,8,5",
+    [
+      {
+        "seed": 5204,
+        "kind": "new_parameter",
+        "id": "task-1jngh88"
+      },
+      {
+        "seed": 5211,
+        "kind": "new_parameter",
+        "id": "task-ggdkpn"
+      }
+    ]
+  ],
+  [
+    "8,3,10,9,5,4,4,5,9,10,3",
+    [
+      {
+        "seed": 5204,
+        "kind": "new_composition",
+        "id": "task-1ya5uv5"
+      },
+      {
+        "seed": 5205,
+        "kind": "new_composition",
+        "id": "task-19nbjzh"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_composition",
+        "id": "task-18i39b8"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_composition",
+        "id": "task-10y8nx9"
+      },
+      {
+        "seed": 5211,
+        "kind": "new_composition",
+        "id": "task-1lj5tsz"
+      }
+    ]
+  ],
+  [
+    "0,4,5,6,9,1,1,9,6,5,4",
+    [
+      {
+        "seed": 5204,
+        "kind": "new_composition",
+        "id": "task-13agmpq"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_composition",
+        "id": "task-1hm79e7"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_composition",
+        "id": "task-8cyuoo"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_composition",
+        "id": "task-11nif83"
+      }
+    ]
+  ],
+  [
+    "4,4,5,5,8,4,5,8,3,6,7",
+    [
+      {
+        "seed": 5204,
+        "kind": "heldout_structure",
+        "id": "task-1ciio95"
+      },
+      {
+        "seed": 5207,
+        "kind": "heldout_structure",
+        "id": "task-1s5dcaj"
+      }
+    ]
+  ],
+  [
+    "2,8,1,10,7,2,1,9,3,3,0",
+    [
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-1qvm5u7"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-tn6ds9"
+      }
+    ]
+  ],
+  [
+    "4,6,8,7,0,4,8,1,5,9,2",
+    [
+      {
+        "seed": 5205,
+        "kind": "train_local",
+        "id": "task-15vvtt0"
+      },
+      {
+        "seed": 5211,
+        "kind": "train_local",
+        "id": "task-l8kuy9"
+      }
+    ]
+  ],
+  [
+    "3,3,7,7,3,6,5,0,2,7,0",
+    [
+      {
+        "seed": 5205,
+        "kind": "new_parameter",
+        "id": "task-1uhklnt"
+      },
+      {
+        "seed": 5206,
+        "kind": "new_parameter",
+        "id": "task-1vh92az"
+      }
+    ]
+  ],
+  [
+    "2,2,6,6,2,5,4,10,1,6,10",
+    [
+      {
+        "seed": 5205,
+        "kind": "new_parameter",
+        "id": "task-rtwe7o"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_parameter",
+        "id": "task-1y01jvd"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_parameter",
+        "id": "task-1jw28z3"
+      }
+    ]
+  ],
+  [
+    "1,5,0,7,5,2,0,5,0,4,7",
+    [
+      {
+        "seed": 5205,
+        "kind": "new_parameter",
+        "id": "task-d2wssj"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_parameter",
+        "id": "task-x4rx11"
+      },
+      {
+        "seed": 5210,
+        "kind": "new_parameter",
+        "id": "task-czbkqv"
+      }
+    ]
+  ],
+  [
+    "2,2,3,3,2,5,2,3,6,10,2",
+    [
+      {
+        "seed": 5205,
+        "kind": "heldout_structure",
+        "id": "task-1p5ois0"
+      },
+      {
+        "seed": 5210,
+        "kind": "heldout_structure",
+        "id": "task-noizfo"
+      }
+    ]
+  ],
+  [
+    "3,3,5,1,1,3,1,4,5,3,1",
+    [
+      {
+        "seed": 5206,
+        "kind": "train_composition",
+        "id": "task-6t3bds"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_composition",
+        "id": "task-13rklvp"
+      }
+    ]
+  ],
+  [
+    "1,3,0,9,3,4,1,5,0,5,9",
+    [
+      {
+        "seed": 5206,
+        "kind": "new_parameter",
+        "id": "task-1ym8klx"
+      },
+      {
+        "seed": 5207,
+        "kind": "new_parameter",
+        "id": "task-103hof6"
+      }
+    ]
+  ],
+  [
+    "4,6,2,0,6,9,9,6,0,2,6",
+    [
+      {
+        "seed": 5206,
+        "kind": "new_composition",
+        "id": "task-kszrky"
+      },
+      {
+        "seed": 5208,
+        "kind": "new_composition",
+        "id": "task-f4w1fa"
+      }
+    ]
+  ],
+  [
+    "4,4,5,5,2,2,5,2,1,4,4",
+    [
+      {
+        "seed": 5206,
+        "kind": "heldout_structure",
+        "id": "task-p0xyu5"
+      },
+      {
+        "seed": 5209,
+        "kind": "heldout_structure",
+        "id": "task-dhrr29"
+      }
+    ]
+  ],
+  [
+    "4,4,5,5,7,7,4,5,5,2,7",
+    [
+      {
+        "seed": 5206,
+        "kind": "heldout_structure",
+        "id": "task-1hym3x4"
+      },
+      {
+        "seed": 5211,
+        "kind": "heldout_structure",
+        "id": "task-1tzjjy2"
+      }
+    ]
+  ],
+  [
+    "4,8,1,10,7,4,1,9,6,3,0",
+    [
+      {
+        "seed": 5207,
+        "kind": "train_local",
+        "id": "task-1bqu0gw"
+      },
+      {
+        "seed": 5208,
+        "kind": "train_local",
+        "id": "task-1623ie8"
+      }
+    ]
+  ],
+  [
+    "7,6,9,10,7,9,5,6,1,10,1",
+    [
+      {
+        "seed": 5207,
+        "kind": "train_composition",
+        "id": "task-s3sevb"
+      },
+      {
+        "seed": 5209,
+        "kind": "train_composition",
+        "id": "task-17elhtv"
+      }
+    ]
+  ],
+  [
+    "1,5,9,1,9,3,3,0,0,4,7",
+    [
+      {
+        "seed": 5207,
+        "kind": "new_parameter",
+        "id": "task-1dt69cf"
+      },
+      {
+        "seed": 5209,
+        "kind": "new_parameter",
+        "id": "task-18d2ymo"
+      }
+    ]
+  ],
+  [
+    "3,3,4,4,1,3,4,1,0,3,10",
+    [
+      {
+        "seed": 5207,
+        "kind": "heldout_structure",
+        "id": "task-h6vefe"
+      },
+      {
+        "seed": 5208,
+        "kind": "heldout_structure",
+        "id": "task-s220dh"
+      },
+      {
+        "seed": 5211,
+        "kind": "heldout_structure",
+        "id": "task-xva7t3"
+      }
+    ]
+  ],
+  [
+    "2,2,3,3,6,2,3,6,0,7,5",
+    [
+      {
+        "seed": 5208,
+        "kind": "heldout_structure",
+        "id": "task-5hlqx8"
+      },
+      {
+        "seed": 5210,
+        "kind": "heldout_structure",
+        "id": "task-u197wv"
+      }
+    ]
+  ],
+  [
+    "4,4,5,5,2,4,5,2,1,4,0",
+    [
+      {
+        "seed": 5208,
+        "kind": "heldout_structure",
+        "id": "task-3b0iou"
+      },
+      {
+        "seed": 5209,
+        "kind": "heldout_structure",
+        "id": "task-1cal4dz"
+      }
+    ]
+  ],
+  [
+    "3,5,7,6,10,3,7,0,4,8,1",
+    [
+      {
+        "seed": 5209,
+        "kind": "train_local",
+        "id": "task-12x4zmt"
+      },
+      {
+        "seed": 5210,
+        "kind": "train_local",
+        "id": "task-lhdf3r"
+      }
+    ]
+  ],
+  [
+    "3,3,4,4,5,1,3,4,3,1,5",
+    [
+      {
+        "seed": 5209,
+        "kind": "heldout_structure",
+        "id": "task-22r9fc"
+      },
+      {
+        "seed": 5210,
+        "kind": "heldout_structure",
+        "id": "task-1az3n15"
+      }
+    ]
+  ],
+  [
+    "3,9,5,2,0,10,10,0,2,5,9",
+    [
+      {
+        "seed": 5210,
+        "kind": "new_composition",
+        "id": "task-165ced8"
+      },
+      {
+        "seed": 5211,
+        "kind": "new_composition",
+        "id": "task-1jnkku7"
+      }
+    ]
+  ]
+]
