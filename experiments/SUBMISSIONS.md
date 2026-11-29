@@ -2,9 +2,13 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新总任务 · EXP-004 / TIRP（尚无新实测）
+## 最新进行中研究 · EXP-004 W00/C01
 
-[综合机制验证与自生长研究](EXP-004/MASTER-PLAN.md) · [机制矩阵](EXP-004/MECHANISM-MATRIX.md) · [完整性协议](EXP-004/INTEGRITY-PROTOCOL.md) · [初始账本](EXP-004/MECHANISM-LEDGER.json)。12个工作包覆盖H1–H8/Q1–Q4，优先修复RA科学缺陷、真实能力、信任/MRA及价值，后续探索/LAU/新问题/协同/连续性/CART/分布式/冻结模型按门槛执行。用户将交接小荔枝；目前未实际派发或运行，正式确认仍未授权。
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/074ba6acc06e5e68bb0f24d1d3f4b423dfa9fa15/experiments/EXP-004/runs-and-research/PROGRESS.md) · [主研究室阶段检查](EXP-004/W00-C01-PROGRESS-REVIEW.md)。部分测量构念实跑、历史复核及自主C01实验；同槽命名与内联一致，前置/后置交换歧义对错，含获取成本不优于平坦。本轮仅E1固定合成诊断，RA真实新族复验及W01/W02仍未运行，E5未授权；不合并草稿。
+
+## EXP-004 / TIRP 总任务
+
+[综合机制验证与自生长研究](EXP-004/MASTER-PLAN.md) · [机制矩阵](EXP-004/MECHANISM-MATRIX.md) · [完整性协议](EXP-004/INTEGRITY-PROTOCOL.md) · [初始账本](EXP-004/MECHANISM-LEDGER.json)。12个工作包覆盖H1–H8/Q1–Q4，优先修复RA科学缺陷、真实能力、信任/MRA及价值，后续探索/LAU/新问题/协同/连续性/CART/分布式/冻结模型按门槛执行。用户将交接小荔枝；已获进行中研究提交，见上方；正式确认仍未授权。
 
 ## 最新实验 · RA-DEV-001 提交待审
 
