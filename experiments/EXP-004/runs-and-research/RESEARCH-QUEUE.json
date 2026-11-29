@@ -32,16 +32,17 @@
     },
     {
       "id": "TRUST-DRIFT",
-      "priority": 0,
-      "status": "analysis-complete-run-planned",
+      "priority": 2,
+      "status": "reviewed-E2-limited",
       "why": "独立向下信任，判别成熟版本缓存而非证明复用更强",
       "deps": [
         "W02 合同输入/请求与合法反馈等信息",
         "已验证的独立计量与终评路径"
       ],
       "draft": "W02/REGISTRATION-DRAFT.md",
-      "next": "比较普通缓存/租约的行为等价，分别评估定期探测与信息价值探测；分别记成本、独立正确、误用、拒绝。",
-      "derivation": "W02/TRUST-AND-OBSERVABILITY.md"
+      "next": "保留普通缓存；有价值的新问题是未来相关性下的合法证据寿命与净决策价值，需与等成本普通方法对照，不再重复当前四步策略。",
+      "derivation": "W02/TRUST-AND-OBSERVABILITY.md",
+      "result": "cycles/C03-trust-probes/CYCLE-REPORT.md"
     },
     {
       "id": "OTHER",
@@ -55,7 +56,7 @@
     },
     {
       "id": "ALIGN-COMPOSE",
-      "priority": 1,
+      "priority": 0,
       "status": "planned",
       "question": "只从合法对齐见证学习跨不同图编码的角色映射，能否比普通关系连接/视图缓存，在固定预算内完成训练未见的再抽象合同？",
       "why": "C02 同语法热冷覆盖完全相同；真正的新信息可能隐藏在跨表示协议而非预计算",
@@ -64,7 +65,8 @@
         "独立评估器",
         "等信息的普通对齐算法与完整获取账"
       ],
-      "prior": "cycles/C02-relational-composition/CYCLE-REPORT.md"
+      "prior": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "next": "先做不同基数的商表示转移与普通分区细化、目标独立基线；零见证存在相互矛盾解释必须拒答，不能给对应表或测试标签。"
     }
   ]
 }

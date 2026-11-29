@@ -41,3 +41,6 @@ test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
 
 ## C02-A02
 在冻结 `a9de49e134fb5669647e9eee4a939c29d478bb69` 的两个独立工作树分别运行 `timeout 25s python experiments/EXP-004/runs-and-research/cycles/C02-relational-composition/controller.py | gzip -n | head -c 524288`（启用 pipefail，达到上限即无效）；每个压缩流校验后最多解压 2097152 字节且拒绝等于上限。保存为 primary.json/replay.json 后运行同目录的 `python audit.py primary.json replay.json`。要求 Linux 有登记对应的 bubblewrap、libseccomp、隔离 Python；不要用取消隔离凑通过。检查历史成品时用 `base64 -d results/primary-a02.json.gz.b64 | gzip -cd > primary.json`，replay 类似，然后复算并核对结果元数据中的 SHA-256。
+
+## C03
+在冻结 `bcb6ead88ea2f19c783b08a4ea91b95336b61660` 的两个干净工作树分别运行 `timeout 40s python experiments/EXP-004/runs-and-research/cycles/C03-trust-probes/controller.py | gzip -n | head -c 524288`（启用 pipefail）。校验 gzip，撤掉压缩后写入 4 MiB 有界文件并拒绝达到上限；运行 `python audit.py primary.json replay.json`。或将归档各 `*.json.gz.b64` 用 `base64 -d | gzip -cd` 复原并对照元数据 SHA-256。需要 W00 已登记版本的隔离工具。不把重放当独立世界。

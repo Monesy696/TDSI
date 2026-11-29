@@ -3,34 +3,81 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
-  "run": "C02-A02",
-  "phase": "reviewed-E2-local-contract",
-  "prior_checkpoint": "074ba6acc06e5e68bb0f24d1d3f4b423dfa9fa15",
-  "frozen_code": "72b7015c0494be7760ea72331dd56d6877e87b5f",
-  "transport_freeze": "a9de49e134fb5669647e9eee4a939c29d478bb69",
+  "run": "C03",
+  "phase": "reviewed-limited-E2",
+  "frozen_code": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
+  "prior_result_checkpoint": "e68693dd313413c03e4e40b5b1fb6660c637565b",
+  "result": "cycles/C03-trust-probes/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "03cafadff2c6c9f2356b0ae75378b76c644fbfeb0f4d8de7eb48fca7c1d1b496",
-    "replay.json": "aaeed1108d1b9cd7599c67947ead2222e4647c2d4610fc137c4403df2500c557",
-    "audit.json": "3c9660c0e5a3422eae94b0714bd3f95aec6affa69d266b3db56d7e435e1236ce"
+    "primary.json": "370e47e1a88bb25dc5493b6057526aafa075b00ba1f7e45455643866e1bb5788",
+    "replay.json": "75cd671ab9660fd6693646889bc54427f2c3a7d38fac0a975f414958ebe493d9",
+    "audit.json": "aa1984d5f1d17528fe0ffb8d40cc47b6a9d5de117f9245e3a90e5a92f5442dcd"
   },
-  "snapshot_sha256": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802",
-  "actual_resource": {
-    "attempts": 3,
-    "valid_runs": 2,
-    "failed_output": 1,
-    "outcomes_per_valid_run": 12,
-    "external_points_per_valid_run": 729,
-    "physical_seconds": [
-      1.3593546209999658,
-      1.2445506949999299
-    ],
-    "per_arm_model_cost": {
-      "cold": 3382,
-      "demand": 5713,
-      "indexed": 5904
+  "resource": {
+    "actual_runs": 2,
+    "paired_worlds_per_run": 12,
+    "opportunities_per_arm": 648,
+    "max_budget_per_world_arm": 1250,
+    "physical": {
+      "primary": {
+        "started_utc": "2026-11-29T16:06:31Z",
+        "pipeline_code": 0,
+        "stderr_bytes": 0,
+        "child_rss_kib": 11244,
+        "controller_rss_kib": 16128,
+        "cpu_s": 0.484201,
+        "wall_s": 1.9406523570000331
+      },
+      "replay": {
+        "started_utc": "2026-11-29T16:06:33Z",
+        "pipeline_code": 0,
+        "stderr_bytes": 0,
+        "child_rss_kib": 11244,
+        "controller_rss_kib": 16000,
+        "cpu_s": 0.401427,
+        "wall_s": 1.7606492319999916
+      }
     },
-    "note": "Model arms share actual training; do not sum modeled virtual arms as physical consumption."
+    "outcomes": {
+      "cache": {
+        "correct": 578,
+        "fast": 432,
+        "loss": 1950,
+        "safe": 216,
+        "total_objective": 6654,
+        "work": 4704,
+        "wrong": 70
+      },
+      "lease": {
+        "correct": 578,
+        "fast": 432,
+        "loss": 1950,
+        "safe": 216,
+        "total_objective": 6654,
+        "work": 4704,
+        "wrong": 70
+      },
+      "periodic": {
+        "correct": 593,
+        "fast": 423,
+        "loss": 1620,
+        "probe": 72,
+        "safe": 225,
+        "total_objective": 6945,
+        "work": 5325,
+        "wrong": 55
+      },
+      "value": {
+        "correct": 606,
+        "fast": 351,
+        "loss": 1258,
+        "probe": 72,
+        "safe": 297,
+        "total_objective": 7735,
+        "work": 6477,
+        "wrong": 42
+      }
+    }
   },
-  "result": "cycles/C02-relational-composition/CYCLE-REPORT.md",
-  "next": "独立推进信任：先盲测等价版本缓存和租约在公开变更/静默漂移的行为，再以固定成本检验合法探测能否支持安全向上探索。抽象改测跨关系编码的对齐与再次组合，不重做急切物化。"
+  "next": "下一批推进 ALIGN-COMPOSE 的跨编码见证与抽象合同；信任的结果保留，后续只在能分离真实证据寿命/选择成本和独立探索收益时登记新预测。"
 }

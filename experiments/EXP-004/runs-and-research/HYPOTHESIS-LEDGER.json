@@ -98,6 +98,22 @@
         "W02/TRUST-AND-OBSERVABILITY.md"
       ],
       "prediction": "键与反馈一一相同时缓存与租约行动等价。改变合法观测才可能打破沉默漂移下不可区分性；比较探测净值。"
+    },
+    {
+      "id": "C03-H-TRUST-PROBE",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "not-supported",
+      "registration": "cycles/C03-trust-probes/REGISTRATION.md",
+      "result": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+      "freeze": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
+      "prediction": "等查询机会且不增加错数下，条件决策价值分配降低综合目标至少 5%。",
+      "result_summary": "少错 13/648，但综合目标 +790（+11.38%）；匹配缓存/租约轨迹完全一致。未发现能力扩张。"
     }
   ]
 }

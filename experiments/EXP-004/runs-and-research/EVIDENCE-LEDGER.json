@@ -440,6 +440,15 @@
       "report": "cycles/C02-relational-composition/CYCLE-REPORT.md",
       "raw": "cycles/C02-relational-composition/results/primary-a02.json.gz.b64",
       "scope": "Synthetic typed composed contract; no benefit vs cold; eager proxy +191 vs ordinary demand memo."
+    },
+    {
+      "id": "C03",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
+      "report": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+      "raw": "cycles/C03-trust-probes/results/primary.json.gz.b64",
+      "scope": "fixed synthetic operating contract, ordinary cache and lease equivalent; fewer wrong outputs, larger proxy total objective"
     }
   ]
 }

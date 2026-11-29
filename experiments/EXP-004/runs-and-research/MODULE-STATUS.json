@@ -16,9 +16,11 @@
     "W00-GATE-002",
     "EXP004-W00-S4-DEV001",
     "C01",
-    "C02-A02"
+    "C02-A02",
+    "C03"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
-  "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md"
+  "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
+  "W02LatestDiagnostic": "cycles/C03-trust-probes/CYCLE-REPORT.md"
 }
