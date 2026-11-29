@@ -1,6 +1,6 @@
 # 研究路线
 
-集中式 [TDSI-Core 试运行](core/results/pilot/REPORT.md)已经完成。当前优先验证 EXP-001-R1，详细边界见[研究检查点](RESEARCH_STATE.md)。
+集中式 [TDSI-Core 试运行](core/results/pilot/REPORT.md)已经完成。当前 [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md) 已发布，先核对工程版本，再执行 EXP-002-A（原 EXP-001-R1）。后续关联检索、抽象去重与 LAU 试验分别验证。详见[当前研究断点](CURRENT_STATE.md)。
 
 | 阶段 | 进入条件与工作 | 退出证据 |
 | --- | --- | --- |

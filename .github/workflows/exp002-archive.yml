@@ -1,4 +1,5 @@
 name: EXP-002 preserve original artifact bytes
+# Reconciled main 2b7170f886b5dc0e9fecf590cfbe91ef10a0eded before retrying archival freshness.
 on:
   push:
     branches: ['research/exp002-20261129']
