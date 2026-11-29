@@ -1,0 +1,25 @@
+name: Verify M1 DEV-002 archived results
+on:
+  push:
+    branches: [research/exp003-m1-dev002]
+    paths: ['.github/workflows/verify-m1-dev002.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit archived paths, contracts, ledgers and provenance
+        run: node experiments/EXP-003/m1-dev002/verify-archive.mjs experiments/EXP-003/m1-dev002/runs/run-46246335371-1 | tee "$RUNNER_TEMP/m1-audit.json"
+      - name: Check the published chart
+        run: |
+          node experiments/EXP-003/m1-dev002/chart.mjs experiments/EXP-003/m1-dev002/runs/run-46246335371-1/summary.json "$RUNNER_TEMP/budget-curves.svg"
+          cmp experiments/EXP-003/m1-dev002/budget-curves.svg "$RUNNER_TEMP/budget-curves.svg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m1-dev002-audit
+          path: ${{ runner.temp }}/m1-audit.json
