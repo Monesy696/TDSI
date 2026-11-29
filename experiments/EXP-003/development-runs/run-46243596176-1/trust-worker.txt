@@ -1,0 +1,1 @@
+trust 7040 runs {"userCPUTime":3608732,"systemCPUTime":674762,"maxRSS":1772784,"sharedMemorySize":0,"unsharedDataSize":0,"unsharedStackSize":0,"minorPageFault":452681,"majorPageFault":10,"swappedOut":0,"fsRead":232,"fsWrite":42120,"ipcSent":0,"ipcReceived":0,"signalsCount":0,"voluntaryContextSwitches":2081,"involuntaryContextSwitches":130}

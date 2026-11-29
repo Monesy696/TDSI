@@ -1,0 +1,71 @@
+{
+  "commit": "97565cf0f3e992a1618ecd7f4580a9ea3235dde7",
+  "command": [
+    "/opt/hostedtoolcache/node/22.23.5/x64/bin/node",
+    "/home/runner/work/TDSI/TDSI/experiments/EXP-003/dev/run.mjs",
+    "experiments/EXP-003/development-runs/run-46243596176-1"
+  ],
+  "node": "v22.23.5",
+  "platform": "linux",
+  "arch": "x64",
+  "config": {
+    "stage": "public development",
+    "trustSeeds": [
+      3300,
+      3301,
+      3302,
+      3303,
+      3304,
+      3305,
+      3306,
+      3307,
+      3308,
+      3309,
+      3310,
+      3311,
+      3312,
+      3313,
+      3314,
+      3315,
+      3316,
+      3317,
+      3318,
+      3319
+    ],
+    "mSeeds": [
+      3400,
+      3401,
+      3402,
+      3403,
+      3404,
+      3405,
+      3406,
+      3407,
+      3408,
+      3409,
+      3410,
+      3411
+    ],
+    "trustCaps": [
+      180,
+      360,
+      720,
+      1200
+    ],
+    "mCaps": [
+      3000,
+      15000,
+      60000
+    ],
+    "evaluator": "same-author independent implementations; synthetic and public",
+    "confirmation": false
+  },
+  "inputHashes": {
+    "REGISTRATION.md": "d1b26ec467736d4ec6a096ea64795349217ab8d26b319bf166be675b607e88b8",
+    "config.json": "2466f8585f991bec79ac92b3d5d1d5458333210d912677a532e1e404e816d8d0",
+    "mra.mjs": "0be64ab4c9dfbe0f754b256f1b24558ee06c51f57c35b87ecec134e25b449d87",
+    "run.mjs": "595719353a57b0a0636aaa66fcce5c3309e22a630d6ce205dd5f972ea23b0178",
+    "test.mjs": "dde150f7ff2f2b0c56ad2eb50db985d1674e082267279b0a2c71593af880ca28",
+    "trust.mjs": "36ba229f247b8684238c913a27a1caed681d250abc367dde18ed85ecd20d69b1"
+  }
+}
