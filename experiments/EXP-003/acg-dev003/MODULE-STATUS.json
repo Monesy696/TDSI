@@ -1,0 +1,108 @@
+{
+  "task": "EXP-003-M1-DEV-003 / ACG",
+  "branch": "research/exp003-acg-dev003",
+  "entry_main": "756356189affe67a0e51602d9c493047427df56c",
+  "date": "2026-11-29",
+  "environment": {
+    "os": "linux x64 (cloud, 2 vCPU / 4 GB)",
+    "node": "v22.23.4",
+    "python": "3.12.11",
+    "paid_compute": false
+  },
+  "evidence_class": "development diagnostics; no confirmatory experiments; theory version unchanged (4.0 / 4.1-4.3)",
+  "modules": {
+    "ACG-0": {
+      "status": "complete",
+      "runs": [
+        "acg0-rerun-full (432/432)",
+        "smoke rerun"
+      ],
+      "report": "acg-0/ACG-0-AUDIT.md",
+      "result": "all deterministic fields reproduce with 0 differences; frozen tests 5/5; no blocker for ACG-1"
+    },
+    "ACG-1": {
+      "status": "complete",
+      "runs": [
+        "acg1-intervention",
+        "acg1-learn (96)"
+      ],
+      "report": "acg-1/CAUSAL-REPORT.md",
+      "result": "L2 direct calls have zero held-out effect (on==off==flat pass sets); R1-A +0.58 [-0.25,1.50]; gain is candidate re-ordering, not L2 invocation"
+    },
+    "ACG-2": {
+      "status": "complete",
+      "runs": [
+        "acg2-contracts"
+      ],
+      "report": "acg-2/CONTRACT-REPORT.md",
+      "result": "behaviour tables verifiable (1347 bindings, 0 mismatch) but independent applicability precision ~0.50 with irreducible sample-consistent errors; explicit region contracts add no value"
+    },
+    "ACG-3": {
+      "status": "complete",
+      "runs": [
+        "acg3-routing"
+      ],
+      "report": "acg-3/ROUTING-REPORT.md",
+      "result": "full enumeration remains coverage ceiling; relevance routing loses 53/242 but is robust to library growth (all: 26.5%->14.6% when doubled); index saves 92% routing cost only"
+    },
+    "ACG-4": {
+      "status": "complete_with_blocker",
+      "runs": [
+        "acg4-retention (132)",
+        "acg4-retention-v1-failed (12 failures kept)"
+      ],
+      "report": "acg-4/VALUE-REPORT.md",
+      "result": "local MDL overestimates 47/96 entries; expected-net-value rule retains 0/444 validated candidates; library value is search-cost saving, not description length; mdl-F +3.67 [3.17,4.25] at +14% cost",
+      "blockers": [
+        "LAU latent retention untestable: value criterion rejects all wake-ups (0 admitted in 132 runs)"
+      ]
+    },
+    "ACG-5": {
+      "status": "complete",
+      "runs": [
+        "acg5-growth (84, v2 capacity fix)",
+        "acg5-verify (84, bitwise deterministic match)",
+        "acg5-growth-v1-cap16-deviation (kept)"
+      ],
+      "report": "acg-5/GROWTH-REPORT.md",
+      "result": "domain 2: exact skill library beats parameterised anti-unification (E-F +2.67 [1.33,4.00] at -15% cost; R1-E -1.33 [-2.92,0]); cross-domain candidates 0/556; no compounding growth; shared library retains old capability (6.17/19)"
+    },
+    "ACG-6": {
+      "status": "blocked",
+      "runs": [],
+      "report": "acg-6/BLOCKED.md",
+      "result": "all four preconditions fail (unreliable applicability evaluation, unreliable value ledger, no stable positive abstraction factor, saveable re-verification cost <1%); 2x2 not run"
+    }
+  },
+  "hypotheses_status": {
+    "verified_positive": [
+      "library vs flat net coverage gain in both domains at equal solver/budget (D1 +3.67, D2 +2.67)",
+      "behaviour-table prefilter cuts probe cost ~250x on directly-nominated tasks",
+      "relation index cuts routing cost 92% with unchanged selection",
+      "shared two-domain library without catastrophic forgetting"
+    ],
+    "verified_negative": [
+      "L2 invocation contributes zero held-out coverage (D1)",
+      "recursive re-abstraction adds no verified coverage (D1 R1-R0 +0.58 [-0.25,1.50]; D2 -0.92 [-2.33,0.17])",
+      "explicit region contracts add no precision/recall value",
+      "relevance-based candidate reduction loses coverage vs full enumeration",
+      "MDL/local-delta-bits predicts entry value poorly; expected-net-value (bits) rule retains nothing",
+      "multi-batch compounding growth absent in 3-batch streams (both domains)",
+      "parameterised anti-unification loses to exact skill library in sparse-example domain"
+    ],
+    "unverified": [
+      "LAU latent value and re-awakening",
+      "trust x abstraction synergy",
+      "cross-structural transfer (needs shared type/representation layer)",
+      "value function crediting search-cost savings",
+      "applicability judgement with precision >=0.9 on held-out tasks"
+    ]
+  },
+  "next_stage_recommendations": [
+    "build a value ledger that credits search-cost savings and test retention rules against it (unblocks ACG-4 LAU and ACG-6)",
+    "design an applicability verifier with active counterexample queries to push precision above 0.9",
+    "third domain sharing a representation layer with an existing one to make cross-structural transfer testable",
+    "drift world with periodic re-verification to create a measurable target for trust savings",
+    "keep exact skill library and full enumeration as default strong baselines in every future arm"
+  ]
+}
