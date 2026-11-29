@@ -35,4 +35,6 @@
 
 | D-23 | 用户要求重新设计／主研究室执行决定 | EXP-003 分离 T1/T2 信任授权、M1 抽象及后续 T3/M2/G1 协同；合成机制诊断保留成本劣势、普通风险基线与原语可达性反例。暂不升级理论，不重写 EXP-002，正式终评仍待独立审查。 | [实际报告](../experiments/EXP-003/SMOKE-REPORT.md) · [任务书](../experiments/EXP-003/PROTOCOL-DRAFT.md) |
 
+| D-24 | 主研究室阶段性诊断 | EXP-003 首轮开发提交待审，显式授权的成本/风险权衡和预设抽象归纳的局限均保留。建议研究持久授权的净节省、真实组合依赖及自主结构归纳；未发布下一任务，不提高理论证据等级。 | [审查](../experiments/EXP-003/DEVELOPMENT-REVIEW.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
