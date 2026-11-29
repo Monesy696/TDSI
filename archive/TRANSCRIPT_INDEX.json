@@ -1,0 +1,781 @@
+{
+  "schema": "tdsi.transcript.index/1",
+  "created_date": "2026-11-29",
+  "source_base": "2b7170f886b5dc0e9fecf590cfbe91ef10a0eded",
+  "scope": "Inventory of source occurrences, not deduplicated conversations; coverage reflects the source's own designation. Do not interpret missing_in_this_source as global absence. Historical originals remain immutable.",
+  "files": [
+    {
+      "source_id": "S10",
+      "path": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "record_count": 6
+    },
+    {
+      "source_id": "S03",
+      "path": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "record_count": 5
+    },
+    {
+      "source_id": "S01",
+      "path": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "record_count": 5
+    },
+    {
+      "source_id": "S08",
+      "path": "sources/transcripts/engineering-phase.json",
+      "git_blob": "1b7b1deacc156dddea89f286c6a6bca3574fa624",
+      "reading_path": "sources/transcripts/engineering-phase.md",
+      "record_count": 3
+    },
+    {
+      "source_id": "S11",
+      "path": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "record_count": 9
+    }
+  ],
+  "stats": {
+    "visible_text": 15,
+    "headings_only": 4,
+    "missing": 2,
+    "excerpt": 14,
+    "full": 13,
+    "missing_in_this_source": 2,
+    "as_retrieved": 1,
+    "expanded_text": 1,
+    "retrieved_text": 3,
+    "visible_rendered_text": 1
+  },
+  "records": [
+    {
+      "record_id": "S10/origin-01",
+      "source_id": "S10",
+      "turn_id": "origin-01",
+      "topic": "从熟练动作追问信任",
+      "source_time": null,
+      "relative_order": 1,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/0/user_visible_text",
+          "length_utf16": 357
+        },
+        {
+          "role": "assistant",
+          "coverage": "visible_text",
+          "pointer": "/0/assistant_visible_text",
+          "length_utf16": 6464
+        }
+      ]
+    },
+    {
+      "record_id": "S10/origin-02",
+      "source_id": "S10",
+      "turn_id": "origin-02",
+      "topic": "为什么探索也需要信任",
+      "source_time": null,
+      "relative_order": 2,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/1/user_visible_text",
+          "length_utf16": 56
+        },
+        {
+          "role": "assistant",
+          "coverage": "visible_text",
+          "pointer": "/1/assistant_visible_text",
+          "length_utf16": 4790
+        }
+      ]
+    },
+    {
+      "record_id": "S10/origin-03",
+      "source_id": "S10",
+      "turn_id": "origin-03",
+      "topic": "向下压缩与向上扩展",
+      "source_time": null,
+      "relative_order": 3,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/2/user_visible_text",
+          "length_utf16": 426
+        },
+        {
+          "role": "assistant",
+          "coverage": "headings_only",
+          "pointer": "/2/assistant_visible_headings",
+          "length_utf16": null
+        }
+      ]
+    },
+    {
+      "record_id": "S10/origin-04",
+      "source_id": "S10",
+      "turn_id": "origin-04",
+      "topic": "顿悟、稳定与可塑性",
+      "source_time": null,
+      "relative_order": 4,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/3/user_visible_text",
+          "length_utf16": 703
+        },
+        {
+          "role": "assistant",
+          "coverage": "headings_only",
+          "pointer": "/3/assistant_visible_headings",
+          "length_utf16": null
+        }
+      ]
+    },
+    {
+      "record_id": "S10/origin-05",
+      "source_id": "S10",
+      "turn_id": "origin-05",
+      "topic": "CART、内部想象与认知连续性",
+      "source_time": null,
+      "relative_order": 5,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/4/user_visible_text",
+          "length_utf16": 967
+        },
+        {
+          "role": "assistant",
+          "coverage": "headings_only",
+          "pointer": "/4/assistant_visible_headings",
+          "length_utf16": null
+        }
+      ]
+    },
+    {
+      "record_id": "S10/origin-06",
+      "source_id": "S10",
+      "turn_id": "origin-06",
+      "topic": "多维递归抽象走向 4.0",
+      "source_time": null,
+      "relative_order": 6,
+      "source_file": "sources/transcripts/origin-recovered.json",
+      "git_blob": "f375b5f6a9015ac7dfd7278cdc45d3818a38ada3",
+      "reading_path": "sources/transcripts/origin-recovered.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "missing",
+          "pointer": null,
+          "length_utf16": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "headings_only",
+          "pointer": "/5/assistant_visible_headings",
+          "length_utf16": null
+        }
+      ]
+    },
+    {
+      "record_id": "S03/turn-01",
+      "source_id": "S03",
+      "turn_id": "turn-01",
+      "topic": "顿悟、潜伏连接与稳定／可塑性",
+      "source_time": null,
+      "relative_order": 1,
+      "source_file": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "excerpt",
+          "pointer": "/0/messages/0/text",
+          "length_utf16": 145,
+          "reported_chars": 715
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/0/messages/1/text",
+          "length_utf16": 145,
+          "reported_chars": 11258
+        }
+      ]
+    },
+    {
+      "record_id": "S03/turn-02",
+      "source_id": "S03",
+      "turn_id": "turn-02",
+      "topic": "CART、内在想象与问题空间",
+      "source_time": null,
+      "relative_order": 2,
+      "source_file": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "excerpt",
+          "pointer": "/1/messages/0/text",
+          "length_utf16": 145,
+          "reported_chars": 1006
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/1/messages/1/text",
+          "length_utf16": 145,
+          "reported_chars": 9607
+        }
+      ]
+    },
+    {
+      "record_id": "S03/turn-03",
+      "source_id": "S03",
+      "turn_id": "turn-03",
+      "topic": "多维抽象及理论体系推进",
+      "source_time": "2026-11-28T23:50:56.280+08:00",
+      "relative_order": 3,
+      "source_file": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/2/messages/0/text",
+          "length_utf16": 973,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/2/messages/1/text",
+          "length_utf16": 3837,
+          "reported_chars": 10299
+        }
+      ]
+    },
+    {
+      "record_id": "S03/turn-04",
+      "source_id": "S03",
+      "turn_id": "turn-04",
+      "topic": "4.0 完整性、分叉与现实锚定",
+      "source_time": "2026-11-29T00:16:30.247+08:00",
+      "relative_order": 4,
+      "source_file": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/3/messages/0/text",
+          "length_utf16": 1024,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "missing_in_this_source",
+          "pointer": null,
+          "length_utf16": null
+        }
+      ]
+    },
+    {
+      "record_id": "S03/turn-05",
+      "source_id": "S03",
+      "turn_id": "turn-05",
+      "topic": "文稿重新生成",
+      "source_time": "2026-11-29T00:22:33.103+08:00",
+      "relative_order": 5,
+      "source_file": "sources/transcripts/early-through-4.0.json",
+      "git_blob": "f004e598bf60016b64d9ab8835c06e6fc87e5491",
+      "reading_path": "sources/transcripts/early-through-4.0.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/4/messages/0/text",
+          "length_utf16": 4,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "full",
+          "pointer": "/4/messages/1/text",
+          "length_utf16": 774,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S01/turn-06",
+      "source_id": "S01",
+      "turn_id": "turn-06",
+      "topic": "确认 4.0 研究检查点",
+      "source_time": "2026-11-29T00:24:09.647+08:00",
+      "relative_order": 1,
+      "source_file": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/0/messages/0/text",
+          "length_utf16": 34,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "full",
+          "pointer": "/0/messages/1/text",
+          "length_utf16": 2525,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S01/turn-07",
+      "source_id": "S01",
+      "turn_id": "turn-07",
+      "topic": "理论收敛与最小架构",
+      "source_time": "2026-11-29T10:12:17.426+08:00",
+      "relative_order": 2,
+      "source_file": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/1/messages/0/text",
+          "length_utf16": 81,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "full",
+          "pointer": "/1/messages/1/text",
+          "length_utf16": 8803,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S01/turn-08",
+      "source_id": "S01",
+      "turn_id": "turn-08",
+      "topic": "注意力、关系、抽象与潜伏",
+      "source_time": "2026-11-29T10:44:27.422+08:00",
+      "relative_order": 3,
+      "source_file": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/2/messages/0/text",
+          "length_utf16": 958,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "full",
+          "pointer": "/2/messages/1/text",
+          "length_utf16": 10212,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S01/turn-09",
+      "source_id": "S01",
+      "turn_id": "turn-09",
+      "topic": "能力节点信任与递归生长",
+      "source_time": "2026-11-29T11:48:34.183+08:00",
+      "relative_order": 4,
+      "source_file": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/3/messages/0/text",
+          "length_utf16": 499,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "full",
+          "pointer": "/3/messages/1/text",
+          "length_utf16": 7297,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S01/turn-10",
+      "source_id": "S01",
+      "turn_id": "turn-10",
+      "topic": "八点提案：动态稀疏及局部学习",
+      "source_time": "2026-11-29T12:03:44.193+08:00",
+      "relative_order": 5,
+      "source_file": "sources/transcripts/4.0-through-post-4.3.json",
+      "git_blob": "6c6906f5d9170629d3366bc9a6e5aaea207dd7c8",
+      "reading_path": "sources/transcripts/4.0-through-post-4.3.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "full",
+          "pointer": "/4/messages/0/text",
+          "length_utf16": 420,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "as_retrieved",
+          "pointer": "/4/messages/1/text",
+          "length_utf16": 312,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S08/turn-10",
+      "source_id": "S08",
+      "turn_id": "turn-10",
+      "topic": "八点提案：动态稀疏及局部学习",
+      "source_time": "2026-11-29T12:03:44.193+08:00",
+      "relative_order": 1,
+      "source_file": "sources/transcripts/engineering-phase.json",
+      "git_blob": "1b7b1deacc156dddea89f286c6a6bca3574fa624",
+      "reading_path": "sources/transcripts/engineering-phase.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "missing_in_this_source",
+          "pointer": null,
+          "length_utf16": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "expanded_text",
+          "pointer": "/0/messages/0/text",
+          "length_utf16": 2887,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S08/turn-11",
+      "source_id": "S08",
+      "turn_id": "turn-11",
+      "topic": "公开开源决定及工程方向",
+      "source_time": "2026-11-29T12:09:54.401+08:00",
+      "relative_order": 2,
+      "source_file": "sources/transcripts/engineering-phase.json",
+      "git_blob": "1b7b1deacc156dddea89f286c6a6bca3574fa624",
+      "reading_path": "sources/transcripts/engineering-phase.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "retrieved_text",
+          "pointer": "/1/messages/0/text",
+          "length_utf16": 63,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "retrieved_text",
+          "pointer": "/1/messages/1/text",
+          "length_utf16": 5131,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S08/turn-12",
+      "source_id": "S08",
+      "turn_id": "turn-12",
+      "topic": "第一代代码、实验与连续性",
+      "source_time": "2026-11-29T12:23:22.108+08:00",
+      "relative_order": 3,
+      "source_file": "sources/transcripts/engineering-phase.json",
+      "git_blob": "1b7b1deacc156dddea89f286c6a6bca3574fa624",
+      "reading_path": "sources/transcripts/engineering-phase.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "retrieved_text",
+          "pointer": "/2/messages/0/text",
+          "length_utf16": 83,
+          "reported_chars": null
+        },
+        {
+          "role": "assistant",
+          "coverage": "visible_rendered_text",
+          "pointer": "/2/messages/1/text",
+          "length_utf16": 5056,
+          "reported_chars": null
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-01",
+      "source_id": "S11",
+      "turn_id": "ops-01",
+      "topic": "两条工程记录进入共同研究断点",
+      "source_time": null,
+      "relative_order": 1,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "excerpt",
+          "pointer": "/records/0/user/text",
+          "length_utf16": 8
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/0/assistant/text",
+          "length_utf16": 26
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-02",
+      "source_id": "S11",
+      "turn_id": "ops-02",
+      "topic": "网页与桌面共同研究状态",
+      "source_time": null,
+      "relative_order": 2,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/1/user/text",
+          "length_utf16": 19
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/1/assistant/text",
+          "length_utf16": 21
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-03",
+      "source_id": "S11",
+      "turn_id": "ops-03",
+      "topic": "公开仓库的理论展示与发展链",
+      "source_time": null,
+      "relative_order": 3,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/2/user/text",
+          "length_utf16": 95
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/2/assistant/text",
+          "length_utf16": 51
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-04",
+      "source_id": "S11",
+      "turn_id": "ops-04",
+      "topic": "研究室与实验室协作",
+      "source_time": null,
+      "relative_order": 4,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/3/user/text",
+          "length_utf16": 47
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/3/assistant/text",
+          "length_utf16": 54
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-05",
+      "source_id": "S11",
+      "turn_id": "ops-05",
+      "topic": "EXP-001 归档与 EXP-002 发布",
+      "source_time": null,
+      "relative_order": 5,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/4/user/text",
+          "length_utf16": 104
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/4/assistant/text",
+          "length_utf16": 46
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-06",
+      "source_id": "S11",
+      "turn_id": "ops-06",
+      "topic": "直接 Git 提交",
+      "source_time": null,
+      "relative_order": 6,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/5/user/text",
+          "length_utf16": 15
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/5/assistant/text",
+          "length_utf16": 31
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-07",
+      "source_id": "S11",
+      "turn_id": "ops-07",
+      "topic": "合并展示室职责",
+      "source_time": null,
+      "relative_order": 7,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/6/user/text",
+          "length_utf16": 79
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/6/assistant/text",
+          "length_utf16": 28
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-08",
+      "source_id": "S11",
+      "turn_id": "ops-08",
+      "topic": "公开研究入口 v2",
+      "source_time": null,
+      "relative_order": 8,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/7/user/text",
+          "length_utf16": 33
+        },
+        {
+          "role": "assistant",
+          "coverage": "excerpt",
+          "pointer": "/records/7/assistant/text",
+          "length_utf16": 50
+        }
+      ]
+    },
+    {
+      "record_id": "S11/ops-09",
+      "source_id": "S11",
+      "turn_id": "ops-09",
+      "topic": "完整研究门户和标准化档案",
+      "source_time": null,
+      "relative_order": 9,
+      "source_file": "sources/transcripts/research-operations-2026-11-29.json",
+      "git_blob": "8cd4709b9045402e58fefb7c305963c6424e194f",
+      "reading_path": "sources/transcripts/research-operations-2026-11-29.md",
+      "messages": [
+        {
+          "role": "user",
+          "coverage": "visible_text",
+          "pointer": "/records/8/user/text",
+          "length_utf16": 157
+        },
+        {
+          "role": "assistant",
+          "coverage": "missing",
+          "pointer": null,
+          "length_utf16": null
+        }
+      ]
+    }
+  ]
+}
