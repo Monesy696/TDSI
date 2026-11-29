@@ -1,0 +1,5 @@
+arm,tasks,solved,accuracy,mean_growth_work,initial_probe,stable_probe,novel_probe,final_probe,mean_final_nodes,growth_efficiency_per_1000_work,stable_accuracy,novel_accuracy,drift_accuracy
+A,800,620,0.775,13777.25,6,6,6,5,0,-0.07258376704552354,1,0.5,0.6875
+B,800,646,0.8075,24794.25,6,6.1,9.9,4,14.4,-0.08080598178725361,1,0.8,0.61875
+C,800,642,0.8025,27378.35,6,5.9,9.85,6,18.05,0.0,1,0.79375,0.609375
+D,800,646,0.8075,27380,6,5.9,9.85,6,18.25,0.0,1,0.79375,0.621875
