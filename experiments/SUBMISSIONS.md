@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新 · EXP-003-SMOKE-001 主研究室合成诊断
+## 最新 · EXP-003 首轮开发提交待审
+
+[PR #3](https://github.com/Monesy696/TDSI/pull/3) · [固定开发报告](https://github.com/Monesy696/TDSI/blob/aa62cd8250636dde488378fa728a292414f1ab44/experiments/EXP-003/DEVELOPMENT-REPORT.md) · [主研究室审查](EXP-003/DEVELOPMENT-REVIEW.md)。T 7,040、M 432 运行，6 项测试通过；SMOKE-001 Node 复跑一致。T2 突变高上限下有效率提高、实际资源增加，低上限劣势；M1 二层缩短高层计划，自发现二层失败，强逆推基线满覆盖且成本低。仅开发证据，正式确认未启动。
+
+## EXP-003-SMOKE-001 主研究室合成诊断
 
 [登记](EXP-003/SMOKE-REGISTRATION.md) · [实际结果](EXP-003/SMOKE-RESULTS.json) · [报告](EXP-003/SMOKE-REPORT.md) · [新任务](EXP-003/PROTOCOL-DRAFT.md)。672 策略运行、403,200 次合成决策、8 项断言。隐藏漂移中双时标候选相对情境 EWMA 模拟损失 −134、模拟资源 +143.21、总效用成本 +9.21；未支持跨环境稳定优势。参数化抽象在构造的结构化目标中缩短高层表示；完整平坦原语深度4也能覆盖全部57目标，未测盲求解或开放生长。无独立终评，不与 EXP-001/002 的工作量或任务数量直接合并。
 
