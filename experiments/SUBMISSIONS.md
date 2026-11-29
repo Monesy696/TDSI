@@ -2,6 +2,10 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
+## 最新总任务 · EXP-004 / TIRP（尚无新实测）
+
+[综合机制验证与自生长研究](EXP-004/MASTER-PLAN.md) · [机制矩阵](EXP-004/MECHANISM-MATRIX.md) · [完整性协议](EXP-004/INTEGRITY-PROTOCOL.md) · [初始账本](EXP-004/MECHANISM-LEDGER.json)。12个工作包覆盖H1–H8/Q1–Q4，优先修复RA科学缺陷、真实能力、信任/MRA及价值，后续探索/LAU/新问题/协同/连续性/CART/分布式/冻结模型按门槛执行。用户将交接小荔枝；目前未实际派发或运行，正式确认仍未授权。
+
 ## 最新实验 · RA-DEV-001 提交待审
 
 [PR #6](https://github.com/Monesy696/TDSI/pull/6) · [固定总报告](https://github.com/Monesy696/TDSI/blob/5b0558f035328523003099b2b219292497dede37/experiments/EXP-003/ra-dev001/FINAL-REPORT.md) · [主研究室科学审查](EXP-003/RA-DEV-001-REVIEW.md)。RA-1主覆盖+6.94pp区间跨0；RA-2共享池87/96 vs71/96、未来代理量比0.578；RA-3与标准信息增益48行相同。源码显示候选池含隐藏生成式、普通目标有全域教师反馈、累计计量及MDL有缺口，保留数值但限制证据解释，正式确认阻塞。
