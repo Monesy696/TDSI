@@ -1,4 +1,4 @@
-[![TDSI visual guide: trust, abstraction and exploration build a research hypothesis for self-growth](docs/assets/visual-v4/hero.en.svg)](THEORY.md)
+[![TDSI visual guide: trust, abstraction and exploration build a research hypothesis for self-growth](docs/assets/visual-v4/hero.en.svg)](docs/assets/visual-v4/hero.en.svg)
 
 <p align="center"><b>OPEN RESEARCH · REPRODUCIBLE · FALSIFIABLE</b><br><a href="README.md">简体中文</a>　/　<a href="THEORY.md">Theory</a>　/　<a href="TASKS.md">Tasks</a>　/　<a href="experiments/SUBMISSIONS.md">Evidence</a>　/　<a href="archive/README.md">Archive</a></p>
 
@@ -10,15 +10,17 @@ TDSI is open research initiated by Monesy696. It studies dynamic trust and capab
 
 > **Research status:** a hypothesis, centralized symbolic prototypes and preliminary experiments. Full MRA, autonomous goals, open-ended innovation and distributed self-growth remain unverified.
 
-[![Core relationships: existing capability, innovation, candidate abstraction, independent evaluation, TAU/LAU, compression and expansion](docs/assets/hub-framework.en.svg)](THEORY.md)
+[![Core relationships: existing capability, innovation, candidate abstraction, independent evaluation, TAU/LAU, compression and expansion](docs/assets/hub-framework.en.svg)](docs/assets/hub-framework.en.svg)
 
 **Start with the system map:** the chapters below expand each mechanism. [Full theory](THEORY.md)
+
+Open any diagram for a larger view; readable explanations and research links follow each graphic.
 
 ---
 
 ## 01 · Origin: practiced action
 
-[![Practice, feedback and learned delegation; low-level computation continues](docs/assets/visual-v4/origin.en.svg)](sources/transcripts/origin-recovered.md#origin-01)
+[![Practice, feedback and learned delegation; low-level computation continues](docs/assets/visual-v4/origin.en.svg)](docs/assets/visual-v4/origin.en.svg)
 
 A practiced action does not require conscious planning of every muscle contraction. The proposed research idea is that dependable capabilities may support more efficient execution and further exploration. The human analogy is inspiration, not neural evidence.
 
@@ -26,7 +28,7 @@ A practiced action does not require conscious planning of every muscle contracti
 
 ## 02 · Node trust
 
-[![Attention nominates, evidence validates, authorization permits revocable dependence; trusted components still need composition tests](docs/assets/visual-v4/node-trust.en.svg)](theory/CONCEPTS.md)
+[![Attention nominates, evidence validates, authorization permits revocable dependence; trusted components still need composition tests](docs/assets/visual-v4/node-trust.en.svg)](docs/assets/visual-v4/node-trust.en.svg)
 
 Trust is revocable permission to depend on a capability in a specified context, given evidence, applicability, risk and dependencies. A capability is the object of trust; a node is the smallest authorization unit. Attention is not proof.
 
@@ -34,7 +36,7 @@ Trust is revocable permission to depend on a capability in a specified context, 
 
 ## 03 · MRA: Multidimensional Recursive Abstraction
 
-[![Downward compression turns complex chains into interfaces; upward expansion recombines and re-abstracts across dimensions](docs/assets/visual-v4/mra.en.svg)](THEORY.md)
+[![Downward compression turns complex chains into interfaces; upward expansion recombines and re-abstracts across dimensions](docs/assets/visual-v4/mra.en.svg)](docs/assets/visual-v4/mra.en.svg)
 
 Downward compression reduces details that higher levels must process. Upward expansion recombines and re-abstracts across time, function, space, relations and causality to explore new capabilities and representations. Reduced planning does not necessarily reduce execution cost.
 
@@ -42,7 +44,7 @@ Downward compression reduces details that higher levels must process. Upward exp
 
 ## 04 · TAU and LAU
 
-[![Candidate abstraction may be authorized as TAU, retained as LAU if useful, or discarded or quarantined; new evidence triggers reassessment](docs/assets/visual-v4/tau-lau.en.svg)](theory/CORE_IDEAS.md)
+[![Candidate abstraction may be authorized as TAU, retained as LAU if useful, or discarded or quarantined; new evidence triggers reassessment](docs/assets/visual-v4/tau-lau.en.svg)](docs/assets/visual-v4/tau-lau.en.svg)
 
 Trusted Abstraction Units carry validated, scoped and revocable authorization. Latent Abstraction Units preserve selected unfinished structures, counterexamples and conditions for reactivation. Future usefulness is uncertain, so retention is bounded.
 
@@ -50,7 +52,7 @@ Trusted Abstraction Units carry validated, scoped and revocable authorization. L
 
 ## 05 · Innovation and evaluation
 
-[![Innovation proposes candidates and goals; independent evaluation tests, authorizes or revokes; evidence feeds the next cycle](docs/assets/visual-v4/dual-loop.en.svg)](architecture/README.md)
+[![Innovation proposes candidates and goals; independent evaluation tests, authorizes or revokes; evidence feeds the next cycle](docs/assets/visual-v4/dual-loop.en.svg)](docs/assets/visual-v4/dual-loop.en.svg)
 
 Innovation creates possibilities; independent evaluation tests them against external criteria. An agent cannot establish its own growth by changing the definition of success.
 
@@ -58,7 +60,7 @@ Innovation creates possibilities; independent evaluation tests them against exte
 
 ## 06 · Expanding the problem space
 
-[![Conceptual nested problem spaces: new representations can express new questions; independent tests guide learning goals](docs/assets/visual-v4/problem-space.en.svg)](theory/OPEN-QUESTIONS.md)
+[![Conceptual nested problem spaces: new representations can express new questions; independent tests guide learning goals](docs/assets/visual-v4/problem-space.en.svg)](docs/assets/visual-v4/problem-space.en.svg)
 
 Growth may mean more than solving existing tasks faster: a new representation may allow the system to formulate previously unavailable questions. Internal imagination, autonomous goals and meta-innovation remain hypotheses. The diagram is not measured growth.
 
@@ -66,11 +68,11 @@ Growth may mean more than solving existing tasks faster: a new representation ma
 
 ## 07 · Cognitive continuity and regeneration
 
-[![Awaken, think, consolidate and suspend; save and restore incomplete state](docs/assets/visual-v4/continuity.en.svg)](theory/CONCEPTS.md)
+[![Awaken, think, consolidate and suspend; save and restore incomplete state](docs/assets/visual-v4/continuity.en.svg)](docs/assets/visual-v4/continuity.en.svg)
 
 Save goals, unfinished search, knowledge versions and random state so computation can stop and resume. Only limited checkpoints are currently implemented.
 
-[![CART uses matched isolated copies with no ablation, backup restore and controlled reconstruction, assessed independently at equal budget](docs/assets/visual-v4/cart.en.svg)](architecture/README.md)
+[![CART uses matched isolated copies with no ablation, backup restore and controlled reconstruction, assessed independently at equal budget](docs/assets/visual-v4/cart.en.svg)](docs/assets/visual-v4/cart.en.svg)
 
 CART (Capability Ablation and Regeneration Test) is an isolated experimental method, not a routine self-destructive mechanism. Separate backup restoration, equal-budget re-search and genuine regeneration.
 
@@ -78,7 +80,7 @@ CART (Capability Ablation and Regeneration Test) is an isolated experimental met
 
 ## 08 · From centralized testing to distributed self-growth
 
-[![Centralized symbolic validation contrasted with a proposed dynamic sparse network of locally learning capability nodes](docs/assets/visual-v4/distributed.en.svg)](architecture/README.md)
+[![Centralized symbolic validation contrasted with a proposed dynamic sparse network of locally learning capability nodes](docs/assets/visual-v4/distributed.en.svg)](docs/assets/visual-v4/distributed.en.svg)
 
 First test mechanisms in a centralized system. The longer-term proposal is a shared sparse network with locally learning nodes, branching and selective fusion. Nodes may contain programs or neural networks. Local stability and global plasticity must be independently verified.
 
@@ -88,7 +90,7 @@ First test mechanisms in a centralized system. The longer-term proposal is a sha
 
 ## 09 · How the ideas evolved
 
-[![Idea evolution from practice and prior trust through latent links, problem space, 4.0 checkpoint, node authorization and prototype experiments](docs/assets/visual-v4/evolution.en.svg)](IDEA_HISTORY.md)
+[![Idea evolution from practice and prior trust through latent links, problem space, 4.0 checkpoint, node authorization and prototype experiments](docs/assets/visual-v4/evolution.en.svg)](docs/assets/visual-v4/evolution.en.svg)
 
 4.0 is the confirmed theory checkpoint; 4.1–4.3 are discussion labels and post-4.3 is a proposal. Code versions are separate. Original user thoughts, assistant interpretations, changes and source limitations remain traceable.
 
@@ -96,7 +98,7 @@ First test mechanisms in a centralized system. The longer-term proposal is a sha
 
 ## 10 · Research roadmap
 
-[![Six-stage research roadmap: symbolic Core, strict verification, recursive abstraction, frozen model, open growth and distributed growth. Development results await review.](docs/assets/hub-roadmap.en.svg)](ROADMAP.md)
+[![Six-stage research roadmap: symbolic Core, strict verification, recursive abstraction, frozen model, open growth and distributed growth. Development results await review.](docs/assets/hub-roadmap.en.svg)](docs/assets/hub-roadmap.en.svg)
 
 The stages are evidence-gated plans, not promises or measured progress curves.
 
@@ -106,7 +108,7 @@ The stages are evidence-gated plans, not promises or measured progress curves.
 
 ## 11 · Evidence
 
-[![Separate public EXP-001 and submitted EXP-002-A results. EXP-001 D solves five more tasks than C with equal final probes; EXP-002-A dynamic equals cache in solved tasks and coverage but proxy work is 5.50% higher](docs/assets/visual-v4/evidence.en.svg)](experiments/SUBMISSIONS.md)
+[![Separate public EXP-001 and submitted EXP-002-A results. EXP-001 D solves five more tasks than C with equal final probes; EXP-002-A dynamic equals cache in solved tasks and coverage but proxy work is 5.50% higher](docs/assets/visual-v4/evidence.en.svg)](docs/assets/visual-v4/evidence.en.svg)
 
 - **EXP-001 archived pilot:** 20 paired seeds, four arms, 3,200 learning tasks. Final probes tied and all arms failed two additional high-order templates. A separate desktop report (5,120 rounds, 53 tests) reports D's total cost 9.31% higher; its original-source mapping is unresolved. Do not pool these records.
 - **EXP-002-A development submission:** 10 paired development seeds, six arms, 6,000 learning rows and 240 checkpoints. Dynamic authorization ties a strong cache while costing 5.50% more proxy work. Cold-start transfer was already 99.375%; the ceiling and unmatched actual cumulative resources preclude confirmation.
