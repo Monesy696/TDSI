@@ -34,4 +34,6 @@
 
 | 2026-11-29 | RA-DEV-001 科学审查 | 实验室 `5b0558f035328523003099b2b219292497dede37`，[PR #6](https://github.com/Monesy696/TDSI/pull/6)；[审查](../experiments/EXP-003/RA-DEV-001-REVIEW.md)核对数值及源码证据，限制自主归纳和全成本解释；未重跑全部、未合并、未发布新任务。 |
 
+| 2026-11-29 | EXP-004/TIRP 综合研究总计划 | 用户要求由小荔枝持续验证大多数机制并探索真实能力/信任/抽象；[总计划](../experiments/EXP-004/MASTER-PLAN.md)、[机制矩阵](../experiments/EXP-004/MECHANISM-MATRIX.md)及[自查协议](../experiments/EXP-004/INTEGRITY-PROTOCOL.md)，入场 main `8d9a58d81e387d3e983f107894d04f932ec271c2`、RA实验室 `5b0558f035328523003099b2b219292497dede37`。仅发布，未派发或执行；旧PR保留。 |
+
 今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
