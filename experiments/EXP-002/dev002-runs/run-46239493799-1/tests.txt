@@ -1,0 +1,11 @@
+test_atomic_stop_and_serialized_boundary_restore (test_dev002.DevelopmentChecks.test_atomic_stop_and_serialized_boundary_restore) ... ok
+test_backends_agree (test_dev002.DevelopmentChecks.test_backends_agree) ... ok
+test_charge_rejects_before_mutation (test_dev002.DevelopmentChecks.test_charge_rejects_before_mutation) ... ok
+test_depth_bound_and_ledger (test_dev002.DevelopmentChecks.test_depth_bound_and_ledger) ... ok
+test_disjoint_and_constructively_solvable (test_dev002.DevelopmentChecks.test_disjoint_and_constructively_solvable) ... ok
+test_retrieval_cannot_restore_rejected_node (test_dev002.DevelopmentChecks.test_retrieval_cannot_restore_rejected_node) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.324s
+
+OK
