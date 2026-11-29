@@ -1,5 +1,11 @@
 # 研究路线
 
+## 当前综合研究主线 · EXP-004 / TIRP
+
+[总研究计划](experiments/EXP-004/MASTER-PLAN.md)已发布，等待专项 Agent 执行。W00–W11覆盖原 H1–H8/Q1–Q4：[机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [完整性与自查纠错](experiments/EXP-004/INTEGRITY-PROTOCOL.md)。先修复 RA 测量缺陷与真实能力基准，再分别验证信任、MRA、功能价值、探索与LAU、连续成长、新问题、协同及连续性/CART，条件允许再推进分布式与冻结模型；确认须独立冻结与授权。下方原六阶段路线及图源保留为历史/长期愿景，不表示新任务已有实证。
+
+## 原有六阶段路线与历史入口
+
 集中式 [TDSI-Core 试运行](core/results/pilot/REPORT.md)已经完成。当前 [EXP-002](experiments/EXP-002/PROTOCOL-DRAFT.md) 已发布并有实验室首轮开发提交，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 待审，确认性 R1 尚未启动。先解决任务区分力、检索冗余、独立验证与等累计预算门槛，再继续各支线。详见[当前研究断点](CURRENT_STATE.md)与[任务看板](TASKS.md)。
 
 [![六阶段研究路线](docs/assets/hub-roadmap.zh.svg)](docs/assets/hub-roadmap.zh.svg)
