@@ -1,0 +1,15 @@
+# 研究交接日志
+
+本页是阶段性研究摘要，不替代原始对话或实验数据。当前状态以 [CURRENT_STATE.md](../CURRENT_STATE.md) 与真实 Git 提交为准。原始对话见[逐轮索引](TRANSCRIPTS.md)。
+
+| 日期 | 事项 | 记录与交接 |
+| --- | --- | --- |
+| 2026-11-28 至 11-29 | 理论 4.0 检查点与 4.1–4.3 演化 | [思想发展](../IDEA_HISTORY.md)、[版本链](../versions/README.md)、[来源](../sources/README.md) |
+| 2026-11-29 | 第一代工程与公开 pilot | [公开结果](../experiments/RESULTS.md)，另保留桌面交付线 |
+| 2026-11-29 | EXP-001 跨线归档 | `586971cf6dd5f05526431c50dc9d35fb1be34be7`；[总结](../experiments/EXP-001-SYNTHESIS.md) |
+| 2026-11-29 | EXP-002 任务发布 | `05fada7453461bd6295995ea861d66aa71992efb`；[任务书](../experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| 2026-11-29 | 统一断点与展示 v2 | `965af580f359c1bd8d61c201da3ff57112236e9e`、`2b7170f886b5dc0e9fecf590cfbe91ef10a0eded` |
+| 2026-11-29 | 实验室首轮开发成果提交 | [PR #1](https://github.com/Monesy696/TDSI/pull/1)，`be49bc751fd44549c8314c11b42324b1cb1e08ad`；[报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md)，提交待审，不是确认性结果 |
+| 2026-11-29 | Research Hub v3 档案与门户重构 | 增加首屏机制图、路线图、任务看板、成果登记、5 份来源的逐条索引、16 张思想卡及标准。未改写实验数据或已生成理论全景；未补造缺失的助手全文 |
+
+今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
