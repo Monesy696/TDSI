@@ -14,4 +14,6 @@
 
 | 2026-11-29 | Research Hub v4 视觉化理论导览 | 用户希望首页滚动时直观理解理论，而非以研究目录和表格为主。新增 24 份独立 SVG 图源；中英文各嵌入 14 图，原始思想、旧档案、实验成果和待审身份保留。[图源](../docs/assets/visual-v4/README.md) · [设计记录](../docs/design/RESEARCH-HUB-V4.md) |
 
+| 2026-11-29 | DEV-001 阶段性审查、DEV-002 发布及 v5 规划 | 固定实验提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`；[审查](../experiments/EXP-002/REVIEW-DEV-001.md)、[新任务](../experiments/EXP-002/DEV-002-TASK.md)。保留 v4 样式，[研究中心版式规划](../docs/design/RESEARCH-CENTER-V5.md)未部署。无新实验执行或理论版本升级。 |
+
 今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
