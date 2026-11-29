@@ -1,0 +1,66 @@
+{
+ "source": "77a5502ada486f30bc6320f1a244c4133d879cc1",
+ "node": "v22.23.4",
+ "config": {
+  "srcSeed": 90000,
+  "devSeed": 90001,
+  "futSeed": 90002,
+  "policySeed": 4242,
+  "devFams": [
+   "T4",
+   "T7",
+   "T14",
+   "T15"
+  ],
+  "futureEarly": [
+   "T8",
+   "T11",
+   "T12",
+   "T13"
+  ],
+  "futureLate": [
+   "T14",
+   "T15",
+   "T4",
+   "T7"
+  ],
+  "examplesK": 6,
+  "maxSize": 7,
+  "capacity": 6,
+  "bSource": 200000,
+  "Bsource": 2000000,
+  "bDev": 12000,
+  "Bdev": 4000000,
+  "bTarget": 15000,
+  "Bfut": 4000000,
+  "discount": 1,
+  "maintainCost": 50,
+  "singleCandidate": "T1",
+  "delayedCandidate": "T6",
+  "srcFams": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9"
+  ]
+ },
+ "poolHash": "02a4795a8fe80e5947217f0868b4602c77d9d127e6046d0d76535cda13ae6769",
+ "hashes": {
+  "value.mjs": "8a1e2686c4f5ad01a603cdd4734e4ae485babd7a8adda4248c11499390824f1e",
+  "run.mjs": "407cbdb8ea06454106371cb90c5cfb231dd5dc7ab492897d97f9adb3fe1486a7",
+  "../01-relations/worlds.mjs": "138c7ca2c42dad022494f69a5bb630af14a65bb3fe45eee559a53c84a00ca2d4",
+  "../01-relations/search.mjs": "d7467d596d7892c0df00b689070c24e81ee0b0b63cc1a8a4f371c6e0dfbbb58d",
+  "../01-relations/learn.mjs": "161f8499a2c1a6fff590f842ec43c076aed49174d3ca815508fff6f851e342c4",
+  "../lib/relsem.mjs": "7067dc06d33438a3ddbef6a3ab1c5255d65560ede9987588c4238178629c7038",
+  "../lib/relsem-alt.mjs": "00a0d327da0b370eb6fdc4da31311d70b4b5868729f1894b91b8f29a030ec0b0",
+  "../lib/evaluator.mjs": "2ae837cc49c19fab40da1f0712f430a2f7ae74b23b02572aa06a8a9a9dd50a26",
+  "../lib/evaluator-host.mjs": "86320ff8c70062b830af77419433ab00c9e456cc924a1eedfe1fc02e49ee3d89",
+  "../lib/resources.mjs": "9f94287e6aad3428a0a3dde93fb999e5b2699a395d64f82a63e8a9478479e8e6",
+  "../lib/freeze.mjs": "64eb68eaa3d06451de3b4079433aeb19db6bf600804e6db131ddd471950c67d9"
+ }
+}

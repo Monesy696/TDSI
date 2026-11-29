@@ -1,0 +1,238 @@
+seed 8000 done (0s)
+seed 8001 done (1s)
+{
+ "agg": {
+  "fixed|IDENT": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 27431
+  },
+  "random|IDENT": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 27431
+  },
+  "info-gain|IDENT": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "3.0",
+   "u": 27427
+  },
+  "candidate|IDENT": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "3.0",
+   "u": 27427
+  },
+  "fixed|FEW": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26975
+  },
+  "random|FEW": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26975
+  },
+  "info-gain|FEW": {
+   "pass": 2,
+   "wrong": 0,
+   "abstain": 0,
+   "n": 2,
+   "q": "3.5",
+   "u": 26973
+  },
+  "candidate|FEW": {
+   "pass": 2,
+   "wrong": 0,
+   "abstain": 0,
+   "n": 2,
+   "q": "3.5",
+   "u": 26973
+  },
+  "fixed|IND": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26601
+  },
+  "random|IND": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26601
+  },
+  "info-gain|IND": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "4.0",
+   "u": 26601
+  },
+  "candidate|IND": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "4.0",
+   "u": 26601
+  },
+  "fixed|INDHARD": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26435
+  },
+  "random|INDHARD": {
+   "pass": 0,
+   "wrong": 0,
+   "abstain": 2,
+   "n": 2,
+   "q": "4.0",
+   "u": 26435
+  },
+  "info-gain|INDHARD": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "4.0",
+   "u": 26435
+  },
+  "candidate|INDHARD": {
+   "pass": 1,
+   "wrong": 0,
+   "abstain": 1,
+   "n": 2,
+   "q": "4.0",
+   "u": 26435
+  }
+ },
+ "contrasts": [
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IDENT",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "FEW",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "IND",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "pass",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "sA": "candidate",
+   "sB": "info-gain",
+   "cond": "INDHARD",
+   "field": "wrong",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  }
+ ],
+ "physical": {
+  "wallMs": 597,
+  "userCpuMs": 180.96,
+  "sysCpuMs": 19.588,
+  "peakRssKB": 21440
+ }
+}

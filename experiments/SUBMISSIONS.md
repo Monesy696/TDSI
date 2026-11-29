@@ -2,9 +2,9 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新任务 · RA-DEV-001（尚无结果）
+## 最新任务 · RA-DEV-001（开发完成，待独立 PR 审查）
 
-[多维关系抽象、跨表示迁移与功能性价值](EXP-003/RA-DEV-001-TASK.md) 已发布。修复 ACG 评价/域语义/固定池问题，独立检验共享关系迁移、边际搜索价值与主动反例；主比较、建议效应与风险边界、抽样/停止规则需在正式确认前冻结。未执行新实验，不提高证据等级。
+[多维关系抽象、跨表示迁移与功能性价值](EXP-003/RA-DEV-001-TASK.md) 专项分支 `research/exp003-ra-dev001` 已完成开发。RA-0 修复（`2157891`，22/22 测试含 12 负例）；RA-1 关系迁移（`77a5502`，主覆盖假说证据不足、成本主张成立、C1 正控制 53×）；RA-2 功能性价值阶段 A（`bbe8c7b`，searchValue>MDL +16.7pp，dev/未来族重叠限制泛化）；RA-3 主动反例（`4c370e8`，candidate≡info-gain 合并无新算法）。三机制独立、错误率 0、免费算力、负效应如实保留。[最终报告](EXP-003/ra-dev001/FINAL-REPORT.md) · [模块状态](EXP-003/ra-dev001/MODULE-STATUS.json) · [复现](EXP-003/ra-dev001/REPRODUCE.md) · [确认协议草案 BLOCKED](EXP-003/ra-dev001/CONFIRMATION-PROTOCOL-DRAFT.md)。正式确认前置未满足（外部审查/密封终评/≥30 块/90% 功效），不提高证据等级；独立 PR 待用户提交。
 
 ## 最新实验 · ACG-DEV-003 提交待审
 

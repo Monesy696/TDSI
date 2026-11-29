@@ -1,0 +1,17 @@
+# 提案补丁（未应用）：PR#5 lib/test.mjs 测试 3 的过时常量
+# 背景：ACG-5 将 strings 世界从长度≤3（40 状态、P 上限 3）扩展为长度≤4（121 状态、上限 4），
+# 但测试 3 仍断言旧常量。语义性质（非单射、非交换、step 律）在扩展世界上全部成立（已验证）。
+# 本补丁仅供主研究室决定是否在 acg 分支追加修正提交；RA 分支不修改 PR#5。
+--- a/experiments/EXP-003/acg-dev003/lib/test.mjs
++++ b/experiments/EXP-003/acg-dev003/lib/test.mjs
+@@ test('string world is finite, typed and non-injective')
+-  assert.equal(strings.domain.length,40);
+-  assert.equal(new Set(strings.domain.map(x=>x)).size,40);
++  assert.equal(strings.domain.length,121);
++  assert.equal(new Set(strings.domain.map(x=>x)).size,121);
+   assert.equal(strings.step('ab',['X',0]),'b');assert.equal(strings.step('',['X',0]),'');
+-  assert.equal(strings.step('abc',['P',0]),'abc');assert.equal(strings.step('abc',['T',0]),'bca');
+-  const t=table(strings,[['X',0]]);assert.ok(new Set(t).size<40,'delete is non-injective');
++  assert.equal(strings.step('abc',['P',0]),'abca');assert.equal(strings.step('abc',['T',0]),'bca');
++  const t=table(strings,[['X',0]]);assert.ok(new Set(t).size<121,'delete is non-injective');
+   assert.notDeepEqual(table(strings,[['T',0],['X',0]]),table(strings,[['X',0],['T',0]]));

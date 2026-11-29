@@ -1,0 +1,524 @@
+{
+ "poolHash": "02a4795a8fe80e5947217f0868b4602c77d9d127e6046d0d76535cda13ae6769",
+ "totalSourceCost": 96372,
+ "pool": [
+  {
+   "id": "c0",
+   "expr": {
+    "op": "compose",
+    "l": {
+     "op": "base",
+     "rel": "R"
+    },
+    "r": {
+     "op": "base",
+     "rel": "S"
+    }
+   },
+   "key": "gX0|gY1;gX2|gY1;gX3|gY0;gX3|gY1",
+   "pairs": [
+    [
+     "gX0",
+     "gY1"
+    ],
+    [
+     "gX2",
+     "gY1"
+    ],
+    [
+     "gX3",
+     "gY0"
+    ],
+    [
+     "gX3",
+     "gY1"
+    ]
+   ],
+   "size": 3,
+   "bits": 11.101319154423276,
+   "support": 7,
+   "formationCost": 272.6666666666667,
+   "deps": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "c1",
+   "expr": {
+    "op": "base",
+    "rel": "R"
+   },
+   "key": "gX0|gH0;gX2|gH0;gX3|gH0;gX3|gH1",
+   "pairs": [
+    [
+     "gX0",
+     "gH0"
+    ],
+    [
+     "gX2",
+     "gH0"
+    ],
+    [
+     "gX3",
+     "gH0"
+    ],
+    [
+     "gX3",
+     "gH1"
+    ]
+   ],
+   "size": 1,
+   "bits": 3.700439718141092,
+   "support": 9,
+   "formationCost": 272.6666666666667,
+   "deps": []
+  },
+  {
+   "id": "c2",
+   "expr": {
+    "op": "base",
+    "rel": "S"
+   },
+   "key": "gH0|gY1;gH1|gY0",
+   "pairs": [
+    [
+     "gH0",
+     "gY1"
+    ],
+    [
+     "gH1",
+     "gY0"
+    ]
+   ],
+   "size": 1,
+   "bits": 3.700439718141092,
+   "support": 6,
+   "formationCost": 272.6666666666667,
+   "deps": []
+  },
+  {
+   "id": "c3",
+   "expr": {
+    "op": "compose",
+    "l": {
+     "op": "inverse",
+     "c": {
+      "op": "base",
+      "rel": "R"
+     }
+    },
+    "r": {
+     "op": "base",
+     "rel": "D"
+    }
+   },
+   "key": "gH0|gY1;gH1|gY1",
+   "pairs": [
+    [
+     "gH0",
+     "gY1"
+    ],
+    [
+     "gH1",
+     "gY1"
+    ]
+   ],
+   "size": 4,
+   "bits": 14.801758872564369,
+   "support": 2,
+   "formationCost": 2032.6666666666667,
+   "deps": [
+    "c1",
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "id": "c4",
+   "expr": {
+    "op": "inverse",
+    "c": {
+     "op": "base",
+     "rel": "R"
+    }
+   },
+   "key": "gH0|gX0;gH0|gX2;gH0|gX3;gH1|gX3",
+   "pairs": [
+    [
+     "gH0",
+     "gX0"
+    ],
+    [
+     "gH0",
+     "gX2"
+    ],
+    [
+     "gH0",
+     "gX3"
+    ],
+    [
+     "gH1",
+     "gX3"
+    ]
+   ],
+   "size": 2,
+   "bits": 7.400879436282184,
+   "support": 2,
+   "formationCost": 2032.6666666666667,
+   "deps": [
+    "c1"
+   ]
+  },
+  {
+   "id": "c5",
+   "expr": {
+    "op": "base",
+    "rel": "D"
+   },
+   "key": "gX0|gY1;gX1|gY0;gX2|gY1;gX3|gY1",
+   "pairs": [
+    [
+     "gX0",
+     "gY1"
+    ],
+    [
+     "gX1",
+     "gY0"
+    ],
+    [
+     "gX2",
+     "gY1"
+    ],
+    [
+     "gX3",
+     "gY1"
+    ]
+   ],
+   "size": 1,
+   "bits": 3.700439718141092,
+   "support": 7,
+   "formationCost": 2032.6666666666667,
+   "deps": []
+  },
+  {
+   "id": "c6",
+   "expr": {
+    "op": "inter",
+    "l": {
+     "op": "compose",
+     "l": {
+      "op": "base",
+      "rel": "R"
+     },
+     "r": {
+      "op": "base",
+      "rel": "S"
+     }
+    },
+    "r": {
+     "op": "base",
+     "rel": "D"
+    }
+   },
+   "key": "gX0|gY1;gX2|gY1;gX3|gY1",
+   "pairs": [
+    [
+     "gX0",
+     "gY1"
+    ],
+    [
+     "gX2",
+     "gY1"
+    ],
+    [
+     "gX3",
+     "gY1"
+    ]
+   ],
+   "size": 5,
+   "bits": 18.50219859070546,
+   "support": 2,
+   "formationCost": 14060,
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c5"
+   ]
+  },
+  {
+   "id": "c7",
+   "expr": {
+    "op": "union",
+    "l": {
+     "op": "compose",
+     "l": {
+      "op": "base",
+      "rel": "R"
+     },
+     "r": {
+      "op": "base",
+      "rel": "S"
+     }
+    },
+    "r": {
+     "op": "base",
+     "rel": "D"
+    }
+   },
+   "key": "gX0|gY1;gX1|gY0;gX2|gY1;gX3|gY0;gX3|gY1",
+   "pairs": [
+    [
+     "gX0",
+     "gY1"
+    ],
+    [
+     "gX1",
+     "gY0"
+    ],
+    [
+     "gX2",
+     "gY1"
+    ],
+    [
+     "gX3",
+     "gY0"
+    ],
+    [
+     "gX3",
+     "gY1"
+    ]
+   ],
+   "size": 5,
+   "bits": 18.50219859070546,
+   "support": 1,
+   "formationCost": 14038,
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c5"
+   ]
+  },
+  {
+   "id": "c8",
+   "expr": {
+    "op": "compose",
+    "l": {
+     "op": "base",
+     "rel": "D"
+    },
+    "r": {
+     "op": "inverse",
+     "c": {
+      "op": "base",
+      "rel": "D"
+     }
+    }
+   },
+   "key": "gX0|gX0;gX0|gX2;gX0|gX3;gX1|gX1;gX2|gX0;gX2|gX2;gX2|gX3;gX3|gX0;gX3|gX2;gX3|gX3",
+   "pairs": [
+    [
+     "gX0",
+     "gX0"
+    ],
+    [
+     "gX0",
+     "gX2"
+    ],
+    [
+     "gX0",
+     "gX3"
+    ],
+    [
+     "gX1",
+     "gX1"
+    ],
+    [
+     "gX2",
+     "gX0"
+    ],
+    [
+     "gX2",
+     "gX2"
+    ],
+    [
+     "gX2",
+     "gX3"
+    ],
+    [
+     "gX3",
+     "gX0"
+    ],
+    [
+     "gX3",
+     "gX2"
+    ],
+    [
+     "gX3",
+     "gX3"
+    ]
+   ],
+   "size": 4,
+   "bits": 14.801758872564369,
+   "support": 1,
+   "formationCost": 2758,
+   "deps": [
+    "c5",
+    "c9"
+   ]
+  },
+  {
+   "id": "c9",
+   "expr": {
+    "op": "inverse",
+    "c": {
+     "op": "base",
+     "rel": "D"
+    }
+   },
+   "key": "gY0|gX1;gY1|gX0;gY1|gX2;gY1|gX3",
+   "pairs": [
+    [
+     "gY0",
+     "gX1"
+    ],
+    [
+     "gY1",
+     "gX0"
+    ],
+    [
+     "gY1",
+     "gX2"
+    ],
+    [
+     "gY1",
+     "gX3"
+    ]
+   ],
+   "size": 2,
+   "bits": 7.400879436282184,
+   "support": 1,
+   "formationCost": 2758,
+   "deps": [
+    "c5"
+   ]
+  },
+  {
+   "id": "c10",
+   "expr": {
+    "op": "inverse",
+    "c": {
+     "op": "compose",
+     "l": {
+      "op": "base",
+      "rel": "R"
+     },
+     "r": {
+      "op": "base",
+      "rel": "S"
+     }
+    }
+   },
+   "key": "gY0|gX3;gY1|gX0;gY1|gX2;gY1|gX3",
+   "pairs": [
+    [
+     "gY0",
+     "gX3"
+    ],
+    [
+     "gY1",
+     "gX0"
+    ],
+    [
+     "gY1",
+     "gX2"
+    ],
+    [
+     "gY1",
+     "gX3"
+    ]
+   ],
+   "size": 4,
+   "bits": 14.801758872564369,
+   "support": 2,
+   "formationCost": 2506,
+   "deps": [
+    "c0",
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "c11",
+   "expr": {
+    "op": "union",
+    "l": {
+     "op": "inverse",
+     "c": {
+      "op": "compose",
+      "l": {
+       "op": "base",
+       "rel": "R"
+      },
+      "r": {
+       "op": "base",
+       "rel": "S"
+      }
+     }
+    },
+    "r": {
+     "op": "base",
+     "rel": "D"
+    }
+   },
+   "key": "gX0|gY1;gX1|gY0;gX2|gY1;gX3|gY1;gY0|gX3;gY1|gX0;gY1|gX2;gY1|gX3",
+   "pairs": [
+    [
+     "gX0",
+     "gY1"
+    ],
+    [
+     "gX1",
+     "gY0"
+    ],
+    [
+     "gX2",
+     "gY1"
+    ],
+    [
+     "gX3",
+     "gY1"
+    ],
+    [
+     "gY0",
+     "gX3"
+    ],
+    [
+     "gY1",
+     "gX0"
+    ],
+    [
+     "gY1",
+     "gX2"
+    ],
+    [
+     "gY1",
+     "gX3"
+    ]
+   ],
+   "size": 6,
+   "bits": 22.202638308846552,
+   "support": 1,
+   "formationCost": 38378,
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c5",
+    "c10"
+   ]
+  }
+ ]
+}

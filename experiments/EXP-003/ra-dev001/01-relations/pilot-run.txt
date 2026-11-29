@@ -1,0 +1,31 @@
+seed 6000 done (8s)
+seed 6001 done (17s)
+{
+ "contrasts": [
+  {
+   "armA": "R-shared",
+   "armB": "R-local",
+   "cond": "C2",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "sd": 0,
+   "costA": 6354,
+   "costB": 8334.833333333334,
+   "costRatio": 0.7623427782999059,
+   "diffs": [
+    0,
+    0
+   ]
+  }
+ ],
+ "physical": {
+  "wallMs": 17027,
+  "userCpuMs": 4529.317,
+  "sysCpuMs": 498.063,
+  "peakRssKB": 66012
+ }
+}

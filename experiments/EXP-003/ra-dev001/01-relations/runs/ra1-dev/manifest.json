@@ -1,0 +1,56 @@
+{
+ "source": "2157891c1e15803ee3fd76987673b75e1a64dcf5",
+ "node": "v22.23.4",
+ "platform": "linux",
+ "config": {
+  "seeds": [
+   6000,
+   6001,
+   6002,
+   6003,
+   6004,
+   6005,
+   6006,
+   6007,
+   6008,
+   6009,
+   6010,
+   6011
+  ],
+  "arms": [
+   "F",
+   "E",
+   "A",
+   "R-shared",
+   "R-local",
+   "R-sham",
+   "R-oracle",
+   "F-e2e"
+  ],
+  "examplesK": 6,
+  "maxSize": 7,
+  "indMaxSize": 5,
+  "bSource": 1000000,
+  "bTarget": 15000,
+  "Blearning": 2000000,
+  "nomCap": 16,
+  "capacity": 16,
+  "indQueries": 6,
+  "sourceTasks": 5,
+  "indBudget": 60000
+ },
+ "hashes": {
+  "worlds.mjs": "138c7ca2c42dad022494f69a5bb630af14a65bb3fe45eee559a53c84a00ca2d4",
+  "search.mjs": "d7467d596d7892c0df00b689070c24e81ee0b0b63cc1a8a4f371c6e0dfbbb58d",
+  "learn.mjs": "161f8499a2c1a6fff590f842ec43c076aed49174d3ca815508fff6f851e342c4",
+  "run.mjs": "645d0a893df9ea628ee43818b7e1b8383a86e7b8df693b5e5f6e12d446aaa878",
+  "../lib/relsem.mjs": "7067dc06d33438a3ddbef6a3ab1c5255d65560ede9987588c4238178629c7038",
+  "../lib/relsem-alt.mjs": "00a0d327da0b370eb6fdc4da31311d70b4b5868729f1894b91b8f29a030ec0b0",
+  "../lib/evaluator.mjs": "2ae837cc49c19fab40da1f0712f430a2f7ae74b23b02572aa06a8a9a9dd50a26",
+  "../lib/evaluator-host.mjs": "86320ff8c70062b830af77419433ab00c9e456cc924a1eedfe1fc02e49ee3d89",
+  "../lib/identity.mjs": "68f9dbbb23b0860c7729033e14ee67b496e897c740e30039234aeed18f7b1d8d",
+  "../lib/resources.mjs": "9f94287e6aad3428a0a3dde93fb999e5b2699a395d64f82a63e8a9478479e8e6",
+  "../lib/freeze.mjs": "64eb68eaa3d06451de3b4079433aeb19db6bf600804e6db131ddd471950c67d9",
+  "../lib/validate.mjs": "e7a6bcd1b3d23f3338d016c126e413e0f0e8f784fe4517c9c4c78ce74a34e83b"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "seeds": [
+  8000,
+  8001
+ ],
+ "querySeed": 99,
+ "kIdent": 10,
+ "kFew": 6,
+ "kInd": 2,
+ "maxSize": 5,
+ "maxQueries": 4,
+ "bCollect": 60000,
+ "bQuery": 20000,
+ "Btotal": 4000000,
+ "kIndHard": 1
+}

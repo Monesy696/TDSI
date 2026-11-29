@@ -1,0 +1,27 @@
+{
+ "seeds": [
+  6000,
+  6001
+ ],
+ "arms": [
+  "F",
+  "E",
+  "A",
+  "R-shared",
+  "R-local",
+  "R-sham",
+  "R-oracle",
+  "F-e2e"
+ ],
+ "examplesK": 6,
+ "maxSize": 7,
+ "indMaxSize": 5,
+ "bSource": 1000000,
+ "bTarget": 15000,
+ "Blearning": 2000000,
+ "nomCap": 16,
+ "capacity": 16,
+ "indQueries": 6,
+ "sourceTasks": 5,
+ "indBudget": 60000
+}
