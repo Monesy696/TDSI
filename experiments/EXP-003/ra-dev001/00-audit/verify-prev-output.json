@@ -1,0 +1,256 @@
+{
+ "checks": [
+  {
+   "name": "PR5 head identity",
+   "ok": true,
+   "detail": "660410f local/remote/worktree"
+  },
+  {
+   "name": "frozen worktree identity",
+   "ok": true,
+   "detail": "12ff115"
+  },
+  {
+   "name": "manifest code hashes",
+   "ok": true,
+   "detail": "22/22 match"
+  },
+  {
+   "name": "archived original.jsonl.gz SHA-256 + blob",
+   "ok": true,
+   "detail": "d392ee0580de467a blob cec48d9739fa"
+  },
+  {
+   "name": "frozen lib tests (F1: stale test-3 constants diagnosed)",
+   "ok": true,
+   "detail": "4/5 pass; failing: not ok 3 - string world is finite, typed and non-injective; extended-world semantics hold"
+  },
+  {
+   "name": "ACG-3 rerun summary deterministic-equal",
+   "ok": true,
+   "detail": "source orig=fe3d90d rerun=none"
+  },
+  {
+   "name": "ACG-3 rerun raw rows deterministic-equal",
+   "ok": true,
+   "detail": "19200 vs 19200 rows"
+  }
+ ],
+ "rerun": {
+  "wallMs": 69501,
+  "rows": 19200,
+  "summaryEqual": true,
+  "rowsEqual": true,
+  "scratch": "/home/user/Doubao/chats/38456024244874498/acg-dev003-scratch/ra0-rerun"
+ },
+ "hashResults": [
+  {
+   "manifest": "acg-1/runs/acg1-learn/manifest.json",
+   "kind": "frozenSourceHashes",
+   "file": "engine.mjs",
+   "expect": "998181377900",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-1/runs/acg1-learn/manifest.json",
+   "kind": "frozenSourceHashes",
+   "file": "oracle.mjs",
+   "expect": "a15dde097e1c",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-1/runs/acg1-learn/manifest.json",
+   "kind": "frozenSourceHashes",
+   "file": "world.mjs",
+   "expect": "54a676151765",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention/manifest.json",
+   "kind": "libHashes",
+   "file": "engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention/manifest.json",
+   "kind": "libHashes",
+   "file": "worlds.mjs",
+   "expect": "c5eff132ed49",
+   "match": true,
+   "via": "source-commit f9cc7cd"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention/manifest.json",
+   "kind": "libHashes",
+   "file": "contract.mjs",
+   "expect": "7b239c499b02",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention-v1-failed/manifest.json",
+   "kind": "libHashes",
+   "file": "engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention-v1-failed/manifest.json",
+   "kind": "libHashes",
+   "file": "worlds.mjs",
+   "expect": "c5eff132ed49",
+   "match": true,
+   "via": "source-commit f9cc7cd"
+  },
+  {
+   "manifest": "acg-4/runs/acg4-retention-v1-failed/manifest.json",
+   "kind": "libHashes",
+   "file": "contract.mjs",
+   "expect": "7b239c499b02",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/worlds.mjs",
+   "expect": "95b5ab528123",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth/manifest.json",
+   "kind": "hashes",
+   "file": "tasks2.mjs",
+   "expect": "bd2ad6ea19ac",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-cap16-deviation/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-cap16-deviation/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/worlds.mjs",
+   "expect": "95b5ab528123",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-cap16-deviation/manifest.json",
+   "kind": "hashes",
+   "file": "tasks2.mjs",
+   "expect": "bd2ad6ea19ac",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-counter/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-counter/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/worlds.mjs",
+   "expect": "95b5ab528123",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-growth-v1-counter/manifest.json",
+   "kind": "hashes",
+   "file": "tasks2.mjs",
+   "expect": "bd2ad6ea19ac",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-verify/manifest.json",
+   "kind": "hashes",
+   "file": "growth.mjs",
+   "expect": "d45dce4051f4",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-verify/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/engine.mjs",
+   "expect": "cbaa4042a8d7",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-verify/manifest.json",
+   "kind": "hashes",
+   "file": "../lib/worlds.mjs",
+   "expect": "95b5ab528123",
+   "match": true,
+   "via": "pr5-head"
+  },
+  {
+   "manifest": "acg-5/runs/acg5-verify/manifest.json",
+   "kind": "hashes",
+   "file": "tasks2.mjs",
+   "expect": "bd2ad6ea19ac",
+   "match": true,
+   "via": "pr5-head"
+  }
+ ],
+ "manifestCoverage": {
+  "withManifest": [
+   "acg-1",
+   "acg-4",
+   "acg-5"
+  ],
+  "withoutManifest": [
+   "acg-2",
+   "acg-3"
+  ],
+  "note": "acg-3 covered by representative rerun; acg-2 by commit identity only"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "severity": "low",
+   "where": "PR#5 lib/test.mjs test 3",
+   "detail": "asserts strings.domain.length===40 and step(\"abc\",P)===\"abc\" (pre-extension world). Committed worlds.mjs is the 121-state cap-4 world used consistently by ACG-5 (manifest hashes match; independent rerun 0 diffs). Semantic properties (non-injective, non-commutative, step laws) verified to hold. Proposed constant fix shipped as proposed-pr5-test-fix.patch; PR#5 itself NOT modified.",
+   "tests": {
+    "ok": [
+     "ok 1 - domain 1 reproduces frozen oracle semantics for every legal word up to length 3",
+     "ok 2 - generalised search with adopted frozen R1 library reproduces archived final probes",
+     "ok 4 - induction on positive mechanism control forms a level-2 abstraction with contract object",
+     "ok 5 - contract predictors: P0 exact on table, P2 three-valued, type filter rejects illegal length"
+    ],
+    "bad": [
+     "not ok 3 - string world is finite, typed and non-injective"
+    ]
+   }
+  }
+ ],
+ "allOk": true
+}

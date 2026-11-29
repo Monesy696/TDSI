@@ -1,0 +1,128 @@
+{
+ "suite": "RA-0",
+ "pass": 22,
+ "fail": 0,
+ "total": 22,
+ "results": [
+  {
+   "name": "T1 semantics agree + hand example",
+   "kind": "positive",
+   "ok": true,
+   "detail": "[[\"p1\",\"p2\"],[\"p2\",\"p2\"],[\"p3\",\"p4\"]]"
+  },
+  {
+   "name": "T1b all ops cross-implementation + hand inter",
+   "kind": "positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T2 correct candidate validated via independent evaluator",
+   "kind": "positive",
+   "ok": true,
+   "detail": "equal=true logCalls=2"
+  },
+  {
+   "name": "T3 wrong rule rejected",
+   "kind": "negative",
+   "ok": true,
+   "detail": "equal=false"
+  },
+  {
+   "name": "T4 legal-but-inapplicable structure rejected",
+   "kind": "negative",
+   "ok": true,
+   "detail": "{\"ok\":false,\"stage\":\"independent\",\"code\":\"EVAL_ERROR\"}"
+  },
+  {
+   "name": "T5 illegal binding explicit failure",
+   "kind": "negative",
+   "ok": true,
+   "detail": "{\"ok\":false,\"stage\":\"binding\",\"code\":\"ILLEGAL_BINDING\",\"detail\":\"ILLEGAL_BINDING: x not in universe: p9\"}"
+  },
+  {
+   "name": "T5b missing/extra/range params rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T6 D homonym: qualified-only resolution, cross-domain rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T7 dependency cycle rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T8 missing dependency rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T9 expansion limit + undeclared dep rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T10 version bump invalidates cache",
+   "kind": "positive",
+   "ok": true,
+   "detail": "{\"dropped\":1,\"oldSemver\":\"1.0.0\",\"newSemver\":\"1.0.1\"}"
+  },
+  {
+   "name": "T11 evaluator rejects illegal pair world",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T12 stale dep version rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T13 pool hash identity + contamination detected",
+   "kind": "positive",
+   "ok": true
+  },
+  {
+   "name": "T14 hard budget interrupt",
+   "kind": "negative",
+   "ok": true,
+   "detail": "spent=50 charges=50"
+  },
+  {
+   "name": "T15 recovery no-refund + re-interrupt",
+   "kind": "positive",
+   "ok": true,
+   "detail": "spent=100"
+  },
+  {
+   "name": "T16 undefined op rejected",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T17 missing independent evaluator fails",
+   "kind": "negative",
+   "ok": true
+  },
+  {
+   "name": "T18 separated ledgers + physical metrics",
+   "kind": "positive",
+   "ok": true
+  },
+  {
+   "name": "T19 billed membership queries correct",
+   "kind": "positive",
+   "ok": true
+  },
+  {
+   "name": "T20 public info contains no ground truth",
+   "kind": "negative",
+   "ok": true
+  }
+ ],
+ "tmpDir": "/tmp/ra0-IwNE4L"
+}
