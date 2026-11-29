@@ -4,7 +4,19 @@
 
 **任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
 
-## 当前研究 · ACG 大任务（EXP-003-M1-DEV-003）
+## 当前优先 · RA-DEV-001 科学机制验证
+
+[完整任务书](experiments/EXP-003/RA-DEV-001-TASK.md)；已发布待执行。先修复测量，再验证关系抽象；RA-2/3 独立进行，不叠加收益或以胜出作门槛。
+
+| 模块 | 优先级 | 当前状态 | 验收门槛 |
+| --- | --- | --- | --- |
+| RA-0 研究完整性与修复 | P0 | 已发布待执行 | 域/版本限定，非法绑定负例，独立评价器实际调用，隔离与固定池哈希 |
+| RA-1 关系抽象与迁移 | P0 | 待 RA-0 | 同源快照开/关，强平坦/精确库/普通关系基线，新结构与负迁移；独立任务族 |
+| RA-2 功能性价值 | P1 | 待 RA-0 | 固定库与候选池，配对边际搜索收益/正确性/全成本，MDL/随机/频率 |
+| RA-3 主动反例 | P1 | 待 RA-0 | 同候选、等查询与资源预算、风险-覆盖、标准主动学习对照 |
+| 正式确认 | P2 | 阻塞，未授权 | 外部独立审查、密封集、主比较/效应阈值/风险、功效及固定样本量 |
+
+## 上一阶段 · ACG 大任务（EXP-003-M1-DEV-003）
 
 [完整执行任务书](experiments/EXP-003/ACG-DEV-003-TASK.md)；已获 [PR #5](https://github.com/Monesy696/TDSI/pull/5) 开发结果提交，等待审查。[总报告](https://github.com/Monesy696/TDSI/blob/660410f4058653f8a385721524a5c64497a79559/experiments/EXP-003/acg-dev003/FINAL-REPORT.md) · [主研究室审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。开发验收不要求正面效果；按前置条件推进，缺条件记录阻塞并继续独立模块。
 
@@ -22,7 +34,7 @@
 
 ## 已提交成果 · Submitted for review
 
-**最新：** [PR #5](https://github.com/Monesy696/TDSI/pull/5) ACG 六模块开发完成、一模块阻塞；[审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。下一任务待研究决定。
+**最新：** [PR #5](https://github.com/Monesy696/TDSI/pull/5) ACG 六模块开发完成、一模块阻塞；[审查](experiments/EXP-003/ACG-DEV-003-REVIEW.md)。下一任务 [RA-DEV-001](experiments/EXP-003/RA-DEV-001-TASK.md) 已发布。
 
 **此前：** [PR #4](https://github.com/Monesy696/TDSI/pull/4) 提交 M1-DEV-002；[阶段审查](experiments/EXP-003/M1-DEV-002-REVIEW.md) · [报告](https://github.com/Monesy696/TDSI/blob/2432cadf133688f6ef9bfd42d607cab060908ae5/experiments/EXP-003/m1-dev002/REPORT.md)。自主形成可运行，独立迁移与成本优势未建立。下一任务 [ACG-DEV-003](experiments/EXP-003/ACG-DEV-003-TASK.md) 已发布。
 
