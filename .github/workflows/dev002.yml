@@ -2,7 +2,7 @@ name: DEV-002
 on:
   push:
     branches: ['research/exp002-a-dev-002']
-    paths: ['.github/workflows/dev002.yml', 'experiments/EXP-002/dev002/**']
+    paths: ['experiments/EXP-002/dev002/config.json', 'experiments/EXP-002/dev002/run.py', 'experiments/EXP-002/dev002/engine.py', 'experiments/EXP-002/dev002/world.py', 'experiments/EXP-002/dev002/analysis.py', 'experiments/EXP-002/dev002/test_dev002.py']
 permissions:
   contents: write
 jobs:
@@ -50,4 +50,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- "$dir"
           git commit -m 'Archive DEV-002 execution, tests and raw outputs'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

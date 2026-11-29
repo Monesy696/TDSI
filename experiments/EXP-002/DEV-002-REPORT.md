@@ -43,3 +43,7 @@ python -B -m unittest discover -s experiments/EXP-002/dev002 -v
 mkdir -p /tmp/tdsi-dev002-new
 python -B experiments/EXP-002/dev002/run.py /tmp/tdsi-dev002-new
 ```
+
+## 并发归档记录
+
+补加复核脚本时旧工作流意外触发重复运行。其 630 个子进程均成功，随后推送因桌面审计先写入分支而被 Git 拒绝。该次独立运行和失败日志留在 [Actions 46240453992](https://github.com/Monesy696/TDSI/actions/runs/46240453992)，原始附件 ID 15301727056。单独恢复并验证此附件，登记的主要结果仍固定于 46239493799。后续触发限定于实验源码和配置，减少重复执行。
