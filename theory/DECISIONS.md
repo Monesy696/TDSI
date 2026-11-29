@@ -28,4 +28,7 @@
 
 | D-19 | 用户委托／视觉展示设计 | 首页采用可滚动的视觉理论导览，每个核心机制配独立中英文图源、解释、出处与证据边界，保留完整总图和路线、任务及档案。仅改变展示，不升级理论。 | [视觉图源](../docs/assets/visual-v4/README.md) · [设计蓝图](../docs/design/RESEARCH-HUB-V4.md) |
 
+| D-20 | 主研究室实验设计决定 | DEV-001 不支持当前设置下动态授权的增量优势；发布 DEV-002 开发任务，优先消融搜索与授权、改善难度及共同累计预算，不以获胜作为验收门槛。非理论版本晋升。 | [审查](../experiments/EXP-002/REVIEW-DEV-001.md) · [任务](../experiments/EXP-002/DEV-002-TASK.md) |
+| D-21 | 用户确认展示风格／助手规划 | 保留 v4 深色视觉导览；后续研究中心采用概览、理论图谱、思想演化、路线、任务、证据、档案与参与的分区布局。v5 为候选设计，未部署。 | [v5 规划与草图](../docs/design/RESEARCH-CENTER-V5.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
