@@ -72,3 +72,8 @@
 ## 下一次会话怎么接
 
 执行 `python tools/research_sync.py start`，读取以上文件，再在同一 Git 基线继续。结束前执行 `python tools/research_sync.py check`，更新适用文档并提交、推送或合并。脚本只检查版本并生成本地会话记录，不会代替提交、推送和冲突处理。完整约定见[研究同步](docs/RESEARCH_SYNC.md)。
+
+
+## EXP-003 开发执行 · 待审
+
+T1 确定性持平，T2 的动态授权减少错误直调但增加资源需求。M1 在共享轨迹下确实归纳出二层结构，缩短计划的同时增加代理开销，强平坦覆盖达天花板。自行发现轨迹未成功归纳第二层。源、数据、测试及限制见 [开发报告](experiments/EXP-003/DEVELOPMENT-REPORT.md)。确认性实验仍待冻结和外部审查。
