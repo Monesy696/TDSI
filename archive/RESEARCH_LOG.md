@@ -16,4 +16,6 @@
 
 | 2026-11-29 | DEV-001 阶段性审查、DEV-002 发布及 v5 规划 | 固定实验提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`；[审查](../experiments/EXP-002/REVIEW-DEV-001.md)、[新任务](../experiments/EXP-002/DEV-002-TASK.md)。保留 v4 样式，[研究中心版式规划](../docs/design/RESEARCH-CENTER-V5.md)未部署。无新实验执行或理论版本升级。 |
 
+| 2026-11-29 | DEV-002 结果及实验设计审查 | 固定实验室提交 `490bb2be44ca10eadcc9fac63216ec693c88afb7`，[PR #2](https://github.com/Monesy696/TDSI/pull/2)；[设计审查](../experiments/EXP-002/REVIEW-DEV-002.md)记录检索主效应、授权零效应、源码范围和候选下一步。未重跑、未合并、未发布新执行任务。 |
+
 今后每条日志附研究问题、决定、证据、遗留问题、任务及真实提交，不使用假造历史日期。
