@@ -10,3 +10,5 @@
 8. If changing visual content, update `docs/research-map.json` or the relevant template, then run `python tools/build_research_atlas.py`. Do not edit generated images or the generated HTML independently.
 
 9. Read `TASKS.md`, `experiments/SUBMISSIONS.md` and `archive/STANDARD.md` for the task/result/archive workflow. Add original-source supplements instead of fabricating missing replies; maintain the transcript index, idea cards and research log when appropriate. A laboratory PR is a submitted result, not a merged or confirmed result. New `docs/assets/hub-*.svg` files are standalone editable SVG sources; synchronize the language variants and status descriptions. Existing generated atlas assets keep their existing source/generator workflow.
+
+10. The visual-first homepage uses independent bilingual SVG sources in `docs/assets/visual-v4/`; read its README before editing. Keep both variants, alt text, research basis, evidence state and the canonical task/result ledger aligned. Do not modify the older generated atlas independently or treat a static concept diagram as measured evidence.
