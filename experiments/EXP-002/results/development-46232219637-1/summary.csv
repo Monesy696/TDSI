@@ -1,0 +1,7 @@
+arm,seeds,learning_solved,mean_learning_work,mean_net,mean_final_transfer_coverage,mean_cpu_seconds_including_probes
+flat,10,843,86354.2,-8.0,0.74375,0.16853568579999983
+global,10,810,108588.8,-10.3,0.625,0.2737540649000001
+cache,10,810,108524.1,-10.3,0.625,0.2734539528
+dynamic,10,810,114492.1,-10.3,0.625,0.2746667626000002
+dynamic_no_gate,10,810,116246.1,-10.3,0.625,0.27086001270000004
+dynamic_no_transfer,10,810,114703.0,-10.3,0.625,0.2741161033

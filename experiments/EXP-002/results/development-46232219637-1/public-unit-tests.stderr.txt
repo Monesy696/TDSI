@@ -1,0 +1,15 @@
+test_A_no_library (test_core.TestCore.test_A_no_library) ... ok
+test_budget (test_core.TestCore.test_budget) ... ok
+test_budget_interrupt_then_resume (test_core.TestCore.test_budget_interrupt_then_resume) ... ok
+test_dependency_revocation (test_core.TestCore.test_dependency_revocation) ... ok
+test_exhausted_reset_is_retried (test_core.TestCore.test_exhausted_reset_is_retried) ... ok
+test_learning_and_reuse (test_core.TestCore.test_learning_and_reuse) ... ok
+test_no_duplicate_evidence (test_core.TestCore.test_no_duplicate_evidence) ... ok
+test_prior_and_update (test_core.TestCore.test_prior_and_update) ... ok
+test_snapshot (test_core.TestCore.test_snapshot) ... ok
+test_splits (test_core.TestCore.test_splits) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
