@@ -1,117 +1,122 @@
-<p align="center"><img src="docs/assets/hero.svg" alt="TDSI — Trust-Driven Self-Growing Intelligence" width="100%"></p>
-<p align="center"><b>信任 · 多维递归抽象 · 自主生长</b></p>
-<p align="center"><a href="THEORY.md">理论全景</a> · <a href="IDEA_HISTORY.md">思想发展</a> · <a href="experiments/RESULTS.md">实验证据</a> · <a href="OPEN_QUESTIONS.md">参与研究</a> · <a href="README.en.md">English</a></p>
+<p align="center"><b>OPEN RESEARCH　/　TRUST · ABSTRACTION · GROWTH</b></p>
 
-# TDSI：智能如何实现自我生长？
+# TDSI · 信任驱动的自生长智能
 
-当人学会拿起一个杯子，就不再需要有意识地规划每一次肌肉收缩。熟练能力成为下一步思考的基础；新的想法又可以组合这些能力，创造过去没有的行为。
+**Trust-Driven Self-Growing Intelligence**
 
-**如果人工智能也能依赖已经验证的能力、抽象过去，并用它们探索未知，它能否以有限的计算资源持续扩展自身的问题空间？**
+能否让智能把过去的计算沉淀为可信能力，以多维递归抽象探索新的能力、表示和问题空间，在有限资源下持续成长？
 
-TDSI（Trust-Driven Self-Growing Intelligence，信任驱动的自生长智能）是由 [Monesy696](https://github.com/Monesy696) 发起的开放研究。我们不是假设智能可以凭空增长，也不排斥 Transformer、概率计算和现有算法，而是研究一种可验证、可撤销、可递归的能力成长机制。
+[English](README.en.md) · [理论总纲](THEORY.md) · [发展历史](IDEA_HISTORY.md) · [研究任务](TASKS.md) · [实验成果](experiments/SUBMISSIONS.md) · [原始档案](archive/README.md)
 
-> **稳定的是执行方式与逻辑，突破的是想法与能力。**
->
-> 研究状态：理论假说 + 集中式符号原型 + 可复现的初步试运行。完整自生长、问题空间的开放式扩张和分布式智能均尚未证实。
+[![TDSI 核心关系：关联与 MRA 候选进入独立评价，产生节点信任、TAU 或 LAU；向下压缩、向上扩展与下一轮创新。](docs/assets/hub-framework.zh.svg)](THEORY.md)
 
-## 01 / 从哪里开始 · Start here
+[完整理论全景](docs/assets/theory-panorama.svg) · [概念及公式](theory/CONCEPTS.md) · [架构与图源](architecture/DIAGRAMS.md)
 
-| 阅读路径 | 你会获得什么 |
-| :--- | :--- |
-| **第一次了解 TDSI** | [核心思想](theory/CORE_IDEAS.md) → [理论总纲](THEORY.md)：先理解问题、机制与愿景 |
-| **追溯思想的诞生** | [思想发展](IDEA_HISTORY.md) → [原始讨论与来源](sources/README.md)：为什么出现每一个概念 |
-| **做数学与算法研究** | [术语](theory/CONCEPTS.md) → [数学](theory/MATHEMATICS.md) → [架构](architecture/README.md) |
-| **复现或加入研究** | [实验账本](experiments/RESULTS.md) → [复现](docs/REPRODUCE.md) → [开放问题](OPEN_QUESTIONS.md) |
-| **继续当前工作** | [唯一研究断点](CURRENT_STATE.md) → [EXP-002 任务](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+> **科学状态：** 开放研究假说。已实现集中式符号原型与初步试运行；完整 MRA、自主目标、开放问题空间和分布式生长尚未验证。
 
-## 02 / 理论核心 · The growth mechanism
+## 01 / 发展路线
 
-### 信任不是一个永久的正确率
+[![TDSI 六阶段研究路线：集中式 Core、严格验证、递归抽象、冻结模型、开放成长、分布式自生长。当前处于开发结果待审阶段。](docs/assets/hub-roadmap.zh.svg)](ROADMAP.md)
 
-**信任的对象是能力，最小授信单位是节点。** 在现有证据、适用条件和风险约束下，系统授予某个版本的能力可撤销的依赖权限。可靠性估计、调用授权与长期保留价值必须区分。两个可信节点的组合仍需要自己的证据；注意力能够提出关联，但不自动证明它真实。
+[完整路线与退出条件](ROADMAP.md) · [当前研究断点](CURRENT_STATE.md) · [开放问题 H1–H8](OPEN_QUESTIONS.md)
 
-### 多维递归抽象（MRA）
-
-| 向下压缩 | 向上扩展 |
-| :--- | :--- |
-| 长链路沉淀为可调用单元，减少上层必须处理的细节。 | 将抽象跨时间、功能、空间、关系、因果等维度重新组合，探索新能力与新表示。 |
-| 让可信能力成为稳定基础。 | 让新抽象成为下一次再抽象的原料。 |
-
-**压缩不是为了减少智能，而是为了腾出智能继续增长的空间。** 规划成本与实际执行成本需要分开测量；抽象的形成算法不等同于信任机制。
-
-```mermaid
-flowchart TD
-    A["已有能力节点 + 潜伏连接"] --> B["创新循环：关联、想象与候选组合"]
-    B --> C["评价循环：实践、独立验证与反例"]
-    C -->|"在适用域内通过"| D["TAU：可信抽象与可撤销授权"]
-    C -->|"证据不足或失效"| E["LAU：潜伏抽象与唤醒条件"]
-    D --> F["MRA：压缩、重组、再抽象"]
-    F --> G["候选新能力、表示与问题"]
-    G --> B
-    E -->|"新知识、新能力或新证据"| B
-    R["现实反馈、漂移、依赖变化"] --> C
-    D --> A
-```
-
-*概念机制图：抽象可在验证之前提出；只有符合条件的版本才能成为已授权能力。箭头是候选机制关系，不是已证明的因果。*
-
-### 四个层次，连接整个理论
-
-| 层次 | 研究对象 | 现阶段 |
+| 理论检查点 | 工程基线 | 当前实验 |
 | :--- | :--- | :--- |
-| **01 稳定依赖** | 节点信任、关联、双循环、现实锚定 | 部分工程实现 |
-| **02 递归生长** | MRA、TAU 可信单元、LAU 潜伏单元、再组合与再抽象 | 程序宏与有限潜伏机制；完整 MRA 待验 |
-| **03 开放式认知** | 内部想象、自主目标、问题空间扩张、自我评价与元创新 | 研究假说 |
-| **04 长期可塑性** | 认知连续性、CART 受控再生、分叉融合、动态稀疏的局部学习节点 | 有限状态保存；其余待验证 |
+| **TDSI 4.0**；4.1–4.3+ 讨论演化 | **Core v0.1.1**；集中式符号原型 | **EXP-002-A** 首轮开发成果提交，待审查 |
 
-现实锚定贯穿四个层次：新抽象须能接受可观察的预测、执行、证明或反例检验。即使内部表征超出人的直观理解，外部评价标准仍必须可审查。CART 是隔离副本中的受控能力剥夺—再生实验，不是运行时自毁机制。
+## 02 / 当前研究任务
 
-**深入阅读：** [完整理论全景图](docs/assets/theory-panorama.svg) · [完整理论与概念关系](THEORY.md) · [架构图与图源](architecture/DIAGRAMS.md) · [交互图谱](docs/index.html)（下载仓库后离线打开，GitHub 文件页展示源码）。
+| 任务 | 状态 | 任务书 / 交付 |
+| :--- | :--- | :--- |
+| EXP-001 · 公开 pilot | 🟢 已归档 | [原报告](core/results/pilot/REPORT.md) · [跨版本总结](experiments/EXP-001-SYNTHESIS.md) |
+| EXP-002-0 · 版本核对 | 🟠 公开线已提交，桌面线待核 | [公开审计](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/audits/2026-11-29-version-reconciliation/REPORT.md) |
+| EXP-002-A · 严格对照（R1） | 🟠 开发成果待审，确认未运行 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md) · [PR #1](https://github.com/Monesy696/TDSI/pull/1) |
+| EXP-002-B · 关联检索 | ⚪ 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| EXP-002-C · 结构去重与抽象 | ⚪ 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md) |
+| EXP-002-D · LAU 与开放探索 | ⚪ 待开展 | [任务书](experiments/EXP-002/PROTOCOL-DRAFT.md) |
 
-## 03 / 思想如何生长 · Evolution
+**优先待办：** 核对桌面原件，修正开发任务的天花板和宏搜索冗余，落实真正的共同累计预算与独立评审，再冻结确认性实验。
 
-| 研究阶段 | 当时的核心问题 |
-| :--- | :--- |
-| [起点 / 1.0](versions/README.md) | 人为何能够依赖熟练动作？信任能否先于当前详细计算，推动尝试？ |
-| [2.0](versions/README.md) | 一次思维贯通后，其他连接能否潜伏？能否重组与再生？ |
-| [3.0](versions/README.md) | 新抽象能否创造新问题？智能如何中断并继续思考？ |
-| [4.0 · 理论检查点](versions/4.0/README.md) | 怎样统一 MRA、TAU/LAU、双循环、现实锚定和认知连续性？ |
-| [4.1](versions/4.1.md) → [4.2](versions/4.2.md) → [4.3](versions/4.3.md) | 如何数学化信任、验证关联、确定最小能力节点？ |
-| [4.3 后提案](versions/post-4.3/PROPOSAL.md) | 如何从集中式验证走向具备局部学习的动态稀疏网络？ |
-| [工程与实验](CURRENT_STATE.md) | 哪些机制实际有效？怎样建立公平的基线并公开反例？ |
+[查看完整任务看板](TASKS.md) · [研究交接日志](archive/RESEARCH_LOG.md)
 
-[完整发展链与原话](IDEA_HISTORY.md) · [思想演进图](docs/assets/idea-evolution.svg) · [原始理论文稿](versions/4.0/README.md)
+## 03 / 实验成果
 
-4.0 是用户确认的理论检查点，4.1–4.3 是讨论标签，4.3 后八点为待审查提案；软件版本另行管理。所有原始思想和后来修订均保留。
+### 已归档：EXP-001
 
-## 04 / 实践检验假说 · Evidence
+公开 pilot：20 个配对种子、4 组、3,200 条学习任务。
 
-当前公开实现 [TDSI-Core v0.1.1](core/README.md) 是集中式符号原型，不是已实现自生长的语言模型。
-
-**EXP-001 · 公开 pilot：** 20 个配对种子，4 组，3,200 个学习任务。
-
-| 对照组 | 成功 / 800 | 最终探测 / 12 | 累计逻辑工作量（均值） |
+| 对照 | 解决任务 / 800 | 最终探测 / 12 | 平均逻辑工作量 |
 | :--- | ---: | ---: | ---: |
-| A · 原语搜索 | 620 | 5.00 | 13,777.25 |
-| B · 程序宏库 | 646 | 4.00 | 24,794.25 |
-| C · 动态可靠性 | 642 | 6.00 | 27,378.35 |
-| D · 依赖信任 | 647 | 6.00 | 26,823.95 |
+| 原语搜索 A | 620 | 5.00 | 13,777.25 |
+| 程序宏库 B | 646 | 4.00 | 24,794.25 |
+| 动态可靠性 C | 642 | 6.00 | 27,378.35 |
+| 依赖信任 D | 647 | 6.00 | 26,823.95 |
 
-D 相对 C 多解 5 题，代理工作量约低 2%，最终探测持平；所有组均未解出两类保留高阶模板。A 成本最低且漂移阶段解题更多，B 的漂移前增长效率更高。**这些数据尚不能证明等累计预算下的持续成长优势。** 逻辑工作单位不是 FLOPs，累计预算未严格匹配，部分任务模板重叠。
+D 多解 5 题，代理开销约低 2%，最终探测持平；四组均未解出两类额外高阶模板。另有桌面 v0.1.0 交付报告（5,120 回合、53 测试），D 总开销相对 C 增加 9.31%；两条工程线独立，尚未完整核对，不得混合。
 
-另一条桌面端 v0.1.0 交付记录报告 5,120 个任务回合，D 相对 C 校准开销下降约 15.04%、总工作量上升约 9.31%。两条工程线的配置和口径不同，桌面原始数据与 Git 历史映射待核对，不能混合或挑选更有利的结果。
+[公开报告](core/results/pilot/REPORT.md) · [四组数据图](docs/assets/pilot-evidence.svg) · [跨线总结](experiments/EXP-001-SYNTHESIS.md)
 
-[跨版本总结](experiments/EXP-001-SYNTHESIS.md) · [公开原报告](core/results/pilot/REPORT.md) · [原始数据](core/results/pilot/tasks.csv) · [四组实测图](docs/assets/pilot-evidence.svg) · [反例](experiments/COUNTEREXAMPLES.md)
+### 已提交、待审查：EXP-002-A 开发试跑
 
-### 下一步：EXP-002
+10 个配对开发种子、6 组、6,000 学习行、240 检查点。
 
-任务已发布，尚未完成预注册冻结或实施。先核对工程版本，再完成严格的 EXP-001-R1 对照（映射为 EXP-002-A），继而分别检验关联检索、结构去重及 LAU 探索。所有阶段报告新增能力、旧能力遗忘和完整开销。
+| 对照 | 完成 / 1,000 | 最终迁移覆盖 | 平均学习逻辑工作量 |
+| :--- | ---: | ---: | ---: |
+| 平坦搜索 flat | 843 | 74.375% | 86,354.2 |
+| 强选择性缓存 cache | 810 | 62.500% | 108,524.1 |
+| 动态授权 dynamic | 810 | 62.500% | 114,492.1 |
 
-**[阅读实验任务书](experiments/EXP-002/PROTOCOL-DRAFT.md)** · [路线图](ROADMAP.md) · [最新状态](CURRENT_STATE.md)
+**本轮开发结果不支持动态授权的增量优势。** 与强缓存相比，完成数、覆盖率持平，代理工作量增加约 5.50%。冷启动迁移覆盖已达 99.375%，存在严重天花板；实际累计成本未严格匹配，尚非密封确认试验。逻辑工作量不是 FLOPs 或真实速度。
 
-## 05 / 从复现到参与 · Open research
+[完整六组成果登记](experiments/SUBMISSIONS.md) · [实验室原始报告](https://github.com/Monesy696/TDSI/blob/be49bc751fd44549c8314c11b42324b1cb1e08ad/experiments/EXP-002/REPORT-DEVELOPMENT-001.md) · [实际运行](https://github.com/Monesy696/TDSI/actions/runs/46232219637) · [审查 PR #1](https://github.com/Monesy696/TDSI/pull/1)
 
-Python 3.10+ 标准库；无需 GPU、模型权重或额外依赖。先从公开 pilot 的两种子快速复现开始：
+**如实公开零效应、反例和失败。** 已提交不是已验收，实验尚不能证明持续成长优势或否定完整理论。
+
+## 04 / 核心理论
+
+TDSI 起于对熟练动作的观察：反复实践形成的能力，不必由高层意识每次重新规划全部细节。它不否认底层仍在计算，也不把神经类比当作科学证明。
+
+| 核心概念 | 它在体系中的作用 |
+| :--- | :--- |
+| **节点信任** | 能力是信任对象，节点是最小授信单位；在证据、适用条件、风险与依赖约束下授予可撤销的依赖权限。 |
+| **MRA · 多维递归抽象** | 跨时间、功能、空间、关系与因果等维度，向下压缩、向上扩展，抽象可再组合、再抽象。 |
+| **TAU / LAU** | 可信抽象成为可依赖结构；潜伏抽象保留未完成思路、失败边界与重新激活条件。 |
+| **创新／评价双循环** | 注意力与关联提出候选，评价依实践与独立证据授权或撤回，外部成功标准不由系统自改。 |
+| **开放式成长** | 内部想象、自主目标、元创新与问题空间扩张；新的能力和表示又能成为探索材料。 |
+| **连续性与分布式可塑性** | 思想断点、CART 隔离剥夺再生、分叉融合、具备局部学习能力的动态稀疏网络。 |
+
+> 信任使智能能够依赖过去，抽象使智能能够压缩复杂性，想象使智能能够探索尚未发生的可能性。
+
+注意力不等于信任；可信节点的组合也须独立验证。抽象候选可先于验证，授权必须有证据。CART 是受控实验方法，不是运行时自毁机制。
+
+[16 张思想卡与原始出处](archive/IDEAS.md) · [完整理论](THEORY.md) · [术语](theory/CONCEPTS.md) · [数学推导及候选公式](theory/MATHEMATICS.md) · [两阶段架构](architecture/README.md)
+
+## 05 / 思想演进与研究档案
+
+| 阶段 | 思想变化 |
+| :--- | :--- |
+| 起点 / 1.0 | [熟练动作与先验信任](sources/transcripts/origin-recovered.md#origin-01)，向下压缩与向上探索 |
+| 2.0 | [潜伏连接与递归重组](sources/transcripts/origin-recovered.md#origin-04)，局部稳定、整体可塑 |
+| 3.0 | [问题空间、CART 与连续性](sources/transcripts/origin-recovered.md#origin-05) |
+| 4.0 | [统一理论检查点](versions/4.0/README.md)：MRA、TAU/LAU、双循环、现实锚定 |
+| 4.1–4.3 | [数学化与节点信任](IDEA_HISTORY.md)，从理论走向可证伪机制 |
+| 4.3 后 | [局部学习与动态稀疏网络提案](versions/post-4.3/PROPOSAL.md) |
+| 工程阶段 | [Core 与实验发展](CURRENT_STATE.md)，用实际结果检验与修正假说 |
+
+[完整思想演进](IDEA_HISTORY.md) · [可视化发展链](docs/assets/idea-evolution.svg) · [历史文稿与公式](versions/4.0/README.md)
+
+| 档案分区 | 入口 |
+| :--- | :--- |
+| 用户原始思想、助手回复与覆盖缺口 | [逐轮对话索引](archive/TRANSCRIPTS.md) · [结构化索引](archive/TRANSCRIPT_INDEX.json) |
+| 理论概念、演化、出处和验证路线 | [思想卡](archive/IDEAS.md) · [版本链](versions/README.md) |
+| 真实实验、任务书、待审结果、待办 | [任务看板](TASKS.md) · [成果登记](experiments/SUBMISSIONS.md) |
+| 决策、原件治理与研究交接 | [研究档案中心](archive/README.md) · [档案规范](archive/STANDARD.md) · [交接日志](archive/RESEARCH_LOG.md) |
+
+现有五份结构化对话来源共 28 条来源记录（有重叠）。保留原件、节选和缺失状态，不能声称已恢复全部历史聊天。4.0 是确认的理论检查点，后续讨论标签不等于新理论已证实。
+
+## 06 / 复现与参与
+
+Python 3.10+ 标准库；无需 GPU、模型权重或额外依赖。复现已公开的 EXP-001 pilot：
 
 ```sh
 git clone https://github.com/Monesy696/TDSI.git
@@ -120,16 +125,10 @@ python -B -m unittest discover -s tests -v
 python -B -m tdsi.experiment --seeds 2 --budget 1800 --probe-budget 650 --out results/smoke
 ```
 
-[完整复现步骤](docs/REPRODUCE.md) · [P0 数学算例](prototype/README.md)
+[完整复现说明](docs/REPRODUCE.md) · [实验账本](experiments/RESULTS.md) · [开放问题](OPEN_QUESTIONS.md) · [贡献指南](CONTRIBUTING.md) · [Issues](https://github.com/Monesy696/TDSI/issues)
 
-| 你想贡献什么 | 入口 |
-| :--- | :--- |
-| 复现、报告差异或零效应 | [复现记录](https://github.com/Monesy696/TDSI/issues/new?template=reproduction.yml) |
-| 提供反例、挑战理论或发现等价机制 | [反例与边界](https://github.com/Monesy696/TDSI/issues/new?template=counterexample.yml) |
-| 提出数学定义、算法或实验 | [研究提案](https://github.com/Monesy696/TDSI/issues/new?template=research-proposal.yml) · [H1–H8](OPEN_QUESTIONS.md) |
-
-**欢迎不同解释、失败与零效应。** 从同一 Git 版本分叉，以独立验证比较研究路径，再审查合并。[贡献规范](CONTRIBUTING.md) · [跨端同步](docs/RESEARCH_SYNC.md) · [变更记录](CHANGELOG.md)
+交互理论图谱：[docs/index.html](docs/index.html)（下载仓库后离线打开；GitHub 文件页展示源码，非已部署站点）。
 
 ---
 
-<p align="center"><b>开放研究 · 可复现 · 可证伪</b><br>发起人 Monesy696 · 代码 Apache 2.0 · 原创研究文档 CC BY 4.0<br><a href="LICENSE.md">许可范围</a> · <a href="CITATION.cff">学术引用</a> · <a href="README.en.md">English</a></p>
+<p align="center"><b>OPEN SOURCE　·　REPRODUCIBLE　·　FALSIFIABLE</b><br>发起人 Monesy696 · 代码 Apache 2.0 · 原创研究文档 CC BY 4.0<br><a href="LICENSE.md">许可</a> · <a href="CITATION.cff">学术引用</a> · <a href="CHANGELOG.md">变更日志</a></p>
