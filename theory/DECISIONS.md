@@ -49,4 +49,6 @@
 
 | D-30 | 主研究室科学审查 | RA-DEV-001 开发提交待审。保留局部收益，RA-2 隐藏生成式、全域教师反馈、累计成本与MDL覆盖缺陷使自主抽象/全成本主张需修复复验。RA-3保持标准信息增益。未发布下一任务或提升理论。 | [审查](../experiments/EXP-003/RA-DEV-001-REVIEW.md) |
 
+| D-31 | 用户要求长期综合研究／主研究室任务设计 | 发布 EXP-004/TIRP 12包，覆盖H1–H8/Q1–Q4；RA缺陷修复与真实能力为基础，向下/向上信任与MRA为主线，及时分级证据、复算、纠错与有限迭代。正式确认须外部审查与用户授权，保留原理论和全部历史。 | [总计划](../experiments/EXP-004/MASTER-PLAN.md) · [完整性协议](../experiments/EXP-004/INTEGRITY-PROTOCOL.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
