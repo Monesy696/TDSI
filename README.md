@@ -133,7 +133,7 @@ TDSI 的出发点：**信任使智能能够依赖过去；这种依赖也可能�
 
 ## 12 · 当前研究任务
 
-**最新研究主线：[EXP-003 · 信任与递归抽象独立机制验证](experiments/EXP-003/PROTOCOL-DRAFT.md)。** [最小合成诊断报告](experiments/EXP-003/SMOKE-REPORT.md)已登记，非确认实验；上方 EXP-001/002 实证图保留为历史快照。
+**当前优先任务：[EXP-003-M1-DEV-002 · 自主抽象形成与递归生长](experiments/EXP-003/M1-DEV-002-TASK.md)（已发布待执行）。** 研究主线：[EXP-003 原协议](experiments/EXP-003/PROTOCOL-DRAFT.md)。 [最小合成诊断报告](experiments/EXP-003/SMOKE-REPORT.md)已登记，非确认实验；上方 EXP-001/002 实证图保留为历史快照。
 
 | 已归档 | 已提交／待审 | 优先待办与后续 |
 | :--- | :--- | :--- |
