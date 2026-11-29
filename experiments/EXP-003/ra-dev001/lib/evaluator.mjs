@@ -9,6 +9,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 
 export class EvaluatorClient {
   constructor(configPath, ledger, caller = 'learner') {
+    // ledger is swappable per task (charges follow the active task budget)
     this.ledger = ledger; this.caller = caller; this.nextId = 1;
     this.pending = new Map();
     this.proc = spawn(process.execPath, [join(here, 'evaluator-host.mjs'), configPath], { stdio: ['pipe', 'pipe', 'inherit'] });
@@ -22,8 +23,9 @@ export class EvaluatorClient {
   }
   _req(body) {
     const id = this.nextId++;
-    return new Promise(res => {
-      this.pending.set(id, res);
+    return new Promise((res, rej) => {
+      const timer = setTimeout(() => { this.pending.delete(id); rej(new Error('EVALUATOR_TIMEOUT id=' + id + ' op=' + body.op)); }, 30000);
+      this.pending.set(id, m => { clearTimeout(timer); res(m); });
       this.proc.stdin.write(JSON.stringify({ id, caller: this.caller, ...body }) + '\n');
     });
   }
