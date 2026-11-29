@@ -1,0 +1,76 @@
+{
+  "branch": "research/exp002-20261129",
+  "code_sha256": {
+    "experiments/EXP-002/run_development.py": "1f7d5451f0b9792b0f6d9ba30e341ef226b9c1235f067c3f1da4497f62971df4",
+    "experiments/EXP-002/src/exp002/__init__.py": "9b7ae7b6347cbbf8e22c7b23f46a1d55e839798cc0e1ec1dbb29ee574c45ed3b",
+    "experiments/EXP-002/src/exp002/engine.py": "38ea392b7af6dafa10db99b9617c73ae5175889777111719826e7d2a9ff3c494",
+    "experiments/EXP-002/src/exp002/oracle.py": "b8c4387b4902c4f09cad7b9a13ee2a18eab49102f4826debba2a8fa5894d2c93",
+    "experiments/EXP-002/src/exp002/tasks.py": "ab6911e4c5f1d7a1d4bdac5d81ad2e4a2a15d7ad0556efe1f2d3ba36677d7118"
+  },
+  "confirmation_opened": false,
+  "experiment": "EXP-002-0 and EXP-002-A / EXP-001-R1 DEVELOPMENT",
+  "registration": {
+    "alias": "EXP-001-R1",
+    "announced_drift_after_batch": 50,
+    "arms": [
+      "flat",
+      "global",
+      "cache",
+      "dynamic",
+      "dynamic_no_gate",
+      "dynamic_no_transfer"
+    ],
+    "base_main_commit": "965af580f359c1bd8d61c201da3ff57112236e9e",
+    "batches": 100,
+    "checkpoints": [
+      0,
+      25,
+      50,
+      100
+    ],
+    "confirmation_status": "not_started_requires_external_task_curator_independent_review_budget_curve_resource_guard_sample_size_and_freeze",
+    "cost_unit": "explicit logical operation proxy; all listed costs plus actual CPU/wall/RSS, not FLOPs",
+    "cumulative_logical_budget": 150000,
+    "development_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009
+    ],
+    "experiment": "EXP-002-A",
+    "limitations": [
+      "Public development tasks and same-author evaluator implementations; no independent curator/reviewer sign-off.",
+      "All arms have the same maximum expanded primitive depth; candidate ordering still differs with macro representation.",
+      "Logical proxy does not individually meter every Python allocation or arithmetic instruction.",
+      "Fixed task batches and cumulative caps are enforced; exact matched-budget state interpolation/frontier is not yet confirmation-ready.",
+      "Runtime CPU/wall include probes; RSS is process-wide high-water across serial arms, not isolated per-arm memory.",
+      "No physical CPU/RSS kill guard in development, no calibrated probabilistic interpretation of deterministic Beta evidence.",
+      "Only announced single-primitive drift. No hidden drift, new representation generation, full MRA, LAU regeneration, CART or distributed growth."
+    ],
+    "max_expanded_primitive_depth": 5,
+    "max_library_nodes": 16,
+    "model_calls": 0,
+    "model_tokens": 0,
+    "per_probe_budget": 5000,
+    "per_task_budget": 5000,
+    "primary_development_comparison": "dynamic minus strong selective cache; no superiority assumption",
+    "schema": 1,
+    "stage": "development_only",
+    "tasks_per_batch": 1,
+    "unknown_drift_included": false
+  },
+  "runtime": {
+    "cpu": "",
+    "cpu_count": 4,
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]"
+  },
+  "source_commit": "837c7c454c0f2ed619864fcf43c021bf081d540b",
+  "working_tree_at_start": "M experiments/audits/2026-11-29-version-reconciliation/artifact_hashes.json\n M experiments/audits/2026-11-29-version-reconciliation/audit.json\n M experiments/audits/2026-11-29-version-reconciliation/audit_validation.json"
+}

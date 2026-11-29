@@ -1,0 +1,25 @@
+2026-11-29T06:09:37.4005442Z OK: 24 concepts, 30 relations, 401 local references, 5 reproducible generated artifacts
+2026-11-29T06:09:37.7094384Z test_branch_switch_requires_new_session (test_research_sync.ResearchSyncTests.test_branch_switch_requires_new_session) ... ok
+2026-11-29T06:09:37.7848290Z test_check_without_start_is_rejected (test_research_sync.ResearchSyncTests.test_check_without_start_is_rejected) ... ok
+2026-11-29T06:09:37.8543837Z test_fetch_failure_does_not_use_cached_revision (test_research_sync.ResearchSyncTests.test_fetch_failure_does_not_use_cached_revision) ... ok
+2026-11-29T06:09:37.9002911Z test_missing_required_file_is_rejected (test_research_sync.ResearchSyncTests.test_missing_required_file_is_rejected) ... ok
+2026-11-29T06:09:37.9972745Z test_new_head_requires_rereading (test_research_sync.ResearchSyncTests.test_new_head_requires_rereading) ... ok
+2026-11-29T06:09:38.0715498Z test_offline_cannot_certify_freshness (test_research_sync.ResearchSyncTests.test_offline_cannot_certify_freshness) ... ok
+2026-11-29T06:09:38.1616119Z test_old_checkout_cannot_start_as_latest (test_research_sync.ResearchSyncTests.test_old_checkout_cannot_start_as_latest) ... ok
+2026-11-29T06:09:38.2887199Z test_remote_advance_blocks_stale_session (test_research_sync.ResearchSyncTests.test_remote_advance_blocks_stale_session) ... ok
+2026-11-29T06:09:38.3741292Z test_same_revision_and_document_changes_are_reported (test_research_sync.ResearchSyncTests.test_same_revision_and_document_changes_are_reported) ... ok
+2026-11-29T06:09:38.3743185Z Ran 9 tests in 0.761s
+2026-11-29T06:09:38.3743710Z OK
+2026-11-29T06:09:38.4642914Z test_dependency_gate_ablation_has_observable_effect (test_exp002.TestExp002.test_dependency_gate_ablation_has_observable_effect) ... ok
+2026-11-29T06:09:38.4644265Z test_expanded_depth_same_for_all_arms (test_exp002.TestExp002.test_expanded_depth_same_for_all_arms) ... ok
+2026-11-29T06:09:38.8791186Z test_full_semantic_development_split (test_exp002.TestExp002.test_full_semantic_development_split) ... ok
+2026-11-29T06:09:38.8792694Z test_invalidation_budget_failure_does_not_advance_epoch (test_exp002.TestExp002.test_invalidation_budget_failure_does_not_advance_epoch) ... ok
+2026-11-29T06:09:38.8794279Z test_json_resume_preserves_next_task (test_exp002.TestExp002.test_json_resume_preserves_next_task) ... ok
+2026-11-29T06:09:38.8795324Z test_meter_cumulative_and_task_caps (test_exp002.TestExp002.test_meter_cumulative_and_task_caps) ... ok
+2026-11-29T06:09:38.8796321Z test_mutated_candidate_is_rejected (test_exp002.TestExp002.test_mutated_candidate_is_rejected) ... ok
+2026-11-29T06:09:38.8797834Z test_noncommutative_and_drift (test_exp002.TestExp002.test_noncommutative_and_drift) ... ok
+2026-11-29T06:09:38.8798633Z test_probe_no_mutation (test_exp002.TestExp002.test_probe_no_mutation) ... ok
+2026-11-29T06:09:39.0075022Z test_two_evaluators_exhaustively_agree (test_exp002.TestExp002.test_two_evaluators_exhaustively_agree) ... ok
+2026-11-29T06:09:39.0076036Z test_type_separation (test_exp002.TestExp002.test_type_separation) ... ok
+2026-11-29T06:09:39.0077953Z Ran 11 tests in 0.543s
+2026-11-29T06:09:39.0078958Z OK
