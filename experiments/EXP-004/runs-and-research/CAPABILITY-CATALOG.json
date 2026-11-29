@@ -30,6 +30,20 @@
         "fragmented n: strict N-only partition wrongly excludes solvable tasks"
       ],
       "license": "repository experiment; a supplied grammar and known primitive family are not new learned capacity"
+    },
+    {
+      "id": "C05-FLAT-STANDALONE-LEARNED-ANF",
+      "level": "E2",
+      "status": "executed-staged-contract-not-incremental",
+      "freeze": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "report": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "domain": "8-bit generated functions with source affine classifiers and disjoint visible second-stage labels",
+      "evidence": "5/6 mixed contracts by retention, rebuild, or ordinary hybrid; flattened test model with no old calls; hybrid also 6/6 drift",
+      "counterexamples": [
+        "thin always rank deficient",
+        "uncovered latent combination",
+        "shift rejected by fixed old representation"
+      ]
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities."

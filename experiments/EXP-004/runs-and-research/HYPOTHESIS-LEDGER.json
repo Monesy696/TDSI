@@ -130,6 +130,22 @@
       "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
       "prediction": "足够见证下两带源策略应形成可执行的合成；假说要求固定折叠同覆盖且总账至少低10%。",
       "result_summary": "常态同 4/4，但折叠成本 +222 代理单位（本条件 3566 对 3344）。普通方法另有碎片 4/4，折叠 0/4。零见证 7 个不同预测并拒答。"
+    },
+    {
+      "id": "C05-H-INDUCTION",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C05-two-stage/REGISTRATION.md",
+      "result": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "freeze": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "prediction": "同时保留原始证据、隔离终评旧模型，检查恢复后的覆盖及成本。",
+      "result_summary": "retain/rebuild 同一 5/18，工作 26321 对 37031（低 28.92%）；普通 hybrid 11/18，跨结构超出固定旧表示。"
     }
   ]
 }

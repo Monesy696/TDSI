@@ -458,6 +458,15 @@
       "report": "cycles/C04-cross-code/CYCLE-REPORT.md",
       "raw": "cycles/C04-cross-code/results/primary.json.gz.b64",
       "scope": "finite same-family cross-encoding executable contract; ordinary solver strong; quotient not an increment"
+    },
+    {
+      "id": "C05-A02",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "report": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "raw": "cycles/C05-two-stage/results/primary.json.gz.b64",
+      "scope": "ordinary compact-fit retention saves rebuilding, not necessary for new contract; fallback stronger coverage"
     }
   ]
 }

@@ -71,8 +71,8 @@
     },
     {
       "id": "TWO-STAGE-GROWTH",
-      "status": "planned",
-      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "priority": 2,
       "question": "独立验收过的中间能力，在等信息和完整成本条件下是否加速下一阶段真正形成未见能力，而不是仅缓存第一次答案？",
       "comparators": [
         "普通流式规则/精确记忆",
@@ -84,7 +84,26 @@
         "预冻结下游任务族和真实负例",
         "下游没有标签或直接隐藏结构注入"
       ],
-      "prior": "cycles/C04-cross-code/CYCLE-REPORT.md"
+      "prior": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "result": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "next": "已知同证据下保留节约重建代理成本，未带来能力增量；普通混合方法覆盖更多。勿重复当前有限二元空间。"
+    },
+    {
+      "id": "EVIDENCE-REACH",
+      "status": "planned",
+      "priority": 0,
+      "question": "在相同合法查询能力和预算下，已验收的中间能力是否让系统找到普通规则没找到的新证据？",
+      "comparators": [
+        "同动作空间的普通主动学习/选实验",
+        "原始经验保持的消融",
+        "同一固定终评的两种证据相互回放"
+      ],
+      "controls": [
+        "目标学习和最终推理阶段分离",
+        "都能接触相同基础动作",
+        "统计证据是否改变可学习结果，不能把节点/探测次数当能力"
+      ],
+      "prior": "cycles/C05-two-stage/CYCLE-REPORT.md"
     }
   ]
 }
