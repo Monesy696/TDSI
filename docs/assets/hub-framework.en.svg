@@ -18,14 +18,14 @@
 <g><rect x="310" y="240" width="246" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="433" y="270" text-anchor="middle" font-size="20" font-weight="700" fill="#a4f5e3">Dynamic node trust</text><text x="433" y="293" text-anchor="middle" font-size="15" fill="#d2ddeb">Scoped / revocable</text></g>
 <g><rect x="574" y="240" width="240" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="694" y="270" text-anchor="middle" font-size="20" font-weight="700" fill="#a4f5e3">TAU · Trusted unit</text><text x="694" y="293" text-anchor="middle" font-size="15" fill="#d2ddeb">Verified and reusable</text></g>
 <path d="M556 275 H572" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
-<path d="M149 240 V221 H12 V83 H24" fill="none" stroke="#b8a2fd" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M26 275 H12 V83 H24" fill="none" stroke="#b8a2fd" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
 <path d="M694 310 V322 H433 V334" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
 <path d="M694 310 V334" fill="none" stroke="#94abc2" stroke-width="2"  marker-end="url(#arrow)"/>
 <g><rect x="310" y="336" width="246" height="70" rx="10" fill="#102f34" stroke="#55d9bf" stroke-width="1.4"/><text x="433" y="366" text-anchor="middle" font-size="20" font-weight="700" fill="#a4f5e3">Downward compression</text><text x="433" y="389" text-anchor="middle" font-size="15" fill="#d2ddeb">Stable interfaces</text></g>
 <g><rect x="574" y="336" width="240" height="70" rx="10" fill="#251f3d" stroke="#b6a0fb" stroke-width="1.4"/><text x="694" y="366" text-anchor="middle" font-size="20" font-weight="700" fill="#e2d9ff">Upward expansion</text><text x="694" y="389" text-anchor="middle" font-size="15" fill="#d2ddeb">Recombine / re-abstract</text></g>
 <text x="26" y="353" font-size="16" fill="#e2d9ff" font-weight="700">New capabilities & problems</text>
 <text x="26" y="377" font-size="13" fill="#a9bcd0">Feed the next innovation loop</text>
-<path d="M574 371 H560 M310 371 H285" stroke="#94abc2" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M694 406 V414 H149 V385" stroke="#94abc2" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/><path d="M26 365 H12 V275" stroke="#b8a2fd" stroke-width="1.8" fill="none" stroke-dasharray="5 4"/>
 <rect x="26" y="421" width="788" height="22" rx="5" fill="#152638"/>
 <text x="420" y="437" text-anchor="middle" font-size="13" fill="#c6d5e4">Environment change · counterexamples · dependency changes → recheck / revoke</text>
 </g></svg>
