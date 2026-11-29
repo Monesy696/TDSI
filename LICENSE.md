@@ -4,7 +4,7 @@
 
 | 内容 | 许可 |
 | --- | --- |
-| 源代码，包括 `prototype/verify_4_0.py` 和 4.0 文稿附录 A 的对应代码 | [Apache License 2.0](LICENSES/Apache-2.0.txt)（`Apache-2.0`） |
+| 源代码，包括 `core/tdsi/`、`core/tests/`、`prototype/verify_4_0.py` 和 4.0 文稿附录 A 的对应代码 | [Apache License 2.0](LICENSES/Apache-2.0.txt)（`Apache-2.0`） |
 | 原创研究文档，包括 4.0 原件和排版文稿、研究原话和讨论档案、理论公式、架构图及 Mermaid 源、实验协议和原创记录 | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt)（`CC-BY-4.0`） |
 | 第三方论文、模型、数据、引用片段和素材 | 按各自的来源与许可。仓库中的引用和链接仅供追溯。 |
 

@@ -5,3 +5,5 @@ __pycache__/
 .env.*
 model-weights/
 experiments/private-splits/
+/core/results/reproduction/
+/core/results/smoke/
