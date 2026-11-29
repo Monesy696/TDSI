@@ -1,5 +1,5 @@
 {
- "source": "423a2dc3119be9575e486965fcb1a7e90c94bee7",
+ "source": "fe3d90dd6904172225a3ecec3df7e8a2168ddf05",
  "runs": 48,
  "objects": 321,
  "uniqueObjects": 77,
@@ -69,7 +69,3 @@
  }
 }
 realism {"type":{"tasks":1296,"predYes":36369,"predYesTrue":324,"predYesFalse":36045,"predUnd":0,"predNo":0,"cost":36369,"firstYesWrong":1248,"firstYesRight":48,"firstNoAnswer":0,"falseRecommendRate":0.9910913140311804,"meanCostPerTask":28.0625},"table":{"tasks":1296,"predYes":328,"predYesTrue":324,"predYesFalse":4,"predUnd":0,"predNo":36041,"cost":181845,"firstYesWrong":3,"firstYesRight":196,"firstNoAnswer":1097,"falseRecommendRate":0.012195121951219513,"meanCostPerTask":140.3125},"contract":{"tasks":1296,"predYes":327,"predYesTrue":323,"predYesFalse":4,"predUnd":70,"predNo":35972,"cost":254583,"firstYesWrong":3,"firstYesRight":195,"firstNoAnswer":1098,"falseRecommendRate":0.012232415902140673,"meanCostPerTask":196.4375}}
-
-real	0m0.353s
-user	0m0.324s
-sys	0m0.057s

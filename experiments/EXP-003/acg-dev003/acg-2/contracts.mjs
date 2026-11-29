@@ -16,7 +16,7 @@ const frozenFile=process.argv[2]??path.join(here,'..','acg-1','frozen-data','r1-
 const out=process.argv[3]??path.join(here,'runs','acg2-contracts');
 const frozen=JSON.parse(fs.readFileSync(frozenFile,'utf8'));
 const extra=process.argv[4]?JSON.parse(fs.readFileSync(process.argv[4],'utf8')):null; // optional additional frozen runs {runs:[{seed,arm,cap,library,finalCheckpoint}]}
-const runs=[...frozen.runs,...(extra?.runs??[])];
+const runs=[...frozen.runs.map(r=>({...r,arm:r.arm??'R1',cap:r.cap??720000})),...(extra?.runs??[])];
 fs.mkdirSync(out,{recursive:true});
 
 // 1. Build objects (tables paid at the frozen schema_contract rate), harness-verify with the frozen oracle.
