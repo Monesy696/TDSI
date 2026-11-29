@@ -24,4 +24,6 @@
 
 | D-17 | 用户委托／展示设计 | 首页提供分层阅读路径，完整长图与细节留在理论总纲；中英文同步揭示实验边界与 EXP-002 任务。此为公开叙事改版，非理论结论。 | [首页](../README.md) · [理论总纲](../THEORY.md) |
 
+| D-18 | 用户委托／档案与展示治理 | 首屏呈现理论关系和研究路线；分开维护任务、成果、待审、待办与原始档案。稳定来源 ID、角色、覆盖、固定 Git blob、思想卡与研究日志；保留缺失及历史原件。此为展示与治理规则，非理论升级。 | [档案规范](../archive/STANDARD.md) · [任务看板](../TASKS.md) · [成果登记](../experiments/SUBMISSIONS.md) |
+
 [来源账本](../sources/README.md) · [实测结果](../experiments/RESULTS.md) · [说明文献支持范围](../sources/LITERATURE.md)
