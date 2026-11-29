@@ -1,0 +1,17 @@
+st_repeated_target_keeps_opaque_id_without_adding_a_new_discovery) ... ok
+test_seed_reproducibility_and_paired_arm_inputs (test_world.WorldTests.test_seed_reproducibility_and_paired_arm_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 0.131s
+
+OK
+
+st_repeated_target_keeps_opaque_id_without_adding_a_new_discovery) ... ok
+test_seed_reproducibility_and_paired_arm_inputs (test_world.WorldTests.test_seed_reproducibility_and_paired_arm_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 0.053s
+
+OK
+
+{"checkpoints": 80, "frozen": "385f9896e8b3b6fe30bc717a910999277342c286", "head": "8189278403ecbeb9808650277258156d161db031", "metrics": {"confidence": {"calibration_work": 3892.8, "evaluation_work": 22740.55, "final_transfer_coverage": 0.9875, "learning_work": 27177.4, "task_success": 0.9828125, "total_work": 49917.95}, "search": {"calibration_work": 3072, "evaluation_work": 38500, "final_transfer_coverage": 0.375, "learning_work": 36800.45, "task_success": 0.6875, "total_work": 75300.45}, "skill": {"calibration_work": 6103.2, "evaluation_work": 23681.6, "final_transfer_coverage": 0.98125, "learning_work": 34641.6, "task_success": 0.99140625, "total_work": 58323.2}, "tdsi": {"calibration_work": 3307.2, "evaluation_work": 22474.6, "final_transfer_coverage": 1, "learning_work": 32089.1, "task_success": 0.99140625, "total_work": 54563.7}}, "rows": 5120, "tracked": 228}
