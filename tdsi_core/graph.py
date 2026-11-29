@@ -233,4 +233,10 @@ class CapabilityGraph:
                 if node.depth != record["depth"]:
                     raise GraphError("serialized depth disagrees with dependencies")
                 result.set_status(node_id, record["status"])
+        # Topological batches are needed to validate arbitrary serialized order,
+        # but are not the archive's insertion order. Preserve that recorded
+        # order so a checkpoint resumes iteration and serialization exactly.
+        # The reverse dependency index already contains the validated graph.
+        result._nodes = {record["id"]: result._nodes[record["id"]]
+                         for record in records}
         return result

@@ -65,6 +65,22 @@ class GraphTests(unittest.TestCase):
         restored = CapabilityGraph.from_dict(data)
         self.assertEqual(restored.expand(("nested",)), graph.expand(("nested",)))
         self.assertEqual(restored.get("alternative").status, "trusted")
+        self.assertEqual(restored.to_dict(), data)
+
+    def test_roundtrip_preserves_insertion_order_across_dependency_depths(self):
+        graph = CapabilityGraph()
+        graph.add("first", ("inc",), metadata={"created": 1})
+        graph.add("second", ("first", "double"), metadata={"created": 2})
+        graph.add("third", ("second", "square"), metadata={"created": 3})
+        graph.add("later_shallow", ("abs",), metadata={"created": 4})
+        graph.set_status("second", "trusted")
+        before = json.loads(json.dumps(graph.to_dict()))
+        restored = CapabilityGraph.from_dict(before)
+        self.assertEqual(restored.to_dict(), before)
+        self.assertEqual(list(restored), ["first", "second", "third", "later_shallow"])
+        self.assertEqual(restored.invalidate(["inc"], "changed"),
+                         {"first", "second", "third"})
+        self.assertEqual(restored.get("later_shallow").status, "candidate")
 
     def test_expansion_bound_and_invalid_status(self):
         graph = self.make_graph()
