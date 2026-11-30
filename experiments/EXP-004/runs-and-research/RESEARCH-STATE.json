@@ -284,5 +284,10 @@
       },
       "next": "Retire this fixture; move to autonomous candidate question selection from unresolved relations under matched conventional search."
     }
+  },
+  "discover_open_query": {
+    "phase": "source-accessioned-no-learning",
+    "accession": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md",
+    "next": "Freeze transparent nomination/evidence acquisition and independent schema-backed terminal, with conventional comparator and genuinely unseen-family distinction. No test outputs exist."
   }
 }

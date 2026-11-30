@@ -508,9 +508,10 @@
     {
       "id": "DISCOVER-OPEN-QUERY",
       "priority": 1,
-      "status": "next-design",
+      "status": "source-accessioned-no-learning",
       "prior": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
-      "next": "Choose unknown external family; compare actual autonomous hypothesis proposal against conventional active structural selection, same budgets and independent admissibility/terminal."
+      "next": "Choose unknown external family; compare actual autonomous hypothesis proposal against conventional active structural selection, same budgets and independent admissibility/terminal.",
+      "source": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md"
     }
   ]
 }
