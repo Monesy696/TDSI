@@ -561,6 +561,18 @@
     "unsafe_stale_wrong": 10,
     "source_bytes": 516,
     "extra_envelope_bytes": 1492,
-    "next": "Investigate a longer diamond-shaped common dependency with true duplicate attribution and selective revoke; require a marginal causal prediction not explained by the same set union."
+    "next": "Investigate a longer diamond-shaped common dependency with true duplicate attribution and selective revoke; require a marginal causal prediction not explained by the same set union.",
+    "p02": {
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "phase": "reviewed-typed-diamond-line-closed",
+      "raw_sha256": "22a2ca7aac16796886cbd95b6ec943da53e3617f7bc00ae0fd006beb9a2943a1",
+      "terminal": 20,
+      "retained_derived": 20,
+      "ancestor_refused": 20,
+      "unsafe_mixed_wrong": 10,
+      "source_bytes": 157,
+      "next": "Consider blind identification of what typed relation is reusable, using actual non-degenerate lawful evidence; no additional declared linear cancellation repetitions."
+    }
   }
 }

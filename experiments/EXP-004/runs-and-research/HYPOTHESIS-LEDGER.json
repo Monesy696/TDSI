@@ -727,6 +727,13 @@
       "status": "supported-in-finite-protocol-matched-ordinary-tie",
       "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
       "negative": "Persistent exact ordinary tied; local coordination 1492 additional envelope B; unchecked prior version wrong 10/20."
+    },
+    {
+      "id": "W10-FORK-P02-SUPPORT-REDUCTION",
+      "hypothesis": "A domain-typed cancellation can remove semantic support of a composed callable even though a syntactic parent dependency was withdrawn.",
+      "status": "supported-in-declared-linear-scope-ordinary-ties",
+      "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "negative": "Human-readable same-name conflation yields 10/20 wrong; fixed protocol, no advantage beyond exact algebra."
     }
   ]
 }

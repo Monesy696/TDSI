@@ -1,0 +1,338 @@
+{
+  "arms": {
+    "ancestor": {
+      "alias": {
+        "bytes": 611,
+        "calls": 20,
+        "counts": {
+          "difference": [
+            0,
+            0,
+            20
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 269
+      },
+      "all": {
+        "bytes": 821,
+        "calls": 260,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            20,
+            0,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            20,
+            0,
+            0
+          ]
+        },
+        "event_bytes": 0
+      },
+      "revoked": {
+        "bytes": 611,
+        "calls": 20,
+        "counts": {
+          "difference": [
+            0,
+            0,
+            20
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 88
+      }
+    },
+    "exact": {
+      "alias": {
+        "bytes": 611,
+        "calls": 60,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 269
+      },
+      "all": {
+        "bytes": 821,
+        "calls": 200,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            20,
+            0,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            20,
+            0,
+            0
+          ]
+        },
+        "event_bytes": 0
+      },
+      "revoked": {
+        "bytes": 611,
+        "calls": 60,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 88
+      }
+    },
+    "typed": {
+      "alias": {
+        "bytes": 611,
+        "calls": 60,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 269
+      },
+      "all": {
+        "bytes": 821,
+        "calls": 200,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            20,
+            0,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            20,
+            0,
+            0
+          ]
+        },
+        "event_bytes": 0
+      },
+      "revoked": {
+        "bytes": 611,
+        "calls": 60,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            0,
+            0,
+            20
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 88
+      }
+    },
+    "unsafe": {
+      "alias": {
+        "bytes": 611,
+        "calls": 100,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            10,
+            10,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 269
+      },
+      "all": {
+        "bytes": 821,
+        "calls": 160,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            10,
+            10,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            20,
+            0,
+            0
+          ]
+        },
+        "event_bytes": 0
+      },
+      "revoked": {
+        "bytes": 611,
+        "calls": 100,
+        "counts": {
+          "difference": [
+            20,
+            0,
+            0
+          ],
+          "mixed": [
+            10,
+            10,
+            0
+          ],
+          "new_york": [
+            20,
+            0,
+            0
+          ],
+          "sum": [
+            0,
+            0,
+            20
+          ]
+        },
+        "event_bytes": 88
+      }
+    }
+  },
+  "new_source": 157,
+  "probes": 20
+}

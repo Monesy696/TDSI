@@ -1046,6 +1046,14 @@
       "freeze": "d98b912650055b576acb231206662c4335417aca",
       "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
       "raw_sha256": "bd8bee3d9e02f4e85acb7bb96680e8a141e1687cde091a3892af753869cd2cd5"
+    },
+    {
+      "run": "W10-FORK-P02",
+      "status": "reviewed-derived-safe-call-after-common-input-revoke",
+      "judgment": "20/20 same-origin difference after revoke with X physically unmounted; 20/20 refusal on genuine dep and mixed scopes; name-only gives 10 wrong; exact ordinary tied.",
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "raw_sha256": "22a2ca7aac16796886cbd95b6ec943da53e3617f7bc00ae0fd006beb9a2943a1"
     }
   ]
 }

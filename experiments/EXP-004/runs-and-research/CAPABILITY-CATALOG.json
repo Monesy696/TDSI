@@ -856,6 +856,21 @@
       ],
       "cost": "516 B source plus 1492 separately metered envelopes; exact central tied",
       "confirmed": false
+    },
+    {
+      "id": "W10-FORK-P02-SAME-ORIGIN-DEPLETION-SURVIVOR",
+      "level": "E1",
+      "status": "retained-via-normalized-typed-proof",
+      "origin": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "applicability": "Known integer-linear IANA local-clock differences, same UTC argument and same immutable evidence identity.",
+      "trace": [
+        "Forked P01 valid stage, one new Tokyo legal packet",
+        "Compiled two scoped differences and normalized their declared composition",
+        "Removed Tehran payload and retained 20/20 same-origin difference; mixed releases deliberately fail"
+      ],
+      "cost": "157 B new shared prefix, 516 B historical reuse; 88+269 B authored event envelopes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

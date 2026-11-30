@@ -621,10 +621,16 @@
     },
     {
       "id": "W10-COMPLEMENTARY-FORK-EVIDENCE",
-      "status": "reviewed-two-shard-gate",
+      "status": "reviewed-declared-typed-diamond-line-closed",
       "priority": 1,
-      "next": "No additional scaling just for positive. Consider common-dependency attribution and selective rollback with same schedule plus central truth.",
-      "result": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md"
+      "next": "Exact ordinary fully explains effect; no expanded same-family result seeking.",
+      "result": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md"
+    },
+    {
+      "id": "LEARNED-RELATION-ROBUST-SUPPORT",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Find an external small setting with lawful observations distinguishing semantic common-cause cancellation from apparent cancellation under a limited sample; fixed mature conservative and exact relation baselines; preregister genuine conflicting domain or intervention."
     }
   ]
 }
