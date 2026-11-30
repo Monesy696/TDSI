@@ -482,10 +482,11 @@
   },
   "partial_proof_boundary_drift": {
     "p01": {
-      "phase": "frozen-awaiting-run",
-      "parent": "fde56efd73415641ef389128cc7286efcc80b9f9",
-      "lease": "2026-11-30T20:43:00Z",
-      "registration": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REGISTRATION.md"
-    }
+      "phase": "reviewed-source-ineligible-no-claims",
+      "report": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md",
+      "freeze": "6f45bf02281cc79fd88c3c4dc3d5e1d64f95750c",
+      "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
+    },
+    "next": "Do not tune English-CLDR pair. Qualify actual drift independently or perform cross-study evidence audit."
   }
 }

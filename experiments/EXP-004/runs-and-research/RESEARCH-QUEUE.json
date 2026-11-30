@@ -580,8 +580,15 @@
     {
       "id": "PARTIAL-PROOF-BOUNDARY-DRIFT",
       "priority": 1,
+      "status": "CLDR-pair-closed-ineligible",
+      "next": "Find orthogonal real data with documented prequalification; do not retune this pair or treat no exposure as no effect.",
+      "result": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md"
+    },
+    {
+      "id": "CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT",
       "status": "candidate-new-question",
-      "next": "Find independent release/contract where a composition changes only in one verified context. Retain actual unaffected dependency, observe changed boundary, compare local reverse-dependency repair with exact mature incremental and exhaustively check invalidation/fault cost. Require new design distinction from TZ/GT."
+      "priority": 1,
+      "next": "Re-score normalized event traces from real composition series to separate lawful evidence gains, ordinary ties, byte savings, blind guard faults and eligibility. Seek actual divergent strong comparison from changing graph structure, or record evidence limit."
     }
   ]
 }

@@ -974,6 +974,14 @@
       "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
       "report": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
       "raw_sha256": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9"
+    },
+    {
+      "run": "CLDR-P01",
+      "status": "reviewed-source-ineligible",
+      "judgment": "Zero raw atom and resolved result changes in 5544 fixed cells; adaptation deliberately not run, no zero effect claim",
+      "report": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md",
+      "freeze": "6f45bf02281cc79fd88c3c4dc3d5e1d64f95750c",
+      "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
     }
   ]
 }
