@@ -229,13 +229,14 @@
       "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
     },
     "main_kernel": {
-      "phase": "first-run-preserved-primary-inference-withheld",
+      "phase": "correction-registered-not-run",
       "design": "cycles/CL-DELAYED-EVIDENCE/KERNEL-DESIGN.md",
       "next": "Correct actual non-minimal witness/refresh inheritance (per-effect necessity and paid regression, frozen controls, same four arms and ordinary code); rerun D1; D2 stays unopened.",
       "registration": "cycles/CL-DELAYED-EVIDENCE/D1-RUNTIME-REGISTRATION.md",
       "replication_seal": "cycles/CL-DELAYED-EVIDENCE/REPLICATION-SEAL.md",
       "freeze": "a4330470402e3ea9293c5dc17a06a937df90149b",
-      "defect": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md"
+      "defect": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md",
+      "correction": "cycles/CL-DELAYED-EVIDENCE/D1-CORRECTION-REGISTRATION.md"
     }
   }
 }

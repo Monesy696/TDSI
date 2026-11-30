@@ -48,6 +48,28 @@ def structural_index(offers, targets, work):
                 comps.append(run)
     return tuple(comps)
 
+def effects(offers, targets, held, live, work):
+    """Public effects for candidate bundle necessity; one unit per same-size model call."""
+    work.tick("public_model_and_eligibility")
+    scope=live or any(offers[k]["kind"]=="refresh" for k in held)
+    space=span(offers[k]["vector"] for k in held if offers[k]["kind"]=="witness"
+               and (scope or not offers[k]["dependent"]))
+    return frozenset([0]*scope+[m for m,dep in targets if m in space and (scope or not dep)])
+
+def necessary_increment(offers, targets, held, new, scope, work):
+    """Reject strict supersets that inherit an effect to which a receipt contributes nothing."""
+    base=set(held)
+    proposed=base|set(new)
+    full=effects(offers,targets,proposed,scope,work)
+    gains=full-effects(offers,targets,base,scope,work)
+    if not gains:
+        return 0
+    for receipt in new:
+        work.tick("necessity_constraint")
+        if gains <= effects(offers,targets,proposed-{receipt},scope,work):
+            return 0
+    return len(gains)
+
 def candidate(offers, targets, forecast, epoch, menus, live, held, bought, stage_left,
               total_left, stage_cap, reserve, work, index=None):
     """Returns first action and public diagnostics. Forecast outcomes are (weight, menus, live)."""
@@ -77,7 +99,6 @@ def candidate(offers, targets, forecast, epoch, menus, live, held, bought, stage
             for p,future,scope in forecast:
                 # Check an action can truly be first; do not admit it just because a different
                 # first action makes the same combination schedulable.
-                picked=set(held)|set(new)
                 positions=[[t for t in offers[k]["stages"] if t>=epoch and
                             k in (menus if t==epoch else future[t])]
                            for k in new]
@@ -91,7 +112,7 @@ def candidate(offers, targets, forecast, epoch, menus, live, held, bought, stage
                         if feasible==admissible:
                             break
                 if feasible:
-                    delta=public_net(offers,targets,picked,scope,work)-public_net(offers,targets,held,scope,work)
+                    delta=necessary_increment(offers,targets,held,new,scope,work)
                     for k in feasible: gains[k]+=p*max(0,delta)
             for k in sorted(admissible):
                 gain=gains[k]
