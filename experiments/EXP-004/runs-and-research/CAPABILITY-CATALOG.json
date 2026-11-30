@@ -841,6 +841,21 @@
       ],
       "cost": "38 B fresh plus 569 B starting snapshot, cold two 68 B plus 489 B",
       "confirmed": false
+    },
+    {
+      "id": "W10-FORK-P01-PAIRED-LOCAL-COORDINATE",
+      "level": "E1",
+      "status": "compiled-window-conditional-then-revoked",
+      "origin": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "freeze": "d98b912650055b576acb231206662c4335417aca",
+      "applicability": "Q4 1978 scoped current Tehran/New York exact piecewise clock offsets; no general clock ability.",
+      "trace": [
+        "Separate node programs formed on own lawful receipts",
+        "Paired operator passed 20 independent checks only during both valid scope proofs",
+        "Left revoked, replay denied; right preserves 140 clean calls"
+      ],
+      "cost": "516 B source plus 1492 separately metered envelopes; exact central tied",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

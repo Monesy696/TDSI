@@ -1,0 +1,489 @@
+{
+  "arms": {
+    "central": [
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "accepted",
+        "step": 0
+      },
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "deduplicated",
+        "step": 1
+      },
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 347,
+        "status": "blocked-scope",
+        "step": 2
+      },
+      {
+        "message": 0,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 602,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted",
+        "step": 3
+      },
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "revoked",
+        "step": 4
+      },
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "blocked-revoked",
+        "step": 5
+      },
+      {
+        "message": 0,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "deduplicated",
+        "step": 6
+      }
+    ],
+    "fork": [
+      {
+        "message": 238,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "accepted",
+        "step": 0
+      },
+      {
+        "message": 476,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "deduplicated",
+        "step": 1
+      },
+      {
+        "message": 706,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 347,
+        "status": "blocked-scope",
+        "step": 2
+      },
+      {
+        "message": 936,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 602,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted",
+        "step": 3
+      },
+      {
+        "message": 1024,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "revoked",
+        "step": 4
+      },
+      {
+        "message": 1254,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "blocked-revoked",
+        "step": 5
+      },
+      {
+        "message": 1492,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "deduplicated",
+        "step": 6
+      }
+    ],
+    "no_merge": [
+      {
+        "message": 238,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "accepted",
+        "step": 0
+      },
+      {
+        "message": 476,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "deduplicated",
+        "step": 1
+      },
+      {
+        "message": 706,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 322,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 347,
+        "status": "blocked-scope",
+        "step": 2
+      },
+      {
+        "message": 936,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 602,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted",
+        "step": 3
+      },
+      {
+        "message": 1024,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "revoked",
+        "step": 4
+      },
+      {
+        "message": 1254,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "blocked-revoked",
+        "step": 5
+      },
+      {
+        "message": 1492,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 455,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "deduplicated",
+        "step": 6
+      }
+    ],
+    "unsafe": [
+      {
+        "message": 238,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 256,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "accepted-unchecked",
+        "step": 0
+      },
+      {
+        "message": 476,
+        "pair": [
+          0,
+          0,
+          20
+        ],
+        "retained": 256,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 178,
+        "status": "accepted-unchecked",
+        "step": 1
+      },
+      {
+        "message": 706,
+        "pair": [
+          10,
+          10,
+          0
+        ],
+        "retained": 469,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 347,
+        "status": "accepted-unchecked",
+        "step": 2
+      },
+      {
+        "message": 936,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 469,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted-unchecked",
+        "step": 3
+      },
+      {
+        "message": 1024,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 469,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "ignored-revocation",
+        "step": 4
+      },
+      {
+        "message": 1254,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 469,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted-unchecked",
+        "step": 5
+      },
+      {
+        "message": 1492,
+        "pair": [
+          20,
+          0,
+          0
+        ],
+        "retained": 469,
+        "right": [
+          20,
+          0,
+          0
+        ],
+        "source": 516,
+        "status": "accepted-unchecked",
+        "step": 6
+      }
+    ]
+  },
+  "probe_count": 20
+}

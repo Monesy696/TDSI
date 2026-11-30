@@ -549,5 +549,18 @@
       "old": 7,
       "next": "Design an isolated W10 fork merge with complementary legal witnesses and explicit scope/dependency conflict; compare exact central same information."
     }
+  },
+  "complementary_fork_evidence": {
+    "freeze": "d98b912650055b576acb231206662c4335417aca",
+    "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+    "phase": "reviewed-local-scoped-fusion-no-central-advantage",
+    "raw_sha256": "bd8bee3d9e02f4e85acb7bb96680e8a141e1687cde091a3892af753869cd2cd5",
+    "terminal": 20,
+    "net_at_valid_window": 1,
+    "net_final": 0,
+    "unsafe_stale_wrong": 10,
+    "source_bytes": 516,
+    "extra_envelope_bytes": 1492,
+    "next": "Investigate a longer diamond-shaped common dependency with true duplicate attribution and selective revoke; require a marginal causal prediction not explained by the same set union."
   }
 }

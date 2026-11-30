@@ -720,6 +720,13 @@
       "status": "supported-within-family-matched-ordinary-tie",
       "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
       "negative": "720 mixed commands refused; larger retained state; no growth or general guarantee."
+    },
+    {
+      "id": "W10-FORK-P01-SCOPED-FUSION",
+      "hypothesis": "A time-local scoped composition can be formed from two isolated capabilities, and revoking one dependency leaves unrelated valid capability unchanged.",
+      "status": "supported-in-finite-protocol-matched-ordinary-tie",
+      "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "negative": "Persistent exact ordinary tied; local coordination 1492 additional envelope B; unchecked prior version wrong 10/20."
     }
   ]
 }

@@ -1038,6 +1038,14 @@
       "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
       "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
       "raw_sha256": "aa1a68895a79b0e1949a1b70bba797e29c1f8da851548da9e204aa30d3e02597"
+    },
+    {
+      "run": "W10-FORK-P01",
+      "status": "reviewed-finite-local-fusion-with-revocation",
+      "judgment": "20/20 current fusion; 10/20 stale unchecked wrong; safe replay after revoke denied, NY 140/140 per arm; same central safety, extra scoped envelopes.",
+      "freeze": "d98b912650055b576acb231206662c4335417aca",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "raw_sha256": "bd8bee3d9e02f4e85acb7bb96680e8a141e1687cde091a3892af753869cd2cd5"
     }
   ]
 }

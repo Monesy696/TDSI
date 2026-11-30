@@ -621,9 +621,10 @@
     },
     {
       "id": "W10-COMPLEMENTARY-FORK-EVIDENCE",
-      "status": "candidate-new-question",
+      "status": "reviewed-two-shard-gate",
       "priority": 1,
-      "next": "Freeze a paired branch experiment where each legal observation alone leaves distinct programs, authorized merge yields one executable capability, and stale/duplicate evidence cannot authorize. Match a centralized exact baseline, count costs and separately report coordination overhead."
+      "next": "No additional scaling just for positive. Consider common-dependency attribution and selective rollback with same schedule plus central truth.",
+      "result": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md"
     }
   ]
 }
