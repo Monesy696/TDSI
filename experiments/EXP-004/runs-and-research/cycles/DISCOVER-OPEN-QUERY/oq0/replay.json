@@ -1,0 +1,103 @@
+{
+  "counts": {
+    "IRSea": [
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 2,
+        "direct_foil_false_positive": 181,
+        "positive_pairs": 3,
+        "positive_roots": 3,
+        "roots": 139
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 4,
+        "direct_foil_false_positive": 158,
+        "positive_pairs": 5,
+        "positive_roots": 5,
+        "roots": 134
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 1,
+        "direct_foil_false_positive": 146,
+        "positive_pairs": 2,
+        "positive_roots": 2,
+        "roots": 109
+      }
+    ],
+    "LRSea": [
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 12,
+        "direct_foil_false_positive": 1,
+        "positive_pairs": 12,
+        "positive_roots": 12,
+        "roots": 63
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 25,
+        "direct_foil_false_positive": 1,
+        "positive_pairs": 25,
+        "positive_roots": 25,
+        "roots": 79
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 30,
+        "direct_foil_false_positive": 1,
+        "positive_pairs": 30,
+        "positive_roots": 30,
+        "roots": 83
+      }
+    ],
+    "RRSea": [
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 71,
+        "direct_foil_false_positive": 84,
+        "positive_pairs": 71,
+        "positive_roots": 71,
+        "roots": 219
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 67,
+        "direct_foil_false_positive": 79,
+        "positive_pairs": 67,
+        "positive_roots": 67,
+        "roots": 224
+      },
+      {
+        "direct_foil_equal": false,
+        "direct_foil_false_negative": 57,
+        "direct_foil_false_positive": 84,
+        "positive_pairs": 57,
+        "positive_roots": 57,
+        "roots": 222
+      }
+    ]
+  },
+  "learning_runs": 0,
+  "opaque_dev_sha": "ba67206ddec43ef65d1faab4c30888183bb5bab4819281d6da3d05c64d588f77",
+  "passes_prespecified_discrimination": false,
+  "rows_by_source_fold": [
+    533,
+    555,
+    497
+  ],
+  "sea_adjacency": {
+    "one_way_records": 5,
+    "original": 183
+  },
+  "source_sha": "4b964e5395aac739210844c9659cf141f67d507dc39fda0b1cc1d90c4c2f51e3",
+  "target_token_overlap": {
+    "0": 63,
+    "1": 65
+  },
+  "visible_keys": [
+    "ports",
+    "rows"
+  ]
+}

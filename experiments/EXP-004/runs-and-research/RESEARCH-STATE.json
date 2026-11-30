@@ -286,8 +286,11 @@
     }
   },
   "discover_open_query": {
-    "phase": "source-accessioned-no-learning",
+    "phase": "OQ0-support-gate-failed-no-learning",
     "accession": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md",
-    "next": "Freeze transparent nomination/evidence acquisition and independent schema-backed terminal, with conventional comparator and genuinely unseen-family distinction. No test outputs exist."
+    "next": "Keep failing three-contract panel; preregister a distinct family before measuring; no split or threshold tuning.",
+    "freeze": "cb4198a6aa0766a96c9b0c353ec94a8d9b8f5ec4",
+    "report": "cycles/DISCOVER-OPEN-QUERY/OQ0-REPORT.md",
+    "raw_sha256": "35c9a6b0e6f0dab96db19250e75ed244a11ec5dc144b1a075a2d66541eb47108"
   }
 }
