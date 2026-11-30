@@ -652,6 +652,21 @@
         "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
         "result": "Persisted original HighLife callable retained; geometry child failed zero-error gate and is not admitted."
       }
+    },
+    {
+      "id": "GQCA-03-SCOPED-GEOMETRIC-RESIDUAL",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "applicability": "Only declared three-neighbor D4 geometry, scope and complete two-bit family",
+      "trace": [
+        "source-linked actual HighLife callable and separate learned residual",
+        "3 changed exact contracts in scoped synthetic worlds, no probe access causes refusal",
+        "no superiority against same-information ordinary exact planner"
+      ],
+      "cost": "9 actual paid labels across 5 worlds per active arm, 9 old fit calls; 5,176 old calls during contract evaluation",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

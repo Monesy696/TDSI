@@ -389,6 +389,13 @@
       "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
       "primary_sha256": "f3a78c9d6654d5c7bd8642663a3e33288307ad99d64f3e0dbdaa64e8a557adb3",
       "next": "One independently selected geometry benchmark: detect alias between compressed/split rival classes using generated probe reallocation under same cumulative budget; then stop this line or move independently."
+    },
+    "p03": {
+      "phase": "reviewed-synthetic-line-closed",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "report": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "primary_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0",
+      "next": "Real independently specified version-change source preflight, e.g. IANA timezone releases, with ordinary exact incremental verification."
     }
   }
 }

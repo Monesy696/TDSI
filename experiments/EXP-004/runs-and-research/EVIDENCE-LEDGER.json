@@ -878,6 +878,14 @@
       "freeze": "c4a418003ffb20fc61236277a2d1ce667032e508",
       "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
       "raw_sha256": "f3a78c9d6654d5c7bd8642663a3e33288307ad99d64f3e0dbdaa64e8a557adb3"
+    },
+    {
+      "run": "GQCA-03",
+      "status": "reviewed-synthetic-line-closed",
+      "judgment": "E2 controlled transfer; 3 changed contracts and one stable, old retained, correct scope refusal and ordinary exact tie",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "report": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "raw_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0"
     }
   ]
 }

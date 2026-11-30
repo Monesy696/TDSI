@@ -1,0 +1,31 @@
+{
+  "arms": {
+    "fixed": {
+      "examined_masks": 0,
+      "old_calls_in_assessment": 0,
+      "old_calls_in_fit": 10,
+      "paid_labels": 10,
+      "refuse": 5,
+      "scored_terminal_masks": 0
+    },
+    "ordinary": {
+      "examined_masks": 5120,
+      "old_calls_in_assessment": 5176,
+      "old_calls_in_fit": 9,
+      "paid_labels": 9,
+      "pass": 4,
+      "refuse": 1,
+      "scored_terminal_masks": 2040
+    },
+    "quotient": {
+      "examined_masks": 20,
+      "old_calls_in_assessment": 5176,
+      "old_calls_in_fit": 9,
+      "paid_labels": 9,
+      "pass": 4,
+      "refuse": 1,
+      "scored_terminal_masks": 2040
+    }
+  },
+  "rows": 15
+}

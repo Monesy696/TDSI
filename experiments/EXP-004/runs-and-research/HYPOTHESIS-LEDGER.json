@@ -615,6 +615,13 @@
       "status": "falsified-in-alias-control-under-frozen-menu",
       "evidence": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
       "negative": "Positive and negative worlds produce identical legal data but distinct terminal rules. Do not promote geometry."
+    },
+    {
+      "id": "GQCA-ACTIVE-SPLIT",
+      "hypothesis": "A legal witness from a second orbit can eliminate a representation alias that the fixed demo cannot distinguish.",
+      "status": "supported-in-bounded-new-authored-geometry-no-separate-method-advantage",
+      "evidence": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "negative": "When the split witness is outside lawful scope, both exact methods refuse."
     }
   ]
 }

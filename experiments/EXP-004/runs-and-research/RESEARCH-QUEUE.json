@@ -538,9 +538,15 @@
     {
       "id": "GQCA-REABSTRACTION",
       "priority": 1,
-      "status": "GQCA-02-reviewed-no-promotion",
-      "result": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
-      "next": "Different geometry family, active alias detection vs budget-matched ordinary exact planner; do not replay old terminal pairs."
+      "status": "P03-reviewed-line-closed",
+      "result": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "next": "No more synthetic geometry samples."
+    },
+    {
+      "id": "REAL-VERSION-OBSERVABILITY",
+      "priority": 1,
+      "status": "source-preflight-needed",
+      "next": "Pin calibrated real versioned contracts and lawful probes; candidate public IANA releases; ordinary exact incremental baseline with actual costs."
     }
   ]
 }
