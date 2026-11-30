@@ -33,3 +33,5 @@
 - C14 E2: eight independently validated compositions rely jointly on old evidence and a later verified adapter. Ordinary index matches; neither scarce admission nor autonomous goals modeled.
 
 - C15 E2: a known informative cue changes downstream access under a binding archive cap; ordinary expected utility matches. Unknown/no cue, all-retain and genuine misses marked; no evidence of self-generated prospective cues.
+
+- C16 E2: independently executable unnamed two-input relations on disjoint pairs; ordinary induction matches. Not unrestricted goal or primitive invention.

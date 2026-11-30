@@ -76,3 +76,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C14: [latent reactivation](cycles/C14-latent-reactivation/REPRODUCE.md), frozen archive evidence and adapter examples with independently executed results.
 
 - C15: [capped archive](cycles/C15-capacity-admission/REPRODUCE.md), independent capped-snapshot, choice-table and contract-output audit.
+
+- C16: [relation nomination](cycles/C16-relation-nomination/REPRODUCE.md), A01 failure and A02 original plus detached replay.

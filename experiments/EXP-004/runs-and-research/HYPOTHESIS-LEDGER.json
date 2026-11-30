@@ -329,6 +329,21 @@
       "status": "cue-conditional-ordinary-equivalent",
       "result": "With one slot, informative cue gives 6/8 vs 4/8 fixed; no info 4/8 and retain all 8/8; ordinary expected utility identical in outcome.",
       "reference": "cycles/C15-capacity-admission/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C16-UNTARGETED-RELATION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-nomination-ordinary-equal",
+      "reference": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "result": "96/144 versus equal ordinary and 48/144 under no-fallback mapper removal; ambiguous global abstains, limited view can execute one surviving law."
     }
   ]
 }

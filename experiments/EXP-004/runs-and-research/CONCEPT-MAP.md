@@ -56,3 +56,5 @@
 - C14 把 LAU 的「何时值得唤醒」和「应在新能力出现前保留什么」分开：旧证据和新适配器共同支持了新合同，但普通触发索引等效，保留预算尚未改变。见 [C14](cycles/C14-latent-reactivation/CYCLE-REPORT.md)。
 
 - C15 将事前保留、事后唤醒和实际执行分别控制：容量受限时合法预测信息有价值，普通期望效用同样利用它；没有预测信息时，复杂选择不能从同一线索获得更多。见 [C15](cycles/C15-capacity-admission/CYCLE-REPORT.md)。
+
+- C16 区分选择事先未知的关系实例与创造全新关系语言；三条候选来自真实运行，普通关系归纳也能做。见 [C16](cycles/C16-relation-nomination/CYCLE-REPORT.md)。

@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T05:02:10+00:00
+Freeze SHA and tree: a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc 421cce405d379b31727ca724d57c5a543858f85c
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+cd06532e98406ae22bbf4b6e2bc05e9ab5221ce52542678c24826acac7832987  experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/audit.py
+6d2c4e2782ac27f2f02eb46bb45e2114117bafa3fb83a2601eec7b571e4a1ef3  experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/controller.py
+b1830d9296cd1c80944452182e3edd60c48d66cbbb829e7c8959d382cc472b56  experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/learner.py

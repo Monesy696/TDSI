@@ -52,3 +52,5 @@
 - 2026-11-30 UTC C14 E2 [旧事实被新能力唤醒](cycles/C14-latent-reactivation/CYCLE-REPORT.md)：0→8 个独立通过的新组合，8 个合法可用全部唤醒；关闭召回为 0，普通事件索引完全相同，固定周期在该期限 4。容量选择未测。
 
 - 2026-11-30 UTC C15 E2 [单槽保留](cycles/C15-capacity-admission/CYCLE-REPORT.md)：有信息的线索 6/8、普通期望效用同为 6/8；无线索信息的场景均 4/8；双槽 8/8。没有自行获得线索的证据。
+
+- 2026-11-30 UTC C16-A02 E2 [未指定关系提名](cycles/C16-relation-nomination/CYCLE-REPORT.md)：三条规则复跑可执行，96/144，普通归纳完全相同；去映射 48/144；保留歧义、无关系、初跑失败。

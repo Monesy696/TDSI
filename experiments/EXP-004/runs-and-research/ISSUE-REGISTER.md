@@ -27,3 +27,5 @@
 - C14: The periodic effect is conditional on authored order/deadline. No inference to all periodic schedules, future admission choices, or physical I/O savings; every recall child deserializes its whole archive.
 
 - C15: Forecast reliability is specified by authored tables. Cue-only ceiling does not bound other future observables; not evidence for cue discovery or external calibration. No further tuning of this fixture.
+
+- C16 phase-output loss at A01: aggregated stdout was empty after fixture validation failed late. Next controller should validate fixture sizes before learner launch and flush durable per-world checkpoints when practical. No A01 evidence claim.

@@ -559,6 +559,14 @@
       "source": "eba4bf55abc521711e9697d0b5c168c39a2a1a9b",
       "report": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
       "raw": "cycles/C15-capacity-admission/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C16-A02",
+      "level": "E2",
+      "verdict": "nominated-unassigned-law-within-fixed-grammar-ordinary-equivalent",
+      "source": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
+      "report": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "raw": "cycles/C16-relation-nomination/results/primary.json.gz.b64"
     }
   ]
 }

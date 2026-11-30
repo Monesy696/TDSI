@@ -1,0 +1,7 @@
+primary exit=0 stderr_bytes=0 compressed_bytes=4965
+replay exit=0 stderr_bytes=0 compressed_bytes=4963
+Frozen A02 audit exited 1 on stale mapper-call constant; same records independently audited after cardinality-derived correction.
+7ed0da67c33a8a16f518f5995fc7abd74010bffab4eaaa84c8cdec58091dce2e  primary.json
+6b1677a2424942213ec82c2fd3d05dfa3792c90fa1ad0671da3445be45594aa0  replay.json
+227b498ad8befe89ac4b0ec63c482cc0b01cac1f9c021734c51114c5bee76137  audit.json
+9db8c2e0457949a38a53a0d5ba7a877d9cf815f726f6b6c4f15ee860a8f9a0e6  audit.py

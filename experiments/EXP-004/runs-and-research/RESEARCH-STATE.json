@@ -3,163 +3,86 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C15",
+  "run": "C16",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "eba4bf55abc521711e9697d0b5c168c39a2a1a9b",
-  "prior_result_checkpoint": "fbd5f938aba6c49be560fbc1c5f9517120e46e8a",
-  "result": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+  "frozen_code": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
+  "prior_result_checkpoint": "7a431d8b9b62e292a230c919adf6f70a0368f929",
+  "result": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "ca3b9d7af86c7fa96ee882944907dc0fde97fffcaa6bb98315c36fedfa450da8",
-    "replay.json": "b7528aa934509e734145d60e8d96bf85f46a3576293334e0b00319c4584d0d69",
-    "audit.json": "3debb26892a0a79c81edeeb2eaf85cb91f6f9fb8250f3449f83e6799c137907b"
+    "primary.json": "7ed0da67c33a8a16f518f5995fc7abd74010bffab4eaaa84c8cdec58091dce2e",
+    "replay.json": "6b1677a2424942213ec82c2fd3d05dfa3792c90fa1ad0671da3445be45594aa0",
+    "audit.json": "227b498ad8befe89ac4b0ec63c482cc0b01cac1f9c021734c51114c5bee76137"
   },
   "resource": {
-    "actual_runs": 2,
-    "authored_cells": 16,
-    "learner_processes_per_run": 176,
-    "adapter_examples_per_run": 64,
-    "application_calls_per_run": 240,
-    "ipc_per_run": {
-      "from_child": 16472,
-      "processes": 176,
-      "to_child": 30960
-    },
-    "regimes": {
-      "informative": {
-        "contingency": {
-          "AA": 3,
-          "AB": 1,
-          "BA": 1,
-          "BB": 3
-        },
-        "cue_only_ceiling": 6,
-        "methods": {
-          "A": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "B": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "both": {
-            "bytes_read": 1184,
-            "bytes_written": 1184,
-            "epoch_denied": 8,
-            "exact": 8,
-            "mismatch_refused": 8,
-            "rows_retained": 16,
-            "utility_evaluations": 0
-          },
-          "cue": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 6,
-            "mismatch_refused": 8,
-            "refuse": 2,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "ordinary": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 6,
-            "mismatch_refused": 8,
-            "refuse": 2,
-            "rows_retained": 8,
-            "utility_evaluations": 16
-          }
-        }
+    "successful_runs": 2,
+    "interrupted_runs": 1,
+    "failed_run_inferred_child_launches": 21,
+    "authored_worlds": 5,
+    "learner_processes_per_complete_run": 35,
+    "legal_terminal_calls_per_complete_run": 432,
+    "method_counts": {
+      "ordinary": {
+        "apply_map_calls": 960,
+        "bundle_bytes": 523,
+        "candidates": 5,
+        "decode_calls": 960,
+        "denials": 10,
+        "exact": 96,
+        "fit_residual_ops": 3840,
+        "prior_bytes": 430,
+        "refuse": 48,
+        "seen_distinct_pairs": 0,
+        "templates": 80,
+        "unseen_distinct_pairs": 42
       },
-      "uninformative": {
-        "contingency": {
-          "AA": 2,
-          "AB": 2,
-          "BA": 2,
-          "BB": 2
-        },
-        "cue_only_ceiling": 4,
-        "methods": {
-          "A": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "B": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "both": {
-            "bytes_read": 1184,
-            "bytes_written": 1184,
-            "epoch_denied": 8,
-            "exact": 8,
-            "mismatch_refused": 8,
-            "rows_retained": 16,
-            "utility_evaluations": 0
-          },
-          "cue": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 0
-          },
-          "ordinary": {
-            "bytes_read": 672,
-            "bytes_written": 672,
-            "epoch_denied": 8,
-            "exact": 4,
-            "mismatch_refused": 8,
-            "refuse": 4,
-            "rows_retained": 8,
-            "utility_evaluations": 16
-          }
-        }
+      "removed": {
+        "apply_map_calls": 480,
+        "bundle_bytes": 477,
+        "candidates": 2,
+        "decode_calls": 720,
+        "denials": 10,
+        "exact": 48,
+        "fit_residual_ops": 141,
+        "prior_bytes": 395,
+        "refuse": 96,
+        "seen_distinct_pairs": 0,
+        "templates": 20,
+        "unseen_distinct_pairs": 30
+      },
+      "stream": {
+        "apply_map_calls": 960,
+        "bundle_bytes": 523,
+        "candidates": 5,
+        "decode_calls": 960,
+        "denials": 10,
+        "exact": 96,
+        "fit_residual_ops": 411,
+        "prior_bytes": 430,
+        "refuse": 48,
+        "seen_distinct_pairs": 0,
+        "templates": 80,
+        "unseen_distinct_pairs": 42
       }
     },
+    "ipc_per_run": {
+      "from_child": 5973,
+      "processes": 35,
+      "to_child": 19521
+    },
     "primary": {
-      "child_rss_kib": 9212,
-      "cpu_s": 0.593002,
-      "rss_kib": 13056,
-      "wall_s": 3.869896444999995
+      "child_rss_kib": 8856,
+      "cpu_s": 0.172709,
+      "rss_kib": 12800,
+      "wall_s": 0.9215911719999212
     },
     "replay": {
-      "child_rss_kib": 9296,
-      "cpu_s": 0.577578,
-      "rss_kib": 13184,
-      "wall_s": 3.9475837300000762
+      "child_rss_kib": 9468,
+      "cpu_s": 0.17239999999999997,
+      "rss_kib": 13440,
+      "wall_s": 0.8136095789999445
     }
   },
-  "next": "ENDOGENOUS-RELATION-NOMINATION：回到可持续成长主线，固定外部执行和新颖性规则，让系统在已学可调用表示上提出并冻结下一关系问题；等信息普通关系发现、无旧能力和歧义负例。",
+  "next": "RECURSIVE-DERIVED-INTERFACE：让已验收二元关系作为可调用派生字段，参与下阶段新关系提名与判定；等信息普通组合、可重算原语对照、依赖消融、拒绝同义改写。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",

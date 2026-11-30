@@ -266,14 +266,27 @@
     {
       "id": "ENDOGENOUS-RELATION-NOMINATION",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "经验证旧能力能否让系统自行提名一个任务未指定的新关系，在留出实例上成为可复用的独立可执行能力？",
       "controls": [
         "先冻结外部新颖性和求解判据；不提供目标关系实例及标签给提名者",
         "等语言、证据、预算和输出的普通关系归纳；旧节点可控消融；可能只是重命名的反例",
         "同证据复算，保留无法唯一识别和无规则世界；先限一个结构因素，再考虑增加持续阶段"
       ],
-      "prior": "cycles/C15-capacity-admission/CYCLE-REPORT.md"
+      "prior": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "result": "cycles/C16-relation-nomination/CYCLE-REPORT.md"
+    },
+    {
+      "id": "RECURSIVE-DERIVED-INTERFACE",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "经过独立验收的两个输入关系，能否成为下一个新关系的实际输入和可持续生长的表示？",
+      "controls": [
+        "普通等信息组合与原语重建；移除首层结点",
+        "新表示和旧表达的语义等价对照，拒绝仅缩短表达",
+        "留出输入与表达契约固定，保留歧义或无关系负例"
+      ],
+      "prior": "cycles/C16-relation-nomination/CYCLE-REPORT.md"
     }
   ]
 }

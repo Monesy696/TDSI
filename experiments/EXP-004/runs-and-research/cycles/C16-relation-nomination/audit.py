@@ -71,7 +71,7 @@ def analyse(a,b):
                       templates=d["templates"],candidates=len(test_candidates),prior_bytes=d["read_bytes"],
                       bundle_bytes=ans["read_bytes"],apply_map_calls=ans["mapper_calls"],denials=2)
             assert s["decode_calls"]==len(train)*len(columns)
-            assert s["apply_map_calls"]==(320 if rule else 0)
+            assert s["apply_map_calls"]==(10*len(test) if rule else 0)
             seen=set(); distinct=set()
             for r,(scope,version,args),got,status in zip(test,k["calls"][:-2],ans["answers"][:-2],k["marks"],strict=True):
                 assert scope==w["scope"] and version==2

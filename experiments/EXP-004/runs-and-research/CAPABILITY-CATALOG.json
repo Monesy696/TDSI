@@ -251,6 +251,31 @@
         "mechanism_causality": "Capacity held fixed, typed recall common; admitted record is necessary and actually read.",
         "strong_baseline_advantage": "None over ordinary expected-utility admission."
       }
+    },
+    {
+      "id": "C16-SELF-NOMINATED-TWO-INPUT-RULE",
+      "level": "E2",
+      "freeze": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
+      "report": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "lineage": [
+        "lawful paired calibration",
+        "certified restored unary maps",
+        "unlabeled joint rows",
+        "one chosen two-input rule",
+        "standalone call on disjoint input pairs"
+      ],
+      "counterexamples": [
+        "ambiguity safe refusal",
+        "noise safe refusal",
+        "removal retains unrelated law and can disambiguate visible subset",
+        "ordinary group-by exactly matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "96/144 exact, 0 wrong, 42 distinct unseen input pairs.",
+        "same_system_growth": "Forms a previously unavailable two-argument law; no broad primitive/goal discovery claim.",
+        "mechanism_causality": "Needed mapper removal blocks two positive families without fallback.",
+        "strong_baseline_advantage": "None in coverage; residue computations are implementation-specific."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
