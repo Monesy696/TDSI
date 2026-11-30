@@ -543,6 +543,20 @@
       ],
       "boundary": "One external graph family with unchanged public arrival design; wrong parent guards block all dependent calls; no E5",
       "confirmed": false
+    },
+    {
+      "id": "L02-DORMANT-CATALOGUE-CALLS",
+      "level": "limited E2",
+      "freeze": "c607f57391daf391c1b3f4353315c95034127a83",
+      "report": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "lineage": [
+        "paid anonymous old column role binding",
+        "durable scope/port/expiry gap read and linked real M01 receipt",
+        "persisted upper catalogue set-operation at correct old object digest",
+        "native SQL directed holdout evaluation"
+      ],
+      "boundary": "three designed operations in one music catalogue, indexed/rebuild comparison equivalent, no human independent confirmation",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

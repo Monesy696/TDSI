@@ -273,8 +273,16 @@
       "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
     },
     "l02": {
-      "phase": "external-contract-runtime-frozen-not-run",
-      "registration": "cycles/CL-LAU-WAKE/L02-PREREG.md"
+      "phase": "reviewed-limited-E2",
+      "registration": "cycles/CL-LAU-WAKE/L02-PREREG.md",
+      "report": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "freeze": "c607f57391daf391c1b3f4353315c95034127a83",
+      "raw": {
+        "primary.json": "ee8c97afc9e4eedfc3cfeff7a84aa0661eba4b012c632117e415a159d10cd6fc",
+        "replay.json": "d2fffbe1e96b7e6f603ceb1565bb620e63bb7e533496b4cad6a4b040c997c210",
+        "audit.json": "6f1a875083bb188166cd25fa4caf723133fa6cf17d8f4a9ba02e5105f24ec86d"
+      },
+      "next": "Retire this fixture; move to autonomous candidate question selection from unresolved relations under matched conventional search."
     }
   }
 }

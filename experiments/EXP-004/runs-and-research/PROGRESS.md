@@ -138,3 +138,5 @@
 - D2 用 Click 真实历史复现不同任务语义，候选 22、普通 23；零误答、84/84 旧调用，错绑定阻断 28 个依赖输出。[报告](cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md)。
 
 - L01 缺口门控：实际持久记录重开后决定两条实付后续证据，普通覆盖索引等价；未跑新能力终评。[复算](cycles/CL-LAU-WAKE/GATE-REPORT.md)。
+
+- L02 用持久缺口确实取得 3 个独立可执行关系，真正读断流派缺口只得 2；公平普通索引和重建也得 3。[报告](cycles/CL-LAU-WAKE/CYCLE-REPORT.md)。

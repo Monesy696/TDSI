@@ -559,6 +559,13 @@
       "evidence": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
       "status": "supported-limited-development-only",
       "negative": "Ordinary still 23 vs candidate 22; no inference about new arrival schedules, no causal dormant object."
+    },
+    {
+      "id": "L02-CAUSAL-PERSISTED-RECORD",
+      "hypothesis": "A previously durable gap record can actually drive witnessed new executable capability.",
+      "status": "supported-limited-E2-no-relative-advantage",
+      "evidence": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "negative": "Ordinary covering and raw rebuild close identical paid relations; materialized gaps cost more dispatch VM callbacks in this sample."
     }
   ]
 }
