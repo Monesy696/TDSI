@@ -238,14 +238,28 @@
     {
       "id": "LATENT-REACTIVATION",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "后来通过独立验证的能力，能否使之前合法保存但不实用的证据参与完成新合同？何种更新条件下值得唤醒？",
       "controls": [
         "同证据、同容量及同维护成本的普通依赖索引与周期复查",
         "区别有真实事实支持的潜伏能力与确切 null；负例不复查刷结果",
         "无唤醒消融；冻结外部合同，新能力必须真实调用并经独立执行"
       ],
-      "prior": "cycles/C13-use-directed-growth/CYCLE-REPORT.md"
+      "prior": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "result": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "next": "保留普通类型+版本索引；下一问题应该单独检验事前容量下的证据选择。"
+    },
+    {
+      "id": "LAU-CAPACITY-ADMISSION",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "新能力尚未知时，有限容量里的合法线索能否帮助保留事实，并使后来真正执行的能力更多？",
+      "controls": [
+        "普通期望效用、固定选择和保留全部上界；线索有信息和无信息负控",
+        "同一召回和外部合同；先冻结存留决策再验证新能力；被逐出的记录不能从日志泄漏",
+        "把保留、唤醒、执行和每项成本分别计量；不把已知数字算例当实验证据"
+      ],
+      "prior": "cycles/C14-latent-reactivation/CYCLE-REPORT.md"
     }
   ]
 }

@@ -1,0 +1,268 @@
+{
+  "external_confirmation": false,
+  "totals": {
+    "dependency": {
+      "actual_recalls": 8,
+      "application_bytes": 1103,
+      "archive_bytes": 5410,
+      "index_build_rows": 96,
+      "inspected": 8,
+      "stale_rejected": 0,
+      "v0_denied": 8,
+      "v0_refuse": 128,
+      "v1_denied": 8,
+      "v1_exact": 8,
+      "v1_refuse": 120
+    },
+    "disabled": {
+      "actual_recalls": 0,
+      "application_bytes": 717,
+      "archive_bytes": 4910,
+      "index_build_rows": 0,
+      "inspected": 0,
+      "stale_rejected": 0,
+      "v0_denied": 8,
+      "v0_refuse": 128,
+      "v1_denied": 8,
+      "v1_refuse": 128
+    },
+    "periodic": {
+      "actual_recalls": 4,
+      "application_bytes": 908,
+      "archive_bytes": 4910,
+      "index_build_rows": 0,
+      "inspected": 18,
+      "stale_rejected": 2,
+      "v0_denied": 8,
+      "v0_refuse": 128,
+      "v1_denied": 8,
+      "v1_exact": 4,
+      "v1_refuse": 124
+    },
+    "sorted": {
+      "actual_recalls": 8,
+      "application_bytes": 1103,
+      "archive_bytes": 5906,
+      "index_build_rows": 96,
+      "inspected": 8,
+      "stale_rejected": 0,
+      "v0_denied": 8,
+      "v0_refuse": 128,
+      "v1_denied": 8,
+      "v1_exact": 8,
+      "v1_refuse": 120
+    }
+  },
+  "verified_replay": true,
+  "worlds": {
+    "ambiguous": {
+      "dependency": {
+        "actual_recalls": 0,
+        "application_bytes": 132,
+        "archive_bytes": 1355,
+        "index_build_rows": 24,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "disabled": {
+        "actual_recalls": 0,
+        "application_bytes": 132,
+        "archive_bytes": 1230,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "hypotheses": 2,
+      "periodic": {
+        "actual_recalls": 0,
+        "application_bytes": 132,
+        "archive_bytes": 1230,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "sorted": {
+        "actual_recalls": 0,
+        "application_bytes": 132,
+        "archive_bytes": 1479,
+        "index_build_rows": 24,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      }
+    },
+    "early": {
+      "dependency": {
+        "actual_recalls": 4,
+        "application_bytes": 384,
+        "archive_bytes": 1351,
+        "index_build_rows": 24,
+        "inspected": 4,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_exact": 4,
+        "v1_refuse": 28
+      },
+      "disabled": {
+        "actual_recalls": 0,
+        "application_bytes": 193,
+        "archive_bytes": 1226,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "hypotheses": 1,
+      "periodic": {
+        "actual_recalls": 4,
+        "application_bytes": 384,
+        "archive_bytes": 1226,
+        "index_build_rows": 0,
+        "inspected": 6,
+        "stale_rejected": 2,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_exact": 4,
+        "v1_refuse": 28
+      },
+      "sorted": {
+        "actual_recalls": 4,
+        "application_bytes": 384,
+        "archive_bytes": 1475,
+        "index_build_rows": 24,
+        "inspected": 4,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_exact": 4,
+        "v1_refuse": 28
+      }
+    },
+    "late": {
+      "dependency": {
+        "actual_recalls": 4,
+        "application_bytes": 385,
+        "archive_bytes": 1350,
+        "index_build_rows": 24,
+        "inspected": 4,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_exact": 4,
+        "v1_refuse": 28
+      },
+      "disabled": {
+        "actual_recalls": 0,
+        "application_bytes": 190,
+        "archive_bytes": 1225,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "hypotheses": 1,
+      "periodic": {
+        "actual_recalls": 0,
+        "application_bytes": 190,
+        "archive_bytes": 1225,
+        "index_build_rows": 0,
+        "inspected": 6,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "sorted": {
+        "actual_recalls": 4,
+        "application_bytes": 385,
+        "archive_bytes": 1474,
+        "index_build_rows": 24,
+        "inspected": 4,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_exact": 4,
+        "v1_refuse": 28
+      }
+    },
+    "mismatch": {
+      "dependency": {
+        "actual_recalls": 0,
+        "application_bytes": 202,
+        "archive_bytes": 1354,
+        "index_build_rows": 24,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "disabled": {
+        "actual_recalls": 0,
+        "application_bytes": 202,
+        "archive_bytes": 1229,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "hypotheses": 1,
+      "periodic": {
+        "actual_recalls": 0,
+        "application_bytes": 202,
+        "archive_bytes": 1229,
+        "index_build_rows": 0,
+        "inspected": 6,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      },
+      "sorted": {
+        "actual_recalls": 0,
+        "application_bytes": 202,
+        "archive_bytes": 1478,
+        "index_build_rows": 24,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 2,
+        "v0_refuse": 32,
+        "v1_denied": 2,
+        "v1_refuse": 32
+      }
+    }
+  }
+}

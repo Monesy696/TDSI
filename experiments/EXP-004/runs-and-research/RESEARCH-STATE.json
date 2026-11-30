@@ -3,186 +3,95 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C13",
+  "run": "C14",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "e596678bc877c6d021bb0167f7644d87fd5799a6",
-  "prior_result_checkpoint": "12591c36e138f98e45c6d48cd26840c8cdb9c228",
-  "result": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+  "frozen_code": "9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8",
+  "prior_result_checkpoint": "d8c31d6b714f746e63beb42fe57e185bef6477e3",
+  "result": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "86b40300ee49904ef3ce660ddf20e7f74b66ac2a2f08f977ce737966cefa2e1e",
-    "replay.json": "aa58abc4ecacc5e5fd7ae01ea88788f8b95139612832c00c4ca6f33014c135d3",
-    "audit.json": "1a87fcf0c6dff44a20c28af61ca3bc8e810e669bcae3b5d24464be94e256674c"
+    "primary.json": "41db75521d69d0a4fc661a3f53dced80094c8234ff3cb7360d4463fb3a6749be",
+    "replay.json": "fbe513834c39e4e5f2ea79498da6378d06d56b193aff9734f7a4290d51de8372",
+    "audit.json": "c5d37590dc0159faa08bc0e40a5a3569a9787284ad4030e1ec7cc56a063a55f3"
   },
   "resource": {
     "actual_runs": 2,
-    "paired_cells": 4,
-    "authored_families": 2,
+    "authored_worlds": 4,
     "method_counts": {
-      "flat": {
-        "null": 6,
-        "paid": 16,
-        "potential_tests": 2448,
-        "table_cells": 0,
-        "terminal_lower_calls": 392,
-        "terminal_read_bytes": 36702,
-        "update_lower_calls": 5392,
-        "update_read_bytes": 24406,
-        "update_write_bytes": 24530,
-        "work_base_calls": 256
+      "dependency": {
+        "actual_recalls": 8,
+        "application_bytes": 1103,
+        "archive_bytes": 5410,
+        "index_build_rows": 96,
+        "inspected": 8,
+        "stale_rejected": 0,
+        "v0_denied": 8,
+        "v0_refuse": 128,
+        "v1_denied": 8,
+        "v1_exact": 8,
+        "v1_refuse": 120
       },
-      "ordinary": {
-        "null": 7,
-        "paid": 16,
-        "potential_tests": 2448,
-        "table_cells": 2448,
-        "terminal_lower_calls": 372,
-        "terminal_read_bytes": 36707,
-        "update_lower_calls": 5392,
-        "update_read_bytes": 24408,
-        "update_write_bytes": 24535,
-        "work_base_calls": 256
+      "disabled": {
+        "actual_recalls": 0,
+        "application_bytes": 717,
+        "archive_bytes": 4910,
+        "index_build_rows": 0,
+        "inspected": 0,
+        "stale_rejected": 0,
+        "v0_denied": 8,
+        "v0_refuse": 128,
+        "v1_denied": 8,
+        "v1_refuse": 128
       },
-      "use": {
-        "null": 7,
-        "paid": 16,
-        "potential_tests": 2448,
-        "table_cells": 0,
-        "terminal_lower_calls": 372,
-        "terminal_read_bytes": 36707,
-        "update_lower_calls": 5392,
-        "update_read_bytes": 24408,
-        "update_write_bytes": 24535,
-        "work_base_calls": 256
+      "periodic": {
+        "actual_recalls": 4,
+        "application_bytes": 908,
+        "archive_bytes": 4910,
+        "index_build_rows": 0,
+        "inspected": 18,
+        "stale_rejected": 2,
+        "v0_denied": 8,
+        "v0_refuse": 128,
+        "v1_denied": 8,
+        "v1_exact": 4,
+        "v1_refuse": 124
+      },
+      "sorted": {
+        "actual_recalls": 8,
+        "application_bytes": 1103,
+        "archive_bytes": 5906,
+        "index_build_rows": 96,
+        "inspected": 8,
+        "stale_rejected": 0,
+        "v0_denied": 8,
+        "v0_refuse": 128,
+        "v1_denied": 8,
+        "v1_exact": 8,
+        "v1_refuse": 120
       }
     },
-    "stage_scores": {
-      "flat": {
-        "0": {
-          "denied": 8,
-          "exact": 0,
-          "lost": 0,
-          "newly": 0,
-          "off_weight": 0,
-          "own_weight": 0,
-          "refused": 64,
-          "reserve_only_supported": 0,
-          "wrong": 0
-        },
-        "1": {
-          "denied": 8,
-          "exact": 16,
-          "lost": 0,
-          "newly": 16,
-          "off_weight": 48,
-          "own_weight": 48,
-          "refused": 48,
-          "reserve_only_supported": 8,
-          "wrong": 0
-        },
-        "2": {
-          "denied": 8,
-          "exact": 36,
-          "lost": 0,
-          "newly": 20,
-          "off_weight": 100,
-          "own_weight": 100,
-          "refused": 28,
-          "reserve_only_supported": 12,
-          "wrong": 0
-        }
-      },
-      "ordinary": {
-        "0": {
-          "denied": 8,
-          "exact": 0,
-          "lost": 0,
-          "newly": 0,
-          "off_weight": 0,
-          "own_weight": 0,
-          "refused": 64,
-          "reserve_only_supported": 0,
-          "wrong": 0
-        },
-        "1": {
-          "denied": 8,
-          "exact": 16,
-          "lost": 0,
-          "newly": 16,
-          "off_weight": 32,
-          "own_weight": 64,
-          "refused": 48,
-          "reserve_only_supported": 8,
-          "wrong": 0
-        },
-        "2": {
-          "denied": 8,
-          "exact": 32,
-          "lost": 0,
-          "newly": 16,
-          "off_weight": 80,
-          "own_weight": 96,
-          "refused": 32,
-          "reserve_only_supported": 12,
-          "wrong": 0
-        }
-      },
-      "use": {
-        "0": {
-          "denied": 8,
-          "exact": 0,
-          "lost": 0,
-          "newly": 0,
-          "off_weight": 0,
-          "own_weight": 0,
-          "refused": 64,
-          "reserve_only_supported": 0,
-          "wrong": 0
-        },
-        "1": {
-          "denied": 8,
-          "exact": 16,
-          "lost": 0,
-          "newly": 16,
-          "off_weight": 32,
-          "own_weight": 64,
-          "refused": 48,
-          "reserve_only_supported": 8,
-          "wrong": 0
-        },
-        "2": {
-          "denied": 8,
-          "exact": 32,
-          "lost": 0,
-          "newly": 16,
-          "off_weight": 80,
-          "own_weight": 96,
-          "refused": 32,
-          "reserve_only_supported": 12,
-          "wrong": 0
-        }
-      }
-    },
-    "observation_cap_per_run": 48,
-    "two_runs_paid": 96,
+    "learner_processes_per_run": 68,
+    "archive_deliveries_per_run": 384,
+    "adapter_examples_per_run": 14,
+    "terminal_calls_per_run": 1088,
     "ipc_per_run": {
-      "from_child_bytes": 105954,
-      "spawned": 64,
-      "to_child_bytes": 29074
+      "from_child": 32779,
+      "processes": 68,
+      "to_child": 47948
     },
     "primary": {
-      "child_rss_kib": 9896,
-      "cpu_s": 0.293925,
-      "rss_kib": 13824,
-      "wall_s": 1.589222318000111
+      "child_rss_kib": 9372,
+      "cpu_s": 0.292366,
+      "rss_kib": 13312,
+      "wall_s": 1.663910047999991
     },
     "replay": {
-      "child_rss_kib": 9884,
-      "cpu_s": 0.24826399999999998,
-      "rss_kib": 13824,
-      "wall_s": 1.5140036819998386
+      "child_rss_kib": 9380,
+      "cpu_s": 0.281141,
+      "rss_kib": 13312,
+      "wall_s": 1.6200156369999945
     }
   },
-  "next": "LATENT-REACTIVATION：比较新已验证能力能否使旧的合法但未用证据变成可执行能力；等信息/等计费的普通事件索引、周期复查、禁止唤醒；不重查已知确切不存在的边，不加自主目标。",
+  "next": "LAU-CAPACITY-ADMISSION：隔离容量选择，固定普通召回和外部执行。事前单槽保存，后来才验证新能力；比较有信息及无信息的合法线索、固定策略和保留全部上界。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",

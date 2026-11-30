@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T04:31:01+00:00
+Freeze SHA and tree: 9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8 bfd4c3350aa225a1cb8920cd3de1ab2680c296d4
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+5416a2f56ae4fda2eaed14d86662e72551590481442c5bee03dc9e2845776da4  experiments/EXP-004/runs-and-research/cycles/C14-latent-reactivation/audit.py
+81a191f0c4b8acadf55068f3f480e46e0d90deafd7867bb37c9a24ed964deec6  experiments/EXP-004/runs-and-research/cycles/C14-latent-reactivation/controller.py
+1eb19de5d874400fa8a4d8ffa40f97a532124afca3d0ea33736c905d7b26dbe3  experiments/EXP-004/runs-and-research/cycles/C14-latent-reactivation/learner.py

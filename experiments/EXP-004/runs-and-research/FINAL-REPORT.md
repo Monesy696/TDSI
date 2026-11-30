@@ -29,3 +29,5 @@
 - C12 E2: persisted directed lookup can retain still-valid relations and remove stale positives after a trusted delete without original source rows if sufficient support was stored. Ordinary affected-source DFS fully matches; closure-only cannot distinguish the paired worlds. No newly expanded ability frontier.
 
 - C13 E2: same-system callable route coverage increases 0→16→32 on fixed external pairs; ordinary expected coverage identical. Workload weights helped early and hurt at final relative to flat in this design. No autonomous goal or latent reactivation was tested.
+
+- C14 E2: eight independently validated compositions rely jointly on old evidence and a later verified adapter. Ordinary index matches; neither scarce admission nor autonomous goals modeled.

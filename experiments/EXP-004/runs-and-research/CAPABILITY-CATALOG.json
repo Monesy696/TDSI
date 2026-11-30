@@ -203,6 +203,31 @@
         "mechanism_causality": "Demand reversal changes the real evidence tape conditional on wiring; supports mediation without monotone performance benefit.",
         "strong_baseline_advantage": "None: ordinary expected coverage exact same tape and outputs."
       }
+    },
+    {
+      "id": "C14-REACTIVATED-TYPED-COMPOSITION",
+      "level": "E2",
+      "freeze": "9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8",
+      "report": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "lineage": [
+        "pre-adapter archived item code records",
+        "isolated learning of coordinate adapter",
+        "independent full-domain certificate",
+        "versioned typed recall",
+        "standalone executable composition"
+      ],
+      "counterexamples": [
+        "unmatched adapter yields zero",
+        "two consistent rules produce no certificate",
+        "old source version excluded",
+        "ordinary sorted index exactly matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "8/128 contract outputs, all eight eligible; zero wrong.",
+        "same_system_growth": "Identical fixed requests 0→8, no source reacquisition.",
+        "mechanism_causality": "Same certified adapter and archive, recall removed gives zero.",
+        "strong_baseline_advantage": "None: ordinary event-driven equality lookup matches."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

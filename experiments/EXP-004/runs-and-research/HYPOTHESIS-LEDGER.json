@@ -303,6 +303,20 @@
       "status": "bounded-growth-weighted-final-negative-ordinary-equal",
       "result": "New executable route 0→16→32/64; ordinary weighted equal; flat 36 and final in-profile 100 vs 96. Reversal shifts choices in one of two wiring families.",
       "reference": "cycles/C13-use-directed-growth/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C14-LATENT-REACTIVATION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-reactivation-ordinary-equivalent",
+      "result": "Eight independently executed compositions after certified adapter release vs none with recall disabled. Equal strong index; periodic four by fixed deadline.",
+      "reference": "cycles/C14-latent-reactivation/CYCLE-REPORT.md"
     }
   ]
 }

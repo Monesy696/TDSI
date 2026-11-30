@@ -23,3 +23,5 @@
 - C12: Version denial is not semantic freshness. Equal-closure fixtures with a trusted deletion falsify equivalence of Boolean state for revision. Multi-event and cycle validity untested. Analysis boundary correction documented, no learner rerun.
 
 - C13: Workload-aware targeting may allocate early probes usefully but ends below flat on this fixed horizon. Authored wiring and public outcome-support heuristic limit inference. Reserve-only replay is descriptive, not an intervention. No retuning.
+
+- C14: The periodic effect is conditional on authored order/deadline. No inference to all periodic schedules, future admission choices, or physical I/O savings; every recall child deserializes its whole archive.

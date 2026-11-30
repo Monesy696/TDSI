@@ -543,6 +543,14 @@
       "source": "e596678bc877c6d021bb0167f7644d87fd5799a6",
       "report": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
       "raw": "cycles/C13-use-directed-growth/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C14-A01",
+      "level": "E2",
+      "verdict": "retained-evidence-acquires-later-callable-use-ordinary-equivalent",
+      "source": "9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8",
+      "report": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "raw": "cycles/C14-latent-reactivation/results/primary.json.gz.b64"
     }
   ]
 }
