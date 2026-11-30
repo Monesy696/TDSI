@@ -1,0 +1,14 @@
+{
+  "projection_sha": "3bb756f44266af9cd0dbc9d8d908f29eb84e67c75b022408bc7cb94052372187",
+  "raw_bytes": 124783,
+  "row_counts": {
+    "album": 347,
+    "artist": 275,
+    "entry": 8715,
+    "genre": 25,
+    "playlist": 18,
+    "track": 3503
+  },
+  "source_sha": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+  "version": "3.53.1"
+}
