@@ -531,6 +531,13 @@
       "status": "supported-E1-finite-gate-only",
       "evidence": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
       "negative": "No evidence here for actual net growth, producer efficiency, or a secure general service."
+    },
+    {
+      "id": "M02-EVIDENCE-TO-CAPABILITY",
+      "hypothesis": "Actual authorized verification savings can pay for binding evidence that yields extra executable capabilities through a persisted lower ratio object.",
+      "status": "supported-limited-E2-ordinary-ties",
+      "evidence": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "negative": "No extra lawful evidence yields no missing profiled ability. SQLite incremental matches. Authored menus and labels; no production efficiency or autonomous goal claim."
     }
   ]
 }

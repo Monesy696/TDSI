@@ -493,6 +493,27 @@
       "result": "65/65 July and 63/63 November without new labels, ordinary exact; wrong dependency refuses",
       "grade": "limited E2",
       "confirmed": false
+    },
+    {
+      "id": "M02-PAID-DEPENDENT-COMPARISON",
+      "level": "limited E2",
+      "freeze": "bc2ca49ec1191c54a80546de51b507bd641a4eb6",
+      "report": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "source_initial_state": "df92f57146269f4b990eda4f015ee9e94673679a04cd2fa65e3a2eb08a0831f8",
+      "candidate_state_sha256": [
+        "df92f57146269f4b990eda4f015ee9e94673679a04cd2fa65e3a2eb08a0831f8",
+        "c63f56e1c10d6246017e4db40d4af6a729ea47133c613547deda9c1230cb61d8",
+        "1edc958f2ce66c6a117a99d46f73694eb633345ffae49ea0debc19020ec04d7f"
+      ],
+      "lineage": [
+        "two legal field-binding records produce scoped ratio object",
+        "actual e2 and e3 delta publisher transaction and authorized receipts",
+        "actual ratio interface invocation for active disagreement and for new terminal calls",
+        "two additional production-budget receipts relative to pooled full recheck"
+      ],
+      "evidence": "96/96 candidate/ordinary, pooled full 64/96 correct with 32 refusals, masked 80/96 with no guessed answers",
+      "boundary": "faithful finite designed profile family on embargoed countries from real Gapminder; no general empirical claim; wrong lower version refuses all",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -122,3 +122,7 @@
 同一事务账本对发布和教学记录扣款；全局耗尽、阶段并发竞争、回滚、重复及越权菜单全部按预注册拒绝。仅计量门通过，未测新能力。[报告](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。
 
 - M02 真实 Gapminder 面板归档；只核对数据和国家分区，未生成标签或运行学习。[设计](cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md)。
+
+## M02 · 同账实际长出两个额外合同
+
+真实 Gapminder 面板、受控版本：增量再投 6 个、共享全量 4 个、只节省 0 个，普通 SQLite 增量同为 6；216/216 旧能力，无误答。 [实测](cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)。

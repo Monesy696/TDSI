@@ -87,3 +87,5 @@
 分开可执行能力、合法语义证据与真正市场/系统权限。I01 普通强信息对照同结果；未做预算再投入。 [报告](cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md)。
 
 - M01 事务门（E1）：发布及教学的实际记录同账并发、回滚、跨阶段断言通过；尚无新能力结论。[实测](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。
+
+- M02（有限 E2）：有效节余实付两个额外合同见证，普通增量对照相同；学习和生产协议是冻结的有限范围。 [原始记录与报告](cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)。

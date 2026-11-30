@@ -202,11 +202,18 @@
     },
     "next": "Freeze authentic source and independent held-out capability on this gate. No new capability measured in M01.",
     "growth": {
-      "status": "runtime-registered-not-run",
+      "status": "reviewed-limited-E2",
       "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md",
       "source_check": "cycles/CL-SHARED-OBSERVATION/GAP-SOURCE-CHECK.json",
-      "next": "Build frozen driver and independent evaluator; run both phases once once runtime freeze is published.",
-      "runtime": "cycles/CL-SHARED-OBSERVATION/PREREG-RUNTIME.md"
+      "next": "Test complementary/non-immediate receipts versus ordinary value-of-information under genuine common budget; retire present fixed-menu fixture.",
+      "runtime": "cycles/CL-SHARED-OBSERVATION/PREREG-RUNTIME.md",
+      "freeze": "bc2ca49ec1191c54a80546de51b507bd641a4eb6",
+      "report": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "data_sha256": {
+        "primary.json": "cc426e4fdd6b49709e1728e6f750720e67916a8683ab8fbdd8eb7db1e9ac12d7",
+        "replay.json": "b80802b6be6238c3cbd4a7d28e54f03dcf74ae8f3b1f6b48cfd76cef885f6651",
+        "audit.json": "d5085bcb98c5e484769e41702ca1acbebfecd8b4bf6a929068c2f923b0eafd7f"
+      }
     }
   }
 }

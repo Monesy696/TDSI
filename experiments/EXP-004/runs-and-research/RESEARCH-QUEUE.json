@@ -486,9 +486,9 @@
     {
       "id": "CL-SHARED-OBSERVATION-M02",
       "priority": 1,
-      "status": "source-validated-next-driver",
-      "result": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
-      "next": "Embed gate in single authentic pipeline and compare actual paid effects on independent new ability with ordinary incremental and save-only; do not repeat M01.",
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "next": "Shift to delayed or complementary observation value with ordinary budgeted exploration; do not re-tune this known fixture.",
       "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md"
     }
   ]

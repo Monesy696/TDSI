@@ -102,3 +102,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - CL-DEV-001 continuous: [same-snapshot four arms and change scopes](cycles/CL-DEV-001-CONTINUOUS/REPRODUCE.md).
 
 - [M01 同账门控双跑及独立复算](cycles/CL-SHARED-OBSERVATION/REPRODUCE-METER.md)，不是能力确认。
+
+- [M02 同账生长：运行、原始校验和复算](cycles/CL-SHARED-OBSERVATION/REPRODUCE-GROWTH.md)。
