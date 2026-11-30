@@ -163,6 +163,19 @@
       "freeze": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
       "prediction": "匹配探测许可与费用，联合规划在启动费条件中可买到有更高可验证性的数据；交叉回放隔离原因。",
       "result_summary": "exact 12/18 vs greedy 6/18 at common acquisition quota; changes follow the stream, not retained-vs-rebuilt fitting. Ordinary method; additional proxies 275491."
+    },
+    {
+      "id": "C07-SOURCE-PHASE",
+      "mechanisms": [
+        "H3",
+        "H4",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "limited-competing-explanation-preferred",
+      "hypothesis": "Fitted source phase lowers eight-label MAE versus fixed zero phase in physical command/response data.",
+      "result": "9.036 vs 16.347 macro MAE; ordinary same-label local adjustment 6.529 and best in four conditions, no distinctive reuse gain.",
+      "reference": "cycles/C07-optical-anchor/CYCLE-REPORT.md"
     }
   ]
 }

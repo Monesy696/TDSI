@@ -3,87 +3,43 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
-  "run": "C06",
+  "run": "C07",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
-  "prior_result_checkpoint": "9686328195b4d21caaa4ae0c2131c747f6a182ec",
-  "result": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+  "frozen_code": "24ab8b55c4d940da1fa69c8218dddfac4896e517",
+  "prior_result_checkpoint": "4b4f9bd87c0bd52e2ff77bdcc4d05fac0d4f06fe",
+  "result": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "c403b26f16e6b9e59d602346904848b563986a9be9962e5a3065a041b1f271a5",
-    "replay.json": "811f3099c7f1738af8deae9966c8af4a74a1209810dbdd41cc6ef3ebed172827",
-    "audit.json": "49ebcffbdff692f45be585fe3678986f2808f957c3e17baed5620af2806bfe45"
+    "primary.json": "c9ba2766d109d39aa3511354dd1747d4d9f53c9a7b381b150b6ec5ece6d778c7",
+    "replay.json": "8f37452beaa4f057b8208b784cec12bcc9d183bb92b8165e65a1f34bbe737a94",
+    "audit.json": "2c997619d3755830f8eb07ffe40e9c13ef91b7156efb15606235a30e3ab448e2",
+    "replay-path-attempt.stderr": "ffc70720af77343d673dc1d5444558139e01679123902357d80f5e13bdb60ab9"
   },
   "resource": {
     "actual_runs": 2,
-    "paired_worlds_per_run": 6,
-    "opportunities_per_arm": 18,
-    "max_budget_per_world_case_arm": 18000,
-    "physical": {
-      "primary": {
-        "started_utc": "2026-11-29T22:12:08Z",
-        "pipeline_code": 0,
-        "stderr_bytes": 0,
-        "child_rss": 9936,
-        "cpu_s": 1.196952,
-        "rss": 13952,
-        "wall_s": 7.328690739999985
-      },
-      "replay": {
-        "started_utc": "2026-11-29T22:12:15Z",
-        "pipeline_code": 0,
-        "stderr_bytes": 0,
-        "child_rss": 9936,
-        "cpu_s": 1.1508289999999999,
-        "rss": 13952,
-        "wall_s": 7.13982961100001
-      }
+    "failed_launches_without_learner": 1,
+    "source_rows_per_run": 8000,
+    "target_labels_per_condition": 8,
+    "conditions": 4,
+    "final_rows": 774,
+    "primary": {
+      "child_rss_kib": 11524,
+      "cpu_s": 0.24665799999999996,
+      "rss_kib": 15872,
+      "wall_s": 0.3735118040000316
     },
-    "outcomes": {
-      "exact": {
-        "ceiling_fit_rebuild_refused": 6,
-        "ceiling_fit_retain_refused": 6,
-        "ceiling_rank": 18,
-        "entry_fit_rebuild_valid": 6,
-        "entry_fit_retain_valid": 6,
-        "entry_rank": 24,
-        "mix_fit_rebuild_valid": 6,
-        "mix_fit_retain_valid": 6,
-        "mix_rank": 24,
-        "probes": 66,
-        "proxy_with_retained_fit": 293219,
-        "query": 144
-      },
-      "greedy": {
-        "ceiling_fit_rebuild_refused": 6,
-        "ceiling_fit_retain_refused": 6,
-        "ceiling_rank": 18,
-        "entry_fit_rebuild_refused": 6,
-        "entry_fit_retain_refused": 6,
-        "entry_rank": 18,
-        "mix_fit_rebuild_valid": 6,
-        "mix_fit_retain_valid": 6,
-        "mix_rank": 24,
-        "probes": 60,
-        "proxy_with_retained_fit": 17728,
-        "query": 150
-      },
-      "raw": {
-        "ceiling_fit_rebuild_refused": 6,
-        "ceiling_fit_retain_refused": 6,
-        "ceiling_rank": 14,
-        "entry_fit_rebuild_refused": 6,
-        "entry_fit_retain_refused": 6,
-        "entry_rank": 17,
-        "mix_fit_rebuild_refused": 4,
-        "mix_fit_rebuild_valid": 2,
-        "mix_fit_retain_refused": 4,
-        "mix_fit_retain_valid": 2,
-        "mix_rank": 20,
-        "probes": 65,
-        "proxy_with_retained_fit": 16988,
-        "query": 136
-      }
+    "replay": {
+      "child_rss_kib": 11524,
+      "cpu_s": 0.244169,
+      "rss_kib": 15872,
+      "wall_s": 0.39920293800003037
+    },
+    "macro_mae": {
+      "free_phase": 6.5289279612792965,
+      "learned": 9.036336460047051,
+      "malus": 16.347434695254016,
+      "pooled": 9.32236779322655,
+      "raw_periodic": 55.647322652232134
     }
   },
-  "next": "不重复组合构造。优先锁定一个公共原始数据、明确许可证、可独立留出的外部小合同，用同信息普通方法作强基线；若来源或门槛未就绪，先做来源/可复现性预检，不冒称 E3。"
+  "next": "不刷相位任务；优先实测或预检可审查的真实机制漂移信任/省复判合同，先锁独立变化单元和普通强验证基线。"
 }

@@ -476,6 +476,15 @@
       "report": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
       "raw": "cycles/C06-evidence-reach/results/primary.json.gz.b64",
       "scope": "ordinary planning changes evidence and learnability in synthetic contract, high overhead, no independent novelty"
+    },
+    {
+      "id": "C07-A01",
+      "level": "E2",
+      "verdict": "limited-negative-against-strong-control",
+      "source": "24ab8b55c4d940da1fa69c8218dddfac4896e517",
+      "report": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+      "raw": "cycles/C07-optical-anchor/results/primary.json.gz.b64",
+      "scope": "single external physical apparatus, normalized phase helps fixed optics, loses to equal-label local free phase"
     }
   ]
 }

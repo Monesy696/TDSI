@@ -53,3 +53,6 @@ test "$(wc -c < /tmp/c01-primary.json)" -lt 409600
 
 ## C06
 从冻结 `7892f0c0de18269cd2d6c7e2a281f8338b4928af` 在两个洁净工作树分别执行 `timeout 50s python experiments/EXP-004/runs-and-research/cycles/C06-evidence-reach/controller.py | gzip -n | head -c 524288`，启用 pipefail，验证压缩完整性，复原至 4 MiB 有界文件。然后在运行目录 `python audit.py primary.json replay.json`。归档 `*.json.gz.b64` 可用 `base64 -d | gzip -cd` 还原并核对事实记录的 SHA-256。需要已有 W00 隔离通道。
+
+## C07 optics
+From a checkout of the frozen revision in the C07 report, obtain archive with `curl -fsSL --max-time 20 --max-filesize 10000000 https://causalchamber.s3.eu-central-1.amazonaws.com/downloadables/lt_malus_v1.zip -o /tmp/malus.zip` and check the SHA-256 in PREREG.md. Set R to the cycle directory. Run `set -o pipefail; timeout 45s python "$R/controller.py" /tmp/malus.zip 2>primary.stderr | gzip -n | head -c 524288 >primary.json.gz`, require exit 0, empty stderr, bytes below cap and valid gzip. Repeat in an absolute-path clean detached worktree at the same SHA for replay. Decode both (size below 4 MiB) then `python "$R/audit.py" primary.json replay.json /tmp/malus.zip`. Archived raw copies use `base64 -d FILE | gzip -dc`. Check `results/SHA256SUMS`; replay physical data need not match from run to run.
