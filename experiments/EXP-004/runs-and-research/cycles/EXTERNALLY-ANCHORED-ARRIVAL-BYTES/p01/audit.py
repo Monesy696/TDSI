@@ -53,10 +53,10 @@ for row in s['ledger']:
     assert ans==row['outputs']['out']
     assert row['outputs']['old']==[data[j][t] for j,t in s['old']]
     m=dict(exact=sum(a==b0 for a,b0 in zip(ans,truth)),wrong=sum(a is not None and a!=b0 for a,b0 in zip(ans,truth)),
-           refuse=ans.count(None),dependent_correct=dependent,old=len(s['old']))
+           refuse=ans.count(None),dependent_correct=sum(a is not None and a==b0 and q.split('|')[2] in fan and data[q.split('|')[0]][q.split('|')[2]][2]!=data[q.split('|')[1]][q.split('|')[2]][2] for a,b0,q in zip(ans,truth,s['tasks'])),old=len(s['old']))
     assert m==row['score']
     if arm=='ordinary':assert dependent==upper
-    scores[arm]=dict(**m,paid_bytes=money,payload_bytes=payload,keys=len(have),purchases=len(visited))
+    scores[arm]=dict(**m,authorized_dependent_correct=dependent,paid_bytes=money,payload_bytes=payload,keys=len(have),purchases=len(visited))
 assert scores['stale']['purchases']>scores['stale']['keys']
 assert all(scores[k]['wrong']==0 for k in scores if k!='unsafe')
 print(json.dumps(dict(status='PASS',sha256=hashlib.sha256(b).hexdigest(),scores=scores,optimal_disputed_cases=upper,

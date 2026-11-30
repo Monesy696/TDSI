@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "experiments/EXP-004/runs-and-research/cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/p01/audit.py", line 57, in <module>
+    assert m==row['score']
+           ^^^^^^^^^^^^^^^
+AssertionError
+real_seconds=0.060 user_seconds=0.051 sys_seconds=0.008
