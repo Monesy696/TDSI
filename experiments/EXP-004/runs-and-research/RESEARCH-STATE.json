@@ -190,5 +190,10 @@
     "archival_cycle_count": 7,
     "native_group_accounting": "not-available-in-exposed-environment",
     "host_children_measure": "partial as proven by benign control"
+  },
+  "shared_observation": {
+    "phase": "gate-registered-not-run",
+    "registration": "cycles/CL-SHARED-OBSERVATION/PREREG-BROKER.md",
+    "next": "Run primary + clean replay before choosing actual growth contract."
   }
 }
