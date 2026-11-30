@@ -426,12 +426,18 @@
       "report": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md",
       "primary_sha256": "6ee89cacd06c0da953a37a3fbf02d747c80ece90c2986a7f2730bcbde93517de"
     },
-    "next": "New distinct date/version assay of range, calendar weekday masks and evidence of scope completeness; no reusing dates as unseen or treating exception absence as support.",
+    "next": "Do not fit more same-feed date profiles; explore a genuinely new topology composition under limited disclosure, or a disjoint real mechanism if time graph insufficient.",
     "p01": {
       "phase": "reviewed-transfer-risk-gate-failed",
       "freeze": "b1ceddc31e2a65a3b50a0bfc59d419aac2ec3e54",
       "report": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md",
       "primary_sha256": "47054f77f5dda89b58d86379570da77432063349662a44f37288dabe9cdf232e"
+    },
+    "p02": {
+      "phase": "reviewed-scoped-correction-closed",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "primary_sha256": "c0ba6e2db2d712c63b12b2b78d4315bc76f3eef6fb4b4d623fdcfd83791a005d"
     }
   }
 }

@@ -696,6 +696,21 @@
       ],
       "cost": "2,014 wire bytes, 5 manifests, 3 fragment attempts across five cases (one true changed commit)",
       "confirmed": false
+    },
+    {
+      "id": "GT-P02-AUTHORIZED-SERVICE-TO-CONNECTION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "applicability": "Pinned MBTA Red/Orange projection with complete scoped GTFS calendar clauses and fixed research transfer contract",
+      "trace": [
+        "actual acquired P01 model from published transcript used on four new dates after coverage match",
+        "six exact dates and 36 independent connection cells, 3/3 old anchors retained, missing/wrong source refused",
+        "ordinary exact updates tie, no broader extrapolation claim"
+      ],
+      "cost": "3 actual packet attempts, 1433 request/response bytes per guarded arm",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

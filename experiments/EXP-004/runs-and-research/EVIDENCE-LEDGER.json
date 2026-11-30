@@ -926,6 +926,14 @@
       "freeze": "b1ceddc31e2a65a3b50a0bfc59d419aac2ec3e54",
       "report": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md",
       "raw_sha256": "47054f77f5dda89b58d86379570da77432063349662a44f37288dabe9cdf232e"
+    },
+    {
+      "run": "GT-P02",
+      "status": "reviewed-scoped-correction-closed",
+      "judgment": "6/6 new dates, 36 connection cells exact; 2 refused correctly; actual P01 profile reused 4; full ordinary ties",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "raw_sha256": "c0ba6e2db2d712c63b12b2b78d4315bc76f3eef6fb4b4d623fdcfd83791a005d"
     }
   ]
 }

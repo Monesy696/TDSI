@@ -643,6 +643,13 @@
       "status": "falsified-on-real-feed",
       "negative": "Both weekend anchors were bounded to a single day and the regular weekday profile did not include Fridays; three active-set and 24 composed-cell failures.",
       "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md"
+    },
+    {
+      "id": "GT-CALENDAR-COMPLETE-COVERAGE",
+      "hypothesis": "Authorize scoped prior call only after evaluating complete version-bound calendar clauses.",
+      "status": "supported-in-development-no-unique-advantage",
+      "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "negative": "Stale and missing cases refuse; blind reuse wrong three."
     }
   ]
 }

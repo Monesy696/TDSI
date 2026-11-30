@@ -551,10 +551,10 @@
     },
     {
       "id": "REAL-COMPOSITION-CONNECTION",
-      "status": "P01-reviewed-negative-scope-correction-next",
+      "status": "P02-correction-closed-next-topology",
       "priority": 1,
-      "next": "Versioned coverage proofs plus actual lawful reuse versus ordinary exact; distinct dates/release. Preserve failures.",
-      "result": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md"
+      "next": "New topology composition and verified reinvestment versus ordinary exact, no same-feed date retuning.",
+      "result": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md"
     }
   ]
 }
