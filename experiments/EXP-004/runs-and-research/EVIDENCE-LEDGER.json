@@ -910,6 +910,14 @@
       "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
       "report": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
       "raw_sha256": "48a2fe40ddee525b4f1ef88c64eb4b82fb4c150ae1ab65009f369ebe480d9bf8"
+    },
+    {
+      "run": "GT-P00",
+      "status": "reviewed-source-gate",
+      "judgment": "60 official timetable join contracts agree across Python and SQL; dropping exceptions changes 22, modulo-day changes 56; no learning yet",
+      "freeze": "2a3070299f99957cd029ea65f94fe3c802bc64d4",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md",
+      "raw_sha256": "6ee89cacd06c0da953a37a3fbf02d747c80ece90c2986a7f2730bcbde93517de"
     }
   ]
 }

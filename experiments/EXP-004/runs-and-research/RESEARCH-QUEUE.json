@@ -551,9 +551,10 @@
     },
     {
       "id": "REAL-COMPOSITION-CONNECTION",
-      "status": "source-preflight-needed",
+      "status": "GT-P00-source-ready-learn-next",
       "priority": 1,
-      "next": "Find a real authorized dataset with separate component and integration contracts, e.g. official timetables/calendar plus routing; compare strongest ordinary compositional algorithm."
+      "next": "Actual metered service-day learning and independent connection contract composition",
+      "result": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md"
     }
   ]
 }
