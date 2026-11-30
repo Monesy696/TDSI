@@ -3,29 +3,29 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
-  "run": "CL-DISCOVER-ACTION",
+  "run": "CL-FLIGHT-SCHEMA",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
-  "prior_result_checkpoint": "a6533ee24198e6a78a04aa2b52675de7978650b8",
-  "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+  "frozen_code": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+  "prior_result_checkpoint": "ef96c135ffc0eb5f604b48fa34efaba8d362392d",
+  "result": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "f4d76271be43931f173b1963fb39a9e4615cdff4dec7dedd2198a74d42118b6d",
-    "replay.json": "ef140696caadbaf2c35b6135bab228aa1beab46651c937b47ccd5536766127fb",
-    "audit.json": "70976c1266a2c39cb48c5d466271d3fe49191d2d23268dddb5847c45e7427eac"
+    "primary.json": "ff411e3f0bf749e3823ed59853ed9939046e3eccef90b540cdae9a94d4bfbc0c",
+    "replay.json": "c31eb33f770be1ea1c2fa51a2fedc11a3c55ecf866d69a4158abc63619486e68",
+    "audit.json": "8b4c72fa97c38ddfeaf287e3eb559613b58f0ccdce93b03ed4e4e74539448079"
   },
   "resource": {
-    "runs": 2,
-    "workers_per_run": 12,
-    "package_blocks": 3,
-    "paired_completions_per_block": 16,
-    "arm_count": 4,
-    "credits": 3,
-    "compiled_counterfactuals_per_run": 15744
+    "executions": 2,
+    "worker_phases_run": 12,
+    "main_policies": 2,
+    "query_cap": 4,
+    "actual_per_policy": 4,
+    "natural_flight_subjects_per_stage": 64,
+    "actual_clock_collision_probes": 6
   },
-  "next": "CL-FLIGHT-SCHEMA：来源已核验，匿名键发现、作用域失效、跨表再组合；独立冻结再实跑，见 source_preflight。",
+  "next": "攻坚已学身份映射遇到真正新依赖/表示改变而非同一时间戳的另一批。先定位可转化的实际观测成本与普通强基线；避免重复同日历构念。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Same 4 optional moves, exact action guard, 3 common credits. Email 0→16 admissible via selective evidence, asyncio zero uplift, ordinary matches.",
+  "artifact_preflight": "Anonymous role discovery, exact 65/65 then 63/63 composed holdouts, real local clock alias fails 3/6 while proper guard stays exact; ordinary also exact.",
   "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
   "side_diagnostic": {
     "run": "C25",
@@ -144,5 +144,25 @@
     "report": "cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md",
     "source": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
     "projection_sha256": "a07f04ce560404332c7d35186a297a2ad0eda09f6398ce6a658a68ee38e37918"
+  },
+  "prior_action_study": {
+    "run": "CL-DISCOVER-ACTION",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
+    "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "f4d76271be43931f173b1963fb39a9e4615cdff4dec7dedd2198a74d42118b6d",
+      "replay.json": "ef140696caadbaf2c35b6135bab228aa1beab46651c937b47ccd5536766127fb",
+      "audit.json": "70976c1266a2c39cb48c5d466271d3fe49191d2d23268dddb5847c45e7427eac"
+    },
+    "resource": {
+      "runs": 2,
+      "workers_per_run": 12,
+      "package_blocks": 3,
+      "paired_completions_per_block": 16,
+      "arm_count": 4,
+      "credits": 3,
+      "compiled_counterfactuals_per_run": 15744
+    }
   }
 }

@@ -691,6 +691,15 @@
       "report": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
       "scope": "safe graph action selection, no new persistent ability",
       "ordinary": "same average, one less query on actual importlib"
+    },
+    {
+      "run": "CL-FLIGHT-SCHEMA",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+      "report": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "scope": "role discovery, real clock fold, generic fork, one source",
+      "ordinary": "equal correctness and information; more index rows in this reprofile implementation"
     }
   ]
 }

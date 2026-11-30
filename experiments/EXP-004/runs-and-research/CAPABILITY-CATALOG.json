@@ -483,6 +483,16 @@
       "result": "1412/1412 on two other packages, including 486 uncertain; ordinary matches; old 254/254",
       "confirmed": false,
       "grade": "limited E2"
+    },
+    {
+      "id": "F01-weather-aircraft-fork",
+      "source": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+      "evidence": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "scope": "anonymized flight observations in a single public 2013 NYC source; weather-to-aircraft sets over sealed sampled flights",
+      "origin": "two learned role mappings from observed uniqueness/inclusion and four paid native row receipts",
+      "result": "65/65 July and 63/63 November without new labels, ordinary exact; wrong dependency refuses",
+      "grade": "limited E2",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

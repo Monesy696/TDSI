@@ -101,3 +101,8 @@
 ## CL-FLIGHT-SCHEMA · 新来源预检
 
 真实公开数据已冻结校验，三个天气站在本地时钟回拨发生真实重复键。未开展候选训练和终评。[校验记录](cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md)。
+
+
+## F01 · 数据角色和真正失效的历史键
+
+匿名列实际形成两条关系，重新组合成天气到机体的计算关系；11 月无需新标签，63/63。回拨丢掉本地时间键，旧能力仍用。 [报告](cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md)。

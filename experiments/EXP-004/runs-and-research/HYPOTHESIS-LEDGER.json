@@ -509,6 +509,14 @@
       "evidence": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
       "status": "limited-E2",
       "boundary": "known optional set and fixed objective; no effect in asyncio; ordinary exact VOI matches"
+    },
+    {
+      "id": "F01-SURVIVING-ALIASES",
+      "hypothesis": "Retain equal-support variable mappings, retract failed uniqueness by release and reuse qualified mappings for a new fork.",
+      "evidence": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "negative": "stale wall time 3 confident errors on 6 real duplicate examples",
+      "rival": "ordinary full reprofile matches"
     }
   ]
 }

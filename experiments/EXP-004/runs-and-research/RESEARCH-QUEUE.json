@@ -470,10 +470,11 @@
     },
     {
       "id": "CL-FLIGHT-SCHEMA",
-      "status": "source-verified-fit-pending",
+      "status": "reviewed-limited-E2",
       "priority": 0,
-      "result": "cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md",
-      "question": "Autonomously propose typed join roles; detect real time-zone key drift; compose already learned joins."
+      "result": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "question": "Autonomously propose typed join roles; detect real time-zone key drift; compose already learned joins.",
+      "next": "Real alias-loss control delivered, no same-clock repeats."
     }
   ]
 }

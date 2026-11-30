@@ -75,3 +75,8 @@
 ## D01 · 有界行动证据
 
 影子执行与独立复算支持有限证据价值，保留零效应和成熟算法同结果。 [报告](cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md)。
+
+
+## F01 · 数据角色和真正失效的历史键
+
+有限真实表示证据：保留可检验变量别名，真实新月份拒绝失效者，合法复用仍可回答已冻结的跨表问题。 [报告](cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md)。
