@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新进行中研究 · EXP-004 C09
+## 最新进行中研究 · EXP-004 C10–C24
+
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md) · [EXP-004-CL-DEV-001 任务](EXP-004/CONTINUOUS-LEARNING-TASK.md)。有限 E2：C19 稀疏变更时，复查节余支持新目标 24/32，普通增量同结果。C20 漏报反例产生错误。C22 调用真实下层关系，普通融合同覆盖。C24 播放列表 250/250（8 正例），艺人歧义 400 次拒答。新任务已发布，待运行。W00/W01 整链与正式确认尚未通过。
+
+## 此前进行中研究 · EXP-004 C09
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/513871386b99a6be6b65b1ee53b4adcec5b3a3cb/experiments/EXP-004/runs-and-research/PROGRESS.md) · [规模审查](EXP-004/C09-SCALE-REVIEW.md)。C09为E2受控合成连续积累：27→51→88/128，普通SCC等价；无分组76。三批共享原始边状态而非持久学习抽象，未测真实授信资源转移。未独立重跑，不合并。
 

@@ -4,9 +4,11 @@
 
 [首页](README.md) · [当前断点](CURRENT_STATE.md) · [成果登记](experiments/SUBMISSIONS.md) · [发展路线](ROADMAP.md) · [档案](archive/README.md)
 
-**任务状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
+**EXP-002 历史状态核对：2026-11-29。** main 入场提交 `2b7170f886b5dc0e9fecf590cfbe91ef10a0eded`；实验室执行分支 `research/exp002-20261129` 的已读报告提交 `be49bc751fd44549c8314c11b42324b1cb1e08ad`，[PR #1](https://github.com/Monesy696/TDSI/pull/1) 尚待合并审查。以下状态依据可取得的实际 Git 证据，而不是对其他聊天窗口的实时监控。
 
 ## 当前总任务 · EXP-004 / TIRP
+
+**当前优先 · EXP-004-CL-DEV-001**：[任务书](experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)已发布，待小荔枝执行登记。P0 贯通 W00/W01 真实学习、外评与累计账本，再在同一轨迹验证持久能力、变更与再投入。P1 是一轮独立 Chinook 主动辨别诊断。执行交接以 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 实际 HEAD 为准，[本次阅读点](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md)到 C24。
 
 C09阶段：[规模审查](experiments/EXP-004/C09-SCALE-REVIEW.md)。真实三阶段有限连续学习已实测，普通SCC强基线完全等价；下一队列检验向下净节省能否资助后续探索。建议渐进增加结构异质性、持久节点与多阶段依赖，先验测量有效性再扩样本。不是新增固定工作包或资源授权。
 
