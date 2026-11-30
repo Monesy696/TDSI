@@ -292,14 +292,27 @@
     {
       "id": "DEPENDENT-REVISION",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "真实持久的多级依赖遇到一项局部证据变化时，是否能仅撤回受影响的上层调用，再从合法新证据局部恢复？",
       "controls": [
         "共享依赖和独立依赖；普通依赖传播和完整重算",
         "旧版本错误正报、未受影响旧能力、重启和有界修复后再验证",
         "只干预一项局部范围或语义；预算和全部失败分开"
       ],
-      "prior": "cycles/C17-derived-interface/CYCLE-REPORT.md"
+      "prior": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "result": "cycles/C18-dependent-revision/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CLOSED-LOOP-BUDGET-REINVESTMENT",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "多层变化中的实际证据复用节省，扣除审查成本后能否在共用预算里转为独立验收的新能力，而非仅少算？",
+      "controls": [
+        "持续世界的全验证、只节省不再投入、普通依赖增量；每组保留非即时收益份额",
+        "不同结构的冻结任务与外部评估；误报、拒答、节省、全部维护和新能力分别计量",
+        "多个阶段真实持久状态，不为阳性扩样"
+      ],
+      "prior": "cycles/C18-dependent-revision/CYCLE-REPORT.md"
     }
   ]
 }

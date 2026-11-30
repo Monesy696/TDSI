@@ -575,6 +575,14 @@
       "source": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
       "report": "cycles/C17-derived-interface/CYCLE-REPORT.md",
       "raw": "cycles/C17-derived-interface/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C18-A01",
+      "level": "E2",
+      "verdict": "scoped-reactive-retention-and-repair-ordinary-equivalent",
+      "source": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
+      "report": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "raw": "cycles/C18-dependent-revision/results/primary.json.gz.b64"
     }
   ]
 }

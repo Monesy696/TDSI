@@ -3,110 +3,111 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C17",
+  "run": "C18",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
-  "prior_result_checkpoint": "aa20e49cd7882b5a590a384b9eeb1cb4b1a37455",
-  "result": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+  "frozen_code": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
+  "prior_result_checkpoint": "3a17438f909ed81ae400ffee61dc2116d673890f",
+  "result": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "118de38b3f1f2a237980bc788c5ad768c3090794954e097395c06ddd7856549a",
-    "replay.json": "eb40b7322fd12ef5ac72ccc0f6940d53b3d5c63b66d7fde6ffd43d51008bc162",
-    "audit.json": "0310afbdb6ea4b11c1dae58a3b2bf3aabea440002d53f29b0f28a4160ec59775"
+    "primary.json": "eee273e4a5f87f5fa1825156a74c6dfa77bb1ddeb90ee436d2302d5868257cc2",
+    "replay.json": "5436210c11460c774ff92be69034e8757c251a9b8d624b8c4f2ccbce1a9c87a6",
+    "audit.json": "1994e968e37e822fb8e9b0ad3c23e3773b46142c7d1363fe6f4d6d3d9dd35512"
   },
   "resource": {
     "successful_runs": 2,
-    "authored_worlds": 4,
-    "old_source_sha": "7ed0da67c33a8a16f518f5995fc7abd74010bffab4eaaa84c8cdec58091dce2e",
-    "learner_processes_per_run": 32,
-    "legal_terminal_calls_per_run": 512,
-    "method_counts": {
-      "inline": {
-        "apply_feature_decoder_calls": 0,
-        "apply_lower_calls": 0,
-        "apply_lower_primitives": 192,
-        "denials": 8,
-        "exact": 64,
-        "fit_feature_decoder_calls": 384,
-        "fit_lower_calls": 0,
-        "fit_lower_primitives": 576,
-        "old_map_calls": 0,
-        "old_residual_ops": 0,
-        "refuse": 64,
-        "result_bytes": 638,
-        "source_bytes": 556,
-        "source_rows": 0,
-        "upper_fit_ops": 864
+    "authored_worlds": 2,
+    "old_source_sha": "118de38b3f1f2a237980bc788c5ad768c3090794954e097395c06ddd7856549a",
+    "learner_processes_per_run": 40,
+    "legal_terminal_calls_per_complete_run": 36864,
+    "split_phase_costs": {
+      "high": {
+        "conservative": {
+          "application_bytes_read": 433,
+          "lower_application_calls": 2944,
+          "proof_rows_inspected": 0,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 433,
+          "transition_bytes_read": 281
+        },
+        "ordinary": {
+          "application_bytes_read": 451,
+          "lower_application_calls": 3008,
+          "proof_rows_inspected": 8,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 451,
+          "transition_bytes_read": 288
+        },
+        "semantic": {
+          "application_bytes_read": 451,
+          "lower_application_calls": 3008,
+          "proof_rows_inspected": 8,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 451,
+          "transition_bytes_read": 288
+        },
+        "stale": {
+          "application_bytes_read": 399,
+          "lower_application_calls": 3072,
+          "proof_rows_inspected": 0,
+          "repair_rows_used": 0,
+          "serialized_bytes_written": 399,
+          "transition_bytes_read": 267
+        }
       },
-      "rebuild": {
-        "apply_feature_decoder_calls": 0,
-        "apply_lower_calls": 64,
-        "apply_lower_primitives": 192,
-        "denials": 8,
-        "exact": 64,
-        "fit_feature_decoder_calls": 384,
-        "fit_lower_calls": 192,
-        "fit_lower_primitives": 576,
-        "old_map_calls": 768,
-        "old_residual_ops": 3072,
-        "refuse": 64,
-        "result_bytes": 642,
-        "source_bytes": 2748,
-        "source_rows": 192,
-        "upper_fit_ops": 864
-      },
-      "reuse": {
-        "apply_feature_decoder_calls": 0,
-        "apply_lower_calls": 64,
-        "apply_lower_primitives": 192,
-        "denials": 8,
-        "exact": 64,
-        "fit_feature_decoder_calls": 384,
-        "fit_lower_calls": 192,
-        "fit_lower_primitives": 576,
-        "old_map_calls": 0,
-        "old_residual_ops": 0,
-        "refuse": 64,
-        "result_bytes": 634,
-        "source_bytes": 552,
-        "source_rows": 0,
-        "upper_fit_ops": 864
-      },
-      "without": {
-        "apply_feature_decoder_calls": 0,
-        "apply_lower_calls": 0,
-        "apply_lower_primitives": 0,
-        "denials": 8,
-        "fit_feature_decoder_calls": 384,
-        "fit_lower_calls": 0,
-        "fit_lower_primitives": 0,
-        "old_map_calls": 0,
-        "old_residual_ops": 0,
-        "refuse": 128,
-        "result_bytes": 580,
-        "source_bytes": 516,
-        "source_rows": 0,
-        "upper_fit_ops": 768
+      "low": {
+        "conservative": {
+          "application_bytes_read": 430,
+          "lower_application_calls": 2944,
+          "proof_rows_inspected": 0,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 430,
+          "transition_bytes_read": 279
+        },
+        "ordinary": {
+          "application_bytes_read": 418,
+          "lower_application_calls": 2944,
+          "proof_rows_inspected": 8,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 418,
+          "transition_bytes_read": 271
+        },
+        "semantic": {
+          "application_bytes_read": 418,
+          "lower_application_calls": 2944,
+          "proof_rows_inspected": 8,
+          "repair_rows_used": 8,
+          "serialized_bytes_written": 418,
+          "transition_bytes_read": 271
+        },
+        "stale": {
+          "application_bytes_read": 396,
+          "lower_application_calls": 3072,
+          "proof_rows_inspected": 0,
+          "repair_rows_used": 0,
+          "serialized_bytes_written": 396,
+          "transition_bytes_read": 265
+        }
       }
     },
     "ipc_per_run": {
-      "from_child": 9549,
-      "processes": 32,
-      "to_child": 20656
+      "from_child": 80248,
+      "processes": 40,
+      "to_child": 1094116
     },
     "primary": {
-      "child_rss_kib": 9696,
-      "cpu_s": 0.181832,
-      "rss_kib": 13824,
-      "wall_s": 0.8952612620000195
+      "child_rss_kib": 10008,
+      "cpu_s": 0.235623,
+      "rss_kib": 14080,
+      "wall_s": 1.024386026000002
     },
     "replay": {
-      "child_rss_kib": 9792,
-      "cpu_s": 0.153057,
-      "rss_kib": 13824,
-      "wall_s": 0.7888212719999785
+      "child_rss_kib": 10016,
+      "cpu_s": 0.213215,
+      "rss_kib": 14080,
+      "wall_s": 0.9487826000000155
     }
   },
-  "next": "DEPENDENT-REVISION: 用真实 C17 冻结规则构成共享和独立依赖的连续状态；只加一类有授权的下层变化，观察高层精确失效、局部保留、后续修复与实际重新获得的能力。",
+  "next": "CLOSED-LOOP-BUDGET-REINVESTMENT：持续世界共享验证与探索资源。实际依赖证明开销、合法节省、探索证据和新可执行能力成因分离；普通增量与等信息固定保留份额。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",

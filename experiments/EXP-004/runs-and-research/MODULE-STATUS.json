@@ -32,14 +32,15 @@
     "C14-A01",
     "C15-A01",
     "C16-A02",
-    "C17-A01"
+    "C17-A01",
+    "C18-A01"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
   "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
-  "W02LatestDiagnostic": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+  "W02LatestDiagnostic": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
   "W03LatestDiagnostic": "cycles/C17-derived-interface/CYCLE-REPORT.md",
-  "W07LatestDiagnostic": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+  "W07LatestDiagnostic": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
   "W06LatestDiagnostic": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
   "W04LatestDiagnostic": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
   "directionCalibration": "calibration/DIRECTION-CALIBRATION.md"

@@ -56,3 +56,5 @@
 - 2026-11-30 UTC C16-A02 E2 [未指定关系提名](cycles/C16-relation-nomination/CYCLE-REPORT.md)：三条规则复跑可执行，96/144，普通归纳完全相同；去映射 48/144；保留歧义、无关系、初跑失败。
 
 - 2026-11-30 UTC C17 E2 [旧关系成为下一轮输入](cycles/C17-derived-interface/CYCLE-REPORT.md)：复用真实 C16 节点后，上层 64/128、0 错。原语内联和原始证据重推同样正确；单字段别名和噪声拒答。
+
+- 2026-11-30 UTC C18 E2 [多层局部修复](cycles/C18-dependent-revision/CYCLE-REPORT.md)：保留 64 个共享依赖但语义不变的调用；变化部分撤回；补齐 8 条局部观测后全恢复。普通投影相等性判断等效。

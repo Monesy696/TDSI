@@ -301,6 +301,30 @@
         "mechanism_causality": "Functional no-fallback treatment implicates derived representation; ordinary equivalents explain it.",
         "strong_baseline_advantage": "None over primitive inlining."
       }
+    },
+    {
+      "id": "C18-VERSIONED-SEMANTIC-RETAIN-AND-REPAIR",
+      "level": "E2",
+      "freeze": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
+      "report": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "lineage": [
+        "actual C17 learned chain",
+        "scoped projection evidence",
+        "retained unchanged output",
+        "full legal local observations",
+        "isolated repaired checkpoint"
+      ],
+      "counterexamples": [
+        "low-bit change invalidates same consumer",
+        "stale version matched but results were wrong",
+        "ordinary projected equality matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "Selective retention and 1,536/1,536 recovery per world.",
+        "same_system_growth": "Maintenance continuity and recovery only.",
+        "mechanism_causality": "Projection proof retains 64 true visible results in high-bit case.",
+        "strong_baseline_advantage": "None over ordinary equality cutoff."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

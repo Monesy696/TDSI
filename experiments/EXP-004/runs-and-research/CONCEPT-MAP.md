@@ -60,3 +60,5 @@
 - C16 区分选择事先未知的关系实例与创造全新关系语言；三条候选来自真实运行，普通关系归纳也能做。见 [C16](cycles/C16-relation-nomination/CYCLE-REPORT.md)。
 
 - C17 使旧关系的输出作为下一轮可调用的输入，并独立验证全部输入角色有实质影响；普通可组合算法同样做到，不是新原语证明。见 [C17](cycles/C17-derived-interface/CYCLE-REPORT.md)。
+
+- C18 区分下层版本变化与上层实际取用的语义变化；在有限可证范围保留调用，局部受影响用真实观测修复。见 [C18](cycles/C18-dependent-revision/CYCLE-REPORT.md)。

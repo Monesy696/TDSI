@@ -31,3 +31,5 @@
 - C16 phase-output loss at A01: aggregated stdout was empty after fixture validation failed late. Next controller should validate fixture sizes before learner launch and flush durable per-world checkpoints when practical. No A01 evidence claim.
 
 - C17 is not an inability theorem for raw ternary induction. Prior source is reused, fresh context fits and audits are actual, and typing/alias checks preserve the limited contract.
+
+- C18 assumes trusted locality and complete finite projection checks. Unknown scope, side effects, extrapolation and reinvestment were not tested.

@@ -359,6 +359,21 @@
       "status": "bounded-recursive-application-ordinary-equal",
       "reference": "cycles/C17-derived-interface/CYCLE-REPORT.md",
       "result": "Actual C16 node informs second law and 64/128 complete. Ordinary exact inline/rederive match; no-fallback loss, alias rejected."
+    },
+    {
+      "id": "C18-SCOPED-DEPENDENT-REVISION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-semantic-retention-ordinary-equal",
+      "reference": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "result": "64 extra proof-retained calls vs conservative; both affected scopes fully repaired; ordinary equality matches."
     }
   ]
 }

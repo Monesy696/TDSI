@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T05:29:46+00:00
+Freeze SHA and tree: 71b26f5f8ef305327a9bdff79b025d479b95dc50 c5c82618c3ca5284738c71d77e7ce005350e0fe7
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+cfae1e5369045aac18960237db5da51135ecb0691c76673a98f143eb98162182  experiments/EXP-004/runs-and-research/cycles/C18-dependent-revision/audit.py
+e820fe90fb76f94765f8460be3682a07b10a84e46193a31041ab11379ea4cc66  experiments/EXP-004/runs-and-research/cycles/C18-dependent-revision/controller.py
+f6f122cbcf5cee485f510e35ea110c2435e7f235c28156c9bcd46ff47107a870  experiments/EXP-004/runs-and-research/cycles/C18-dependent-revision/learner.py
