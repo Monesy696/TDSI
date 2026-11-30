@@ -3,45 +3,44 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C22",
+  "run": "C23",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
-  "prior_result_checkpoint": "f7d95ff3a5179012529b0d50828cbf6cfbaa3d78",
-  "result": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+  "frozen_code": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
+  "prior_result_checkpoint": "b9666d251baca054a2cb3f274ab88e8df5a050f7",
+  "result": "cycles/C23-question-object/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "fc0b369ac1526b21fa0449385d89b5f805a1f84e7deadba121528761a93c77ca",
-    "replay.json": "db3c71e69216176ffc9897e1299382c64a8c196435a51bfa48e955eac20d4787",
-    "audit.json": "e8875800e315c33a53a797a236a4e66be6572d1e2471095a545aec040c8f4c91"
+    "primary.json": "64aae434b436057aee32d91204f93a1ed2e9c3572caaa0bf6585b49ce422eed7",
+    "replay.json": "0e8d0780148da3ffeaecbe050a2eb286783e591cbc178e17fe26401a5e7d3fd7",
+    "audit.json": "3e4fdd7f1c8ace3dbbb3157b8daddc9c8bab0720578d67ff21428dee0eb7c63e"
   },
   "resource": {
     "successful_runs": 2,
-    "worlds": 4,
-    "processes_per_run": 96,
+    "trajectories_per_run": 24,
+    "processes_per_run": 144,
+    "charged_labels_per_run": 48,
     "physical": [
       {
-        "child_rss_kib": 11360,
-        "cpu_s": 0.393173,
-        "rss_kib": 15488,
-        "wall_s": 2.289859213999989
+        "child_rss_kib": 9852,
+        "cpu_s": 0.570984,
+        "rss_kib": 13952,
+        "wall_s": 3.4391469620000237
       },
       {
-        "child_rss_kib": 11368,
-        "cpu_s": 0.36241,
-        "rss_kib": 15488,
-        "wall_s": 2.299836330000005
+        "child_rss_kib": 9852,
+        "cpu_s": 0.496244,
+        "rss_kib": 13952,
+        "wall_s": 3.2185982450000097
       }
     ],
     "ipc": {
-      "from_child": 126245,
-      "processes": 96,
-      "to_child": 52540
-    },
-    "charged_new_credits_per_trajectory": 72,
-    "retained_prior_source_sha": "d2bf22555a87534e935899d19721be690bfe50fa1e9a720435043cd816a12262"
+      "from_child": 27260,
+      "processes": 144,
+      "to_child": 36136
+    }
   },
-  "next": "COUNTEREXAMPLE-QUESTION-OBJECT：先登记两种合法观察菜单，检验能否把抽象歧义转成可检验的新问题，不加量刷同题；保持强普通分歧对照。",
+  "next": "EXTERNAL-RELATIONAL-GATE：选能固定许可与独立合同的真实关系资料；全生命周期记账、拟合/终评隔离与普通 SQL 对照。若前置未齐不外推。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "C21 raw source SHA checked. Original A01 analysis-only failure on null/empty work preserved; same primary/replay recomputed.",
+  "artifact_preflight": "Prior C21 alias SHA-256 verified; frozen scoring, all wrong outcomes retained; no trial corrections.",
   "freeze_main": "a47831495bfb14774e5e14147227c56136b41bea"
 }

@@ -432,6 +432,19 @@
       "status": "actual-composition-with-ordinary-equivalence",
       "reference": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
       "evidence": "two stable worlds 32/32 each; denied 0, joint relearn matches with 256 instead of 4 hypothesis evaluations; fused matches with four."
+    },
+    {
+      "id": "C23-QUESTION-MENU-IDENTIFIABILITY",
+      "parent": "COUNTEREXAMPLE-QUESTION-OBJECT",
+      "level": "E2",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q3"
+      ],
+      "status": "equal-ordinary-active-learning-with-open-class-counterexample",
+      "reference": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "evidence": "可问分歧点时两类各30/30；不可问全部拒答；类外可两票同而终评22/30错；强普通一样。"
     }
   ]
 }

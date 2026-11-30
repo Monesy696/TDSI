@@ -615,6 +615,14 @@
       "source": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
       "report": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
       "notes": "Original audit-only exception archived; same two raw executions independently recomputed by corrected guard."
+    },
+    {
+      "id": "C23-A01",
+      "level": "E2",
+      "source": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
+      "report": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "verdict": "learned-disagreement-query-ordinary-equal-unknown-class-failure",
+      "notes": "Actual permitted request executed after restore; holdout remains sealed. No formal validation."
     }
   ]
 }

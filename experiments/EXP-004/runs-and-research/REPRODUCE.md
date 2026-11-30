@@ -90,3 +90,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C21: [typed relation discovery](cycles/C21-typed-relations/REPRODUCE.md), frozen fitted orientations, full fixture and witness oracle.
 
 - C22: [recursive typed views](cycles/C22-recursive-typed-view/REPRODUCE.md), frozen learned C21 lineage, fused and joint re-derivation, audit-only correction.
+
+- C23: [stored disagreement query](cycles/C23-question-object/REPRODUCE.md), matched menu controls and outside-class outcome.

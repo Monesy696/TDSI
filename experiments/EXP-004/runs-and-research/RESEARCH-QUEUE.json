@@ -365,7 +365,7 @@
     {
       "id": "COUNTEREXAMPLE-QUESTION-OBJECT",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "在现有证据支持多种解释时，能否持久化一个具体可合法检验的辨别问题，并在有限探索资源内解决？",
       "controls": [
         "等预算普通最小分歧查询和固定顺序",
@@ -382,7 +382,22 @@
         "无区分权限",
         "候选语法外",
         "终评与提问对严格分离"
-      ]
+      ],
+      "result": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "next": "普通主动学习可解释；停止同构分歧玩具。见证合同及按题一致性未实测。"
+    },
+    {
+      "id": "EXTERNAL-RELATIONAL-GATE",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "真实外部来源的异质关系能否在隔离的任务族与累计全链路成本下支持新可执行视图，而非依赖生成器和教师先给的候选？",
+      "controls": [
+        "验证公开源许可证、去除敏感字段并固定数据哈希",
+        "普通 SQL 连接及预算匹配",
+        "源证据、教学、终评分开，明确可达目标及反例",
+        "先检验 W00 同源、全阶段成本和防泄漏；前置不足就在各自独立支线修"
+      ],
+      "next": "从无付费的公开关系数据选一明确语义来源，探索一个小但真实的外部合同；不做 E5，也不提升证据级别直到符合门。"
     }
   ]
 }

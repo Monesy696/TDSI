@@ -47,3 +47,5 @@
 - C21 [独立新环境有限检验](cycles/C21-typed-relations/CYCLE-REPORT.md)：旧关系事实、辨别样本可形成两种定向视图；外部终评实用，普通 join 等效，固定语法、没有独立总体优势。
 
 - C22 [连续两层关系谱系](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：复用独立 C21 输出形成跨组件新关系；否认先验且不允许重学时没有新能力，允许联合重学时同样达到，不宣称必要或相对普通方法独占。
+
+- C23 [可检验的具体问题](cycles/C23-question-object/CYCLE-REPORT.md)：普通分歧和提问对象作用相同；可识别性靠区分性的合法信息，模型类外保留实际失败。

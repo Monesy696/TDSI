@@ -41,3 +41,5 @@
 - C21 [局部不可识别](cycles/C21-typed-relations/CYCLE-REPORT.md)：别名需有合法的区分反例；上下文混合需新假说或拒答，不能从现有类中强选。
 
 - C22 [可解释节省](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：有可验证旧知识时缩小搜索；不与未计整个历史成本的净用时混同。候选域不足时保留拒答。
+
+- C23 [类外遗漏](cycles/C23-question-object/CYCLE-REPORT.md)：有限审核的同一答案不代表模型类覆盖真规律，输出能力可在外部合同上失败。

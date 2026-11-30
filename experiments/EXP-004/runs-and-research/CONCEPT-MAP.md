@@ -70,3 +70,5 @@
 - C21 [方向和共享变量](cycles/C21-typed-relations/CYCLE-REPORT.md)：同一底层事实可组织成正向链或汇聚结构；两者在先期合法标签上相同，新增可辨别证据才形成可靠可调用的视图。不是发明词汇或目标。
 
 - C22 [递归输入](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：已学的共享变量关系作为下一次组合的可调用接口，跨组件形成新的语义输出；等价融合也能实现同一角色。
+
+- C23 [具体问题和问题空间](cycles/C23-question-object/CYCLE-REPORT.md)：基于已形成的两条解释产生可持久且可支付的反例查询，区别于一般自主目标。证据权限决定可识别边界。

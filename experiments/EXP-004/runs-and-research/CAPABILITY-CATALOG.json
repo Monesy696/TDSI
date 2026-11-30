@@ -391,6 +391,21 @@
       ],
       "evidence": "Two directions learned and executed, 24 positive validated dual witnesses and 40 correct negatives; no measurement failure after audit-only guard.",
       "boundary": "Known lower reduced search; ordinary fused equal; joint induction recovers without prior. Authored graph family only."
+    },
+    {
+      "id": "C23-BOUNDED-DISAGREEMENT-REQUEST",
+      "level": "E2",
+      "freeze": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
+      "report": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "lineage": [
+        "actual C21 alias candidate graph and rival views",
+        "observed menu and two-branch prediction",
+        "restored question",
+        "paid Boolean and fixed check",
+        "separate terminal"
+      ],
+      "evidence": "Both in-grammar cases 30/30 at final if informative pair is permitted; outside grammar 22/30 wrong despite audit",
+      "boundary": "Same as ordinary two-hypothesis committee. No broad autonomy."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
