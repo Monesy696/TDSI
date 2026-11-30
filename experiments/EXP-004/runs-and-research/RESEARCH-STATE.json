@@ -3,73 +3,90 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C10",
+  "run": "C11",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
-  "prior_result_checkpoint": "513871386b99a6be6b65b1ee53b4adcec5b3a3cb",
-  "result": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+  "frozen_code": "0455453319e624f0c0a82b6020134c70f51da037",
+  "prior_result_checkpoint": "f270090ceca9298758ea679cd31b26f255d0f348",
+  "result": "cycles/C11-persistent-node/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "96526e0efbc936a9e16d92234ae43a548ce2a0e236f6952c1cd3bab6eb353905",
-    "replay.json": "46c1f2385f055542a5ec9b0d87e0bdb3297368302ed7f2130d8807016994b4da",
-    "audit.json": "ef73a37d097bb93544870ea93badc90036175c9bf65b43b67b8078e6d8b92e54"
+    "primary.json": "734ac0b7667436ed148516eeb65bbccf06cd517f82ff8408124263106cb79ffd",
+    "replay.json": "cf0c6e0fd75ac3b84480278412e45743f8f66c558a0546df458758e2905f1b64",
+    "audit.json": "2b5523cde0be3d3e08c9afd96e2f38777c6958928f52857e6d10b83faa717f96",
+    "crossed.json": "1ae7036f7b7d7f81e8963a2f87590cd6fa8f7086c51687f7c6ccbf0579cdbe7b"
   },
   "resource": {
     "actual_runs": 2,
-    "paired_worlds": 6,
-    "target_pairs_per_world": 32,
-    "shared_cap_per_trajectory": 40,
-    "arms": {
-      "dependency": {
-        "all_paid": 228,
-        "checks": 12,
-        "new_reads": 96,
-        "refused": 17,
-        "reused": 84,
-        "unused": 12,
-        "valid": 175
+    "paired_worlds": 4,
+    "states": 24,
+    "heldout_targets_per_world": 96,
+    "method_counts": {
+      "bits": {
+        "denied": 8,
+        "lower_byte_count": 809,
+        "paid": 20,
+        "refused": 340,
+        "restore_calls": 96,
+        "reverse_neg": 88,
+        "scans_at_acquire": 0,
+        "scans_at_init": 208,
+        "terminal_calls": 384,
+        "upper_byte_count": 3890,
+        "valid": 44
       },
-      "fresh": {
-        "all_paid": 240,
-        "checks": 96,
-        "new_reads": 24,
-        "refused": 128,
-        "reused": 0,
-        "unused": 0,
-        "valid": 64
+      "list": {
+        "denied": 8,
+        "lower_byte_count": 1134,
+        "paid": 20,
+        "refused": 340,
+        "restore_calls": 96,
+        "reverse_neg": 88,
+        "scans_at_acquire": 0,
+        "scans_at_init": 208,
+        "terminal_calls": 384,
+        "upper_byte_count": 3890,
+        "valid": 44
       },
-      "ordinary": {
-        "all_paid": 228,
-        "checks": 12,
-        "new_reads": 96,
-        "refused": 17,
-        "reused": 84,
-        "unused": 12,
-        "valid": 175
+      "rebuild": {
+        "denied": 8,
+        "lower_byte_count": 676,
+        "paid": 20,
+        "refused": 340,
+        "restore_calls": 96,
+        "reverse_neg": 88,
+        "scans_at_acquire": 208,
+        "scans_at_init": 208,
+        "terminal_calls": 384,
+        "upper_byte_count": 3890,
+        "valid": 44
       },
-      "save_only": {
-        "all_paid": 156,
-        "checks": 12,
-        "new_reads": 24,
-        "refused": 128,
-        "reused": 84,
-        "unused": 84,
-        "valid": 64
+      "removed": {
+        "denied": 0,
+        "lower_byte_count": 68,
+        "paid": 20,
+        "refused": 379,
+        "restore_calls": 0,
+        "reverse_neg": 88,
+        "scans_at_acquire": 0,
+        "scans_at_init": 208,
+        "terminal_calls": 384,
+        "upper_byte_count": 638,
+        "valid": 5
       }
     },
     "primary": {
-      "child_rss_kib": 10160,
-      "cpu_s": 0.378722,
-      "rss_kib": 14336,
-      "wall_s": 1.930139699999927
+      "child_rss_kib": 9172,
+      "cpu_s": 0.237209,
+      "rss_kib": 13312,
+      "wall_s": 1.2089381119999416
     },
     "replay": {
-      "child_rss_kib": 10160,
-      "cpu_s": 0.343121,
-      "rss_kib": 14336,
-      "wall_s": 1.9056802439999956
+      "child_rss_kib": 9176,
+      "cpu_s": 0.209735,
+      "rss_kib": 13312,
+      "wall_s": 1.151324509999995
     }
   },
-  "next": "PERSISTENT-CALLABLE-NODE：优先有向非可逆结构中真实保存、恢复和调用能力对象；普通持久索引同权；之后逐个引入节点更新、潜伏边界、问题提名。",
+  "next": "LOCAL-NODE-REVISION：下个因素只加局部变更，冻结同闭包异支持反例、普通受影响源重算基线和可独立调用的新版本。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",

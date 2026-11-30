@@ -1,0 +1,276 @@
+{
+  "logical_exact": true,
+  "status": "pass",
+  "total": {
+    "bits": {
+      "denied": 8,
+      "lower_byte_count": 809,
+      "paid": 20,
+      "refused": 340,
+      "restore_calls": 96,
+      "reverse_neg": 88,
+      "scans_at_acquire": 0,
+      "scans_at_init": 208,
+      "terminal_calls": 384,
+      "upper_byte_count": 3890,
+      "valid": 44
+    },
+    "list": {
+      "denied": 8,
+      "lower_byte_count": 1134,
+      "paid": 20,
+      "refused": 340,
+      "restore_calls": 96,
+      "reverse_neg": 88,
+      "scans_at_acquire": 0,
+      "scans_at_init": 208,
+      "terminal_calls": 384,
+      "upper_byte_count": 3890,
+      "valid": 44
+    },
+    "rebuild": {
+      "denied": 8,
+      "lower_byte_count": 676,
+      "paid": 20,
+      "refused": 340,
+      "restore_calls": 96,
+      "reverse_neg": 88,
+      "scans_at_acquire": 208,
+      "scans_at_init": 208,
+      "terminal_calls": 384,
+      "upper_byte_count": 3890,
+      "valid": 44
+    },
+    "removed": {
+      "denied": 0,
+      "lower_byte_count": 68,
+      "paid": 20,
+      "refused": 379,
+      "restore_calls": 0,
+      "reverse_neg": 88,
+      "scans_at_acquire": 0,
+      "scans_at_init": 208,
+      "terminal_calls": 384,
+      "upper_byte_count": 638,
+      "valid": 5
+    }
+  },
+  "worlds": {
+    "8801": {
+      "bits": {
+        "denied": 2,
+        "lower_byte_count": 185,
+        "paid": 5,
+        "refused": 88,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 829,
+        "valid": 8
+      },
+      "list": {
+        "denied": 2,
+        "lower_byte_count": 263,
+        "paid": 5,
+        "refused": 88,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 829,
+        "valid": 8
+      },
+      "rebuild": {
+        "denied": 2,
+        "lower_byte_count": 186,
+        "paid": 5,
+        "refused": 88,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 48,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 829,
+        "valid": 8
+      },
+      "removed": {
+        "denied": 0,
+        "lower_byte_count": 17,
+        "paid": 5,
+        "refused": 95,
+        "restore_calls": 0,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 159,
+        "valid": 1
+      }
+    },
+    "8802": {
+      "bits": {
+        "denied": 2,
+        "lower_byte_count": 222,
+        "paid": 5,
+        "refused": 79,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 1365,
+        "valid": 17
+      },
+      "list": {
+        "denied": 2,
+        "lower_byte_count": 303,
+        "paid": 5,
+        "refused": 79,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 1365,
+        "valid": 17
+      },
+      "rebuild": {
+        "denied": 2,
+        "lower_byte_count": 155,
+        "paid": 5,
+        "refused": 79,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 56,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 1365,
+        "valid": 17
+      },
+      "removed": {
+        "denied": 0,
+        "lower_byte_count": 17,
+        "paid": 5,
+        "refused": 95,
+        "restore_calls": 0,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 155,
+        "valid": 1
+      }
+    },
+    "8803": {
+      "bits": {
+        "denied": 2,
+        "lower_byte_count": 208,
+        "paid": 5,
+        "refused": 87,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 737,
+        "valid": 9
+      },
+      "list": {
+        "denied": 2,
+        "lower_byte_count": 271,
+        "paid": 5,
+        "refused": 87,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 737,
+        "valid": 9
+      },
+      "rebuild": {
+        "denied": 2,
+        "lower_byte_count": 179,
+        "paid": 5,
+        "refused": 87,
+        "restore_calls": 24,
+        "reverse_neg": 24,
+        "scans_at_acquire": 48,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 737,
+        "valid": 9
+      },
+      "removed": {
+        "denied": 0,
+        "lower_byte_count": 17,
+        "paid": 5,
+        "refused": 94,
+        "restore_calls": 0,
+        "reverse_neg": 24,
+        "scans_at_acquire": 0,
+        "scans_at_init": 48,
+        "terminal_calls": 96,
+        "upper_byte_count": 163,
+        "valid": 2
+      }
+    },
+    "8804": {
+      "bits": {
+        "denied": 2,
+        "lower_byte_count": 194,
+        "paid": 5,
+        "refused": 86,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 959,
+        "valid": 10
+      },
+      "list": {
+        "denied": 2,
+        "lower_byte_count": 297,
+        "paid": 5,
+        "refused": 86,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 959,
+        "valid": 10
+      },
+      "rebuild": {
+        "denied": 2,
+        "lower_byte_count": 156,
+        "paid": 5,
+        "refused": 86,
+        "restore_calls": 24,
+        "reverse_neg": 20,
+        "scans_at_acquire": 56,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 959,
+        "valid": 10
+      },
+      "removed": {
+        "denied": 0,
+        "lower_byte_count": 17,
+        "paid": 5,
+        "refused": 95,
+        "restore_calls": 0,
+        "reverse_neg": 20,
+        "scans_at_acquire": 0,
+        "scans_at_init": 56,
+        "terminal_calls": 96,
+        "upper_byte_count": 161,
+        "valid": 1
+      }
+    }
+  }
+}

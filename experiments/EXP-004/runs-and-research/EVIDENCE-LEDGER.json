@@ -519,6 +519,14 @@
       "source": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
       "report": "cycles/C10-invest-savings/CYCLE-REPORT.md",
       "raw": "cycles/C10-invest-savings/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C11-A01",
+      "level": "E2",
+      "verdict": "persistent-callable-directed-node-no-independent-advantage",
+      "source": "0455453319e624f0c0a82b6020134c70f51da037",
+      "report": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "raw": "cycles/C11-persistent-node/results/primary.json.gz.b64"
     }
   ]
 }

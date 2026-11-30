@@ -196,15 +196,28 @@
     },
     {
       "id": "PERSISTENT-CALLABLE-NODE",
-      "priority": 0,
-      "status": "candidate-next",
+      "priority": 1,
+      "status": "C11-E2-precursor-run",
       "question": "先验收并持久化的有向关系表示能否在下一轮作为真正被调用的节点，帮助获得后续可独立执行能力？",
       "controls": [
         "从非可逆有向结构逐步扩展；隔离启动、源日志移除、记录真实调用",
         "普通持久索引与同经验每版本一次重算对照",
         "方向和版本反例、证据匹配及完整成本"
       ],
-      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md"
+      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "result": "cycles/C11-persistent-node/CYCLE-REPORT.md"
+    },
+    {
+      "id": "LOCAL-NODE-REVISION",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "同一外部增删事实下，成熟节点能否局部修改、精确保留不失效的已有关系并供后续调用？",
+      "controls": [
+        "同闭包异支持成对反例；普通有向受影响源重算",
+        "区分陈旧正报、无差别拒绝与正确部分保留",
+        "实际持久化/读写/版本/调用和后续独立判定"
+      ],
+      "prior": "cycles/C11-persistent-node/CYCLE-REPORT.md"
     }
   ]
 }

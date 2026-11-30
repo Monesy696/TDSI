@@ -23,3 +23,5 @@
 - C09 [固定合同下的三阶段真可执行成长](cycles/C09-persistent-graph/CYCLE-REPORT.md)，E2限域。普通强持续图方法完全匹配；无独有优势、真实节省融资或自主提出新问题的主张。
 
 - C10 [模拟节省再投入确实改变能力](cycles/C10-invest-savings/CYCLE-REPORT.md)，E2限域，普通版本缓存完全等价；真实全成本和自主目标仍未测。
+
+- C11 [有向关系节点的独立恢复](cycles/C11-persistent-node/CYCLE-REPORT.md)：可调用组件真实参与下一能力形成；普通持久索引和一次性重算同覆盖，没有独立优势，不声称自主发现。

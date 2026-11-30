@@ -130,6 +130,31 @@
         "mechanism_causality": "Reinvestment intervention increases actual evidence by 72 calls, 111 additional correct acquisition; fixed same evidence closure.",
         "strong_baseline_advantage": "None; ordinary exact cache identical."
       }
+    },
+    {
+      "id": "C11-DIRECTED-NODE-TO-ONE-JUMP-WITNESS",
+      "level": "E2",
+      "freeze": "0455453319e624f0c0a82b6020134c70f51da037",
+      "report": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "lineage": [
+        "legal source DAG edges",
+        "independently certified byte-persisted directed relation",
+        "actual calls by isolated acquisition child",
+        "five later paid observations combined into one-jump program",
+        "independent upper-only process execution"
+      ],
+      "counterexamples": [
+        "strict reverse false",
+        "stale scope refused",
+        "without fallback ablation 5/384",
+        "ordinary serialized index and once-rebuild exactly 44/384"
+      ],
+      "separate_claims": {
+        "executed_capability": "44 independently validated witnesses; distinct lower and upper serialized callable artifacts.",
+        "same_system_growth": "Upper one-jump witness unavailable in lower state, no same-sealed-suite across checkpoints or long-horizon claim.",
+        "mechanism_causality": "Removed-node mediation and posthoc fixed-evidence split indicate effects on acquisition and directed composition.",
+        "strong_baseline_advantage": "None on matched plans; bitset stores fewer bytes than list but more than raw."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
