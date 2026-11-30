@@ -830,6 +830,14 @@
       "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
       "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
       "raw_sha256": "727d1f12d252d2d21ca6286f71a613608eaebcc69f9ea55916f43dd67ea4409c"
+    },
+    {
+      "run": "ARC-P01",
+      "status": "reviewed",
+      "judgment": "E1 low grammar coverage; 1/24 exact in each cohort, support gate failed, no representation transfer",
+      "freeze": "e9c26c495ccaf9c9dd6c45ca721930b5e1f47ea2",
+      "report": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
+      "raw_sha256": "059c3152020d59d52fe45be129a198727e1e02d96ad2d4d4d49f6ba294f25291"
     }
   ]
 }

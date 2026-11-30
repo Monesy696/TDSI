@@ -158,3 +158,5 @@
 - 2026-11-30 15:46 UTC — [CSB1](cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md): observed 2 vs 1 new contracts for exact planning vs myopic at common 2-credit cap, 1 vs 1 under withheld role with extra exact cost. All 366 old totals correct; three genuinely missing hour signals preserved as unknown, no wrong answer, independent replay and raw recomputation.
 
 - 2026-11-30 16:00 UTC — [CSB2](cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md): complete strategies avoid actual duplicate calendar revalidation and purchase complementary role, 2 verified new behaviors vs cold 0; both preserve old. Ordinary ties under changes and withholding, with lower VM/File measures. Exact replay and independent audit of 802 references. Close this fixture.
+
+- 2026-11-30 16:15 UTC — [ARC-P01](cycles/ARC-REPRESENTATION/PILOT-REPORT.md): 48 boxed trials on disjoint hash-selected public training cohorts. Fixed two-step grammar scores 1/24 exact in each, 46 principled refusals, pilot gate failed. No transferred objects or official eval. Archive evidence before changing representation.

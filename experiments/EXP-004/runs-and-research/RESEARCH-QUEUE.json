@@ -527,6 +527,13 @@
       "status": "CSB2-reviewed-closed",
       "result": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
       "next": "Switch corpus and mechanism; no more fixed bike role schedules."
+    },
+    {
+      "id": "ARC-REPRESENTATION",
+      "priority": 1,
+      "status": "P01-gate-failed",
+      "result": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
+      "next": "Use a materially changed representation learner and same-expressivity baseline. Keep untouched public evaluation."
     }
   ]
 }

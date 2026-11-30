@@ -1,0 +1,17 @@
+{
+  "cohorts": {
+    "donor": {
+      "exact": 1,
+      "refused": 23
+    },
+    "transfer-development": {
+      "exact": 1,
+      "refused": 23
+    }
+  },
+  "evaluated": 7081,
+  "has_fit": {
+    "donor": 1,
+    "transfer-development": 1
+  }
+}
