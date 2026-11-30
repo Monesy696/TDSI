@@ -3,47 +3,30 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
-  "run": "CL-DEV-001-CONTINUOUS",
-  "phase": "reviewed-limited-E2",
-  "frozen_code": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
-  "prior_result_checkpoint": "d69e502006a95096e4458d56f1d06b4dc90a9e35",
-  "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+  "run": "CL-CERTIFICATE-ECONOMICS",
+  "phase": "reviewed-limited-engineering-E2",
+  "frozen_code": "09b548b0452bd67f7b125290541daaf65f69f471",
+  "prior_result_checkpoint": "3c48f70aafb48646e376e264fd76a9291b4c4e17",
+  "result": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "41f1f5bb98e48d1cf6bec5eba956d9d4104c2204933d5ed9c8f554eb36cfa4b1",
-    "replay.json": "1cf5b051badebeb9a06be49800d8b53f0aefc7675f16d1814afb9177494fb4af",
-    "audit.json": "3d2a58a0cef7b73b6b3d41fdb32c41da63c27693f68fbf59bcea83cbad3023c2"
+    "primary.json": "6fb44ce8d776282b28e2c4d2255cf8fc37644c73628976ed527452bb34ae2ebe",
+    "replay.json": "e6672995ea5df97a613e4e1d1a25e1574bb12fad41853a8830fdc86d4db4feb7",
+    "audit.json": "2ff62692781fd42be333182f9d7160ab01464aa230683a22538a05488baa8b4f"
   },
   "resource": {
-    "successful_runs": 2,
-    "trajectories_per_run": 12,
-    "processes_per_run": 60,
-    "cumulative_credits": 40,
-    "logical_limit": 16384,
-    "physical": [
-      {
-        "child_rss_kib": 10140,
-        "cpu_s": 0.334902,
-        "rss_kib": 14208,
-        "wall_s": 1.6715132360000098
-      },
-      {
-        "child_rss_kib": 10236,
-        "cpu_s": 0.297133,
-        "rss_kib": 14336,
-        "wall_s": 1.6394257240003753
-      }
-    ],
-    "ipc": {
-      "from_child": 60294,
-      "processes": 60,
-      "to_child": 50740
-    },
-    "shared_authority_comparisons": 48
+    "run_count": 2,
+    "policies": 2,
+    "schedule_blocks": 2,
+    "keys": 8715,
+    "replicas": 2,
+    "releases": 2,
+    "shared_full_publish_per_release": 1,
+    "sqlite": "3.53.1"
   },
-  "next": "CL-CERTIFICATE-ECONOMICS：检验范围证明从生成到验证、维护和再投入的净账，不重跑或刷同构组；普通事务/增量匹配。",
+  "next": "在不同语义的外部合同中测实用迁移；把可购买标签的台账与发布方端到端测量分开设计，不再重复凭证微基准。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Restored P0 actual learned object; same v0 digest; 4 arms x 3 schedules; no wrong/overspend, ordinary matches and uses fewer logical ops.",
+  "artifact_preflight": "Pinned C24 music projection; 8715 keys, 2 schedules, 2 replicas, 2 releases, 2 executions; zero mismatches.",
   "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
   "side_diagnostic": {
     "run": "C25",
@@ -52,5 +35,43 @@
     "primary_sha": "881c4f5893d39fb4a528f5cc4fb48d15df2f9216898b93884b46b19577801ddf",
     "audit_sha": "236ee95c60aea940b2eeeec538131688a7ec06ed53879ced142132c5fd736e2d",
     "status": "completed-no-further-side-runs"
+  },
+  "prior_continuous": {
+    "run": "CL-DEV-001-CONTINUOUS",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+    "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "41f1f5bb98e48d1cf6bec5eba956d9d4104c2204933d5ed9c8f554eb36cfa4b1",
+      "replay.json": "1cf5b051badebeb9a06be49800d8b53f0aefc7675f16d1814afb9177494fb4af",
+      "audit.json": "3d2a58a0cef7b73b6b3d41fdb32c41da63c27693f68fbf59bcea83cbad3023c2"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "trajectories_per_run": 12,
+      "processes_per_run": 60,
+      "cumulative_credits": 40,
+      "logical_limit": 16384,
+      "physical": [
+        {
+          "child_rss_kib": 10140,
+          "cpu_s": 0.334902,
+          "rss_kib": 14208,
+          "wall_s": 1.6715132360000098
+        },
+        {
+          "child_rss_kib": 10236,
+          "cpu_s": 0.297133,
+          "rss_kib": 14336,
+          "wall_s": 1.6394257240003753
+        }
+      ],
+      "ipc": {
+        "from_child": 60294,
+        "processes": 60,
+        "to_child": 50740
+      },
+      "shared_authority_comparisons": 48
+    }
   }
 }

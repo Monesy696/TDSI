@@ -76,3 +76,8 @@
 - C25 [Chinook 支线](cycles/C25-chinook-questions/CYCLE-REPORT.md)：两个标签后 1000/1000，普通 SQL 相同；无分歧全拒答；没有真规则错5/1000。保持 CL 主线断点。
 
 - [CL-DEV-001 连续主实验 A01](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：四臂同源。稀疏省 10 买 10，净额外 1 个依赖原能力的可执行合同；普通增量相同且计数更低。广或漏报无净新增。
+
+
+## CL-CERTIFICATE-ECONOMICS · 端到端台账诊断
+
+普通 SQLite 事务日志在同步发布一次、双副本下，稀疏/宽变更的含发布方总 VM 回调少 60.2% / 31.6%，全部验证正确。没有将 SQLite 计量兑换成学习额度。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。

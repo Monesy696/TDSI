@@ -55,3 +55,8 @@
 - CL-DEV-001 [W00/W01 有限贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：小环境有实际测量证据，仅通过这条驱动路径，不替代历史复验。
 
 - [持续主实验有限证据](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：稀疏再投入 3 对只节省、全验 2；全部旧能力 64/64，普通索引同等效果且更少代理操作。
+
+
+## CL 发布方增量诊断
+
+有限工程证据：普通原子更新日志用更少的 VM 回调和传输字节维持相同源状态。未计作新能力或正式确认。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。

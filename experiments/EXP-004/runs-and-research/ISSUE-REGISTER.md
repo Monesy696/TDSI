@@ -51,3 +51,8 @@
 - C25 [真实目录类外失败](cycles/C25-chinook-questions/CYCLE-REPORT.md)：通过两例也可仅选出不完整规则。
 
 - [CL 范围边界](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：只在真实完整范围且变更少时省；环境明确不完整则安全全验，未覆盖假称完整或真实数据源。
+
+
+## CL 证据费用边界
+
+复查生成费用现已纳入一个工程对照，仍缺相同货币的下游新能力因果实验。共享全量对照是一次查询、两次替换，不是 SQLite 原生检查点最优界。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。

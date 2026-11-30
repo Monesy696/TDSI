@@ -1,0 +1,6 @@
+frozen=09b548b0452bd67f7b125290541daaf65f69f471
+tree=463e69e159a785f7bf726f9e7a7ef19abeff7fb8
+main=bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe
+utc=2026-11-30T08:49:37Z
+os=Linux x86_64
+python=Python 3.12.14

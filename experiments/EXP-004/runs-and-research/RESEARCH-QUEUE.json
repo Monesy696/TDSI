@@ -437,13 +437,15 @@
     {
       "id": "CL-CERTIFICATE-ECONOMICS",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-limited-engineering-E2",
       "question": "在可独立核对的范围证据生成、生命周期维护和真实依赖变化成本算入之后，还剩多少可用来学习？",
       "controls": [
         "强普通事务日志/增量索引",
         "计入共享证明方的实际工作或收费，固定证据权限",
         "与本轮边界或不同语义族的更难反例对照，不增加同构样本"
-      ]
+      ],
+      "result": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
+      "next": "窄台账诊断完成，未建立可花费预算或增长。"
     }
   ]
 }
