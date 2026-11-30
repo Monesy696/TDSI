@@ -120,3 +120,5 @@
 ## M01 · 实际共用授权记录账
 
 同一事务账本对发布和教学记录扣款；全局耗尽、阶段并发竞争、回滚、重复及越权菜单全部按预注册拒绝。仅计量门通过，未测新能力。[报告](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。
+
+- M02 真实 Gapminder 面板归档；只核对数据和国家分区，未生成标签或运行学习。[设计](cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md)。

@@ -486,9 +486,10 @@
     {
       "id": "CL-SHARED-OBSERVATION-M02",
       "priority": 1,
-      "status": "next-growth-freeze",
+      "status": "source-validated-next-driver",
       "result": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
-      "next": "Embed gate in single authentic pipeline and compare actual paid effects on independent new ability with ordinary incremental and save-only; do not repeat M01."
+      "next": "Embed gate in single authentic pipeline and compare actual paid effects on independent new ability with ordinary incremental and save-only; do not repeat M01.",
+      "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md"
     }
   ]
 }

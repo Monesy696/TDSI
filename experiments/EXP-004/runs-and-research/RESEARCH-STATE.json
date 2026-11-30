@@ -200,6 +200,12 @@
       "primary.json": "c443f56c791215c8c994697a3eb41355d0d286d1eb079a60a85696def1007c98",
       "replay.json": "ea7cb47d9edab959dd905cac8e24a5c9439c9935177a940e745ca46f5c788ab2"
     },
-    "next": "Freeze authentic source and independent held-out capability on this gate. No new capability measured in M01."
+    "next": "Freeze authentic source and independent held-out capability on this gate. No new capability measured in M01.",
+    "growth": {
+      "status": "source-validated-design-frozen-no-labels",
+      "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md",
+      "source_check": "cycles/CL-SHARED-OBSERVATION/GAP-SOURCE-CHECK.json",
+      "next": "Build frozen driver and independent evaluator; run both phases once once runtime freeze is published."
+    }
   }
 }
