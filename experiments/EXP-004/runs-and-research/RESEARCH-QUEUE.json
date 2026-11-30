@@ -545,9 +545,15 @@
     {
       "id": "REAL-VERSION-OBSERVABILITY",
       "priority": 1,
-      "status": "P01-reviewed-heterogeneous-challenge-next",
+      "status": "P02-reviewed-line-closed",
       "next": "Different release with real asymmetric drift; no extra Moldova years.",
-      "result": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md"
+      "result": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md"
+    },
+    {
+      "id": "REAL-COMPOSITION-CONNECTION",
+      "status": "source-preflight-needed",
+      "priority": 1,
+      "next": "Find a real authorized dataset with separate component and integration contracts, e.g. official timetables/calendar plus routing; compare strongest ordinary compositional algorithm."
     }
   ]
 }

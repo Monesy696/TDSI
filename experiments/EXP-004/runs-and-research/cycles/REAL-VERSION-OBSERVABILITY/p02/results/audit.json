@@ -1,0 +1,52 @@
+{
+  "arms": {
+    "blind": {
+      "changed_pass": 0,
+      "old_checks": 62,
+      "old_refs_in_final": 623,
+      "paid_fragments": 0,
+      "paid_manifests": 5,
+      "pass": 1,
+      "wire_bytes": 1689,
+      "wrong": 4,
+      "wrong_utc_probes": 14,
+      "wrong_wall_probes": 51
+    },
+    "incremental": {
+      "changed_pass": 1,
+      "old_checks": 62,
+      "old_refs_in_final": 0,
+      "paid_fragments": 3,
+      "paid_manifests": 5,
+      "pass": 2,
+      "refuse": 3,
+      "wire_bytes": 2014,
+      "wrong_utc_probes": 0,
+      "wrong_wall_probes": 0
+    },
+    "ref": {
+      "changed_pass": 1,
+      "old_checks": 62,
+      "old_refs_in_final": 147,
+      "paid_fragments": 3,
+      "paid_manifests": 5,
+      "pass": 2,
+      "refuse": 3,
+      "wire_bytes": 2014,
+      "wrong_utc_probes": 0,
+      "wrong_wall_probes": 0
+    },
+    "reload": {
+      "changed_pass": 0,
+      "old_checks": 62,
+      "old_refs_in_final": 0,
+      "paid_fragments": 0,
+      "paid_manifests": 5,
+      "refuse": 5,
+      "wire_bytes": 1689,
+      "wrong_utc_probes": 0,
+      "wrong_wall_probes": 0
+    }
+  },
+  "rows": 20
+}

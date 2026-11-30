@@ -682,6 +682,20 @@
       ],
       "cost": "9 labels, 236 reply bytes, 825 common old node bytes per arm across 5 cases",
       "confirmed": false
+    },
+    {
+      "id": "TZ-P02-AUTHORIZED-PARTIAL-VERSION-COMPOSITION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
+      "applicability": "Local IANA semantic digests with fixed valid scope and approved replacement; Tehran 1978/Tokyo 2025",
+      "trace": [
+        "real version-specific offsets; one replacement carries exact new fourth quarter; 147 actual calls to retained old partitions in scorer",
+        "wrong version or missing replacement rejected; ordinary exact incremental equality"
+      ],
+      "cost": "2,014 wire bytes, 5 manifests, 3 fragment attempts across five cases (one true changed commit)",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -629,6 +629,13 @@
       "status": "supported-conditionally-no-independent-advantages",
       "evidence": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
       "negative": "Independence of second edge or blocked second spring query makes it unidentifiable."
+    },
+    {
+      "id": "TZ-SCOPED-ASYMMETRIC-FRAGMENT",
+      "hypothesis": "Version-bound semantic scope and a real replacement can support complete contract despite asymmetric drift.",
+      "status": "supported-by-development-not-unique",
+      "evidence": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "negative": "Refuse when evidence not complete; blind reuse produced four false promotions. Ordinary incremental materialization equals candidate."
     }
   ]
 }

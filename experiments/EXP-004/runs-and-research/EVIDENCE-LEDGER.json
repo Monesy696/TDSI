@@ -902,6 +902,14 @@
       "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
       "report": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
       "raw_sha256": "b6de6475039c074eeeb8e825eb08445651553642b532ecb9a3497ff968248ffc"
+    },
+    {
+      "run": "TZ-P02",
+      "status": "reviewed-line-closed",
+      "judgment": "One asymmetrically changed and one stable real contract passed; missed/stale/scope refused; ordinary incremental exactly ties; blind wrong four",
+      "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "raw_sha256": "48a2fe40ddee525b4f1ef88c64eb4b82fb4c150ae1ab65009f369ebe480d9bf8"
     }
   ]
 }
