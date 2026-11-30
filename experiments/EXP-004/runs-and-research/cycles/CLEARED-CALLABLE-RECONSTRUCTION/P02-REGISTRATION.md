@@ -10,3 +10,6 @@ Reference terminal = official 4,476, excluding the three exact input commands ju
 
 ## Prospective source-availability correction, before executing any learner
 The command-name-only source preflight of pinned train/test rejected the proposed standalone turn around right: there is no exact row in either split. It confirmed eligible exact rows for jump around right twice, walk around right and look around right. The cold-only count projection therefore uses the actual look around right row and counts turn tokens only. Exclude that exact row from terminal, and preserve the original turn-around-substring exclusion. No learner execution or scoring preceded this correction; no change to hypotheses, observation type, limits, success criteria, or strong matched comparison. Prior freeze 2d7d2b8630dbb743ad357735eea4fa96bdc4d8dc stays in history.
+
+## Loader-only correction
+The first locally frozen attempt ended before any learner, label read or terminal run. Both predecessor runners are named run.py and loading SCAN-P02 as run makes its internal import point back to itself; initial failure preserved. Load the parent runner under an explicit distinct module name. No experimental arm, oracle, criterion, or budget changed. This is the final engineering correction in this batch.

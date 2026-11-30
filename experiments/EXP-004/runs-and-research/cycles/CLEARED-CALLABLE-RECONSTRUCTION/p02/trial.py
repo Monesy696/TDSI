@@ -1,9 +1,10 @@
-import base64, hashlib,json,lzma,sys,tempfile,types
+import importlib.util,base64, hashlib,json,lzma,sys,tempfile,types
 from pathlib import Path
 P=Path(__file__).resolve().parent
 S=P.parents[1]/'EXTERNAL-TYPED-DISCOVERY'
-sys.path.insert(0,str(S/'p02'))
-import run as scan
+spec=importlib.util.spec_from_file_location("scan_p02_runner",S/"p02"/"run.py")
+scan=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(scan)
 Q=scan.p1
 ARM=('erased','restore','ordinary','cold','cold_two','stale')
 ANCHOR='jump around right twice'

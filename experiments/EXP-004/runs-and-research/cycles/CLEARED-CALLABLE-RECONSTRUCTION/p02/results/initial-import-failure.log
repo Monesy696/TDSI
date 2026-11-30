@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-fork/repo/experiments/EXP-004/runs-and-research/cycles/CLEARED-CALLABLE-RECONSTRUCTION/p02/trial.py", line 58, in <module>
+    sys.path.insert(0,str(Q.GATE));iso=types.ModuleType('cartscan');iso.__file__=str(Q.GATE/'run.py')
+                          ^^^^^^
+AttributeError: module 'run' has no attribute 'GATE'
+wall=0.056 user=0.026 sys=0.030
