@@ -405,6 +405,12 @@
       "freeze": "1eb39224b52b5d5fa0d4dea4a99960aa02567d04",
       "raw_sha256": "e8899a942a2dda479c02c6e109e7df1c01eb6f18f4e586d46404da1f35dfd834"
     },
-    "next": "TZ-P01: actual isolated learner, retained old executable time transition and scope-priced observation or transition fragment, true offset and inverse ambiguity, ordinary matched exact incremental; use distinct unexposed release windows when feasible."
+    "next": "A different real time-zone release with heterogeneous transition change; use metered scope/probe revalidation to reject falsely inherited joint-shift assumptions.",
+    "p01": {
+      "phase": "closed-development-no-unique-advantage",
+      "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "primary_sha256": "b6de6475039c074eeeb8e825eb08445651553642b532ecb9a3497ff968248ffc"
+    }
   }
 }

@@ -1,0 +1,2 @@
+real_seconds=1.131 user_seconds=0.565 sys_seconds=0.210
+real_seconds=0.975 user_seconds=0.548 sys_seconds=0.134

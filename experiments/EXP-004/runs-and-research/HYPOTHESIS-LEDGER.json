@@ -622,6 +622,13 @@
       "status": "supported-in-bounded-new-authored-geometry-no-separate-method-advantage",
       "evidence": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
       "negative": "When the split witness is outside lawful scope, both exact methods refuse."
+    },
+    {
+      "id": "TZ-SCOPED-COMMON-SHIFT",
+      "hypothesis": "Supplied coupled-edge model enables identified sparse transfer to unobserved inverse mappings.",
+      "status": "supported-conditionally-no-independent-advantages",
+      "evidence": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "negative": "Independence of second edge or blocked second spring query makes it unidentifiable."
     }
   ]
 }

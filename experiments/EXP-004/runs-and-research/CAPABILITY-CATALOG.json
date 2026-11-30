@@ -667,6 +667,21 @@
       ],
       "cost": "9 actual paid labels across 5 worlds per active arm, 9 old fit calls; 5,176 old calls during contract evaluation",
       "confirmed": false
+    },
+    {
+      "id": "TZ-P01-VERSIONED-TIME-MAPPING",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
+      "applicability": "IANA Chisinau 2024/2025 with supplied joint-edge envelope, UTC offsets and tested local folds/gaps",
+      "trace": [
+        "two lawful spring observations acquire common shift per changed annual instance",
+        "retained reviewed old caller, independently tested new UTC and local mappings",
+        "equivalent ordinary exact paired control; outside model not verified"
+      ],
+      "cost": "9 labels, 236 reply bytes, 825 common old node bytes per arm across 5 cases",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

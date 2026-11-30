@@ -545,9 +545,9 @@
     {
       "id": "REAL-VERSION-OBSERVABILITY",
       "priority": 1,
-      "status": "P00-source-ready-P01-needed",
-      "next": "Isolated metered version-learning and inverse-local composition using real releases, ordinary exact matched comparison.",
-      "result": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md"
+      "status": "P01-reviewed-heterogeneous-challenge-next",
+      "next": "Different release with real asymmetric drift; no extra Moldova years.",
+      "result": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md"
     }
   ]
 }
