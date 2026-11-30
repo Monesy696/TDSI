@@ -41,3 +41,5 @@
 - C18 E2: proof retains unchanged dependent outputs; local observations restore changed outputs. Ordinary equality pruning matches; no new goal inferred.
 
 - C19 E2: net simulator-credit savings can support executable growth in sparse, not broad, exact scopes; ordinary incremental matches.
+
+- C20 [不完整作用域反例](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：抽样通过不证明可靠；只复用逐点验证结果则覆盖成本真实存在。限定 C19 成长收益于可靠适用证据，未成立普遍相对于普通方法的优势。

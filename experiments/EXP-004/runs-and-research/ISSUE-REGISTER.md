@@ -35,3 +35,5 @@
 - C18 assumes trusted locality and complete finite projection checks. Unknown scope, side effects, extrapolation and reinvestment were not tested.
 
 - C19 truthful finite scope supplied; no external population, physical net savings or inaccurate scope inference. Broad schedule supports no incremental terminal gain.
+
+- C20 [结构性负例](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：匹配的干净和漏报环境对抽样策略不可区分，禁止把零观测差异当作未观测部分有效。外推条件包括可验证覆盖证书或明确降低可调用范围。

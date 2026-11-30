@@ -16,3 +16,5 @@
 - C12-A01: First audit compared host-only acquisition cost counters as if they were mounted state. Fork pair counts differ (22 and 19) while actual Boolean snapshots, revision and final traces match. Kept original traceback; corrected audit reapplied only to the same two intact executions. No outcome definition or learner changed.
 
 - C16-A01 入场测试基数错误：歧义仅 16 个唯一留出行，原日志保留。A02 只按已有唯一行纠正。随后 A02 审计中旧计数常量报错，原迹保留，对同一两份记录复算，不重跑被测系统。
+
+- C20-A01 [完整记录](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：原始和洁净重放分别保存，复算一致，无源码或指标修正。负结果并非测量缺陷，保留。

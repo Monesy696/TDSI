@@ -591,6 +591,14 @@
       "source": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
       "report": "cycles/C19-budget-growth/CYCLE-REPORT.md",
       "raw": "cycles/C19-budget-growth/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C20-A01",
+      "level": "E2",
+      "verdict": "scope-authenticity-insufficient-matched-counterexample",
+      "source": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
+      "report": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+      "notes": "No E3/E5. Ordinary full validation retains routine coverage under incomplete reports; clean/missed observational equivalence."
     }
   ]
 }

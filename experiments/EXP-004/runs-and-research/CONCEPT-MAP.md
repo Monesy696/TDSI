@@ -64,3 +64,5 @@
 - C18 区分下层版本变化与上层实际取用的语义变化；在有限可证范围保留调用，局部受影响用真实观测修复。见 [C18](cycles/C18-dependent-revision/CYCLE-REPORT.md)。
 
 - C19 将向下验证净节省、向上有界取得新证据、以及新可执行能力分开测；省下预算不一定变成成长。见 [C19](cycles/C19-budget-growth/CYCLE-REPORT.md)。
+
+- C20 [来源与完备性](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：证据来源可靠不代表断言覆盖全部依赖。严格撤回应通过新旧能力的实际可调用性和探索结果共同衡量。

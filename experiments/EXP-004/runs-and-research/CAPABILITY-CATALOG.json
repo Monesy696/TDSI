@@ -350,6 +350,19 @@
         "mechanism_causality": "Scopes buy additional evidence under actual shared simulator ledger; broad shows insufficiency.",
         "strong_baseline_advantage": "None over ordinary scoped incremental policy."
       }
+    },
+    {
+      "id": "C20-VERIFIED-SCOPE-COMPOSITION",
+      "level": "E2",
+      "freeze": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
+      "report": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+      "lineage": [
+        "C17 executable lower/upper composition",
+        "C19 fixed chart grammar",
+        "C20 explicit current-cell permission mask"
+      ],
+      "evidence": "Only observed-cell joins answered; 0 wrong throughout, but benign/missed v2 8/32 composed and 24/64 routine; 3 previously successful combinations become unavailable.",
+      "boundary": "Not a universal capability improvement; full verifier gave 12/32 and 64/64."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

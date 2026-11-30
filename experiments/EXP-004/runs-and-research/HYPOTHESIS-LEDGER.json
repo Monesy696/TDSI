@@ -389,6 +389,20 @@
       "status": "sparse-growth-broad-null-ordinary-equal",
       "reference": "cycles/C19-budget-growth/CYCLE-REPORT.md",
       "result": "Sparse validation 12 vs 32 and exact 24 vs 12; broad extra two observations no executable gain; ordinary equivalent."
+    },
+    {
+      "id": "C20-SCOPE-IDENTIFIABILITY",
+      "parent": "IMPERFECT-SCOPE-TRUST",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6"
+      ],
+      "level": "E2",
+      "status": "matched-omission-counterexample",
+      "prediction": "相同合法证据可以掩盖遗漏；仅验证拒答安全但损失覆盖；命中后花费与全验证一样仍可能少覆盖。",
+      "evidence": "missed sampled：4 个旧调用错误、2/32 新组合错误；verified 0错，但 24/64 routine；caught sampled 56/64 vs fresh 64/64。",
+      "reference": "cycles/C20-imperfect-scope/CYCLE-REPORT.md"
     }
   ]
 }
