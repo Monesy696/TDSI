@@ -260,5 +260,10 @@
         "audit.json": "73af8780c2750c038c6a1228608427cc172b132534a3a282b1396932e851b0d7"
       }
     }
+  },
+  "lau_wake": {
+    "phase": "gate-registered-not-run",
+    "registration": "cycles/CL-LAU-WAKE/PREREG-GATE.md",
+    "next": "Run exact frozen dispatch/expiry/version gates twice before using held-out external callable; no new capability in gateway check alone."
   }
 }
