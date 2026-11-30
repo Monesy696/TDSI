@@ -92,3 +92,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C22: [recursive typed views](cycles/C22-recursive-typed-view/REPRODUCE.md), frozen learned C21 lineage, fused and joint re-derivation, audit-only correction.
 
 - C23: [stored disagreement query](cycles/C23-question-object/REPRODUCE.md), matched menu controls and outside-class outcome.
+
+- C24: [real-source Chinook catalog](cycles/C24-catalog-transfer/REPRODUCE.md), license, sparse numeric projection, full source mask check.

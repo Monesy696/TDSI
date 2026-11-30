@@ -68,3 +68,5 @@
 - 2026-11-30 UTC C22 E2 [已学关系再组合](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：复用真实 C21 接口，两种跨组件关系各 32/32；普通融合一样，联合重学一样但检验 256 比 4 个候选；旧规则不必要。
 
 - 2026-11-30 UTC C23 E2 [会问区分问题，也会因模型类不对而失败](cycles/C23-question-object/CYCLE-REPORT.md)：能问到分歧点，两种正确合同各30/30，普通主动学习等同；类外同样通过两次观察却错22/30。
+
+- 2026-11-30 UTC C24 E2 [Chinook 外部数据](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：播放列表规则 250/250 含 8 正例；艺人三个候选未解、400 拒答；普通 SQL 等效。

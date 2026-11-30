@@ -49,3 +49,5 @@
 - C22 [连续两层关系谱系](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：复用独立 C21 输出形成跨组件新关系；否认先验且不允许重学时没有新能力，允许联合重学时同样达到，不宣称必要或相对普通方法独占。
 
 - C23 [可检验的具体问题](cycles/C23-question-object/CYCLE-REPORT.md)：普通分歧和提问对象作用相同；可识别性靠区分性的合法信息，模型类外保留实际失败。
+
+- C24 [外部媒体目录](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：转移构念的真实来源例已有有限成功与拒答，普通 SQL 相同，不代表跨域或完整全成本结论。

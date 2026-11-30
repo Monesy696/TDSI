@@ -3,44 +3,45 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C23",
+  "run": "C24",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
-  "prior_result_checkpoint": "b9666d251baca054a2cb3f274ab88e8df5a050f7",
-  "result": "cycles/C23-question-object/CYCLE-REPORT.md",
+  "frozen_code": "5802a42d0d0f0e5028d0db961f0f31642c779cd4",
+  "prior_result_checkpoint": "9e8294eda4740b04c1062b45161abb3ad30ba593",
+  "result": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "64aae434b436057aee32d91204f93a1ed2e9c3572caaa0bf6585b49ce422eed7",
-    "replay.json": "0e8d0780148da3ffeaecbe050a2eb286783e591cbc178e17fe26401a5e7d3fd7",
-    "audit.json": "3e4fdd7f1c8ace3dbbb3157b8daddc9c8bab0720578d67ff21428dee0eb7c63e"
+    "primary.json": "6086d3eafbb52032f6c45452e491cbfb7792a2a5c0ece8b15a117f415ebb7f4e",
+    "replay.json": "547a149f715c4a6e28b21d74d0b921cd02d293d4e70e4445db3441f5a915fc20",
+    "audit.json": "f47a7b2431b735aac0aeff1562d67e126897bd50e5c38dd1b3b1414212c4b25e"
   },
   "resource": {
     "successful_runs": 2,
-    "trajectories_per_run": 24,
-    "processes_per_run": 144,
-    "charged_labels_per_run": 48,
+    "contracts": 2,
+    "processes_per_run": 36,
+    "legal_source_rows": 12883,
+    "labels_per_trajectory": 100,
     "physical": [
       {
-        "child_rss_kib": 9852,
-        "cpu_s": 0.570984,
-        "rss_kib": 13952,
-        "wall_s": 3.4391469620000237
+        "child_rss_kib": 11364,
+        "cpu_s": 0.22465700000000002,
+        "rss_kib": 16212,
+        "wall_s": 1.041676716999973
       },
       {
-        "child_rss_kib": 9852,
-        "cpu_s": 0.496244,
-        "rss_kib": 13952,
-        "wall_s": 3.2185982450000097
+        "child_rss_kib": 11332,
+        "cpu_s": 0.188134,
+        "rss_kib": 16184,
+        "wall_s": 0.9731141940000043
       }
     ],
     "ipc": {
-      "from_child": 27260,
-      "processes": 144,
-      "to_child": 36136
+      "from_child": 42825,
+      "processes": 36,
+      "to_child": 57686
     }
   },
-  "next": "EXTERNAL-RELATIONAL-GATE：选能固定许可与独立合同的真实关系资料；全生命周期记账、拟合/终评隔离与普通 SQL 对照。若前置未齐不外推。",
+  "next": "EXTERNAL-DISAGREEMENT-TRANSFER：用新范围真实测试预算内问题选择，之后优先研究持续状态更新，不再用旧终评返工。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Prior C21 alias SHA-256 verified; frozen scoring, all wrong outcomes retained; no trial corrections.",
+  "artifact_preflight": "Exact source git and SQLite/projected digests verified; SQL upstream contract masks equal; no post-outcome corrections.",
   "freeze_main": "a47831495bfb14774e5e14147227c56136b41bea"
 }

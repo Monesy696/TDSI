@@ -43,3 +43,5 @@
 - C22 [可解释节省](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：有可验证旧知识时缩小搜索；不与未计整个历史成本的净用时混同。候选域不足时保留拒答。
 
 - C23 [类外遗漏](cycles/C23-question-object/CYCLE-REPORT.md)：有限审核的同一答案不代表模型类覆盖真规律，输出能力可在外部合同上失败。
+
+- C24 [教学覆盖](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：保留艺人规则歧义；在新范围检验有限信息增益，不以多次随机抽标签替代目标。

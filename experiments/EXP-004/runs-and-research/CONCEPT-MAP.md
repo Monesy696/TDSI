@@ -72,3 +72,5 @@
 - C22 [递归输入](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：已学的共享变量关系作为下一次组合的可调用接口，跨组件形成新的语义输出；等价融合也能实现同一角色。
 
 - C23 [具体问题和问题空间](cycles/C23-question-object/CYCLE-REPORT.md)：基于已形成的两条解释产生可持久且可支付的反例查询，区别于一般自主目标。证据权限决定可识别边界。
+
+- C24 [外部表示的可形成性](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：真实来源元数据上的同一低阶计数接口能形成一种视图；另一合同即使多数是负例也不能以猜测代替可验证执行。

@@ -1,0 +1,285 @@
+{
+  "independent_human_confirmation": false,
+  "ipc": {
+    "from_child": 42825,
+    "processes": 36,
+    "to_child": 57686
+  },
+  "physical": [
+    {
+      "child_rss_kib": 11364,
+      "cpu_s": 0.22465700000000002,
+      "rss_kib": 16212,
+      "wall_s": 1.041676716999973
+    },
+    {
+      "child_rss_kib": 11332,
+      "cpu_s": 0.188134,
+      "rss_kib": 16184,
+      "wall_s": 0.9731141940000043
+    }
+  ],
+  "replayed": true,
+  "report": {
+    "artist": {
+      "methods": {
+        "denied": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            }
+          ],
+          "cost": {
+            "bytes_read": 859,
+            "bytes_written": 2294,
+            "row_loops": 0,
+            "tests": 0,
+            "vm_ticks_100": 0
+          },
+          "evidence_units": 100,
+          "pool": [
+            [],
+            []
+          ]
+        },
+        "indexed": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            }
+          ],
+          "cost": {
+            "bytes_read": 146322,
+            "bytes_written": 151894,
+            "row_loops": 3850,
+            "tests": 578,
+            "vm_ticks_100": 0
+          },
+          "evidence_units": 12983,
+          "pool": [
+            [
+              "present",
+              "two-tracks",
+              "mono",
+              "dominant"
+            ],
+            [
+              "present",
+              "mono",
+              "dominant"
+            ]
+          ]
+        },
+        "sql": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 400,
+              "true_negatives": 0,
+              "true_positives": 0
+            }
+          ],
+          "cost": {
+            "bytes_read": 146314,
+            "bytes_written": 151882,
+            "row_loops": 0,
+            "tests": 578,
+            "vm_ticks_100": 2122
+          },
+          "evidence_units": 12983,
+          "pool": [
+            [
+              "present",
+              "two-tracks",
+              "mono",
+              "dominant"
+            ],
+            [
+              "present",
+              "mono",
+              "dominant"
+            ]
+          ]
+        }
+      },
+      "negatives": 390,
+      "positives": 10
+    },
+    "playlist": {
+      "methods": {
+        "denied": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 250,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 250,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 250,
+              "true_negatives": 0,
+              "true_positives": 0
+            }
+          ],
+          "cost": {
+            "bytes_read": 810,
+            "bytes_written": 2170,
+            "row_loops": 0,
+            "tests": 0,
+            "vm_ticks_100": 0
+          },
+          "evidence_units": 100,
+          "pool": [
+            [],
+            []
+          ]
+        },
+        "indexed": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 250,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "exact": 250,
+              "false_negatives": 0,
+              "false_positives": 0,
+              "true_negatives": 242,
+              "true_positives": 8
+            },
+            {
+              "exact": 250,
+              "false_negatives": 0,
+              "false_positives": 0,
+              "true_negatives": 242,
+              "true_positives": 8
+            }
+          ],
+          "cost": {
+            "bytes_read": 130986,
+            "bytes_written": 133428,
+            "row_loops": 12218,
+            "tests": 798,
+            "vm_ticks_100": 0
+          },
+          "evidence_units": 12983,
+          "pool": [
+            [
+              "dominant"
+            ],
+            [
+              "dominant"
+            ]
+          ]
+        },
+        "sql": {
+          "checkpoints": [
+            {
+              "false_negatives": 0,
+              "false_positives": 0,
+              "refuse": 250,
+              "true_negatives": 0,
+              "true_positives": 0
+            },
+            {
+              "exact": 250,
+              "false_negatives": 0,
+              "false_positives": 0,
+              "true_negatives": 242,
+              "true_positives": 8
+            },
+            {
+              "exact": 250,
+              "false_negatives": 0,
+              "false_positives": 0,
+              "true_negatives": 242,
+              "true_positives": 8
+            }
+          ],
+          "cost": {
+            "bytes_read": 130978,
+            "bytes_written": 133416,
+            "row_loops": 0,
+            "tests": 798,
+            "vm_ticks_100": 3107
+          },
+          "evidence_units": 12983,
+          "pool": [
+            [
+              "dominant"
+            ],
+            [
+              "dominant"
+            ]
+          ]
+        }
+      },
+      "negatives": 242,
+      "positives": 8
+    }
+  }
+}

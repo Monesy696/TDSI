@@ -24,3 +24,5 @@
 - C22-A01 [同数据复算修正](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：空查询先返回零计数，不解包空规则。保留原始错误，不重跑学习或终评。
 
 - C23-A01 [正负原始记录](cycles/C23-question-object/CYCLE-REPORT.md)：实跑与独立复算一致，不把类外错误当缺陷删改或事后改规则。
+
+- C24-A01 [原始负结果保存](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：两个执行与独立复算通过；不修饰未形成的艺人规则，不更换样本。
