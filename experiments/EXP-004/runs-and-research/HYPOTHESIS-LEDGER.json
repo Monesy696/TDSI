@@ -748,6 +748,13 @@
       "status": "supported-under-declared-two-mode-bank-no-ordinary-advantage",
       "evidence": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
       "negative": "Fixed/expired refuse; unsafe old version wrong on one known official paired fixture. Real metadata avoids query."
+    },
+    {
+      "id": "ZIP-P01-RANGE-STATE-REINVEST",
+      "hypothesis": "A validated acquired index can trade retained state for real new in-budget source acquisitions rather than just a reported saving.",
+      "status": "supported-for-archive-resource-acquisition-ordinary-tie",
+      "evidence": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "negative": "No representation novelty; normal optimized ZipFile ties, no-reinvest/cold/stale refuse."
     }
   ]
 }

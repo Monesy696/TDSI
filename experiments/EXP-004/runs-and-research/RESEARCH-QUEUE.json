@@ -642,9 +642,16 @@
     },
     {
       "id": "ABILITY-CONDITIONED-LEGAL-OBSERVATION",
+      "status": "reviewed-resource-acquisition-only-line-closed",
+      "priority": 1,
+      "next": "Persistent ordinary index ties; do not enlarge corpus to increase positive count.",
+      "result": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "REINVESTED-OBSERVATION-CHANGES-REPRESENTATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Select a real compositional source where an actually executed previously validated ability changes the admissible observation menu. Match ordinary on legal information, record access boundary and causal no-spend/reinvest interventions; do not author a tautological custom quota."
+      "next": "Pick an external corpus on which paid unseen material changes the executable representation itself; include unchanged-representation and exact ordinary incremental controls with same physical cap."
     }
   ]
 }

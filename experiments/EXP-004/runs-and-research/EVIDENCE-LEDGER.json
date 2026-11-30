@@ -1070,6 +1070,14 @@
       "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
       "report": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
       "raw_sha256": "0d78ea90c7b2f7275695b11b482fb31a9f6201292cce7e91f3f21985ebd476c0"
+    },
+    {
+      "run": "ZIP-P01",
+      "status": "reviewed-two-new-real-payloads-and-equal-index-control",
+      "judgment": "2 exact retrieved members at 23,999 cumulative raw B, 2,413 fresh B after old stage. Cold directory read denied, exact ordinary ties. Not two independently acquired abilities.",
+      "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+      "report": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "2e42bc6abdc52b516ccc50099ca35e50e58d9e63baf068d1b524f6ce936fd3b7"
     }
   ]
 }

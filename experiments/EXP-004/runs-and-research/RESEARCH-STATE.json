@@ -603,5 +603,18 @@
       66
     ],
     "next": "Favor a real new phase where previous capabilities change which legal evidence or contract is available (not another masked binary dialect classification)."
+  },
+  "ability_conditioned_legal_observation": {
+    "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+    "report": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+    "phase": "reviewed-archive-address-reuse-line-closed",
+    "raw_sha256": "2e42bc6abdc52b516ccc50099ca35e50e58d9e63baf068d1b524f6ce936fd3b7",
+    "new_exact": 2,
+    "old_exact": 1,
+    "ordinary_exact": 2,
+    "new_raw": 2413,
+    "total_raw": 23999,
+    "cold_total": 21714,
+    "next": "Require post-reinvestment evidence to enable a different evaluated callable, not merely retrieval of two more resources."
   }
 }

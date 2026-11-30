@@ -901,6 +901,21 @@
       ],
       "cost": "298 B common stage, added 65/66 B per masked endpoint; equal ordinary",
       "confirmed": false
+    },
+    {
+      "id": "ZIP-P01-SCOPED-SOURCE-RANGE-FETCH",
+      "level": "E1",
+      "status": "development-pass-standard-range-index",
+      "origin": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+      "applicability": "Pinned public single-volume bounded unencrypted ZIP.",
+      "trace": [
+        "Computed exact directory range from real suffix",
+        "Retained typed node in distinct process",
+        "Fetched two independent payloads; prior old passes, absent/stale refuse"
+      ],
+      "cost": "16,767 B persisted; 23,999 cumulative raw source B (32,521 B lab wire) on retained arms",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
