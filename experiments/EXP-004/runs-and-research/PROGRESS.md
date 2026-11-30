@@ -74,3 +74,5 @@
 - 2026-11-30 UTC [CL-DEV-001 首批 W00/W01 贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：8/8，强制错误候选四误答，三种元数据错误拒绝后成功回退，47 单位累计停机；下一批持续轨迹。
 
 - C25 [Chinook 支线](cycles/C25-chinook-questions/CYCLE-REPORT.md)：两个标签后 1000/1000，普通 SQL 相同；无分歧全拒答；没有真规则错5/1000。保持 CL 主线断点。
+
+- [CL-DEV-001 连续主实验 A01](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：四臂同源。稀疏省 10 买 10，净额外 1 个依赖原能力的可执行合同；普通增量相同且计数更低。广或漏报无净新增。

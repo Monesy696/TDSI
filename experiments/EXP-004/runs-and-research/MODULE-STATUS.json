@@ -41,17 +41,19 @@
     "C23-A01",
     "C24-A01",
     "CL-DEV-001-P0-A01",
-    "C25"
+    "C25",
+    "CL-DEV-001-CONTINUOUS-A01"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
   "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
   "W02LatestDiagnostic": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
   "W03LatestDiagnostic": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
-  "W07LatestDiagnostic": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+  "W07LatestDiagnostic": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
   "W06LatestDiagnostic": "cycles/C23-question-object/CYCLE-REPORT.md",
   "W04LatestDiagnostic": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
   "directionCalibration": "calibration/DIRECTION-CALIBRATION.md",
   "CLDev001Gate": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
-  "CLDev001Chinook": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
+  "CLDev001Chinook": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+  "CLDev001Continuous": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md"
 }

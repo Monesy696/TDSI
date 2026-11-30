@@ -422,7 +422,7 @@
     {
       "id": "CL-DEV-001-CONTINUOUS",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-sparse-only-ordinary-equal",
       "question": "同一条持续轨迹，旧能力复用能否在同预算风险边界下释放验证支出并实际购买新证据？",
       "controls": [
         "独立冻结下游结构、终评与去重任务族",
@@ -430,7 +430,20 @@
         "同源只省不再投入和再投入",
         "预冻结零误答/保留和新增标准；漏报和不依赖旧能力负控"
       ],
-      "note": "主线优先。Chinook C25 是独立的一轮开发诊断。"
+      "note": "主线优先。Chinook C25 是独立的一轮开发诊断。",
+      "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "next": "不扩大同构样本；下一批优先证明受影响范围的证据不依赖全量复查等假设。"
+    },
+    {
+      "id": "CL-CERTIFICATE-ECONOMICS",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "在可独立核对的范围证据生成、生命周期维护和真实依赖变化成本算入之后，还剩多少可用来学习？",
+      "controls": [
+        "强普通事务日志/增量索引",
+        "计入共享证明方的实际工作或收费，固定证据权限",
+        "与本轮边界或不同语义族的更难反例对照，不增加同构样本"
+      ]
     }
   ]
 }

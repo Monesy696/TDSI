@@ -98,3 +98,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - CL-DEV-001 P0: [paid trajectory and terminal isolation](cycles/CL-DEV-001-P0/REPRODUCE.md).
 
 - C25: [Chinook disambiguation](cycles/C25-chinook-questions/REPRODUCE.md).
+
+- CL-DEV-001 continuous: [same-snapshot four arms and change scopes](cycles/CL-DEV-001-CONTINUOUS/REPRODUCE.md).

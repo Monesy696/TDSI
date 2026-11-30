@@ -447,6 +447,21 @@
       ],
       "evidence": "1000/1000 incl. 37 positives, ordinary SQL same",
       "boundary": "One data source; true rule missing control missed five."
+    },
+    {
+      "id": "CL-A01-FUNDED-DEPENDENT-TRANSLATOR",
+      "level": "E2",
+      "freeze": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+      "report": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "lineage": [
+        "actual CL-P0 fitted typed relation",
+        "simulator-verified complete row scope",
+        "5+5 reissued legal label credits",
+        "8 metered observations for the distinct extra translator, 2 incomplete toward another",
+        "independent 8/8 release checks"
+      ],
+      "evidence": "One more usable capability vs save-only and full when sparse, no earlier capability loss and no wrong; ordinary achieved equivalent.",
+      "boundary": "Fixture conditional on cheap complete scope, no E3/E5."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

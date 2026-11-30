@@ -478,6 +478,14 @@
       "level": "E2",
       "status": "real-active-ordinary-equal-with-misspecification",
       "reference": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-REINVEST-SPARSE-A01",
+      "parent": "CL-DEV-001-CONTINUOUS",
+      "level": "E2",
+      "status": "actual-paid-growth-ordinary-equal-with-wide-and-incomplete-null",
+      "reference": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "evidence": "Sparse: source verification 6, purchased labels 34 vs 24 save-only, exact new capabilities 3 vs 2. All old 64/64. Ordinary same contracts, lower counted operations."
     }
   ]
 }

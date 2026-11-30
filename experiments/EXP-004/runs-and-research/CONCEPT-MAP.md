@@ -76,3 +76,5 @@
 - C24 [外部表示的可形成性](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：真实来源元数据上的同一低阶计数接口能形成一种视图；另一合同即使多数是负例也不能以猜测代替可验证执行。
 
 - CL-DEV-001 [证据到可执行对象](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：合法观察、实际候选轨迹、发布合同、隔离终评及跨阶段账本在同一运行中对齐。
+
+- [实际节余再投入](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：从合规复查到实际付费证据、已形成的旧接口到新能力，都有轨迹；普通增量也能实现这条组合。

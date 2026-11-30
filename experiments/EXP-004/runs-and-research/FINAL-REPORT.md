@@ -53,3 +53,5 @@
 - C24 [外部媒体目录](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：转移构念的真实来源例已有有限成功与拒答，普通 SQL 相同，不代表跨域或完整全成本结论。
 
 - CL-DEV-001 [W00/W01 有限贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：小环境有实际测量证据，仅通过这条驱动路径，不替代历史复验。
+
+- [持续主实验有限证据](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：稀疏再投入 3 对只节省、全验 2；全部旧能力 64/64，普通索引同等效果且更少代理操作。

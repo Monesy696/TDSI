@@ -3,126 +3,47 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
-  "run": "CL-DEV-001-P0",
-  "phase": "reviewed-W00-W01-driver-limited-E2",
-  "frozen_code": "975842bcd46903ae8abdde456c149a332154b13e",
-  "prior_result_checkpoint": "bf301db5dea8bc3e172f73a40085f01240464a93",
-  "result": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+  "run": "CL-DEV-001-CONTINUOUS",
+  "phase": "reviewed-limited-E2",
+  "frozen_code": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+  "prior_result_checkpoint": "d69e502006a95096e4458d56f1d06b4dc90a9e35",
+  "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "3f1c947a54afbb5ed24eb525f3a928ce58662110fa273c5b0ea9099bf2756af5",
-    "replay.json": "6e2dd558fca928d16ef67c0984ed17f49884b88c64587f4da02c2d62d103accf",
-    "audit.json": "860ba627401d6808439c6ce7cb0a42b6b31e60879ae0ae9e3995a8d8fd43b283"
+    "primary.json": "41f1f5bb98e48d1cf6bec5eba956d9d4104c2204933d5ed9c8f554eb36cfa4b1",
+    "replay.json": "1cf5b051badebeb9a06be49800d8b53f0aefc7675f16d1814afb9177494fb4af",
+    "audit.json": "3d2a58a0cef7b73b6b3d41fdb32c41da63c27693f68fbf59bcea83cbad3023c2"
   },
   "resource": {
     "successful_runs": 2,
-    "trajectories_per_run": 6,
-    "processes_per_run": 12,
-    "actual_logical_per_run": 288,
-    "shared_units": 17,
+    "trajectories_per_run": 12,
+    "processes_per_run": 60,
+    "cumulative_credits": 40,
+    "logical_limit": 16384,
     "physical": [
       {
-        "arms": {
-          "budget": {
-            "child_rss_kib": 9564,
-            "cpu_s": 0.010231999999999977,
-            "rss_kib": 14080,
-            "wall_s": 0.05782497699988198
-          },
-          "positive": {
-            "child_rss_kib": 9404,
-            "cpu_s": 0.012547000000000003,
-            "rss_kib": 13952,
-            "wall_s": 0.05911175899996124
-          },
-          "wrong-candidate": {
-            "child_rss_kib": 9436,
-            "cpu_s": 0.011854000000000003,
-            "rss_kib": 13952,
-            "wall_s": 0.05992184100000486
-          },
-          "wrong-dependency": {
-            "child_rss_kib": 9488,
-            "cpu_s": 0.009868000000000016,
-            "rss_kib": 13952,
-            "wall_s": 0.07133139600000504
-          },
-          "wrong-origin": {
-            "child_rss_kib": 9532,
-            "cpu_s": 0.012345999999999996,
-            "rss_kib": 14080,
-            "wall_s": 0.05900702100007038
-          },
-          "wrong-version": {
-            "child_rss_kib": 9504,
-            "cpu_s": 0.009558000000000011,
-            "rss_kib": 13952,
-            "wall_s": 0.08605052200005048
-          }
-        },
-        "total": {
-          "child_rss_kib": 9564,
-          "cpu_s": 0.06992699999999999,
-          "rss_kib": 14080,
-          "wall_s": 0.39674278600000434
-        }
+        "child_rss_kib": 10140,
+        "cpu_s": 0.334902,
+        "rss_kib": 14208,
+        "wall_s": 1.6715132360000098
       },
       {
-        "arms": {
-          "budget": {
-            "child_rss_kib": 9420,
-            "cpu_s": 0.007954000000000003,
-            "rss_kib": 13952,
-            "wall_s": 0.05235142299989093
-          },
-          "positive": {
-            "child_rss_kib": 9416,
-            "cpu_s": 0.009516999999999998,
-            "rss_kib": 13952,
-            "wall_s": 0.057006861999980174
-          },
-          "wrong-candidate": {
-            "child_rss_kib": 9416,
-            "cpu_s": 0.011693000000000009,
-            "rss_kib": 13952,
-            "wall_s": 0.0550504830000591
-          },
-          "wrong-dependency": {
-            "child_rss_kib": 9416,
-            "cpu_s": 0.009092000000000003,
-            "rss_kib": 13952,
-            "wall_s": 0.055424650000077236
-          },
-          "wrong-origin": {
-            "child_rss_kib": 9416,
-            "cpu_s": 0.008555999999999994,
-            "rss_kib": 13952,
-            "wall_s": 0.0541589730000851
-          },
-          "wrong-version": {
-            "child_rss_kib": 9416,
-            "cpu_s": 0.009323000000000012,
-            "rss_kib": 13952,
-            "wall_s": 0.056811203000052046
-          }
-        },
-        "total": {
-          "child_rss_kib": 9420,
-          "cpu_s": 0.057394000000000014,
-          "rss_kib": 13952,
-          "wall_s": 0.3320367870001064
-        }
+        "child_rss_kib": 10236,
+        "cpu_s": 0.297133,
+        "rss_kib": 14336,
+        "wall_s": 1.6394257240003753
       }
     ],
     "ipc": {
-      "from_child": 12098,
-      "processes": 12,
-      "to_child": 4639
-    }
+      "from_child": 60294,
+      "processes": 60,
+      "to_child": 50740
+    },
+    "shared_authority_comparisons": 48
   },
-  "next": "CL-DEV-001-CONTINUOUS：先冻结独立下游任务及相同预算、作用域风险、再投入正负对照；再执行主线。C25 实现可独立冻结，不挡主线。",
+  "next": "CL-CERTIFICATE-ECONOMICS：检验范围证明从生成到验证、维护和再投入的净账，不重跑或刷同构组；普通事务/增量匹配。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "main bd67a53 synchronized untouched upstream; exact initial digest; all gates passed; historical RA-1/2 and E3/E5 open.",
+  "artifact_preflight": "Restored P0 actual learned object; same v0 digest; 4 arms x 3 schedules; no wrong/overspend, ordinary matches and uses fewer logical ops.",
   "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
   "side_diagnostic": {
     "run": "C25",
