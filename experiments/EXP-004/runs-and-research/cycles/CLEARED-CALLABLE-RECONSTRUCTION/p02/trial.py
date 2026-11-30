@@ -8,11 +8,11 @@ Q=scan.p1
 ARM=('erased','restore','ordinary','cold','cold_two','stale')
 ANCHOR='jump around right twice'
 ORDER='walk around right'
-COUNT='turn around right'
+COUNT='look around right'
 def suite(iso,src):
     tr,te=[scan.data(src,k,h) for k,h in zip(('train','test'),scan.PINS)]
     assert len(te)==4476 and not set(tr)&set(te)
-    target=[q for q in sorted(te) if q not in (ANCHOR,ORDER,COUNT) and COUNT not in q]
+    target=[q for q in sorted(te) if q not in (ANCHOR,ORDER,COUNT) and 'turn around right' not in q]
     archive=lzma.decompress(base64.b64decode((S/'p02/results/primary.json.xz.b64').read_bytes()))
     assert Q.sha(archive)=='28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782'
     original=next(z['commit']['program'] for z in json.loads(archive)['rows'] if z['arm']=='aligned')

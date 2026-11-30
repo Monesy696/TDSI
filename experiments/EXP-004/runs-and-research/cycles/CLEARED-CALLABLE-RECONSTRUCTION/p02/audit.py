@@ -5,9 +5,9 @@ def load(kind):
     return {k:v.split() for k,v in [line[4:].split(' OUT: ') for line in (p/f'tasks_{kind}_template_around_right.txt').read_text().splitlines()]}
 tr,te=load('train'),load('test')
 x=json.loads(Path(sys.argv[2]).read_bytes())
-a='jump around right twice';b='walk around right';c='turn around right'
+a='jump around right twice';b='walk around right';c='look around right'
 out={}
-targets=sorted(q for q in te if q not in (a,b,c) and c not in q)
+targets=sorted(q for q in te if q not in (a,b,c) and 'turn around right' not in q)
 assert x['target']==targets and x['anchor_trace']==te[a]
 assert all('around' not in k for key in ('atoms','direction') for k in x['retained'][key])
 turn='I_TURN_RIGHT'
