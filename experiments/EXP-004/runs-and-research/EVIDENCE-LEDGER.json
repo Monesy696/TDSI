@@ -1030,6 +1030,14 @@
       "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
       "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
       "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
+    },
+    {
+      "run": "CART-P02",
+      "status": "reviewed-external-deprivation-and-partial-recovery",
+      "judgment": "3753 exact/4473, 720 refuse, zero wrong, 7 old retained; receipt bytes 38 vs calibrated cold 68, matched ordinary ties.",
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "raw_sha256": "aa1a68895a79b0e1949a1b70bba797e29c1f8da851548da9e204aa30d3e02597"
     }
   ]
 }

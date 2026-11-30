@@ -826,6 +826,21 @@
       ],
       "cost": "43 bytes fresh, 84 bytes requisite retained state; cold calibration 88 bytes fresh",
       "confirmed": false
+    },
+    {
+      "id": "CART-P02-RESTORED-RIGHT-AROUND",
+      "level": "E1",
+      "status": "restored-not-new-growth",
+      "origin": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "applicability": "Declared SCAN ordered repeated atomic pair; left counterpart unavailable.",
+      "trace": [
+        "Old compiled trace supplies count projection",
+        "New external prefix projection makes right-around option unique",
+        "3753 exact, 720 refuse, 7 old controls retained; matched ordinary ties"
+      ],
+      "cost": "38 B fresh plus 569 B starting snapshot, cold two 68 B plus 489 B",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

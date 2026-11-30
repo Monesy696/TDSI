@@ -536,6 +536,18 @@
       "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
       "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
     },
-    "next": "Find an independent public capability archive where a real surviving relation leaves multiple hypotheses, or choose a distinct W10/W11 gate. No more affine rows."
+    "next": "Find an independent public capability archive where a real surviving relation leaves multiple hypotheses, or choose a distinct W10/W11 gate. No more affine rows.",
+    "p02": {
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "phase": "reviewed-external-scoped-recovery-line-closed",
+      "raw_sha256": "aa1a68895a79b0e1949a1b70bba797e29c1f8da851548da9e204aa30d3e02597",
+      "terminal": 4473,
+      "exact": 3753,
+      "refused": 720,
+      "wrong": 0,
+      "old": 7,
+      "next": "Design an isolated W10 fork merge with complementary legal witnesses and explicit scope/dependency conflict; compare exact central same information."
+    }
   }
 }

@@ -45,3 +45,6 @@
 
 ## NHC-P01 authorization versus lucky prediction
 初版独立复算把正确猜测的非平局案例与合法证据授权混为一谈而失败。保留原始失败和分离重放；复算独立拆成两列、未改原始成绩。[纠错登记](cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-AUDIT-CORRECTION.md)。
+
+## CART-P02 source witness and runner name
+A command-name preflight observed that the original cold-only count witness did not exist as an exact SCAN row. Recorded and froze an eligible equivalent count projection. The locally frozen first invocation then failed due to two runners both loaded as run; initial stderr preserved, loader corrected before any learner or evaluation. [Details](cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REGISTRATION.md).

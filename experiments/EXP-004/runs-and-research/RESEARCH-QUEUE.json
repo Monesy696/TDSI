@@ -614,9 +614,16 @@
     },
     {
       "id": "CART-EXTERNAL-NONIDENTIFYING-RELATION",
+      "status": "reviewed-scoped-recovery-closed",
+      "priority": 1,
+      "next": "No more SCAN deprivation sample scaling.",
+      "result": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md"
+    },
+    {
+      "id": "W10-COMPLEMENTARY-FORK-EVIDENCE",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Qualify external frozen source preserving lawful partial relations and demonstrate clone is genuinely nonidentifiable; distinguish cross-scope reconstruction from mere solved inverse or accidental answer path."
+      "next": "Freeze a paired branch experiment where each legal observation alone leaves distinct programs, authorized merge yields one executable capability, and stale/duplicate evidence cannot authorize. Match a centralized exact baseline, count costs and separately report coordination overhead."
     }
   ]
 }

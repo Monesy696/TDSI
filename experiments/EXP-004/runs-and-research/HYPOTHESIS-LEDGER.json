@@ -713,6 +713,13 @@
       "status": "supported-in-affine-family-no-ordinary-advantage",
       "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
       "negative": "Repeated or stale receipt and stale relation under one-query cap do not authorize recovery; no storage compression claim."
+    },
+    {
+      "id": "CART-P02-EXTERNAL-ORTHOGONAL-SURVIVOR",
+      "hypothesis": "A projection of an old real task execution can reduce fresh evidence for scoped reconstruction without identifying it alone.",
+      "status": "supported-within-family-matched-ordinary-tie",
+      "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "negative": "720 mixed commands refused; larger retained state; no growth or general guarantee."
     }
   ]
 }
