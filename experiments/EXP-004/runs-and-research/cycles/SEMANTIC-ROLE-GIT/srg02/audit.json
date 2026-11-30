@@ -1,0 +1,77 @@
+{
+  "audited_terminal_pairs": 66,
+  "recomputed_source_nodes": 5409,
+  "recorded_realizations": 660,
+  "summary": {
+    "flipped:call-cut": {
+      "credits": 1,
+      "new": {
+        "refused": 66
+      },
+      "old_exact": 2
+    },
+    "flipped:ordinary-version-aware": {
+      "credits": 1,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "flipped:relearn": {
+      "credits": 1,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "flipped:reuse": {
+      "credits": 1,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "flipped:revocation-control": {
+      "credits": 0,
+      "new": {
+        "refused": 66
+      },
+      "old_exact": 0
+    },
+    "stable:call-cut": {
+      "credits": 0,
+      "new": {
+        "refused": 66
+      },
+      "old_exact": 2
+    },
+    "stable:ordinary-version-aware": {
+      "credits": 0,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "stable:relearn": {
+      "credits": 1,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "stable:reuse": {
+      "credits": 0,
+      "new": {
+        "exact": 66
+      },
+      "old_exact": 2
+    },
+    "stable:revocation-control": {
+      "credits": 0,
+      "new": {
+        "refused": 66
+      },
+      "old_exact": 0
+    }
+  }
+}

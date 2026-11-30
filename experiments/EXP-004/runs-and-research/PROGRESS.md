@@ -150,3 +150,5 @@
 - 2026-11-30 14:50 UTC — [OQ3](cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md) compared true scoped observation purchases and independent terminal behavior: 17 units each, two witness-backed expressions each, 0 intended contracts each. Both real positives and terminal misses retained; replay byte-identical and raw-scan independent audit matched.
 
 - 2026-11-30 15:03 UTC — [SRG01](cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md) used an actual metered Git header-role witness on Flask to form two exact external behaviors, tested on 20 unseen merge roots in each mirrored adapter. Both candidate and ordinary exact filter score 40/40 each at cost one; no receipt refuses, swapped role always wrong. Detached replay exact; independent audit 400 outcomes.
+
+- 2026-11-30 15:15 UTC — [SRG02](cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md): carry the previously fitted callable across Flask 3.1.0 → 3.1.1 to locate first introduction; 66/66 and 2/2 prior checks. Call-cut denies all new while keeping lower, revoked scope stops both. Stable reuse saves one observation vs relearn, ordinary also saves one. Raw and independent 660-result audit archived.

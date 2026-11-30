@@ -806,6 +806,14 @@
       "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
       "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
       "raw_sha256": "cc69437ff806989a5fb9dda535cd2a36393a18d8e3c749a834490e7dcb7e3271"
+    },
+    {
+      "run": "SRG02",
+      "status": "reviewed",
+      "judgment": "limited E2, actual archived lower callable reused and causally cut; version-aware ordinary tied",
+      "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
+      "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "raw_sha256": "b80bebf5ad484f0bd3b99f2ed68316305ae0b22a1a0fff817949436ae687873b"
     }
   ]
 }

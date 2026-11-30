@@ -573,6 +573,13 @@
       "status": "supported-in-fixture-exact-ordinary-tied",
       "evidence": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
       "negative": "Zero with withheld evidence; wrong labels give wrong sets; does not identify a relative advantage or general structural barrier."
+    },
+    {
+      "id": "SRG02-MIGRATING-DEPENDENT-CALL",
+      "hypothesis": "Verified scoped lower object can carry into a genuinely different executable relation when its role contract stays stable.",
+      "status": "supported-in-fixture-ordinary-tie",
+      "evidence": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "negative": "Rotation requires fresh evidence; revoked scope refuses; no trust-specific advantage, no reinvestment measured."
     }
   ]
 }

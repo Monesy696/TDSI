@@ -575,6 +575,21 @@
       "boundary": "5,375-node Flask DAG, 20 binary merge roots, two mirrored adapter labelings; ordinary exact filter equal; no independence across mirrors",
       "counterexample": "withheld, opposite, and wrong-scope",
       "confirmed": false
+    },
+    {
+      "id": "SRG02-FIRST-INTRODUCTION-ON-LINE",
+      "level": "limited E2",
+      "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
+      "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "lineage": [
+        "archived SRG01 binding and implementation",
+        "allowlisted migration or real fresh header",
+        "actual stored first-parent call",
+        "monotonic search",
+        "native Git and separate DAG dataflow audit"
+      ],
+      "boundary": "Flask 3.1.0 and 3.1.1, 33 disjoint new targets at two tips; causal cut of call removes only new contract; ordinary version-aware equal",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

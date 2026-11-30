@@ -517,9 +517,9 @@
     {
       "id": "SEMANTIC-ROLE-GIT",
       "priority": 1,
-      "status": "SRG01-reviewed",
-      "result": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
-      "next": "test new dependent callable and scope invalidation without rerunning binary role fitting"
+      "status": "SRG02-reviewed",
+      "result": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "next": "Close binary role work; switch to a compound semantic role family using matched cost, support from registered real-world tasks, and a contrast in actual acquisition."
     }
   ]
 }
