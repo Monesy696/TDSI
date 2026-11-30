@@ -333,6 +333,13 @@
     "freeze": "74c1a0956a9a95abbb6f4c6c93069e5329976cf4",
     "report": "cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md",
     "raw_sha256": "8efc2db99bb266a9afcdc10f41940c850cc6cf2d64ec3a0b51abe279db882ffe",
-    "next": "Freeze actual multi-role / cross-grain experiment with conventional exact information-value baseline and missing hour negative. Avoid more source tooling."
+    "next": "Freeze actual multi-role / cross-grain experiment with conventional exact information-value baseline and missing hour negative. Avoid more source tooling.",
+    "csb1": {
+      "phase": "reviewed-limited-E2-exact-beats-myopic-but-withheld-tie",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "primary_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199",
+      "next": "Meaningful autonomous role choice/versioned evidence test against exact ordinary; no more purposive myopic vs oracle reruns."
+    }
   }
 }

@@ -580,6 +580,13 @@
       "status": "supported-in-fixture-ordinary-tie",
       "evidence": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
       "negative": "Rotation requires fresh evidence; revoked scope refuses; no trust-specific advantage, no reinvestment measured."
+    },
+    {
+      "id": "CSB1-COMPLEMENTARY-ROLES",
+      "hypothesis": "Immediate payoff misses complementary role observations that yield more exact externally meaningful behaviors.",
+      "status": "limited-supported-if-available",
+      "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "negative": "Calendar withheld leaves same capability outcomes but exact spends one extra observation."
     }
   ]
 }

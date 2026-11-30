@@ -524,9 +524,9 @@
     {
       "id": "COMPOUND-SEMANTIC-BIKE",
       "priority": 1,
-      "status": "source-qualified",
-      "result": "cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md",
-      "next": "Actual learner run; primary is independent cross-grain behavior under equal role-evidence limits; stop if unmet support."
+      "status": "CSB1-reviewed",
+      "result": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "next": "Test durable/stateful semantic role with ordinary exact search and changed scope/arrival; avoid same authored comparison."
     }
   ]
 }

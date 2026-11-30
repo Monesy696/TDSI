@@ -590,6 +590,35 @@
       ],
       "boundary": "Flask 3.1.0 and 3.1.1, 33 disjoint new targets at two tips; causal cut of call removes only new contract; ordinary version-aware equal",
       "confirmed": false
+    },
+    {
+      "id": "CSB1-CROSS-GRAIN-OPAQUE-BIKE",
+      "level": "limited E2",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "lineage": [
+        "exact enumeration on opaque real hours",
+        "source-grounded per-role metadata",
+        "persisted fitted artifact",
+        "independent SQLite and civil-calendar external checks"
+      ],
+      "availability": {
+        "both": [
+          "daily totals"
+        ],
+        "myopic": [
+          "early scoped totals"
+        ],
+        "exact-normal": [
+          "workday registered share",
+          "busiest nonwork date by casual rentals"
+        ],
+        "exact-withheld": [
+          "early scoped totals"
+        ]
+      },
+      "boundary": "one UCI cohort, known supplied coarse grammar and authored alias and economics, no independent researcher confirmation",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

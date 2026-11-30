@@ -154,3 +154,5 @@
 - 2026-11-30 15:15 UTC — [SRG02](cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md): carry the previously fitted callable across Flask 3.1.0 → 3.1.1 to locate first introduction; 66/66 and 2/2 prior checks. Call-cut denies all new while keeping lower, revoked scope stops both. Stable reuse saves one observation vs relearn, ordinary also saves one. Raw and independent 660-result audit archived.
 
 - 2026-11-30 15:31 UTC — [Bike source qualification](cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md) registered and replayed: per-day additive reconciliation holds; 76 dates have incomplete hourly rows. This is a new real source and informative negative scope for the next compound role experiment, not training or terminal results yet.
+
+- 2026-11-30 15:46 UTC — [CSB1](cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md): observed 2 vs 1 new contracts for exact planning vs myopic at common 2-credit cap, 1 vs 1 under withheld role with extra exact cost. All 366 old totals correct; three genuinely missing hour signals preserved as unknown, no wrong answer, independent replay and raw recomputation.

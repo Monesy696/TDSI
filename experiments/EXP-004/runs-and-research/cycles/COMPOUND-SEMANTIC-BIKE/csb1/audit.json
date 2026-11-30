@@ -1,0 +1,152 @@
+{
+  "arms": {
+    "0:available:exact": {
+      "contracts": {
+        "early-window": {
+          "refuse": 366
+        },
+        "nonwork-peak": {
+          "exact": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "exact": 12
+        }
+      },
+      "meter": 2
+    },
+    "0:available:myopic": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 1
+    },
+    "0:calendar-withheld:exact": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 2
+    },
+    "0:calendar-withheld:myopic": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 1
+    },
+    "1:available:exact": {
+      "contracts": {
+        "early-window": {
+          "refuse": 366
+        },
+        "nonwork-peak": {
+          "exact": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "exact": 12
+        }
+      },
+      "meter": 2
+    },
+    "1:available:myopic": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 1
+    },
+    "1:calendar-withheld:exact": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 2
+    },
+    "1:calendar-withheld:myopic": {
+      "contracts": {
+        "early-window": {
+          "exact": 363,
+          "unknown-correct": 3
+        },
+        "nonwork-peak": {
+          "refuse": 12
+        },
+        "old-total": {
+          "exact": 366
+        },
+        "work-share": {
+          "refuse": 12
+        }
+      },
+      "meter": 1
+    }
+  },
+  "missing_dates": [
+    "2012-03-11",
+    "2012-10-29",
+    "2012-10-30"
+  ],
+  "verified_reference_pairs": 756
+}

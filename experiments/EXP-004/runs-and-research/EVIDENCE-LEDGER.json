@@ -814,6 +814,14 @@
       "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
       "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
       "raw_sha256": "b80bebf5ad484f0bd3b99f2ed68316305ae0b22a1a0fff817949436ae687873b"
+    },
+    {
+      "run": "CSB1",
+      "status": "reviewed",
+      "judgment": "limited E2; real arithmetic fit and compound queries, exact 2 vs myopic 1 if available; tie if withheld",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "raw_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199"
     }
   ]
 }
