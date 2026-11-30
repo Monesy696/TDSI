@@ -528,5 +528,13 @@
       "raw_sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16",
       "audit_freeze": "f6ec71598656fa39001a41079d94c94ccc208449"
     }
+  },
+  "cleared_callable_reconstruction": {
+    "p01": {
+      "phase": "frozen-awaiting-run",
+      "parent": "9f14d236432f4b45a76650591cfa7567e86ff93d",
+      "lease": "2026-11-30T22:13:00Z",
+      "registration": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REGISTRATION.md"
+    }
   }
 }
