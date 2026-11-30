@@ -96,3 +96,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C24: [real-source Chinook catalog](cycles/C24-catalog-transfer/REPRODUCE.md), license, sparse numeric projection, full source mask check.
 
 - CL-DEV-001 P0: [paid trajectory and terminal isolation](cycles/CL-DEV-001-P0/REPRODUCE.md).
+
+- C25: [Chinook disambiguation](cycles/C25-chinook-questions/REPRODUCE.md).

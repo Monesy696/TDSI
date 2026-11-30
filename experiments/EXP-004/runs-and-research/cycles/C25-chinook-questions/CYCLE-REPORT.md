@@ -1,0 +1,13 @@
+# C25 | CL-DEV-001 Chinook diagnostic, separate from the main trajectory
+
+2026-11-30 UTC. [Registration](PREREG.md), frozen code 188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b, [concrete pool lock](DESIGN-LOCK.json). Main bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe and first main gate 59ddff262b65311f840b49750a15c3e91e7ec498. Restored the actual C24 three-rule unresolved snapshot, excluding all 20 prior teaching and terminal artists. Before checking new labels, fixed 215 question artists, 40 disjoint terminal artists (25 genres each), and two 4,000-pair menus. Open menu contains 28 model disagreements in 15 artists. Agreement menu has none. Among the 1,000 held-out pairs, 37 positives, 963 negatives and 11 pre-label disagreement pairs in five artists. Same scope, immutable design digest and two paid Boolean answers per arm; no score returned to learners.
+
+| Case | Active and ordinary SQL final exact/wrong/refused | Fixed order | Active and ordinary on 11 disagreement pairs |
+| --- | --- | --- | --- |
+| Open, true rule available | 1000/0/0 | 0/0/1000 | 11 exact |
+| Agreement menu | 0/0/1000 | 0/0/1000 | 11 refused |
+| Open, true rule deliberately absent | 995/5/0 | 0/0/1000 | 6 exact, 5 wrong |
+
+On open with the full grammar, both active methods refused at v0 and v1, asked the same lawful [21,7] and [88,3] with two positive receipts, and admitted artist-genre presence at v2, finding all 37 positives. Fixed order obtained two uninformative negative receipts. Removing the true rule still let both active policies admit dominance, which missed five true positives. Damage is concentrated where the interpretations disagree. This is a cost-matched observation comparison, not a speed study or advantage over ordinary active learning. No independent data source, E3 or E5. Terminal entities' raw graph facts were available; their labels were not.
+
+Full open Python made 19,998 candidate checks, ordinary SQL 23,997 plus 5,918 intervals of 100 VM instructions, fixed six; counts differ by implementation and are not wall-clock ratios. Original 1.616s/0.377s wall/CPU, replay 1.399s/0.328s, 45 isolated children per run. Parent RSS max 17,368/17,920 KiB, per-child max 12,708/13,120 KiB, not simultaneous totals. Debian 13 x86_64, Python 3.12.14 host / 3.13.5 child, bubblewrap 0.12.0. [Summary](results/summary.json), [full audit by artist](results/audit.json.gz.b64), and [raw hashes](results/run-status.txt). One actual run plus clean detached replay; independently computed counters agree, no algorithm correction. Stop this side branch after one diagnostic. Continue the CL main trajectory with scope changes, savings and reinvestment.

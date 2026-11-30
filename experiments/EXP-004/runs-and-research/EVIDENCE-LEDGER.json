@@ -639,6 +639,14 @@
       "source": "975842bcd46903ae8abdde456c149a332154b13e",
       "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
       "notes": "Qualified source/lineage, exact cross-stage debit, runtime isolation and independent SQL judge. No complete historical RA revalidation."
+    },
+    {
+      "id": "C25",
+      "level": "E2",
+      "source": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+      "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+      "verdict": "real-catalog-disambiguation-with-missed-positives",
+      "notes": "1000/1000 when representable, 5 wrong in class misspecification; SQL matches."
     }
   ]
 }

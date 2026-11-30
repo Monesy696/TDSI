@@ -47,3 +47,5 @@
 - C24 [教学覆盖](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：保留艺人规则歧义；在新范围检验有限信息增益，不以多次随机抽标签替代目标。
 
 - CL-DEV-001 [历史覆盖与未结项](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：范围是现时驱动正负控制，RA-1/2、MDL、同语义宏干预与独立下游仍待测。
+
+- C25 [真实目录类外失败](cycles/C25-chinook-questions/CYCLE-REPORT.md)：通过两例也可仅选出不完整规则。

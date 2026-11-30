@@ -72,3 +72,5 @@
 - 2026-11-30 UTC C24 E2 [Chinook 外部数据](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：播放列表规则 250/250 含 8 正例；艺人三个候选未解、400 拒答；普通 SQL 等效。
 
 - 2026-11-30 UTC [CL-DEV-001 首批 W00/W01 贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：8/8，强制错误候选四误答，三种元数据错误拒绝后成功回退，47 单位累计停机；下一批持续轨迹。
+
+- C25 [Chinook 支线](cycles/C25-chinook-questions/CYCLE-REPORT.md)：两个标签后 1000/1000，普通 SQL 相同；无分歧全拒答；没有真规则错5/1000。保持 CL 主线断点。

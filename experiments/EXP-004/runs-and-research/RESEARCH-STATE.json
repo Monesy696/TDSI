@@ -123,5 +123,13 @@
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "main bd67a53 synchronized untouched upstream; exact initial digest; all gates passed; historical RA-1/2 and E3/E5 open.",
-  "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe"
+  "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
+  "side_diagnostic": {
+    "run": "C25",
+    "freeze": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+    "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+    "primary_sha": "881c4f5893d39fb4a528f5cc4fb48d15df2f9216898b93884b46b19577801ddf",
+    "audit_sha": "236ee95c60aea940b2eeeec538131688a7ec06ed53879ced142132c5fd736e2d",
+    "status": "completed-no-further-side-runs"
+  }
 }

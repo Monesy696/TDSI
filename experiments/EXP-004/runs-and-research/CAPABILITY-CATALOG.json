@@ -434,6 +434,19 @@
       ],
       "evidence": "8/8 on fixed nonteaching cases, wrong fixture 4/8, real provenance/rollback/cap controls.",
       "boundary": "Small authored driver gate, not net learning under change."
+    },
+    {
+      "id": "C25-ARTIST-PRESENCE",
+      "level": "E2",
+      "freeze": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+      "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+      "lineage": [
+        "C24 unresolved fit",
+        "two paid disagreement observations",
+        "unique persisted rule"
+      ],
+      "evidence": "1000/1000 incl. 37 positives, ordinary SQL same",
+      "boundary": "One data source; true rule missing control missed five."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

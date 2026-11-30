@@ -471,6 +471,13 @@
       ],
       "prediction": "实际有限训练形成可执行能力；独立终评可识别错误；非法来源/版本/依赖拒绝；累计超限停机。",
       "evidence": "8/8 positive, 4 actual wrong under failure injection, 3 rejected release variants and exact restored outputs, cap47 and no grade."
+    },
+    {
+      "id": "C25-CATALOG-DISAGREEMENT",
+      "parent": "EXTERNAL-DISAGREEMENT-TRANSFER",
+      "level": "E2",
+      "status": "real-active-ordinary-equal-with-misspecification",
+      "reference": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
     }
   ]
 }

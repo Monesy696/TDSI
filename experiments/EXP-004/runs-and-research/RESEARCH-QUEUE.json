@@ -403,14 +403,15 @@
     {
       "id": "EXTERNAL-DISAGREEMENT-TRANSFER",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-side-complete",
       "question": "真实艺人关系的三个候选仍混淆，主动挑选极少量合法标签能否在新的实体终评上恢复可执行规则？",
       "deps": [
         "C24 实际未解快照及数字投影哈希",
         "任何新终评实体排除 C24 所有教学与终评实体",
         "相同预算固定次序和普通 SQL 分歧，另有无可问分歧控制"
       ],
-      "next": "一次可区分的新协议，不增加 C24 固定标签或改旧结果；之后转向变更时的持续维护。"
+      "next": "一次可区分的新协议，不增加 C24 固定标签或改旧结果；之后转向变更时的持续维护。",
+      "result": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
     },
     {
       "id": "CL-DEV-001-P0-GATE",
