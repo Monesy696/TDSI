@@ -74,3 +74,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C13: [usage-directed learning](cycles/C13-use-directed-growth/REPRODUCE.md), fixed online budget and independently executed typed routes; preserve all terminal opportunities and null tape.
 
 - C14: [latent reactivation](cycles/C14-latent-reactivation/REPRODUCE.md), frozen archive evidence and adapter examples with independently executed results.
+
+- C15: [capped archive](cycles/C15-capacity-admission/REPRODUCE.md), independent capped-snapshot, choice-table and contract-output audit.

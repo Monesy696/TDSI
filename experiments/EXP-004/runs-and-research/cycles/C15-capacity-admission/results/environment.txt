@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T04:45:47+00:00
+Freeze SHA and tree: eba4bf55abc521711e9697d0b5c168c39a2a1a9b 7be4ac1bb452cb5d1b3aad750f7552fd5414c6c5
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+325ff66c3ba93bd23d010665252895a5f144ceb0b14132ef3687f2726b73cf08  experiments/EXP-004/runs-and-research/cycles/C15-capacity-admission/audit.py
+18c3fbdfeb55d179f0df56b97944512eba63da1a414ad4a86b6c93bbc0be8009  experiments/EXP-004/runs-and-research/cycles/C15-capacity-admission/controller.py
+cbf17bf12fe1409cafb03a833ef34e965c3e6887ab1374ecbf6a96914f05a9a7  experiments/EXP-004/runs-and-research/cycles/C15-capacity-admission/learner.py

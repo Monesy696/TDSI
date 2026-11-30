@@ -1,0 +1,21 @@
+# C15 | What to retain before knowing the future ability | 2026-11-30 UTC
+
+[Registration](PREREG.md). Frozen execution `eba4bf55abc521711e9697d0b5c168c39a2a1a9b`, tree `7be4ac1bb452cb5d1b3aad750f7552fd5414c6c5`; C14 `fbd5f938aba6c49be560fbc1c5f9517120e46e8a`, main `a47831495bfb14774e5e14147227c56136b41bea`. E2 mechanism control, two eight-cell authored contingency tables, not random samples.
+
+Each learner saw two equal-sized, verified candidates of no recorded immediate use and a binary cue. One-slot admission had to commit exactly 84 serialized bytes before the new adapter was trained. Each later certified adapter was fitted on four observed codewords and independently checked against the eight-input contract. Test application codewords were never included in training. The isolated final process saw only retained bytes, a certificate and request; no evicted marker, full source rows, host trace or reacquisition. A valid result must return both an opaque provenance marker and the exact transformation. Only admission differs across the four single-slot arms. The retain-all diagnostic deliberately gets two slots.
+
+| Admission | Informative cue | Uninformative cue | Snapshot bytes per cell |
+| --- | ---: | ---: | ---: |
+| Cue-directed | 6/8 | 4/8 | 84 |
+| Ordinary expected future executable utility | 6/8 | 4/8 | 84 |
+| Always A | 4/8 | 4/8 | 84 |
+| Always B | 4/8 | 4/8 | 84 |
+| Retain both (capacity upper bound) | 8/8 | 8/8 | 148 |
+
+No wrong answers; other primary outcomes are refusals. For every method in every cell the mismatched-type request was refused and the old-epoch request denied (not counted as primary). The two cue-directed misses in the informative table are real cases: an informative cue is not a certificate, and the discarded record is unrecoverable here.
+
+**Separation and limits.** C14 held admission constant and tested recall. C15 holds recall constant and tests what remains available for later use. Balanced informative conditional tables give a cue-only ceiling of 6/8; balanced uninformative tables give 4/8. The separate auditor exhausts the four deterministic cue-to-choice maps. Randomized cue-only decisions cannot improve the expected ceiling because each conditional payoff is linear in the mixture. This is about the stated binary cue and authored fixtures, not all source features or real archives. The reliability was given ex ante; no learner inferred it or discovered useful cue features. Ordinary expected utility fully explains the benefit. Matching outcomes validate conservation, admission and execution, not an empirical 75% success estimate in a new environment. With no criterion tied to later usefulness, more elaborate cue-only processing is not a solution.
+
+**Costs and verification.** Per run: 176 isolated processes, 160 legal row deliveries, 64 adapter examples and 128 host certification input checks, 240 actual application calls (80 primary plus 160 negative checks), zero reacquisition. Per regime every one-slot arm wrote/read 672 bytes per direction; retain-all 1,184. Ordinary used 16 utility comparisons per regime (two entries per case); no separate arm timing claim. Framed JSON traffic 30,960 bytes in, 16,472 out across all processes. Original 3.870s wall/0.593s CPU, parent peak 13,056 KiB and max child 9,212 KiB; replay 3.948s/0.578s, 13,184/9,296 KiB. Original and detached replay exit zero/zero stderr and logical state identical. [Independent audit](results/audit.json) checks caps, evicted markers, actual translation correctness, all fixed denominators and the cue-only bounds. Internal, not formal outside confirmation.
+
+**Next.** Stop varying the authored one-slot cue. Next research increment should change *who proposes the next relation problem*: let a previously verified callable produce a derived view of recent legal observations, have the learner propose and freeze a new relation whose name/instance is not given as the explicit goal, and test it on withheld inputs against a fixed external execution/novelty rule. Compare equal-input ordinary relation discovery and a dependency-removed control; charge representation formation/reuse/verification, require ambiguous/no-relation negatives, and keep semantic-scope claims development-only. Do not simultaneously perturb capacity, reliability, and task family.

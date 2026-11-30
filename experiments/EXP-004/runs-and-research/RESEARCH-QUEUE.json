@@ -252,14 +252,28 @@
     {
       "id": "LAU-CAPACITY-ADMISSION",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "新能力尚未知时，有限容量里的合法线索能否帮助保留事实，并使后来真正执行的能力更多？",
       "controls": [
         "普通期望效用、固定选择和保留全部上界；线索有信息和无信息负控",
         "同一召回和外部合同；先冻结存留决策再验证新能力；被逐出的记录不能从日志泄漏",
         "把保留、唤醒、执行和每项成本分别计量；不把已知数字算例当实验证据"
       ],
-      "prior": "cycles/C14-latent-reactivation/CYCLE-REPORT.md"
+      "prior": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "result": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "next": "普通期望效用足够；固定表不扩种子，下一步提高关系发现与组合结构而非重复 admission。"
+    },
+    {
+      "id": "ENDOGENOUS-RELATION-NOMINATION",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "经验证旧能力能否让系统自行提名一个任务未指定的新关系，在留出实例上成为可复用的独立可执行能力？",
+      "controls": [
+        "先冻结外部新颖性和求解判据；不提供目标关系实例及标签给提名者",
+        "等语言、证据、预算和输出的普通关系归纳；旧节点可控消融；可能只是重命名的反例",
+        "同证据复算，保留无法唯一识别和无规则世界；先限一个结构因素，再考虑增加持续阶段"
+      ],
+      "prior": "cycles/C15-capacity-admission/CYCLE-REPORT.md"
     }
   ]
 }

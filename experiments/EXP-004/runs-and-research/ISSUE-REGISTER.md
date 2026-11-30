@@ -25,3 +25,5 @@
 - C13: Workload-aware targeting may allocate early probes usefully but ends below flat on this fixed horizon. Authored wiring and public outcome-support heuristic limit inference. Reserve-only replay is descriptive, not an intervention. No retuning.
 
 - C14: The periodic effect is conditional on authored order/deadline. No inference to all periodic schedules, future admission choices, or physical I/O savings; every recall child deserializes its whole archive.
+
+- C15: Forecast reliability is specified by authored tables. Cue-only ceiling does not bound other future observables; not evidence for cue discovery or external calibration. No further tuning of this fixture.

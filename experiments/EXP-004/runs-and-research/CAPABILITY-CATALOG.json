@@ -228,6 +228,29 @@
         "mechanism_causality": "Same certified adapter and archive, recall removed gives zero.",
         "strong_baseline_advantage": "None: ordinary event-driven equality lookup matches."
       }
+    },
+    {
+      "id": "C15-DELAYED-CONTRACT-WITH-CAPPED-ARCHIVE",
+      "level": "E2",
+      "freeze": "eba4bf55abc521711e9697d0b5c168c39a2a1a9b",
+      "report": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "lineage": [
+        "two legal zero-use evidence records",
+        "frozen one-record admission",
+        "later independently certified new adapter",
+        "isolated retained-only execution"
+      ],
+      "counterexamples": [
+        "uninformative cue stays at half",
+        "two informative-cue misses",
+        "keep both removes capacity limitation"
+      ],
+      "separate_claims": {
+        "executed_capability": "True held-out translation, 6/8 in informative and 4/8 in uninformative author controls for cue arm.",
+        "same_system_growth": "New capability adds usable contracts from retained support; admission experiment is not new cue learning.",
+        "mechanism_causality": "Capacity held fixed, typed recall common; admitted record is necessary and actually read.",
+        "strong_baseline_advantage": "None over ordinary expected-utility admission."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

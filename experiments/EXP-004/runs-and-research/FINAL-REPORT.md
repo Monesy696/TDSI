@@ -31,3 +31,5 @@
 - C13 E2: same-system callable route coverage increases 0→16→32 on fixed external pairs; ordinary expected coverage identical. Workload weights helped early and hurt at final relative to flat in this design. No autonomous goal or latent reactivation was tested.
 
 - C14 E2: eight independently validated compositions rely jointly on old evidence and a later verified adapter. Ordinary index matches; neither scarce admission nor autonomous goals modeled.
+
+- C15 E2: a known informative cue changes downstream access under a binding archive cap; ordinary expected utility matches. Unknown/no cue, all-retain and genuine misses marked; no evidence of self-generated prospective cues.

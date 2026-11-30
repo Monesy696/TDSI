@@ -1,0 +1,131 @@
+{
+  "confirmation": false,
+  "ipc": {
+    "from_child": 16472,
+    "processes": 176,
+    "to_child": 30960
+  },
+  "regimes": {
+    "informative": {
+      "contingency": {
+        "AA": 3,
+        "AB": 1,
+        "BA": 1,
+        "BB": 3
+      },
+      "cue_only_ceiling": 6,
+      "methods": {
+        "A": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "B": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "both": {
+          "bytes_read": 1184,
+          "bytes_written": 1184,
+          "epoch_denied": 8,
+          "exact": 8,
+          "mismatch_refused": 8,
+          "rows_retained": 16,
+          "utility_evaluations": 0
+        },
+        "cue": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 6,
+          "mismatch_refused": 8,
+          "refuse": 2,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "ordinary": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 6,
+          "mismatch_refused": 8,
+          "refuse": 2,
+          "rows_retained": 8,
+          "utility_evaluations": 16
+        }
+      }
+    },
+    "uninformative": {
+      "contingency": {
+        "AA": 2,
+        "AB": 2,
+        "BA": 2,
+        "BB": 2
+      },
+      "cue_only_ceiling": 4,
+      "methods": {
+        "A": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "B": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "both": {
+          "bytes_read": 1184,
+          "bytes_written": 1184,
+          "epoch_denied": 8,
+          "exact": 8,
+          "mismatch_refused": 8,
+          "rows_retained": 16,
+          "utility_evaluations": 0
+        },
+        "cue": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 0
+        },
+        "ordinary": {
+          "bytes_read": 672,
+          "bytes_written": 672,
+          "epoch_denied": 8,
+          "exact": 4,
+          "mismatch_refused": 8,
+          "refuse": 4,
+          "rows_retained": 8,
+          "utility_evaluations": 16
+        }
+      }
+    }
+  },
+  "replay_logical_equal": true
+}
