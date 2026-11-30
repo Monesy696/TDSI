@@ -755,6 +755,20 @@
       ],
       "cost": "7 receipts, 503 reply bytes; 34/544 defined fit proxies, no actual speed claim",
       "confirmed": false
+    },
+    {
+      "id": "ID-P01-VERSION-BOUND-COMPOSED-NFC-POLICY",
+      "level": "E2",
+      "status": "development-pass-model-scoped",
+      "origin": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
+      "applicability": "Declared two-family artificial deployment space with current distinguishing receipts; not a claim of novel NFC primitive or production policy discovery",
+      "trace": [
+        "Existing native NFC reused; legal receipts select actual branch and stored proof drives held-out predictions",
+        "Both scopes covered: 640/640 policy cases, identical ordinary; outside-family 128/160 wrong"
+      ],
+      "cost": "4 observation requests total per fully evidenced trial, <=202 actual nominal response bytes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

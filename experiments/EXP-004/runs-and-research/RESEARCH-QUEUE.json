@@ -565,9 +565,16 @@
     },
     {
       "id": "SAFE-ABSTRACTION-IDENTIFIABILITY",
-      "status": "new-question",
+      "status": "unicode-line-closed",
       "priority": 1,
-      "next": "Observation-identifiable safe induction versus shared-assumption baseline equivalents. Prove/measure structural alias and seek real independently grounded costs."
+      "next": "Do not scale fixed partition; use active falsification against realistic source of omitted structure if worth testing.",
+      "result": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "ACTIVE-MODEL-FALSIFICATION",
+      "priority": 1,
+      "status": "candidate-new-question",
+      "next": "Compare cost of self-generated boundary challenges against matched ordinary active test selection. Require independent real contract, fresh source support, scientifically realistic unseen structural alternative, stop if no genuine discriminator."
     }
   ]
 }

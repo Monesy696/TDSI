@@ -39,3 +39,6 @@
 
 ## SCAN-P02 retained-atom counter
 [Report](cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md). Frozen audit caught output field prior_atoms measured after dictionary mutation. It is final size (10/9); true retained count eight verified from original P01 receipts. Raw unchanged; corrected audit only, independently checked all decisions.
+
+## ID-P01 source coverage
+原冻结样本源列不满足 Hangul 预定覆盖，在任何被测进程与评分前停止。保存错误日志；追加官方 NFD 合规输入列，冻结新版本，未改模型、阈值或样本额。[详情](cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-CORRECTION-FREEZE.md)。

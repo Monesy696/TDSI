@@ -671,6 +671,13 @@
       "status": "supported-conditionally-no-unique-advantage",
       "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
       "negative": "Uncoupled and known asymmetric sibling both refuse all unsupplied templates. Hidden counterexample not ruled out."
+    },
+    {
+      "id": "ID-P01-CONDITIONAL-COMPOSITION",
+      "hypothesis": "A legal distinguishing context admits a new composition only relative to an adequate candidate contract family.",
+      "status": "supported-conditional-absolute-assurance-falsified",
+      "evidence": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "negative": "Same full receipts at two model-conflicting deployments give 128 wrong of 160 for both methods in out-of-family fault."
     }
   ]
 }

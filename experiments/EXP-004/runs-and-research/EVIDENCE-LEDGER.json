@@ -958,6 +958,14 @@
       "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
       "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
       "raw_sha256": "28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782"
+    },
+    {
+      "run": "ID-P01",
+      "status": "reviewed-conditional-pass-model-miss-negative",
+      "judgment": "Ordinary exact ties all outputs; both 128 wrong if behavior violates model on terminal cases despite same receipts; first bank gate failed before any scoring",
+      "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
+      "report": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "raw_sha256": "06a2027403abb3dfc687b11e1f63d6bba9854b40d048d882a4bbae70ad07f412"
     }
   ]
 }
