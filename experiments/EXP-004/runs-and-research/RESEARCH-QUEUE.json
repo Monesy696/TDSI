@@ -411,6 +411,25 @@
         "相同预算固定次序和普通 SQL 分歧，另有无可问分歧控制"
       ],
       "next": "一次可区分的新协议，不增加 C24 固定标签或改旧结果；之后转向变更时的持续维护。"
+    },
+    {
+      "id": "CL-DEV-001-P0-GATE",
+      "priority": 0,
+      "status": "reviewed-E2-driver-controls",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-DEV-001-CONTINUOUS",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "同一条持续轨迹，旧能力复用能否在同预算风险边界下释放验证支出并实际购买新证据？",
+      "controls": [
+        "独立冻结下游结构、终评与去重任务族",
+        "普通可维护增量以及完全复验",
+        "同源只省不再投入和再投入",
+        "预冻结零误答/保留和新增标准；漏报和不依赖旧能力负控"
+      ],
+      "note": "主线优先。Chinook C25 是独立的一轮开发诊断。"
     }
   ]
 }

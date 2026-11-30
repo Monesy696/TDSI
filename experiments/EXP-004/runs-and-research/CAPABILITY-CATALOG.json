@@ -420,6 +420,20 @@
       ],
       "evidence": "250/250 on 10 unseen labelled domains incl. 8 positive outputs, 0 wrong, SQL equals",
       "boundary": "Unseen labels, lawful primitive facts already observed. Artist rule not acquired."
+    },
+    {
+      "id": "CL-DEV-001-P0-TYPED-RELATION",
+      "level": "E2",
+      "freeze": "975842bcd46903ae8abdde456c149a332154b13e",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+      "lineage": [
+        "shared lawful 16 primitive rows",
+        "recorded search and 2 paid Boolean lessons",
+        "manifest-bound actual accepted expression",
+        "separate execution and SQL judgement"
+      ],
+      "evidence": "8/8 on fixed nonteaching cases, wrong fixture 4/8, real provenance/rollback/cap controls.",
+      "boundary": "Small authored driver gate, not net learning under change."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

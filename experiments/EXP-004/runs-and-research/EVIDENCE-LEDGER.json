@@ -631,6 +631,14 @@
       "source": "5802a42d0d0f0e5028d0db961f0f31642c779cd4",
       "report": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
       "notes": "Two contracts on one real-derived data source. Replayed SQL masks match direct upstream SQL, not independent human review."
+    },
+    {
+      "id": "CL-DEV-001-P0-A01",
+      "level": "E2",
+      "verdict": "workflow-gate-positive-and-failure-controls",
+      "source": "975842bcd46903ae8abdde456c149a332154b13e",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+      "notes": "Qualified source/lineage, exact cross-stage debit, runtime isolation and independent SQL judge. No complete historical RA revalidation."
     }
   ]
 }

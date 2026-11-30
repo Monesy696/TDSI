@@ -39,7 +39,8 @@
     "C21-A01",
     "C22-A01",
     "C23-A01",
-    "C24-A01"
+    "C24-A01",
+    "CL-DEV-001-P0-A01"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
@@ -49,5 +50,6 @@
   "W07LatestDiagnostic": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
   "W06LatestDiagnostic": "cycles/C23-question-object/CYCLE-REPORT.md",
   "W04LatestDiagnostic": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
-  "directionCalibration": "calibration/DIRECTION-CALIBRATION.md"
+  "directionCalibration": "calibration/DIRECTION-CALIBRATION.md",
+  "CLDev001Gate": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md"
 }

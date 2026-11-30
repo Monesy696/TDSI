@@ -26,3 +26,5 @@
 - C23-A01 [正负原始记录](cycles/C23-question-object/CYCLE-REPORT.md)：实跑与独立复算一致，不把类外错误当缺陷删改或事后改规则。
 
 - C24-A01 [原始负结果保存](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：两个执行与独立复算通过；不修饰未形成的艺人规则，不更换样本。
+
+- CL-DEV-001 P0-A01 [原件](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：独立复算通过；预登记计划内错误候选、元数据误差、回流拒绝、资源耗尽都保留。

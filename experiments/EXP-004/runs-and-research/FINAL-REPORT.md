@@ -51,3 +51,5 @@
 - C23 [可检验的具体问题](cycles/C23-question-object/CYCLE-REPORT.md)：普通分歧和提问对象作用相同；可识别性靠区分性的合法信息，模型类外保留实际失败。
 
 - C24 [外部媒体目录](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：转移构念的真实来源例已有有限成功与拒答，普通 SQL 相同，不代表跨域或完整全成本结论。
+
+- CL-DEV-001 [W00/W01 有限贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：小环境有实际测量证据，仅通过这条驱动路径，不替代历史复验。

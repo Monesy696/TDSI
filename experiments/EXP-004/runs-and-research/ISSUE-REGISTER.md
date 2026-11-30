@@ -45,3 +45,5 @@
 - C23 [类外遗漏](cycles/C23-question-object/CYCLE-REPORT.md)：有限审核的同一答案不代表模型类覆盖真规律，输出能力可在外部合同上失败。
 
 - C24 [教学覆盖](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：保留艺人规则歧义；在新范围检验有限信息增益，不以多次随机抽标签替代目标。
+
+- CL-DEV-001 [历史覆盖与未结项](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：范围是现时驱动正负控制，RA-1/2、MDL、同语义宏干预与独立下游仍待测。

@@ -2,46 +2,126 @@
   "version": 1,
   "branch": "research/exp004-tirp",
   "pr": 7,
-  "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C24",
-  "phase": "reviewed-limited-E2",
-  "frozen_code": "5802a42d0d0f0e5028d0db961f0f31642c779cd4",
-  "prior_result_checkpoint": "9e8294eda4740b04c1062b45161abb3ad30ba593",
-  "result": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
+  "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
+  "run": "CL-DEV-001-P0",
+  "phase": "reviewed-W00-W01-driver-limited-E2",
+  "frozen_code": "975842bcd46903ae8abdde456c149a332154b13e",
+  "prior_result_checkpoint": "bf301db5dea8bc3e172f73a40085f01240464a93",
+  "result": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "6086d3eafbb52032f6c45452e491cbfb7792a2a5c0ece8b15a117f415ebb7f4e",
-    "replay.json": "547a149f715c4a6e28b21d74d0b921cd02d293d4e70e4445db3441f5a915fc20",
-    "audit.json": "f47a7b2431b735aac0aeff1562d67e126897bd50e5c38dd1b3b1414212c4b25e"
+    "primary.json": "3f1c947a54afbb5ed24eb525f3a928ce58662110fa273c5b0ea9099bf2756af5",
+    "replay.json": "6e2dd558fca928d16ef67c0984ed17f49884b88c64587f4da02c2d62d103accf",
+    "audit.json": "860ba627401d6808439c6ce7cb0a42b6b31e60879ae0ae9e3995a8d8fd43b283"
   },
   "resource": {
     "successful_runs": 2,
-    "contracts": 2,
-    "processes_per_run": 36,
-    "legal_source_rows": 12883,
-    "labels_per_trajectory": 100,
+    "trajectories_per_run": 6,
+    "processes_per_run": 12,
+    "actual_logical_per_run": 288,
+    "shared_units": 17,
     "physical": [
       {
-        "child_rss_kib": 11364,
-        "cpu_s": 0.22465700000000002,
-        "rss_kib": 16212,
-        "wall_s": 1.041676716999973
+        "arms": {
+          "budget": {
+            "child_rss_kib": 9564,
+            "cpu_s": 0.010231999999999977,
+            "rss_kib": 14080,
+            "wall_s": 0.05782497699988198
+          },
+          "positive": {
+            "child_rss_kib": 9404,
+            "cpu_s": 0.012547000000000003,
+            "rss_kib": 13952,
+            "wall_s": 0.05911175899996124
+          },
+          "wrong-candidate": {
+            "child_rss_kib": 9436,
+            "cpu_s": 0.011854000000000003,
+            "rss_kib": 13952,
+            "wall_s": 0.05992184100000486
+          },
+          "wrong-dependency": {
+            "child_rss_kib": 9488,
+            "cpu_s": 0.009868000000000016,
+            "rss_kib": 13952,
+            "wall_s": 0.07133139600000504
+          },
+          "wrong-origin": {
+            "child_rss_kib": 9532,
+            "cpu_s": 0.012345999999999996,
+            "rss_kib": 14080,
+            "wall_s": 0.05900702100007038
+          },
+          "wrong-version": {
+            "child_rss_kib": 9504,
+            "cpu_s": 0.009558000000000011,
+            "rss_kib": 13952,
+            "wall_s": 0.08605052200005048
+          }
+        },
+        "total": {
+          "child_rss_kib": 9564,
+          "cpu_s": 0.06992699999999999,
+          "rss_kib": 14080,
+          "wall_s": 0.39674278600000434
+        }
       },
       {
-        "child_rss_kib": 11332,
-        "cpu_s": 0.188134,
-        "rss_kib": 16184,
-        "wall_s": 0.9731141940000043
+        "arms": {
+          "budget": {
+            "child_rss_kib": 9420,
+            "cpu_s": 0.007954000000000003,
+            "rss_kib": 13952,
+            "wall_s": 0.05235142299989093
+          },
+          "positive": {
+            "child_rss_kib": 9416,
+            "cpu_s": 0.009516999999999998,
+            "rss_kib": 13952,
+            "wall_s": 0.057006861999980174
+          },
+          "wrong-candidate": {
+            "child_rss_kib": 9416,
+            "cpu_s": 0.011693000000000009,
+            "rss_kib": 13952,
+            "wall_s": 0.0550504830000591
+          },
+          "wrong-dependency": {
+            "child_rss_kib": 9416,
+            "cpu_s": 0.009092000000000003,
+            "rss_kib": 13952,
+            "wall_s": 0.055424650000077236
+          },
+          "wrong-origin": {
+            "child_rss_kib": 9416,
+            "cpu_s": 0.008555999999999994,
+            "rss_kib": 13952,
+            "wall_s": 0.0541589730000851
+          },
+          "wrong-version": {
+            "child_rss_kib": 9416,
+            "cpu_s": 0.009323000000000012,
+            "rss_kib": 13952,
+            "wall_s": 0.056811203000052046
+          }
+        },
+        "total": {
+          "child_rss_kib": 9420,
+          "cpu_s": 0.057394000000000014,
+          "rss_kib": 13952,
+          "wall_s": 0.3320367870001064
+        }
       }
     ],
     "ipc": {
-      "from_child": 42825,
-      "processes": 36,
-      "to_child": 57686
+      "from_child": 12098,
+      "processes": 12,
+      "to_child": 4639
     }
   },
-  "next": "EXTERNAL-DISAGREEMENT-TRANSFER：用新范围真实测试预算内问题选择，之后优先研究持续状态更新，不再用旧终评返工。",
+  "next": "CL-DEV-001-CONTINUOUS：先冻结独立下游任务及相同预算、作用域风险、再投入正负对照；再执行主线。C25 实现可独立冻结，不挡主线。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Exact source git and SQLite/projected digests verified; SQL upstream contract masks equal; no post-outcome corrections.",
-  "freeze_main": "a47831495bfb14774e5e14147227c56136b41bea"
+  "artifact_preflight": "main bd67a53 synchronized untouched upstream; exact initial digest; all gates passed; historical RA-1/2 and E3/E5 open.",
+  "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe"
 }

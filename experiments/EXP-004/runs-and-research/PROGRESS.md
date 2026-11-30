@@ -70,3 +70,5 @@
 - 2026-11-30 UTC C23 E2 [会问区分问题，也会因模型类不对而失败](cycles/C23-question-object/CYCLE-REPORT.md)：能问到分歧点，两种正确合同各30/30，普通主动学习等同；类外同样通过两次观察却错22/30。
 
 - 2026-11-30 UTC C24 E2 [Chinook 外部数据](cycles/C24-catalog-transfer/CYCLE-REPORT.md)：播放列表规则 250/250 含 8 正例；艺人三个候选未解、400 拒答；普通 SQL 等效。
+
+- 2026-11-30 UTC [CL-DEV-001 首批 W00/W01 贯通](cycles/CL-DEV-001-P0/CYCLE-REPORT.md)：8/8，强制错误候选四误答，三种元数据错误拒绝后成功回退，47 单位累计停机；下一批持续轨迹。
