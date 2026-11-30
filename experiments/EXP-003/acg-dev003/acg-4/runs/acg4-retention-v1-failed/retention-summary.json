@@ -1,0 +1,1330 @@
+{
+ "cells": {
+  "F": {
+   "n": 0,
+   "cold": 0,
+   "heldB0": 0,
+   "heldB1": 0,
+   "held": 0,
+   "dev": 0,
+   "retained": 0,
+   "used": 0,
+   "search": 0,
+   "induction": 0,
+   "validationStore": 0,
+   "entries": 0,
+   "l2": 0,
+   "bytes": 0,
+   "dlSaved": 0,
+   "realized": 0,
+   "payback": 0,
+   "paybackEval": 0,
+   "neverUsed": 0,
+   "localPosGlobalNonPos": 0,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 0,
+   "byFamily": {}
+  },
+  "K3-none": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 2,
+   "heldB1": 2,
+   "held": 2,
+   "dev": 0.16666666666666666,
+   "retained": 3.75,
+   "used": 779877.25,
+   "search": 4289339.833333333,
+   "induction": 0,
+   "validationStore": 0,
+   "entries": 0,
+   "l2": 0,
+   "bytes": 0,
+   "dlSaved": 0,
+   "realized": 0,
+   "payback": 0,
+   "paybackEval": 0,
+   "neverUsed": 0,
+   "localPosGlobalNonPos": 0,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 735.8333333333334,
+   "byFamily": {
+    "new_parameter": "1/48",
+    "new_composition": "8/60",
+    "heldout_structure": "4/60",
+    "low_shared_control": "11/60"
+   }
+  },
+  "random": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 4.666666666666667,
+   "heldB1": 5.333333333333333,
+   "held": 5.333333333333333,
+   "dev": 0.5,
+   "retained": 3.8333333333333335,
+   "used": 775209.3333333334,
+   "search": 4230746.583333333,
+   "induction": 413.9166666666667,
+   "validationStore": 3515.9166666666665,
+   "entries": 7.666666666666667,
+   "l2": 3.3333333333333335,
+   "bytes": 26.5,
+   "dlSaved": 89.08333333333333,
+   "realized": -63.25,
+   "payback": 2.1666666666666665,
+   "paybackEval": 4,
+   "neverUsed": 2.3333333333333335,
+   "localPosGlobalNonPos": 4.166666666666667,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 624.3333333333334,
+   "byFamily": {
+    "new_parameter": "36/48",
+    "new_composition": "27/60",
+    "heldout_structure": "0/60",
+    "low_shared_control": "1/60"
+   }
+  },
+  "frequency": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 5.916666666666667,
+   "heldB1": 4.75,
+   "held": 4.5,
+   "dev": 0.25,
+   "retained": 4,
+   "used": 780282.9166666666,
+   "search": 4243236.166666667,
+   "induction": 493.4166666666667,
+   "validationStore": 4981.083333333333,
+   "entries": 7.666666666666667,
+   "l2": 3.6666666666666665,
+   "bytes": 24.666666666666668,
+   "dlSaved": -17.083333333333332,
+   "realized": -119.25,
+   "payback": 1.25,
+   "paybackEval": 2.8333333333333335,
+   "neverUsed": 3.1666666666666665,
+   "localPosGlobalNonPos": 6,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 624.0833333333334,
+   "byFamily": {
+    "new_parameter": "45/48",
+    "new_composition": "8/60",
+    "heldout_structure": "0/60",
+    "low_shared_control": "1/60"
+   }
+  },
+  "mdl": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 6,
+   "heldB1": 6,
+   "held": 5.666666666666667,
+   "dev": 0.75,
+   "retained": 4,
+   "used": 770798.0833333334,
+   "search": 4201507.333333333,
+   "induction": 426.4166666666667,
+   "validationStore": 5025,
+   "entries": 8,
+   "l2": 4,
+   "bytes": 25.916666666666668,
+   "dlSaved": 68.91666666666667,
+   "realized": -80.83333333333333,
+   "payback": 2,
+   "paybackEval": 3.1666666666666665,
+   "neverUsed": 2.5,
+   "localPosGlobalNonPos": 3.9166666666666665,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 631.25,
+   "byFamily": {
+    "new_parameter": "45/48",
+    "new_composition": "21/60",
+    "heldout_structure": "0/60",
+    "low_shared_control": "2/60"
+   }
+  },
+  "mdl-noexplore": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 6.083333333333333,
+   "heldB1": 6.083333333333333,
+   "held": 5.583333333333333,
+   "dev": 0.6666666666666666,
+   "retained": 4,
+   "used": 772402.9166666666,
+   "search": 4203339.916666667,
+   "induction": 402.3333333333333,
+   "validationStore": 5092.5,
+   "entries": 7.583333333333333,
+   "l2": 3.5833333333333335,
+   "bytes": 25.083333333333332,
+   "dlSaved": 42.083333333333336,
+   "realized": -102.58333333333333,
+   "payback": 1.9166666666666667,
+   "paybackEval": 2.5,
+   "neverUsed": 3.5,
+   "localPosGlobalNonPos": 6.916666666666667,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 614.1666666666666,
+   "byFamily": {
+    "new_parameter": "45/48",
+    "new_composition": "20/60",
+    "heldout_structure": "0/60",
+    "low_shared_control": "2/60"
+   }
+  },
+  "lifecycle": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 4.25,
+   "heldB1": 3.4166666666666665,
+   "held": 3.3333333333333335,
+   "dev": 0.25,
+   "retained": 3.6666666666666665,
+   "used": 761360.9166666666,
+   "search": 4123009.25,
+   "induction": 789.5,
+   "validationStore": 5164.666666666667,
+   "entries": 3,
+   "l2": 1.3333333333333333,
+   "bytes": 10,
+   "dlSaved": 159,
+   "realized": 17,
+   "payback": 1,
+   "paybackEval": 1.9166666666666667,
+   "neverUsed": 0.75,
+   "localPosGlobalNonPos": 1.25,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 713.0833333333334,
+   "byFamily": {
+    "new_parameter": "20/48",
+    "new_composition": "16/60",
+    "heldout_structure": "1/60",
+    "low_shared_control": "3/60"
+   }
+  },
+  "lifecycle-noexplore": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 2,
+   "heldB1": 2,
+   "held": 2,
+   "dev": 0.16666666666666666,
+   "retained": 3.75,
+   "used": 787101.75,
+   "search": 4289339.833333333,
+   "induction": 306.25,
+   "validationStore": 4965.5,
+   "entries": 0,
+   "l2": 0,
+   "bytes": 0,
+   "dlSaved": 0,
+   "realized": 0,
+   "payback": 0,
+   "paybackEval": 0,
+   "neverUsed": 0,
+   "localPosGlobalNonPos": 0,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 0,
+   "reval": 0,
+   "wallMs": 755.0833333333334,
+   "byFamily": {
+    "new_parameter": "1/48",
+    "new_composition": "8/60",
+    "heldout_structure": "4/60",
+    "low_shared_control": "11/60"
+   }
+  },
+  "lau-structured": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 4.25,
+   "heldB1": 3.4166666666666665,
+   "held": 3.3333333333333335,
+   "dev": 0.25,
+   "retained": 3.6666666666666665,
+   "used": 761677.9166666666,
+   "search": 4123009.25,
+   "induction": 789.5,
+   "validationStore": 5398.416666666667,
+   "entries": 3,
+   "l2": 1.3333333333333333,
+   "bytes": 10,
+   "dlSaved": 159,
+   "realized": 17,
+   "payback": 1,
+   "paybackEval": 1.9166666666666667,
+   "neverUsed": 0.75,
+   "localPosGlobalNonPos": 1.25,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 18.25,
+   "reval": 1.25,
+   "wallMs": 704.1666666666666,
+   "byFamily": {
+    "new_parameter": "20/48",
+    "new_composition": "16/60",
+    "heldout_structure": "1/60",
+    "low_shared_control": "3/60"
+   }
+  },
+  "lau-random": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 4.25,
+   "heldB1": 3.4166666666666665,
+   "held": 3.3333333333333335,
+   "dev": 0.25,
+   "retained": 3.6666666666666665,
+   "used": 761536.3333333334,
+   "search": 4123009.25,
+   "induction": 789.5,
+   "validationStore": 5269.166666666667,
+   "entries": 3,
+   "l2": 1.3333333333333333,
+   "bytes": 10,
+   "dlSaved": 159,
+   "realized": 17,
+   "payback": 1,
+   "paybackEval": 1.9166666666666667,
+   "neverUsed": 0.75,
+   "localPosGlobalNonPos": 1.25,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 19.166666666666668,
+   "reval": 0.9166666666666666,
+   "wallMs": 695.1666666666666,
+   "byFamily": {
+    "new_parameter": "20/48",
+    "new_composition": "16/60",
+    "heldout_structure": "1/60",
+    "low_shared_control": "3/60"
+   }
+  },
+  "lau-logcache": {
+   "n": 12,
+   "cold": 2,
+   "heldB0": 4.25,
+   "heldB1": 3.4166666666666665,
+   "held": 3.3333333333333335,
+   "dev": 0.25,
+   "retained": 3.6666666666666665,
+   "used": 765680.75,
+   "search": 4123009.25,
+   "induction": 1125.8333333333333,
+   "validationStore": 7776.333333333333,
+   "entries": 3,
+   "l2": 1.3333333333333333,
+   "bytes": 10,
+   "dlSaved": 159,
+   "realized": 17,
+   "payback": 1,
+   "paybackEval": 1.9166666666666667,
+   "neverUsed": 0.75,
+   "localPosGlobalNonPos": 1.25,
+   "woken": 0,
+   "wokenUsed": 0,
+   "wokenNever": 0,
+   "latentBytes": 14.416666666666666,
+   "reval": 0,
+   "wallMs": 707.3333333333334,
+   "byFamily": {
+    "new_parameter": "20/48",
+    "new_composition": "16/60",
+    "heldout_structure": "1/60",
+    "low_shared_control": "3/60"
+   }
+  }
+ },
+ "contrasts": [
+  {
+   "a": "mdl",
+   "b": "random",
+   "held": {
+    "differences": [
+     0,
+     0,
+     0,
+     -2,
+     1,
+     0,
+     1,
+     0,
+     3,
+     -2,
+     2,
+     1
+    ],
+    "mean": 0.3333333333333333,
+    "ci95": [
+     -0.4166666666666667,
+     1.0833333333333333
+    ]
+   },
+   "used": {
+    "differences": [
+     52150,
+     413,
+     0,
+     1138,
+     -4410,
+     -2943,
+     -20973,
+     5604,
+     492,
+     3192,
+     -51786,
+     -35812
+    ],
+    "mean": -4411.25,
+    "ci95": [
+     -19031.25,
+     9217.583333333334
+    ]
+   },
+   "realized": {
+    "differences": [
+     -67,
+     -7,
+     0,
+     0,
+     17,
+     21,
+     -80,
+     46,
+     -57,
+     -69,
+     27,
+     -42
+    ],
+    "mean": -17.583333333333332,
+    "ci95": [
+     -40.25,
+     4.25
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     -206,
+     42,
+     0,
+     18,
+     79,
+     91,
+     -197,
+     -3,
+     -54,
+     -172,
+     219,
+     -59
+    ],
+    "mean": -20.166666666666668,
+    "ci95": [
+     -91.91666666666667,
+     46.666666666666664
+    ]
+   }
+  },
+  {
+   "a": "mdl",
+   "b": "frequency",
+   "held": {
+    "differences": [
+     3,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0
+    ],
+    "mean": 1.1666666666666667,
+    "ci95": [
+     0.5833333333333334,
+     1.75
+    ]
+   },
+   "used": {
+    "differences": [
+     6043,
+     -3522,
+     1703,
+     30336,
+     -9927,
+     10951,
+     1393,
+     -43900,
+     -5679,
+     249,
+     -56200,
+     -45265
+    ],
+    "mean": -9484.833333333334,
+    "ci95": [
+     -24147.916666666668,
+     3472.5
+    ]
+   },
+   "realized": {
+    "differences": [
+     54,
+     10,
+     38,
+     83,
+     99,
+     -58,
+     -34,
+     73,
+     -13,
+     89,
+     64,
+     56
+    ],
+    "mean": 38.416666666666664,
+    "ci95": [
+     8.75,
+     66.25
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     92,
+     34,
+     47,
+     75,
+     167,
+     -41,
+     -40,
+     187,
+     -27,
+     136,
+     252,
+     150
+    ],
+    "mean": 86,
+    "ci95": [
+     31,
+     139.66666666666666
+    ]
+   }
+  },
+  {
+   "a": "lifecycle",
+   "b": "mdl",
+   "held": {
+    "differences": [
+     -6,
+     -2,
+     -3,
+     -4,
+     -1,
+     -5,
+     -4,
+     3,
+     0,
+     -4,
+     -2,
+     0
+    ],
+    "mean": -2.3333333333333335,
+    "ci95": [
+     -3.5833333333333335,
+     -0.9166666666666666
+    ]
+   },
+   "used": {
+    "differences": [
+     -66924,
+     51,
+     -75774,
+     -89351,
+     4506,
+     -1817,
+     -10028,
+     39919,
+     897,
+     -5817,
+     53385,
+     37707
+    ],
+    "mean": -9437.166666666666,
+    "ci95": [
+     -34673.5,
+     14615.5
+    ]
+   },
+   "realized": {
+    "differences": [
+     151,
+     74,
+     139,
+     271,
+     -19,
+     34,
+     211,
+     20,
+     199,
+     -16,
+     23,
+     87
+    ],
+    "mean": 97.83333333333333,
+    "ci95": [
+     49.333333333333336,
+     149.5
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     291,
+     12,
+     363,
+     497,
+     -121,
+     -53,
+     322,
+     -157,
+     212,
+     -93,
+     -199,
+     7
+    ],
+    "mean": 90.08333333333333,
+    "ci95": [
+     -36.166666666666664,
+     217.75
+    ]
+   }
+  },
+  {
+   "a": "lifecycle",
+   "b": "random",
+   "held": {
+    "differences": [
+     -6,
+     -2,
+     -3,
+     -6,
+     0,
+     -5,
+     -3,
+     3,
+     3,
+     -6,
+     0,
+     1
+    ],
+    "mean": -2,
+    "ci95": [
+     -3.75,
+     -0.08333333333333333
+    ]
+   },
+   "used": {
+    "differences": [
+     -14774,
+     464,
+     -75774,
+     -88213,
+     96,
+     -4760,
+     -31001,
+     45523,
+     1389,
+     -2625,
+     1599,
+     1895
+    ],
+    "mean": -13848.416666666666,
+    "ci95": [
+     -34687.25,
+     5342.833333333333
+    ]
+   },
+   "realized": {
+    "differences": [
+     84,
+     67,
+     139,
+     271,
+     -2,
+     55,
+     131,
+     66,
+     142,
+     -85,
+     50,
+     45
+    ],
+    "mean": 80.25,
+    "ci95": [
+     30.083333333333332,
+     125.83333333333333
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     85,
+     54,
+     363,
+     515,
+     -42,
+     38,
+     125,
+     -160,
+     158,
+     -265,
+     20,
+     -52
+    ],
+    "mean": 69.91666666666667,
+    "ci95": [
+     -42.25,
+     182.58333333333334
+    ]
+   }
+  },
+  {
+   "a": "lifecycle-noexplore",
+   "b": "lifecycle",
+   "held": {
+    "differences": [
+     2,
+     -2,
+     0,
+     1,
+     -2,
+     1,
+     0,
+     -7,
+     -3,
+     -2,
+     -2,
+     -2
+    ],
+    "mean": -1.3333333333333333,
+    "ci95": [
+     -2.75,
+     -0.16666666666666666
+    ]
+   },
+   "used": {
+    "differences": [
+     62601,
+     2323,
+     76996,
+     104634,
+     2925,
+     3345,
+     34577,
+     3192,
+     4568,
+     3166,
+     2520,
+     8043
+    ],
+    "mean": 25740.833333333332,
+    "ci95": [
+     8133.666666666667,
+     45391.666666666664
+    ]
+   },
+   "realized": {
+    "differences": [
+     -95,
+     35,
+     -33,
+     -234,
+     35,
+     55,
+     -115,
+     71,
+     -38,
+     55,
+     45,
+     15
+    ],
+    "mean": -17,
+    "ci95": [
+     -68.33333333333333,
+     26.416666666666668
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     -355,
+     -25,
+     -325,
+     -595,
+     -25,
+     -25,
+     -345,
+     32,
+     -140,
+     -5,
+     -15,
+     -85
+    ],
+    "mean": -159,
+    "ci95": [
+     -270,
+     -58.833333333333336
+    ]
+   }
+  },
+  {
+   "a": "mdl-noexplore",
+   "b": "mdl",
+   "held": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     -2,
+     -2,
+     0,
+     0
+    ],
+    "mean": -0.08333333333333333,
+    "ci95": [
+     -0.6666666666666666,
+     0.5833333333333334
+    ]
+   },
+   "used": {
+    "differences": [
+     230,
+     -36734,
+     -133,
+     -41622,
+     12670,
+     -16806,
+     22637,
+     35237,
+     657,
+     -17486,
+     53639,
+     6969
+    ],
+    "mean": 1604.8333333333333,
+    "ci95": [
+     -13004.75,
+     16344.416666666666
+    ]
+   },
+   "realized": {
+    "differences": [
+     -6,
+     -22,
+     -26,
+     -45,
+     2,
+     -12,
+     -28,
+     -29,
+     11,
+     -35,
+     -52,
+     -19
+    ],
+    "mean": -21.75,
+    "ci95": [
+     -32.25,
+     -11.416666666666666
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     41,
+     51,
+     -44,
+     41,
+     10,
+     34,
+     -94,
+     -143,
+     7,
+     34,
+     -252,
+     -7
+    ],
+    "mean": -26.833333333333332,
+    "ci95": [
+     -80.75,
+     19.25
+    ]
+   }
+  },
+  {
+   "a": "lau-structured",
+   "b": "lifecycle",
+   "held": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "used": {
+    "differences": [
+     416,
+     125,
+     399,
+     462,
+     333,
+     250,
+     404,
+     30,
+     600,
+     327,
+     328,
+     130
+    ],
+    "mean": 317,
+    "ci95": [
+     227.41666666666666,
+     404.0833333333333
+    ]
+   },
+   "realized": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "a": "lau-random",
+   "b": "lifecycle",
+   "held": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "used": {
+    "differences": [
+     67,
+     125,
+     400,
+     197,
+     195,
+     24,
+     202,
+     30,
+     370,
+     36,
+     119,
+     340
+    ],
+    "mean": 175.41666666666666,
+    "ci95": [
+     103.5,
+     250.58333333333334
+    ]
+   },
+   "realized": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "a": "lau-logcache",
+   "b": "lifecycle",
+   "held": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "used": {
+    "differences": [
+     7153,
+     1475,
+     11851,
+     19523,
+     615,
+     333,
+     6844,
+     15,
+     1885,
+     313,
+     866,
+     965
+    ],
+    "mean": 4319.833333333333,
+    "ci95": [
+     1336.75,
+     7673.25
+    ]
+   },
+   "realized": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "a": "mdl",
+   "b": "K3-none",
+   "held": {
+    "differences": [
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3,
+     6,
+     4,
+     2
+    ],
+    "mean": 3.6666666666666665,
+    "ci95": [
+     3.1666666666666665,
+     4.25
+    ]
+   },
+   "used": {
+    "differences": [
+     9957,
+     4457,
+     4412,
+     -9649,
+     -606,
+     6293,
+     -18915,
+     -31234,
+     4858,
+     9476,
+     -49074,
+     -38925
+    ],
+    "mean": -9079.166666666666,
+    "ci95": [
+     -21464,
+     1580.5833333333333
+    ]
+   },
+   "realized": {
+    "differences": [
+     -56,
+     -109,
+     -106,
+     -37,
+     -16,
+     -89,
+     -96,
+     -91,
+     -161,
+     -39,
+     -68,
+     -102
+    ],
+    "mean": -80.83333333333333,
+    "ci95": [
+     -101.25,
+     -59.916666666666664
+    ]
+   },
+   "dlSaved": {
+    "differences": [
+     64,
+     13,
+     -38,
+     98,
+     146,
+     78,
+     23,
+     125,
+     -72,
+     98,
+     214,
+     78
+    ],
+    "mean": 68.91666666666667,
+    "ci95": [
+     27.5,
+     111.83333333333333
+    ]
+   }
+  }
+ ],
+ "completed": 120,
+ "errors": [
+  {
+   "seed": 5200,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5201,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5202,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5203,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5204,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5205,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5206,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5207,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5208,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5209,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5210,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  },
+  {
+   "seed": 5211,
+   "arm": "F",
+   "status": 1,
+   "stderr": "file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82\n    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);\n                                                ^\n\nTypeError: Cannot read properties of null (reading 'score')\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49\n    at Array.filter (<anonymous>)\n    at induceWith (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:27)\n    at worker (file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:166:19)\n    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:240:60\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.23.4\n"
+  }
+ ]
+}

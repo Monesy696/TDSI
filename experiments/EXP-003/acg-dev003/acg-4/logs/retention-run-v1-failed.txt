@@ -1,0 +1,108 @@
+fail 5200 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5200 done 10
+fail 5201 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5201 done 20
+fail 5202 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5202 done 30
+fail 5203 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5203 done 40
+fail 5204 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5204 done 50
+fail 5205 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5205 done 60
+fail 5206 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5206 done 70
+fail 5207 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5207 done 80
+fail 5208 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5208 done 90
+fail 5209 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5209 done 100
+fail 5210 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5210 done 110
+fail 5211 F file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82
+    const positive=scored.filter(c=>c.lifecycle.score>0).sort((a,b)=>b.lifecycle.score-a.lifecycle.score);
+                                                ^
+
+TypeError: Cannot read properties of null (reading 'score')
+    at file:///home/user/Doubao/chats/38456024244874498/TDSI/experiments/EXP-003/acg-dev003/acg-4/retention.mjs:82:49
+    at Array.filter (<anonymous>)
+    at induceWith (fil
+seed 5211 done 120

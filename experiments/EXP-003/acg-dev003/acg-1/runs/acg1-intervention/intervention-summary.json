@@ -1,0 +1,885 @@
+{
+ "reproduction": {
+  "matched": 324,
+  "matchedRuns": 12,
+  "total": 324,
+  "mismatches": [],
+  "flatMismatches": [
+   {
+    "seed": 5200,
+    "set": "development",
+    "i": 2,
+    "origUnits": 45457,
+    "newUnits": 45457,
+    "origPlan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "s5",
+      1,
+      0
+     ]
+    ],
+    "newPlan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "ms5_10"
+     ]
+    ]
+   },
+   {
+    "seed": 5201,
+    "set": "development",
+    "i": 3,
+    "origUnits": 37399,
+    "newUnits": 37399,
+    "origPlan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "s6",
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "ms6_2"
+     ]
+    ]
+   },
+   {
+    "seed": 5203,
+    "set": "development",
+    "i": 3,
+    "origUnits": 43331,
+    "newUnits": 43331,
+    "origPlan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "s6",
+      0
+     ]
+    ],
+    "newPlan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "ms6_0"
+     ]
+    ]
+   },
+   {
+    "seed": 5205,
+    "set": "development",
+    "i": 0,
+    "origUnits": 20454,
+    "newUnits": 20454,
+    "origPlan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "s7",
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "ms7_2"
+     ]
+    ]
+   },
+   {
+    "seed": 5210,
+    "set": "development",
+    "i": 1,
+    "origUnits": 33751,
+    "newUnits": 33751,
+    "origPlan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "s5",
+      1,
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "ms5_12"
+     ]
+    ]
+   },
+   {
+    "seed": 5211,
+    "set": "development",
+    "i": 0,
+    "origUnits": 40797,
+    "newUnits": 40797,
+    "origPlan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "s5",
+      1
+     ]
+    ],
+    "newPlan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "ms5_1"
+     ]
+    ]
+   }
+  ],
+  "flatMatchedRuns": 6
+ },
+ "totals": {
+  "on": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 1003410.5833333334,
+   "l2Answers": 6
+  },
+  "off": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 2,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 916182.25,
+   "l2Answers": 0
+  },
+  "flat": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 1003410.5833333334,
+   "l2Answers": 6
+  },
+  "filler": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 2,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 956690.75,
+   "l2Answers": 0
+  },
+  "shuffle": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 995490.1666666666,
+   "l2Answers": 6
+  }
+ },
+ "agg": {
+  "on:development": {
+   "n": 48,
+   "pass": 7,
+   "units": 2719328,
+   "l2Answer": 6,
+   "l2AnswerPass": 5,
+   "budgetStops": 36,
+   "l2Dedup": 4499,
+   "l2Generated": 9798,
+   "l2Consistent": 6,
+   "queueNodes": 4128,
+   "candidates": 181886,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.14583333333333334,
+   "meanUnits": 56652.666666666664
+  },
+  "on:held": {
+   "n": 228,
+   "pass": 72,
+   "units": 12040927,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 149,
+   "l2Dedup": 20688,
+   "l2Generated": 44553,
+   "l2Consistent": 0,
+   "queueNodes": 17909,
+   "candidates": 800880,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.3157894736842105,
+   "meanUnits": 52811.083333333336
+  },
+  "on:retained": {
+   "n": 48,
+   "pass": 48,
+   "units": 63856,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 0,
+   "l2Dedup": 228,
+   "l2Generated": 504,
+   "l2Consistent": 0,
+   "queueNodes": 48,
+   "candidates": 1532,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 1,
+   "meanUnits": 1330.3333333333333
+  },
+  "off:development": {
+   "n": 48,
+   "pass": 2,
+   "units": 2797894,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 41,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 4280,
+   "candidates": 150656,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.041666666666666664,
+   "meanUnits": 58289.458333333336
+  },
+  "off:held": {
+   "n": 228,
+   "pass": 72,
+   "units": 10994187,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 148,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 16375,
+   "candidates": 578452,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.3157894736842105,
+   "meanUnits": 48220.11842105263
+  },
+  "off:retained": {
+   "n": 48,
+   "pass": 48,
+   "units": 27572,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 0,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 48,
+   "candidates": 800,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 1,
+   "meanUnits": 574.4166666666666
+  },
+  "flat:development": {
+   "n": 48,
+   "pass": 7,
+   "units": 2719328,
+   "l2Answer": 6,
+   "l2AnswerPass": 5,
+   "budgetStops": 36,
+   "l2Dedup": 4499,
+   "l2Generated": 9798,
+   "l2Consistent": 6,
+   "queueNodes": 4128,
+   "candidates": 181886,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.14583333333333334,
+   "meanUnits": 56652.666666666664
+  },
+  "flat:held": {
+   "n": 228,
+   "pass": 72,
+   "units": 12040927,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 149,
+   "l2Dedup": 20688,
+   "l2Generated": 44553,
+   "l2Consistent": 0,
+   "queueNodes": 17909,
+   "candidates": 800880,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.3157894736842105,
+   "meanUnits": 52811.083333333336
+  },
+  "flat:retained": {
+   "n": 48,
+   "pass": 48,
+   "units": 63856,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 0,
+   "l2Dedup": 228,
+   "l2Generated": 504,
+   "l2Consistent": 0,
+   "queueNodes": 48,
+   "candidates": 1532,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 1,
+   "meanUnits": 1330.3333333333333
+  },
+  "filler:development": {
+   "n": 48,
+   "pass": 2,
+   "units": 2886738,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 42,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 4403,
+   "candidates": 173972,
+   "fillerInList": 732,
+   "fillerGenerated": 10083,
+   "coverage": 0.041666666666666664,
+   "meanUnits": 60140.375
+  },
+  "filler:held": {
+   "n": 228,
+   "pass": 72,
+   "units": 11480289,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 149,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 16433,
+   "candidates": 659721,
+   "fillerInList": 3477,
+   "fillerGenerated": 41466,
+   "coverage": 0.3157894736842105,
+   "meanUnits": 50352.14473684211
+  },
+  "filler:retained": {
+   "n": 48,
+   "pass": 48,
+   "units": 25696,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 0,
+   "l2Dedup": 0,
+   "l2Generated": 0,
+   "l2Consistent": 0,
+   "queueNodes": 48,
+   "candidates": 509,
+   "fillerInList": 732,
+   "fillerGenerated": 211,
+   "coverage": 1,
+   "meanUnits": 535.3333333333334
+  },
+  "shuffle:development": {
+   "n": 48,
+   "pass": 7,
+   "units": 2703492,
+   "l2Answer": 6,
+   "l2AnswerPass": 5,
+   "budgetStops": 35,
+   "l2Dedup": 4474,
+   "l2Generated": 9762,
+   "l2Consistent": 6,
+   "queueNodes": 3253,
+   "candidates": 145686,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.14583333333333334,
+   "meanUnits": 56322.75
+  },
+  "shuffle:held": {
+   "n": 228,
+   "pass": 72,
+   "units": 11945882,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 149,
+   "l2Dedup": 20560,
+   "l2Generated": 44413,
+   "l2Consistent": 0,
+   "queueNodes": 14159,
+   "candidates": 638797,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 0.3157894736842105,
+   "meanUnits": 52394.21929824561
+  },
+  "shuffle:retained": {
+   "n": 48,
+   "pass": 48,
+   "units": 53556,
+   "l2Answer": 0,
+   "l2AnswerPass": 0,
+   "budgetStops": 0,
+   "l2Dedup": 130,
+   "l2Generated": 381,
+   "l2Consistent": 0,
+   "queueNodes": 48,
+   "candidates": 1311,
+   "fillerInList": 0,
+   "fillerGenerated": 0,
+   "coverage": 1,
+   "meanUnits": 1115.75
+  }
+ },
+ "transitions": [
+  {
+   "seed": 5200,
+   "set": "development",
+   "id": "task-fyzjh4",
+   "kind": "development",
+   "on": {
+    "pass": true,
+    "plan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "s5",
+      1,
+      0
+     ]
+    ],
+    "units": 45457,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64999,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": true,
+    "plan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "ms5_10"
+     ]
+    ],
+    "units": 45457,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 64991,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": true,
+    "plan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "s5",
+      1,
+      0
+     ]
+    ],
+    "units": 46240,
+    "status": "quota",
+    "l2Answer": true
+   }
+  },
+  {
+   "seed": 5201,
+   "set": "development",
+   "id": "task-1ulgkty",
+   "kind": "development",
+   "on": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "s6",
+      2
+     ]
+    ],
+    "units": 37399,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64994,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "ms6_2"
+     ]
+    ],
+    "units": 37399,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 65000,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "s4",
+      1,
+      2
+     ]
+    ],
+    "units": 37857,
+    "status": "quota",
+    "l2Answer": true
+   }
+  },
+  {
+   "seed": 5203,
+   "set": "development",
+   "id": "task-1keq08k",
+   "kind": "development",
+   "on": {
+    "pass": true,
+    "plan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "s6",
+      0
+     ]
+    ],
+    "units": 43331,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64995,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": true,
+    "plan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "ms6_0"
+     ]
+    ],
+    "units": 43331,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 64993,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": true,
+    "plan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "s5",
+      0,
+      0
+     ]
+    ],
+    "units": 43270,
+    "status": "quota",
+    "l2Answer": true
+   }
+  },
+  {
+   "seed": 5205,
+   "set": "development",
+   "id": "task-1t5y3s5",
+   "kind": "development",
+   "on": {
+    "pass": false,
+    "plan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "s7",
+      2
+     ]
+    ],
+    "units": 20454,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64990,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": false,
+    "plan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "ms7_2"
+     ]
+    ],
+    "units": 20454,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 64987,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": false,
+    "plan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "s4",
+      0,
+      2
+     ]
+    ],
+    "units": 16705,
+    "status": "quota",
+    "l2Answer": true
+   }
+  },
+  {
+   "seed": 5210,
+   "set": "development",
+   "id": "task-1alflr7",
+   "kind": "development",
+   "on": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "s5",
+      1,
+      2
+     ]
+    ],
+    "units": 33751,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64999,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "ms5_12"
+     ]
+    ],
+    "units": 33751,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 64996,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": true,
+    "plan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "s5",
+      1,
+      2
+     ]
+    ],
+    "units": 33814,
+    "status": "quota",
+    "l2Answer": true
+   }
+  },
+  {
+   "seed": 5211,
+   "set": "development",
+   "id": "task-1ir9vjr",
+   "kind": "development",
+   "on": {
+    "pass": true,
+    "plan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "s5",
+      1
+     ]
+    ],
+    "units": 40797,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "off": {
+    "pass": false,
+    "plan": null,
+    "units": 64998,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "flat": {
+    "pass": true,
+    "plan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "ms5_1"
+     ]
+    ],
+    "units": 40797,
+    "status": "quota",
+    "l2Answer": true
+   },
+   "filler": {
+    "pass": false,
+    "plan": null,
+    "units": 64997,
+    "status": "budget",
+    "l2Answer": false
+   },
+   "shuffle": {
+    "pass": true,
+    "plan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "s4",
+      1,
+      2
+     ]
+    ],
+    "units": 40613,
+    "status": "quota",
+    "l2Answer": true
+   }
+  }
+ ]
+}

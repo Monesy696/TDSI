@@ -1,0 +1,48 @@
+{
+ "source": "d277e141636cfae79b59571fb50458280e69701e",
+ "node": "v22.23.4",
+ "platform": "linux",
+ "arms": [
+  "D2-F",
+  "D2-E",
+  "D2-A",
+  "D2-R0",
+  "D2-R1",
+  "shared-8",
+  "shared-16"
+ ],
+ "seeds": [
+  5300,
+  5301,
+  5302,
+  5303,
+  5304,
+  5305,
+  5306,
+  5307,
+  5308,
+  5309,
+  5310,
+  5311
+ ],
+ "cap": 15000000,
+ "per": {
+  "z11": 26000,
+  "strings": 300000
+ },
+ "probe": {
+  "z11": 65000,
+  "strings": 300000
+ },
+ "induction": {
+  "z11": 70000,
+  "strings": 300000
+ },
+ "thirdBatchSeedOffset": 23505,
+ "hashes": {
+  "growth.mjs": "d45dce4051f4aa814fdd677f12a790b9d4027ce399e57247db26b0939ec80a11",
+  "../lib/engine.mjs": "cbaa4042a8d7887c1be9a68384f4e2c23a63cab326ada8daf07c46598a33bfb3",
+  "../lib/worlds.mjs": "95b5ab528123419a04978123056ffaa6eff008fbb5c92b3e8a3ce357a9395286",
+  "tasks2.mjs": "bd2ad6ea19acf839999a561e31320eda43e749c8d5577bb40f6eb41d7ec08d71"
+ }
+}

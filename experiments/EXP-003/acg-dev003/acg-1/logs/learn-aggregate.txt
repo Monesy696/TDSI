@@ -1,0 +1,16 @@
+F {"final":2,"b1":2,"used":415928.25,"fam":{"new_parameter":[1,48],"new_composition":[8,60],"heldout_structure":[4,60],"low_shared_control":[11,60]},"frontier":[{"used":0,"held":2},{"used":155917.91666666666,"held":2},{"used":415928.25,"held":2}]}
+E {"final":2.75,"b1":3.4166666666666665,"used":294383.75,"fam":{"new_parameter":[6,48],"new_composition":[23,60],"heldout_structure":[0,60],"low_shared_control":[4,60]},"frontier":[{"used":0,"held":2},{"used":156591.33333333334,"held":3.4166666666666665},{"used":294383.75,"held":2.75}]}
+A {"final":5.416666666666667,"b1":6,"used":382850.9166666667,"fam":{"new_parameter":[45,48],"new_composition":[17,60],"heldout_structure":[0,60],"low_shared_control":[3,60]},"frontier":[{"used":0,"held":2},{"used":159204.58333333334,"held":6},{"used":382850.9166666667,"held":5.416666666666667}]}
+K1 {"final":5.416666666666667,"b1":6,"used":382850.9166666667,"fam":{"new_parameter":[45,48],"new_composition":[17,60],"heldout_structure":[0,60],"low_shared_control":[3,60]},"frontier":[{"used":0,"held":2},{"used":159204.58333333334,"held":6},{"used":382850.9166666667,"held":5.416666666666667}]}
+R0 {"final":5.416666666666667,"b1":6,"used":529495.5,"fam":{"new_parameter":[45,48],"new_composition":[17,60],"heldout_structure":[0,60],"low_shared_control":[3,60]},"frontier":[{"used":0,"held":2},{"used":263328.6666666667,"held":6},{"used":529495.5,"held":5.416666666666667}]}
+R1 {"final":6,"b1":6,"used":527493,"fam":{"new_parameter":[45,48],"new_composition":[25,60],"heldout_structure":[0,60],"low_shared_control":[2,60]},"frontier":[{"used":0,"held":2},{"used":263328.6666666667,"held":6},{"used":527493,"held":6}]}
+R1-first {"final":6,"b1":6,"used":527387.4166666666,"fam":{"new_parameter":[45,48],"new_composition":[25,60],"heldout_structure":[0,60],"low_shared_control":[2,60]},"frontier":[{"used":0,"held":2},{"used":263294.8333333333,"held":6},{"used":527387.4166666666,"held":6}]}
+R1-random {"final":6,"b1":6,"used":527396.1666666666,"fam":{"new_parameter":[45,48],"new_composition":[25,60],"heldout_structure":[0,60],"low_shared_control":[2,60]},"frontier":[{"used":0,"held":2},{"used":263297.75,"held":6},{"used":527396.1666666666,"held":6}]}
+R1 - R0 {"final":0.5833333333333334,"ci":[-0.25,1.5],"sameSets":7,"gained":9,"lost":2,"used":-2002.5}
+R1 - R1-first {"final":0,"ci":[0,0],"sameSets":12,"gained":0,"lost":0,"used":105.58333333333333}
+R1 - R1-random {"final":0,"ci":[0,0],"sameSets":12,"gained":0,"lost":0,"used":96.83333333333333}
+R1-first - R1-random {"final":0,"ci":[0,0],"sameSets":12,"gained":0,"lost":0,"used":-8.75}
+R1 - A {"final":0.5833333333333334,"ci":[-0.25,1.5],"sameSets":7,"gained":9,"lost":2,"used":144642.08333333334}
+R1 - F {"final":4,"ci":[3.33,4.83],"sameSets":0,"gained":61,"lost":13,"used":111564.75}
+R0 - K1 {"final":0,"ci":[0,0],"sameSets":12,"gained":0,"lost":0,"used":146644.58333333334}
+R0 - A {"final":0,"ci":[0,0],"sameSets":12,"gained":0,"lost":0,"used":146644.58333333334}

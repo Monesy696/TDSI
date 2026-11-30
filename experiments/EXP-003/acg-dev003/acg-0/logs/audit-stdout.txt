@@ -1,0 +1,69 @@
+{
+ "allFileHashesOk": true,
+ "negativeControl": {
+  "tamperedSummaryHashDiffers": true
+ },
+ "source": "12ff11570bf0787ab8bfc9c61bf977cd90c16444",
+ "allSourceHashesOk": true,
+ "runs": 432,
+ "fixtures": 12,
+ "duplicateRunKeys": 0,
+ "ledgerAtomicity": true,
+ "probes": 27540,
+ "checkpoints": 1020,
+ "paths": 2524,
+ "rejectedRecorded": 860,
+ "acceptedEntries": 1305,
+ "recursiveEntries": 33,
+ "parentOrderingOk": true,
+ "recursiveProbeEventCount": 6,
+ "recursiveProbeEventsPassed": 5,
+ "recursiveCallsBySet": {
+  "development": 6
+ },
+ "equalCoverageSets": 12,
+ "A260kMeanTraining": 260000.0,
+ "R1_720kMeanTraining": 527493.0,
+ "stops": {
+  "checkpoint_budget": 215,
+  "tasks_complete": 217
+ },
+ "failures": [],
+ "inductionBudgetAborts": 191,
+ "vsArchivedAudit": {
+  "runs": {
+   "archived": 432,
+   "recount": 432
+  },
+  "paths": {
+   "archived": 2524,
+   "recount": 2524
+  },
+  "probes": {
+   "archived": 27540,
+   "recount": 27540
+  },
+  "equalCoverageSets": {
+   "archived": 12,
+   "recount": 12
+  },
+  "rejected": {
+   "archived": 860,
+   "recount": 860
+  },
+  "accepted": {
+   "archived": 1305,
+   "recount": 1305
+  },
+  "recursive": {
+   "archived": 33,
+   "recount": 33
+  }
+ },
+ "vsArchivedAuditOk": true,
+ "environment": {
+  "python": "3.12.11",
+  "node": "v22.23.5"
+ }
+}
+recursiveProbeEvents: [(5200, 'R1', 720000, 'development', True), (5201, 'R1', 720000, 'development', True), (5203, 'R1', 720000, 'development', True), (5205, 'R1', 720000, 'development', False), (5210, 'R1', 720000, 'development', True), (5211, 'R1', 720000, 'development', True)]

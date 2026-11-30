@@ -1,0 +1,802 @@
+{
+  "runs": 432,
+  "paths": 2524,
+  "probes": 27540,
+  "rejected": 860,
+  "accepted": 1305,
+  "recursive": 33,
+  "coldPass": 864,
+  "coldTotal": 8208,
+  "stops": {
+    "checkpoint_budget": 215,
+    "tasks_complete": 217
+  },
+  "byArm": {
+    "random": {
+      "paths": 259,
+      "recursive": 0,
+      "stored": 144,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 334,
+      "probePrimitives": 515,
+      "probePasses": 149
+    },
+    "frequency": {
+      "paths": 264,
+      "recursive": 0,
+      "stored": 144,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 375,
+      "probePrimitives": 598,
+      "probePasses": 171
+    },
+    "F": {
+      "paths": 226,
+      "recursive": 0,
+      "stored": 0,
+      "recursiveUses": 0,
+      "aborts": 0,
+      "probePlans": 268,
+      "probePrimitives": 268,
+      "probePasses": 96
+    },
+    "E": {
+      "paths": 393,
+      "recursive": 0,
+      "stored": 216,
+      "recursiveUses": 0,
+      "aborts": 23,
+      "probePlans": 328,
+      "probePrimitives": 496,
+      "probePasses": 137
+    },
+    "A": {
+      "paths": 286,
+      "recursive": 0,
+      "stored": 192,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 479,
+      "probePrimitives": 862,
+      "probePasses": 233
+    },
+    "R0": {
+      "paths": 270,
+      "recursive": 0,
+      "stored": 144,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 404,
+      "probePrimitives": 655,
+      "probePasses": 185
+    },
+    "R1": {
+      "paths": 270,
+      "recursive": 33,
+      "stored": 129,
+      "recursiveUses": 5,
+      "aborts": 24,
+      "probePlans": 418,
+      "probePrimitives": 682,
+      "probePasses": 192
+    },
+    "K1": {
+      "paths": 286,
+      "recursive": 0,
+      "stored": 192,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 479,
+      "probePrimitives": 862,
+      "probePasses": 233
+    },
+    "raw": {
+      "paths": 270,
+      "recursive": 0,
+      "stored": 144,
+      "recursiveUses": 0,
+      "aborts": 24,
+      "probePlans": 404,
+      "probePrimitives": 655,
+      "probePasses": 185
+    }
+  },
+  "byCondition": {
+    "80000:false:random": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:frequency": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:F": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 959979,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:E": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 959993,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:A": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:R0": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:R1": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:K1": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "80000:false:raw": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 960000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:random": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:frequency": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:F": {
+      "runs": 12,
+      "evaluation": 10560,
+      "probe": 46454193,
+      "training": 3119993,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:E": {
+      "runs": 12,
+      "evaluation": 14146,
+      "probe": 45401360,
+      "training": 3116159,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "260000:false:A": {
+      "runs": 12,
+      "evaluation": 13882,
+      "probe": 43044281,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "260000:false:R0": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:R1": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "260000:false:K1": {
+      "runs": 12,
+      "evaluation": 13882,
+      "probe": 43044281,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "260000:false:raw": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 3120000,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "720000:false:random": {
+      "runs": 12,
+      "evaluation": 12089,
+      "probe": 45833104,
+      "training": 6348376,
+      "acceptedWithPositiveDelta": 58,
+      "acceptedWithNonpositiveDelta": 38,
+      "deltaBits": 824,
+      "oldAvailable": 45,
+      "oldPreserved": 44,
+      "oldGained": 3,
+      "oldLost": 1
+    },
+    "720000:false:frequency": {
+      "runs": 12,
+      "evaluation": 12804,
+      "probe": 45874443,
+      "training": 6348236,
+      "acceptedWithPositiveDelta": 77,
+      "acceptedWithNonpositiveDelta": 19,
+      "deltaBits": 1749,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:F": {
+      "runs": 12,
+      "evaluation": 10560,
+      "probe": 46454193,
+      "training": 4991139,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "720000:false:E": {
+      "runs": 12,
+      "evaluation": 13541,
+      "probe": 45750049,
+      "training": 3532605,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:A": {
+      "runs": 12,
+      "evaluation": 13629,
+      "probe": 44397827,
+      "training": 4594211,
+      "acceptedWithPositiveDelta": 76,
+      "acceptedWithNonpositiveDelta": 20,
+      "deltaBits": 2315,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:R0": {
+      "runs": 12,
+      "evaluation": 13574,
+      "probe": 44458136,
+      "training": 6353946,
+      "acceptedWithPositiveDelta": 76,
+      "acceptedWithNonpositiveDelta": 20,
+      "deltaBits": 2315,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:R1": {
+      "runs": 12,
+      "evaluation": 13981,
+      "probe": 44128495,
+      "training": 6329916,
+      "acceptedWithPositiveDelta": 48,
+      "acceptedWithNonpositiveDelta": 33,
+      "deltaBits": 545,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:K1": {
+      "runs": 12,
+      "evaluation": 13629,
+      "probe": 44397827,
+      "training": 4594211,
+      "acceptedWithPositiveDelta": 76,
+      "acceptedWithNonpositiveDelta": 20,
+      "deltaBits": 2315,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:false:raw": {
+      "runs": 12,
+      "evaluation": 13574,
+      "probe": 44458136,
+      "training": 6353700,
+      "acceptedWithPositiveDelta": 76,
+      "acceptedWithNonpositiveDelta": 20,
+      "deltaBits": 2315,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:random": {
+      "runs": 12,
+      "evaluation": 7590,
+      "probe": 30561710,
+      "training": 3157733,
+      "acceptedWithPositiveDelta": 27,
+      "acceptedWithNonpositiveDelta": 21,
+      "deltaBits": 108,
+      "oldAvailable": 45,
+      "oldPreserved": 42,
+      "oldGained": 2,
+      "oldLost": 3
+    },
+    "720000:true:frequency": {
+      "runs": 12,
+      "evaluation": 7942,
+      "probe": 30513274,
+      "training": 3160618,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 475,
+      "oldAvailable": 45,
+      "oldPreserved": 44,
+      "oldGained": 3,
+      "oldLost": 1
+    },
+    "720000:true:F": {
+      "runs": 12,
+      "evaluation": 7040,
+      "probe": 30969462,
+      "training": 1871015,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 0,
+      "oldLost": 0
+    },
+    "720000:true:E": {
+      "runs": 12,
+      "evaluation": 8932,
+      "probe": 30413265,
+      "training": 1879096,
+      "acceptedWithPositiveDelta": 0,
+      "acceptedWithNonpositiveDelta": 0,
+      "deltaBits": 0,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:A": {
+      "runs": 12,
+      "evaluation": 8701,
+      "probe": 29264506,
+      "training": 1910455,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:R0": {
+      "runs": 12,
+      "evaluation": 8646,
+      "probe": 29304384,
+      "training": 3159944,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:R1": {
+      "runs": 12,
+      "evaluation": 8646,
+      "probe": 29304384,
+      "training": 3159944,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:K1": {
+      "runs": 12,
+      "evaluation": 8701,
+      "probe": 29264506,
+      "training": 1910455,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    },
+    "720000:true:raw": {
+      "runs": 12,
+      "evaluation": 8646,
+      "probe": 29304384,
+      "training": 3159994,
+      "acceptedWithPositiveDelta": 36,
+      "acceptedWithNonpositiveDelta": 12,
+      "deltaBits": 565,
+      "oldAvailable": 45,
+      "oldPreserved": 45,
+      "oldGained": 3,
+      "oldLost": 0
+    }
+  },
+  "examples": {
+    "sampleMismatch": {
+      "seed": 5200,
+      "arm": "random",
+      "cap": 80000,
+      "task": "task-1rv6rnq",
+      "word": [
+        [
+          "A",
+          0
+        ],
+        [
+          "A",
+          2
+        ],
+        [
+          "A",
+          2
+        ],
+        [
+          "D",
+          0
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          4
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "counterexample": {
+        "input": 1,
+        "output": 4,
+        "expected": 3
+      }
+    },
+    "recursive": {
+      "seed": 5200,
+      "cap": 720000,
+      "arm": "R1",
+      "taskSources": [
+        {
+          "task": "task-1ni1td7",
+          "path": 0,
+          "seq": [
+            [
+              "s0",
+              0,
+              1
+            ],
+            [
+              "M",
+              2
+            ]
+          ],
+          "start": 0,
+          "end": 2
+        },
+        {
+          "task": "task-1vz6zpq",
+          "path": 0,
+          "seq": [
+            [
+              "s0",
+              1,
+              0
+            ],
+            [
+              "M",
+              2
+            ]
+          ],
+          "start": 0,
+          "end": 2
+        }
+      ],
+      "schema": "s4",
+      "parents": [
+        "s0"
+      ],
+      "body": [
+        [
+          "s0",
+          "v0",
+          "v1"
+        ],
+        [
+          "M",
+          2
+        ]
+      ],
+      "uses": 0
+    }
+  },
+  "pairedRecursiveEvents": [
+    {
+      "seed": 5200,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-fyzjh4",
+      "kind": "development",
+      "called": [
+        [
+          "s5",
+          1,
+          0
+        ]
+      ],
+      "pass": true,
+      "r0Pass": false
+    },
+    {
+      "seed": 5201,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-1ulgkty",
+      "kind": "development",
+      "called": [
+        [
+          "s6",
+          2
+        ]
+      ],
+      "pass": true,
+      "r0Pass": false
+    },
+    {
+      "seed": 5203,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-1keq08k",
+      "kind": "development",
+      "called": [
+        [
+          "s6",
+          0
+        ]
+      ],
+      "pass": true,
+      "r0Pass": true
+    },
+    {
+      "seed": 5205,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-1t5y3s5",
+      "kind": "development",
+      "called": [
+        [
+          "s7",
+          2
+        ]
+      ],
+      "pass": false,
+      "r0Pass": false
+    },
+    {
+      "seed": 5210,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-1alflr7",
+      "kind": "development",
+      "called": [
+        [
+          "s5",
+          1,
+          2
+        ]
+      ],
+      "pass": true,
+      "r0Pass": false
+    },
+    {
+      "seed": 5211,
+      "arm": "R1",
+      "cap": 720000,
+      "fixed": false,
+      "label": "batch1",
+      "name": "development",
+      "id": "task-1ir9vjr",
+      "kind": "development",
+      "called": [
+        [
+          "s5",
+          1
+        ]
+      ],
+      "pass": true,
+      "r0Pass": false
+    }
+  ],
+  "equalCoverageSets": 12,
+  "inducedBudgetStops": 191,
+  "actualMultiple": 105,
+  "hashedFiles": 12
+}

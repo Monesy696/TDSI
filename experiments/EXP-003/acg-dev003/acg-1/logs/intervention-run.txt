@@ -1,0 +1,218 @@
+{
+ "reproduction": {
+  "matched": 324,
+  "matchedRuns": 12,
+  "total": 324,
+  "mismatches": [],
+  "flatMismatches": [
+   {
+    "seed": 5200,
+    "set": "development",
+    "i": 2,
+    "origUnits": 45457,
+    "newUnits": 45457,
+    "origPlan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "s5",
+      1,
+      0
+     ]
+    ],
+    "newPlan": [
+     [
+      "M",
+      1
+     ],
+     [
+      "ms5_10"
+     ]
+    ]
+   },
+   {
+    "seed": 5201,
+    "set": "development",
+    "i": 3,
+    "origUnits": 37399,
+    "newUnits": 37399,
+    "origPlan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "s6",
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "B",
+      2
+     ],
+     [
+      "ms6_2"
+     ]
+    ]
+   },
+   {
+    "seed": 5203,
+    "set": "development",
+    "i": 3,
+    "origUnits": 43331,
+    "newUnits": 43331,
+    "origPlan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "s6",
+      0
+     ]
+    ],
+    "newPlan": [
+     [
+      "N",
+      0
+     ],
+     [
+      "ms6_0"
+     ]
+    ]
+   },
+   {
+    "seed": 5205,
+    "set": "development",
+    "i": 0,
+    "origUnits": 20454,
+    "newUnits": 20454,
+    "origPlan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "s7",
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "s1",
+      2,
+      2
+     ],
+     [
+      "ms7_2"
+     ]
+    ]
+   },
+   {
+    "seed": 5210,
+    "set": "development",
+    "i": 1,
+    "origUnits": 33751,
+    "newUnits": 33751,
+    "origPlan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "s5",
+      1,
+      2
+     ]
+    ],
+    "newPlan": [
+     [
+      "B",
+      0
+     ],
+     [
+      "ms5_12"
+     ]
+    ]
+   },
+   {
+    "seed": 5211,
+    "set": "development",
+    "i": 0,
+    "origUnits": 40797,
+    "newUnits": 40797,
+    "origPlan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "s5",
+      1
+     ]
+    ],
+    "newPlan": [
+     [
+      "C",
+      1
+     ],
+     [
+      "ms5_1"
+     ]
+    ]
+   }
+  ],
+  "flatMatchedRuns": 6
+ },
+ "totals": {
+  "on": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 1003410.5833333334,
+   "l2Answers": 6
+  },
+  "off": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 2,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 916182.25,
+   "l2Answers": 0
+  },
+  "flat": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 1003410.5833333334,
+   "l2Answers": 6
+  },
+  "filler": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 2,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 956690.75,
+   "l2Answers": 0
+  },
+  "shuffle": {
+   "heldPass": 72,
+   "heldN": 228,
+   "devPass": 7,
+   "retainedPass": 48,
+   "heldUnitsPerRun": 995490.1666666666,
+   "l2Answers": 6
+  }
+ },
+ "transitions": 6
+}
+
+real	0m3.999s
+user	0m4.389s
+sys	0m0.136s
