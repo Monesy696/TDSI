@@ -144,3 +144,5 @@
 - 2026-11-30 13:48 UTC — [OQ0](cycles/DISCOVER-OPEN-QUERY/OQ0-REPORT.md) froze and ran the Mondial support/discrimination assay; SQLite and exhaustive reference agree, replay byte-identical. Joint gate failed: island-via-river had two held-out positive roots, below frozen three; no learner ran. Preserve the gate and register a genuinely different family, not a new split or lowered threshold.
 
 - 2026-11-30 14:10 UTC — [OQ1](cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md) frozen boxed reverse-first nomination test: same complete profiles and workload, different third query, two shared. Replayed byte-for-byte. No evidence acquisition, external tests, or learned capabilities yet.
+
+- 2026-11-30 14:25 UTC — [OQ2-SCOPE](cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md) raw and replay confirm matching opaque, cumulative observation ledger and distinguish complete scoped emptiness from unknown. Frozen requests produced no positive receipt, so the positive branch and actual learning still need a registered comparison.

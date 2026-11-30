@@ -298,6 +298,13 @@
       "report": "cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md",
       "raw_sha256": "ccd8fadae08beb098e58e0ca703363d6fd718498052613c684118ad934710783",
       "next": "Prespecify independently motivated relation family, finite metered probe menu, acquired lower capability, and terminal matching; keep OQ0 failure; no tuning based on nomination ranking."
+    },
+    "oq2_scope": {
+      "phase": "reviewed-ledger-complete-empty-only",
+      "freeze": "460a778ebf031e0849fdd6f881864e52c9fe7d8b",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md",
+      "raw_sha256": "0c4b301aafca60cbbc3d0df1226c35bdca2ec0fc9adb6e8efb07b52644e3cf1d",
+      "next": "Freeze joint strategy run without tuning opportunity; add separately declared positive meter control and complete-scoped forward/reverse terminal. Count behavior, not pairs or opened slots."
     }
   }
 }
