@@ -734,6 +734,13 @@
       "status": "supported-in-declared-linear-scope-ordinary-ties",
       "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
       "negative": "Human-readable same-name conflation yields 10/20 wrong; fixed protocol, no advantage beyond exact algebra."
+    },
+    {
+      "id": "REL-P01-SCOPED-CANCELLATION-LEARNING",
+      "hypothesis": "Actual differential evidence can identify a safe support-reduction rule within an advertised operator family.",
+      "status": "supported-only-in-family-misspecification-failed",
+      "evidence": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "negative": "Hybrid equals all legal teaching inputs but 16 wrong; ordinary same outcome with 2 fewer bytes."
     }
   ]
 }

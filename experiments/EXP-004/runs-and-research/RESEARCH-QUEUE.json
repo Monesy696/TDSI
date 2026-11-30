@@ -628,9 +628,16 @@
     },
     {
       "id": "LEARNED-RELATION-ROBUST-SUPPORT",
+      "status": "reviewed-two-class-plus-counterexample-closed",
+      "priority": 1,
+      "next": "No repeated fit of known teaching-horizon adversary.",
+      "result": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md"
+    },
+    {
+      "id": "EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Find an external small setting with lawful observations distinguishing semantic common-cause cancellation from apparent cancellation under a limited sample; fixed mature conservative and exact relation baselines; preregister genuine conflicting domain or intervention."
+      "next": "Select an external heldout family with real legitimate interface ambiguity; let a checked capability nominate a bounded next scope and test competing ordinary safe exploration. Avoid simply disclosing previous hidden model."
     }
   ]
 }

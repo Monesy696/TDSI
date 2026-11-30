@@ -1,0 +1,14 @@
+# REL-P01: observed duplicate sensitivity licenses only scoped cancellation
+Executed 2026-11-30 UTC on Dot Linux cloud; SQLite 3.53.1, frozen f6ea6d5a704c4f3599ab38c843452effb31ec446. [Preregistered comparison](P01-REGISTRATION.md). Actual SQLite paths, authored values and conditions; no external database benchmark. After two legal numeric observations an isolated process commits a scoped executable aggregate-difference policy; the separately launched evaluator sees its committed program, A/B and a disjointness bit, never K or correctness feedback. An independent script computes both full sources using real SQL and K, against a new in-memory connection.
+
+| Engine masked from learner | Active (exact / wrong / refuse) | Exact ordinary | Ambiguous fixed | Unsafe unconditional SUM |
+|---|---:|---:|---:|---:|
+| SUM | 48 / 0 / 0 | 48 / 0 / 0 | 0 / 0 / 48 | 48 / 0 / 0 |
+| SUM DISTINCT | 24 / 0 / 24 | 24 / 0 / 24 | 0 / 0 / 48 | 16 / 32 / 0 |
+| SUM + count≥4 | 32 / 16 / 0 | 32 / 16 / 0 | 0 / 0 / 48 | 32 / 16 / 0 |
+
+The first observation is identical. Active chooses [3,3,3] for largest numeric separation and pays 74 B across both observations; ordinary chooses shorter [1,1] with exactly the same discrimination and pays 72 B. Both store 47 B. Captured 1,129 B terminal bag inputs+certificates, missing certificate origin cost: no conclusion about total protocol savings. For DISTINCT the 24 disjoint-certified pairs work; the overlapping pairs are denied, not tested as safe. All trained operators work within the two-class family; the active selection is actually weaker on purchase cost here.
+
+Identification is only relative to the candidate model family. For every permitted teach input count≤3, SUM and the hybrid produce exactly equal values (so *any* deterministic or adaptive learner restricted to these queries sees the same transcript on them). On terminal cases with asymmetric multiplicity, 16 differences provably change. Even independent evidence that K has no overlap does not certify linearity: there were 8 wrong disjoint and 8 wrong overlapping calls. A new legal query horizon or a separately verified operator contract is necessary to authorize that extrapolation. This is not a missing random seed problem. Do not tailor another round just to catch this known count threshold or claim the two-class learner is safe on new operator families.
+
+From p01: `timeout 90s python trial.py >primary.json` and `timeout 90s python audit.py primary.json`, LC_ALL=C/PYTHONHASHSEED=0, 512MiB wrapper AS. [Raw](p01/results/primary.json.xz.b64), [independent recomputation](p01/results/audit.json), [checksums](p01/results/sha256.txt). 6,663 B raw and detached replay identical SHA-256 429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167; wall 0.678/0.567s, audit 0.027s. No E5, no new resources.

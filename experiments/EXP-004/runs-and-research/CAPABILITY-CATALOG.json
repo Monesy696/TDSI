@@ -871,6 +871,21 @@
       ],
       "cost": "157 B new shared prefix, 516 B historical reuse; 88+269 B authored event envelopes",
       "confirmed": false
+    },
+    {
+      "id": "REL-P01-SQLITE-AGGREGATE-SUPPORT-DIFFERENCE",
+      "level": "E1",
+      "status": "development-pass-with-model-precondition",
+      "origin": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+      "applicability": "Declared small integer SUM / SUM DISTINCT family, disjointness certificate mandatory for DISTINCT.",
+      "trace": [
+        "Selected actual duplicate probe",
+        "Committed explicit typed operator and invoked with hidden shared bag excluded",
+        "Failure on authored out-of-family hybrid remains recorded"
+      ],
+      "cost": "74 B learner query wire, 47 B committed snapshot, ordinary 72 B",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

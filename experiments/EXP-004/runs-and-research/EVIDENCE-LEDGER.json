@@ -1054,6 +1054,14 @@
       "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
       "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
       "raw_sha256": "22a2ca7aac16796886cbd95b6ec943da53e3617f7bc00ae0fd006beb9a2943a1"
+    },
+    {
+      "run": "REL-P01",
+      "status": "reviewed-scoped-operator-identification-and-model-counterexample",
+      "judgment": "SUM 48 exact; DISTINCT 24 exact and 24 denied, hybrid 16 wrong; ordinary exact same outcomes at 72 vs 74 B.",
+      "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+      "report": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "raw_sha256": "429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167"
     }
   ]
 }

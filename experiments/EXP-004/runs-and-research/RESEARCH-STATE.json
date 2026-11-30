@@ -574,5 +574,18 @@
       "source_bytes": 157,
       "next": "Consider blind identification of what typed relation is reusable, using actual non-degenerate lawful evidence; no additional declared linear cancellation repetitions."
     }
+  },
+  "learned_relation_robust_support": {
+    "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+    "report": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+    "phase": "reviewed-model-relative-identification-line-closed",
+    "raw_sha256": "429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167",
+    "correct_bag": 48,
+    "correct_distinct": 24,
+    "distinct_refused": 24,
+    "hybrid_wrong": 16,
+    "active_bytes": 74,
+    "ordinary_bytes": 72,
+    "next": "Find a genuinely new axis: a previously archived independent task family and safe adaptive contract extension, not fitting the disclosed count threshold."
   }
 }
