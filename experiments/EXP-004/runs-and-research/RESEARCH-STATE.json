@@ -327,5 +327,12 @@
       "raw_sha256": "b80bebf5ad484f0bd3b99f2ed68316305ae0b22a1a0fff817949436ae687873b",
       "next": "Retire binary header mapping fixture; pick compound unknown semantic role family and a meaningful probe-selection contrast."
     }
+  },
+  "compound_semantic_bike": {
+    "phase": "source-verified-no-learner-or-terminal",
+    "freeze": "74c1a0956a9a95abbb6f4c6c93069e5329976cf4",
+    "report": "cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md",
+    "raw_sha256": "8efc2db99bb266a9afcdc10f41940c850cc6cf2d64ec3a0b51abe279db882ffe",
+    "next": "Freeze actual multi-role / cross-grain experiment with conventional exact information-value baseline and missing hour negative. Avoid more source tooling."
   }
 }

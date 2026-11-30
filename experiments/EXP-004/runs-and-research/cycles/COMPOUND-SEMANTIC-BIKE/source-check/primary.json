@@ -1,0 +1,59 @@
+{
+  "additive_count_errors": {
+    "day.csv": 0,
+    "hour.csv": 0
+  },
+  "calendar_scope_by_year": {
+    "2011": {
+      "days": 365,
+      "hours": 8645
+    },
+    "2012": {
+      "days": 366,
+      "hours": 8734
+    }
+  },
+  "civil_calendar_disagreements": {
+    "day.csv": {
+      "calendar_disagreements": 0,
+      "weekday_encoding_disagreements": 0
+    },
+    "hour.csv": {
+      "calendar_disagreements": 0,
+      "weekday_encoding_disagreements": 0
+    }
+  },
+  "cross_grain_daily_disagreements": {
+    "casual": 0,
+    "cnt": 0,
+    "registered": 0
+  },
+  "hour_key_scope": {
+    "days_with_missing_clock_rows": 76,
+    "duplicate_date_hour_rows": 0,
+    "reported_hours_per_day": {
+      "1": 1,
+      "8": 1,
+      "11": 1,
+      "12": 1,
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "22": 6,
+      "23": 62,
+      "24": 655
+    }
+  },
+  "learning_runs": 0,
+  "member_sha256": {
+    "Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+    "day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+    "hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+  },
+  "scope": {
+    "2011": "source accessibility only; intended development and legal observation domains",
+    "2012": "source accessibility only; reserve terminal tasks and budget registration before construction"
+  },
+  "terminal_queries": 0,
+  "zip_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+}

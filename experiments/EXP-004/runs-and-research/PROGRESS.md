@@ -152,3 +152,5 @@
 - 2026-11-30 15:03 UTC — [SRG01](cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md) used an actual metered Git header-role witness on Flask to form two exact external behaviors, tested on 20 unseen merge roots in each mirrored adapter. Both candidate and ordinary exact filter score 40/40 each at cost one; no receipt refuses, swapped role always wrong. Detached replay exact; independent audit 400 outcomes.
 
 - 2026-11-30 15:15 UTC — [SRG02](cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md): carry the previously fitted callable across Flask 3.1.0 → 3.1.1 to locate first introduction; 66/66 and 2/2 prior checks. Call-cut denies all new while keeping lower, revoked scope stops both. Stable reuse saves one observation vs relearn, ordinary also saves one. Raw and independent 660-result audit archived.
+
+- 2026-11-30 15:31 UTC — [Bike source qualification](cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md) registered and replayed: per-day additive reconciliation holds; 76 dates have incomplete hourly rows. This is a new real source and informative negative scope for the next compound role experiment, not training or terminal results yet.
