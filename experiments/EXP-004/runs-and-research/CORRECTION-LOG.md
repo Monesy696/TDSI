@@ -48,3 +48,6 @@
 
 ## CART-P02 source witness and runner name
 A command-name preflight observed that the original cold-only count witness did not exist as an exact SCAN row. Recorded and froze an eligible equivalent count projection. The locally frozen first invocation then failed due to two runners both loaded as run; initial stderr preserved, loader corrected before any learner or evaluation. [Details](cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REGISTRATION.md).
+
+## ZIP-P01 sequencing qualification
+Internal CRC/scope preceded the subsequent purchases; the independent native archive comparison occurred in the final audit, not before purchase. Report now separates the two. No modification of frozen code or data, no rerun. [Qualification](cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md#ordering-qualification).
