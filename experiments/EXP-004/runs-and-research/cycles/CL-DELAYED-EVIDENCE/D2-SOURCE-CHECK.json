@@ -1,0 +1,33 @@
+{
+  "repo": "https://github.com/pallets/click",
+  "tag": "8.1.8",
+  "tag_object": "d4ecb8a89a52ad3faacf3f1c65065d08c1d11c14",
+  "commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "tree": "48a3e9893840b8ad002fc31b14be47a31dfd96ed",
+  "ordering": "C-locale lexicographic complete rev-list --parents with native parent order",
+  "full_history": true,
+  "source_graph_sha256": "f93537462908ae70a093673fc2878d999f87ea5e524f6e82187af71780b5f570",
+  "commits": 2375,
+  "edges": 3167,
+  "roots": 1,
+  "split_salt": "D2-20261130-click-split-v1:",
+  "counts_per_split": [
+    780,
+    790,
+    805
+  ],
+  "two_parent_anchor_counts": [
+    266,
+    249,
+    278
+  ],
+  "manifest_sha256": "36da8de1a2a48359a41c9fb036169983c65df023aee104c49874dcaf7ac8a759",
+  "settled_G01_lower": {
+    "contract": "lower/v1",
+    "form": "reach",
+    "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+  },
+  "lower_snapshot_sha256": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+  "terminal_oracle_calls": 0,
+  "learning_runs": 0
+}

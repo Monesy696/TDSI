@@ -245,6 +245,12 @@
         "audit.json": "6951543c31531dc24b800f854807db1e6543f38ccca7f7d2f27e9cf84d950316",
         "regression.json": "58ec21bc8095e007149488424e1bfadf66ba81e4ddef0dba75b57762669ca8a7"
       }
+    },
+    "replication": {
+      "phase": "external-source-accessioned-no-oracle-or-learning",
+      "accession": "cycles/CL-DELAYED-EVIDENCE/D2-ACCESSION.md",
+      "source": "934813e4d421071a1b3db3973c02fe2721359a6e",
+      "next": "Freeze untouched D2 native oracle/worker adapter, same policy and budget, then run and independently analyze."
     }
   }
 }
