@@ -551,10 +551,10 @@
     },
     {
       "id": "REAL-COMPOSITION-CONNECTION",
-      "status": "GT-P00-source-ready-learn-next",
+      "status": "P01-reviewed-negative-scope-correction-next",
       "priority": 1,
-      "next": "Actual metered service-day learning and independent connection contract composition",
-      "result": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md"
+      "next": "Versioned coverage proofs plus actual lawful reuse versus ordinary exact; distinct dates/release. Preserve failures.",
+      "result": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md"
     }
   ]
 }

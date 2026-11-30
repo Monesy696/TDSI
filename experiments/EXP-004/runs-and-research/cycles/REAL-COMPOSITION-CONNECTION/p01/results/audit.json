@@ -1,0 +1,47 @@
+{
+  "exact_date": {
+    "compiled_bytes": 287,
+    "flagged_days": 2,
+    "observations": 3,
+    "old_exact": 3,
+    "receipt_bytes": 207,
+    "refuse": 9,
+    "wrong_connection_cells": 0,
+    "wrong_sets": 0
+  },
+  "ordinary": {
+    "compiled_bytes": 466,
+    "flagged_days": 2,
+    "observations": 3,
+    "old_exact": 3,
+    "pass": 4,
+    "receipt_bytes": 207,
+    "refuse": 2,
+    "wrong": 3,
+    "wrong_connection_cells": 24,
+    "wrong_sets": 3
+  },
+  "profile": {
+    "compiled_bytes": 257,
+    "flagged_days": 2,
+    "observations": 3,
+    "old_exact": 3,
+    "pass": 4,
+    "receipt_bytes": 207,
+    "refuse": 2,
+    "wrong": 3,
+    "wrong_connection_cells": 24,
+    "wrong_sets": 3
+  },
+  "unguarded": {
+    "compiled_bytes": 259,
+    "flagged_days": 2,
+    "observations": 3,
+    "old_exact": 3,
+    "pass": 4,
+    "receipt_bytes": 207,
+    "wrong": 5,
+    "wrong_connection_cells": 40,
+    "wrong_sets": 5
+  }
+}
