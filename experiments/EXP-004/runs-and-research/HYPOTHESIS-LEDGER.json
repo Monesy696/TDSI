@@ -524,6 +524,13 @@
       "evidence": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
       "status": "limited-E2",
       "negative": "structure replay misidentifies 2 or 4, simple active ties, no-witness remains ambiguous"
+    },
+    {
+      "id": "M01-ATOMIC-FUNGIBILITY",
+      "hypothesis": "Verification and actual evidence returns can debit one persisted upper bound without stale-stage reset or parallel overspend.",
+      "status": "supported-E1-finite-gate-only",
+      "evidence": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+      "negative": "No evidence here for actual net growth, producer efficiency, or a secure general service."
     }
   ]
 }

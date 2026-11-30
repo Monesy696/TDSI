@@ -192,8 +192,14 @@
     "host_children_measure": "partial as proven by benign control"
   },
   "shared_observation": {
-    "phase": "gate-registered-not-run",
-    "registration": "cycles/CL-SHARED-OBSERVATION/PREREG-BROKER.md",
-    "next": "Run primary + clean replay before choosing actual growth contract."
+    "phase": "passed-finite-gate-controls-E1",
+    "freeze": "fff20995595d6e8b8fb292ca658315c73e57d3f1",
+    "report": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+    "data_sha256": {
+      "audit.json": "9a84f563444468710a4829f598a5083c69cb8943fc9f433df6366ce104fa0c80",
+      "primary.json": "c443f56c791215c8c994697a3eb41355d0d286d1eb079a60a85696def1007c98",
+      "replay.json": "ea7cb47d9edab959dd905cac8e24a5c9439c9935177a940e745ca46f5c788ab2"
+    },
+    "next": "Freeze authentic source and independent held-out capability on this gate. No new capability measured in M01."
   }
 }

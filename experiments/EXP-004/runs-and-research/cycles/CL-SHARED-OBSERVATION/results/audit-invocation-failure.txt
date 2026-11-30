@@ -1,0 +1,3 @@
+The initial shell wrapper passed only its first argument; the archived raw runs both exited 0. The audit command itself was mistakenly invoked without its two input paths and failed before reading any data:
+ValueError: not enough values to unpack (expected 2, got 0)
+No frozen source was changed and neither raw run was repeated; the audit was reissued with both explicit paths.

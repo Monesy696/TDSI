@@ -1,0 +1,47 @@
+{
+  "contended": {
+    "accepted_records": {
+      "full": 16,
+      "learn": 4
+    },
+    "by_epoch": {
+      "1": 20,
+      "2": 0
+    },
+    "status_counts": {
+      "epoch-cap": 4,
+      "ok": 5
+    }
+  },
+  "delta": {
+    "accepted_records": {
+      "delta": 8,
+      "learn": 4
+    },
+    "by_epoch": {
+      "1": 6,
+      "2": 6
+    },
+    "status_counts": {
+      "interrupted": 1,
+      "ok": 6
+    }
+  },
+  "full": {
+    "accepted_records": {
+      "full": 32,
+      "learn": 3
+    },
+    "by_epoch": {
+      "1": 18,
+      "2": 17
+    },
+    "status_counts": {
+      "already-issued": 2,
+      "menu": 1,
+      "ok": 5,
+      "total-cap": 1,
+      "version": 2
+    }
+  }
+}

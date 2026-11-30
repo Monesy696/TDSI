@@ -709,6 +709,14 @@
       "report": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
       "scope": "simulated declared identity contracts on actual source; positive only with legal witnesses",
       "ordinary": "partitions match"
+    },
+    {
+      "run": "CL-SHARED-OBSERVATION-M01",
+      "status": "reviewed",
+      "judgment": "E1 finite gate control only",
+      "freeze": "fff20995595d6e8b8fb292ca658315c73e57d3f1",
+      "report": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+      "scope": "authored source, no new ability"
     }
   ]
 }

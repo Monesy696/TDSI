@@ -116,3 +116,7 @@
 ## CL 阶段复核
 
 七批双原始记录哈希和主要结果一致。核验了发布成本归属和资源统计口径。 [记录](review/CL-EVIDENCE-SYNTHESIS/REPORT.md)。
+
+## M01 · 实际共用授权记录账
+
+同一事务账本对发布和教学记录扣款；全局耗尽、阶段并发竞争、回滚、重复及越权菜单全部按预注册拒绝。仅计量门通过，未测新能力。[报告](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。

@@ -85,3 +85,5 @@
 ## I01 · 结构正确不保证语义绑定
 
 分开可执行能力、合法语义证据与真正市场/系统权限。I01 普通强信息对照同结果；未做预算再投入。 [报告](cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md)。
+
+- M01 事务门（E1）：发布及教学的实际记录同账并发、回滚、跨阶段断言通过；尚无新能力结论。[实测](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。

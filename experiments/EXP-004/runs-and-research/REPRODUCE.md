@@ -100,3 +100,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C25: [Chinook disambiguation](cycles/C25-chinook-questions/REPRODUCE.md).
 
 - CL-DEV-001 continuous: [same-snapshot four arms and change scopes](cycles/CL-DEV-001-CONTINUOUS/REPRODUCE.md).
+
+- [M01 同账门控双跑及独立复算](cycles/CL-SHARED-OBSERVATION/REPRODUCE-METER.md)，不是能力确认。
