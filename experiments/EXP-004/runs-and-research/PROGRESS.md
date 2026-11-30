@@ -214,3 +214,6 @@
 
 ## XA-P01：七份原始归档的跨轮复核
 [配对原账和独立反审计](cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md)。D1/D2 的 28 条决策轨迹、通过合同集合逐条一致，支持语义迁移而非独立经济复验；GT 同为两次观察，复用并再投确实形成新合成能力，但 195,473 vs 736 B，不是带宽节省，普通缓存等价。
+
+## BYTE-P01：跨期实长字节经济
+[四臂实跑与 SQLite/穷举复算](cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md)。40 条轨迹：540 B 候选10/普通12；650 B 四臂14。预留只改变阶段内的购买先后；旧回执 c 没有人读，不记撤销成功。

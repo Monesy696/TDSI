@@ -685,6 +685,13 @@
       "status": "conditionally-supported-ordinary-tie",
       "evidence": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
       "negative": "Stale answers cannot confer new ability. First valid observation cannot justify universal composition; 10 wrong under sign-selective service."
+    },
+    {
+      "id": "BYTE-P01-EARLY-RESERVE",
+      "hypothesis": "A bounded fixed-price priority for expiring complementary evidence improves results in a new budget economy.",
+      "status": "no-growth-effect-in-this-economic-design",
+      "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
+      "negative": "Priority changed order not holdings. Fully matched ordinary exact dominates under tighter cap. Stale c not exposed."
     }
   ]
 }

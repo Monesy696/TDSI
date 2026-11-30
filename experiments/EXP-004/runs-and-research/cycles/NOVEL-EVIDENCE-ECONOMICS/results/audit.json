@@ -1,0 +1,206 @@
+{
+  "aggregate": {
+    "540/bayes": {
+      "bytes": [
+        425,
+        425,
+        425,
+        425,
+        425
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "perfect": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "stale": 3,
+      "sum": 12,
+      "worst": 3
+    },
+    "540/no-reserve": {
+      "bytes": [
+        413,
+        514,
+        491,
+        413,
+        491
+      ],
+      "expired": 0,
+      "nominal": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "perfect": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "stale": 3,
+      "sum": 10,
+      "worst": 2
+    },
+    "540/reserve": {
+      "bytes": [
+        413,
+        514,
+        491,
+        413,
+        491
+      ],
+      "expired": 0,
+      "nominal": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "perfect": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "stale": 3,
+      "sum": 10,
+      "worst": 2
+    },
+    "540/robust": {
+      "bytes": [
+        425,
+        425,
+        425,
+        425,
+        425
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "perfect": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "stale": 3,
+      "sum": 12,
+      "worst": 3
+    },
+    "650/bayes": {
+      "bytes": [
+        547,
+        648,
+        648,
+        547,
+        648
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "perfect": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "stale": 4,
+      "sum": 14,
+      "worst": 3
+    },
+    "650/no-reserve": {
+      "bytes": [
+        547,
+        648,
+        648,
+        547,
+        648
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "perfect": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "stale": 4,
+      "sum": 14,
+      "worst": 3
+    },
+    "650/reserve": {
+      "bytes": [
+        547,
+        648,
+        648,
+        547,
+        648
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "perfect": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "stale": 4,
+      "sum": 14,
+      "worst": 3
+    },
+    "650/robust": {
+      "bytes": [
+        547,
+        648,
+        648,
+        547,
+        648
+      ],
+      "expired": 0,
+      "nominal": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "perfect": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "stale": 4,
+      "sum": 14,
+      "worst": 3
+    }
+  },
+  "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7",
+  "status": "PASS"
+}

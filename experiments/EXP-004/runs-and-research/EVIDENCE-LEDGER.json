@@ -990,6 +990,14 @@
       "freeze": "6f0787ae97edad05f7ae09eeb6a1947689b22e93",
       "report": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md",
       "raw_sha256": "a1a2b3d427f735294a91c374997523c390013b62ffba94c97e0e9180b7c42d3d"
+    },
+    {
+      "run": "BYTE-P01",
+      "status": "reviewed-new-economic-test-ordinary-ahead",
+      "judgment": "40 real isolated protocol trajectories, reserve vs no reserve same contract sets, strong ordinary 12 vs candidate 10 at 540B, tie 14 at 650B. Stale c never bought; control not exposed.",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
+      "freeze": "e4f7c1eecbe062ceaf1e86d6455f5b38a2098cbf",
+      "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7"
     }
   ]
 }

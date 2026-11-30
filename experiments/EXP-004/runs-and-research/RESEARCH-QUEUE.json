@@ -594,8 +594,9 @@
     {
       "id": "NOVEL-EVIDENCE-ECONOMICS",
       "priority": 1,
-      "status": "candidate-new-question",
-      "next": "Choose a genuine new event-economic causal design: either independent real arrival/expiry or documented trace-controlled variation with legal packet bytes, repeated channel rules and equal total costs; exact strong planner must be able to wait/keep partial evidence. Compare plateau/loss and inspect when hard reserve or adaptable exploration helps on horizons not just seen D1/D2."
+      "status": "BYTE-P01-reviewed",
+      "next": "Separate new exposure-sharpened design: fixed phase-0 choice exclusion, independently exact fixed total bytes, explicit action coverage precondition before terminal efficacy, comparable strong robust planning. Keep P01 raw results.",
+      "result": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md"
     }
   ]
 }
