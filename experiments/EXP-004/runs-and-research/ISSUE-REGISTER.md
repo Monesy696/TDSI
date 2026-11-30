@@ -81,3 +81,8 @@ v0 旧终评仅覆盖正例，v1/v2 才有正反；训练与终评仅根锚点�
 ## I01 · 结构正确不保证语义绑定
 
 键/版本字节不等于外部身份授权；F01 实际正确保留，I01 暴露另一类无法靠唯一性复查解决的边界。 [报告](cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md)。
+
+
+## CL 阶段复核
+
+两个普通子任务合计自计约 248 ms，但外层读数只有 2–5 ms；历史物理读数必须限为部分。终评与逻辑配额不变。 [记录](review/CL-EVIDENCE-SYNTHESIS/REPORT.md)。

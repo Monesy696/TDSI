@@ -21,7 +21,7 @@
     "policy_count": 4,
     "cap_per_path": 2
   },
-  "next": "退休航班夹具。提升可证伪性：以可审计真实代理预算定义核验/观测同一计量单位，或推进对新关系表示的动态依赖撤回。先查最新主研究室文档。",
+  "next": "用真实可花费的同一条授权观测账本做新的因果闭环：发布核验与上层新证据都由事务服务扣款，普通强对照加入不再投入。CPU 按可测范围分报。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "Same valid data bytes still permit two independent hidden identity flips. Two paid witnesses repair; unavailable witness yields correct abstention; ordinary matches.",
@@ -183,5 +183,12 @@
       "natural_flight_subjects_per_stage": 64,
       "actual_clock_collision_probes": 6
     }
+  },
+  "measurement_review": {
+    "result": "review/CL-EVIDENCE-SYNTHESIS/REPORT.md",
+    "freeze": "04d9fa809ba6f24959dfd3b1e94d574d5213ec18",
+    "archival_cycle_count": 7,
+    "native_group_accounting": "not-available-in-exposed-environment",
+    "host_children_measure": "partial as proven by benign control"
   }
 }

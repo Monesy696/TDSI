@@ -111,3 +111,8 @@
 ## I01 · 结构正确不保证语义绑定
 
 同源完整键在模拟语义变更下仍可错，合法两次真正见证才复原 64/64 与 63/63；不能区分时隔离四个输出。 [报告](cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md)。
+
+
+## CL 阶段复核
+
+七批双原始记录哈希和主要结果一致。核验了发布成本归属和资源统计口径。 [记录](review/CL-EVIDENCE-SYNTHESIS/REPORT.md)。
