@@ -587,6 +587,13 @@
       "status": "limited-supported-if-available",
       "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
       "negative": "Calendar withheld leaves same capability outcomes but exact spends one extra observation."
+    },
+    {
+      "id": "CSB2-GAP-REPLAY-VS-ORDINARY",
+      "hypothesis": "Persisted partial role can route spend to a new complementary witness after reopen.",
+      "status": "supported-within-candidate-relative-advantage-null",
+      "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "negative": "Ordinary raw-ledger restart ties with fewer VM steps and bytes; withheld receipt favors fallback."
     }
   ]
 }

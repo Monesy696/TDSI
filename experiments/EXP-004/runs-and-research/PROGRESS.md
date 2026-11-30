@@ -156,3 +156,5 @@
 - 2026-11-30 15:31 UTC — [Bike source qualification](cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md) registered and replayed: per-day additive reconciliation holds; 76 dates have incomplete hourly rows. This is a new real source and informative negative scope for the next compound role experiment, not training or terminal results yet.
 
 - 2026-11-30 15:46 UTC — [CSB1](cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md): observed 2 vs 1 new contracts for exact planning vs myopic at common 2-credit cap, 1 vs 1 under withheld role with extra exact cost. All 366 old totals correct; three genuinely missing hour signals preserved as unknown, no wrong answer, independent replay and raw recomputation.
+
+- 2026-11-30 16:00 UTC — [CSB2](cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md): complete strategies avoid actual duplicate calendar revalidation and purchase complementary role, 2 verified new behaviors vs cold 0; both preserve old. Ordinary ties under changes and withholding, with lower VM/File measures. Exact replay and independent audit of 802 references. Close this fixture.

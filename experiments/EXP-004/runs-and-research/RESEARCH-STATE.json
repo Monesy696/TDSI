@@ -340,6 +340,13 @@
       "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
       "primary_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199",
       "next": "Meaningful autonomous role choice/versioned evidence test against exact ordinary; no more purposive myopic vs oracle reruns."
+    },
+    "csb2": {
+      "phase": "reviewed-limited-E2-ordinary-tie-lower-measured-cost",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "primary_sha256": "727d1f12d252d2d21ca6286f71a613608eaebcc69f9ea55916f43dd67ea4409c",
+      "next": "Close bike fixture; choose independently scoped test of uncertain evidence value or separately bounded problem-space growth."
     }
   }
 }

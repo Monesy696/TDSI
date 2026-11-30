@@ -619,6 +619,20 @@
       },
       "boundary": "one UCI cohort, known supplied coarse grammar and authored alias and economics, no independent researcher confirmation",
       "confirmed": false
+    },
+    {
+      "id": "CSB2-ROLE-RESTART-AGGREGATES",
+      "level": "limited E2",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "lineage": [
+        "actual CSB1 fit",
+        "role ledger restart",
+        "complementary role instead of repeating calendar",
+        "independent code scored genuine new weekday and ISO-week contracts"
+      ],
+      "boundary": "one 2012 UCI corpus with authored release regimes, special index not needed, no external human confirmation",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

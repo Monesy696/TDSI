@@ -822,6 +822,14 @@
       "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
       "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
       "raw_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199"
+    },
+    {
+      "run": "CSB2",
+      "status": "reviewed",
+      "judgment": "limited E2; actual restart, both full arms 2/0/1/0, ordinary lower VM/bytes; cold duplicate evidence",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "raw_sha256": "727d1f12d252d2d21ca6286f71a613608eaebcc69f9ea55916f43dd67ea4409c"
     }
   ]
 }

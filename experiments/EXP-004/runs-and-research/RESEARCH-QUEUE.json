@@ -524,9 +524,9 @@
     {
       "id": "COMPOUND-SEMANTIC-BIKE",
       "priority": 1,
-      "status": "CSB1-reviewed",
-      "result": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
-      "next": "Test durable/stateful semantic role with ordinary exact search and changed scope/arrival; avoid same authored comparison."
+      "status": "CSB2-reviewed-closed",
+      "result": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "next": "Switch corpus and mechanism; no more fixed bike role schedules."
     }
   ]
 }
