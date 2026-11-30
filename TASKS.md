@@ -8,6 +8,8 @@
 
 ## 当前总任务 · EXP-004 / TIRP
 
+2026-11-30 阶段检查：[C02–C08进度与概念纠偏](experiments/EXP-004/C02-C08-CONCEPT-REVIEW.md)；[固定进度](https://github.com/Monesy696/TDSI/blob/24855659a970ec177b7ea5933ddc453218aba022/experiments/EXP-004/runs-and-research/PROGRESS.md)。W00部分链路、W02–04/06/07局部诊断及公开数据锚点已实测，不等于各工作包完成。重点由孤立机制转向真实多阶段能力形成、双向信任、MRA与可追溯成长，保留自主选题及科学门槛。执行分支状态索引仍需更新至C08；完整测量门和正式确认未通过。
+
 [总计划](experiments/EXP-004/MASTER-PLAN.md) · [12包机制矩阵](experiments/EXP-004/MECHANISM-MATRIX.md) · [完整性与纠错协议](experiments/EXP-004/INTEGRITY-PROTOCOL.md) · [初始机器账本](experiments/EXP-004/MECHANISM-LEDGER.json)。已发布，小荔枝已提交 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 进行中草稿；[阶段检查](experiments/EXP-004/W00-C01-PROGRESS-REVIEW.md)。下列为新工作包的发布状态，不抹去历史实验。可在范围内连续执行、逐阶段提交；门槛是可识别和可信，不要求先获胜。
 
 | 工作包 | 优先级 | 状态 | 研究方向 |
