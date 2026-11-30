@@ -210,14 +210,28 @@
     {
       "id": "LOCAL-NODE-REVISION",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "同一外部增删事实下，成熟节点能否局部修改、精确保留不失效的已有关系并供后续调用？",
       "controls": [
         "同闭包异支持成对反例；普通有向受影响源重算",
         "区分陈旧正报、无差别拒绝与正确部分保留",
         "实际持久化/读写/版本/调用和后续独立判定"
       ],
-      "prior": "cycles/C11-persistent-node/CYCLE-REPORT.md"
+      "prior": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "result": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "next": "使用普通局部修复索引；这里没有新增能力或独有优势，不反复调删边。"
+    },
+    {
+      "id": "USE-DRIVEN-NODE-LEARNING",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "实际旧节点调用能否驱动收集合法的新证据，并使同一系统在固定外部合同下学到下一项独立可调用能力？",
+      "controls": [
+        "预先规定新能力合同，评分独立，不把调用计数或改版本当成长",
+        "等权限、等成本普通主动学习；同证据复算与隔离重启",
+        "保留有界非即时收益探索，不同时引入潜伏唤醒"
+      ],
+      "prior": "cycles/C12-local-revision/CYCLE-REPORT.md"
     }
   ]
 }

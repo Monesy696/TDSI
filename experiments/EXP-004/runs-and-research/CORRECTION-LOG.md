@@ -12,3 +12,5 @@
 - C05-A01 平坦拟合尚未按终评规范排序即提交，严格检查报错，没有可用结果。C05-A02 修复规范序列化并重新冻结/运行，原 traceback 保留。详见 [修复登记](cycles/C05-two-stage/REGISTRATION-A02.md)。
 
 - C09 descriptive only: an early posthoc assertion confused use of both action types with novelty. Tabulated actual new-at-B3 subset separately with no execution or scoring changes.
+
+- C12-A01: First audit compared host-only acquisition cost counters as if they were mounted state. Fork pair counts differ (22 and 19) while actual Boolean snapshots, revision and final traces match. Kept original traceback; corrected audit reapplied only to the same two intact executions. No outcome definition or learner changed.

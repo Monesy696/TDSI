@@ -78,7 +78,10 @@ def analyse(a,b):
         x,y=(worlds[stem+suffix] for suffix in ("x","y"))
         assert x["expected"]!=y["expected"] and x["calls"]==y["calls"] and x["event"]==y["event"]
         for arm in ("stale","refuse"):
-            assert x["arms"][arm]==y["arms"][arm], "Boolean-only states distinguish worlds"
+            lhs,rhs=x["arms"][arm],y["arms"][arm]
+            assert blob(lhs["build"]["node"])==blob(rhs["build"]["node"])
+            for key in ("sha","bytes_written","revision","terminal"):
+                assert lhs[key]==rhs[key], (stem,arm,key)
     return dict(methods={k:dict(v) for k,v in stats.items()},per_world=details,
                 replay_worlds_equal=True,external_confirmation=False)
 

@@ -68,3 +68,5 @@ Use frozen revision in C10 report. Set R to the cycle directory; run `set -o pip
 
 ## C11 callable DAG node
 Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeout 65s python "$R/controller.py" 2>primary.stderr | gzip -n | head -c 524288 >primary.json.gz`. Repeat in clean absolute-path detached worktree; require exit 0, empty stderr and gzip under cap, decode JSON under 4 MiB. Run `python "$R/audit.py" primary.json replay.json`. Optional descriptive check: `python "$R/crossed.py" primary.json`. Decode archival raw with `base64 -d FILE | gzip -dc`.
+
+- C12: [local revision](cycles/C12-local-revision/REPRODUCE.md): run fixed code on original + clean detached worktrees; versioned-call truth independently recomputed from archived records.

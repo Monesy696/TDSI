@@ -19,3 +19,5 @@
 - C07-REPLAY-PATH-01：重放首次启动路径错误，退出 2、求解器未运行；保留 stderr/空输出。仅移动同树到绝对路径后成功重放；数据和代码不变。
 
 - C08-TRANSPORT-01：25 秒下载只收到 8,858,435 字节，未作为输入；一次有界重试校验通过。C08 共同分类器基准很弱，不外推可靠性，另保留时段与类/浓度分布混淆。
+
+- C12: Version denial is not semantic freshness. Equal-closure fixtures with a trusted deletion falsify equivalence of Boolean state for revision. Multi-event and cycle validity untested. Analysis boundary correction documented, no learner rerun.

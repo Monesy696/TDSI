@@ -527,6 +527,14 @@
       "source": "0455453319e624f0c0a82b6020134c70f51da037",
       "report": "cycles/C11-persistent-node/CYCLE-REPORT.md",
       "raw": "cycles/C11-persistent-node/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C12-A01",
+      "level": "E2",
+      "verdict": "local-revision-not-growth-ordinary-exact",
+      "source": "9d04ec21d5fd8e901a727de814d38292dc36956e",
+      "report": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "raw": "cycles/C12-local-revision/results/primary.json.gz.b64"
     }
   ]
 }

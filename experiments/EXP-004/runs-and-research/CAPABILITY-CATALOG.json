@@ -155,6 +155,30 @@
         "mechanism_causality": "Removed-node mediation and posthoc fixed-evidence split indicate effects on acquisition and directed composition.",
         "strong_baseline_advantage": "None on matched plans; bitset stores fewer bytes than list but more than raw."
       }
+    },
+    {
+      "id": "C12-REVISED-DIRECTED-LOOKUP",
+      "level": "E2",
+      "freeze": "9d04ec21d5fd8e901a727de814d38292dc36956e",
+      "report": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "lineage": [
+        "legal edge observations",
+        "certified supported v1 node",
+        "trusted deletion event",
+        "SHA-bound persisted v2 node",
+        "independent terminal lookup"
+      ],
+      "counterexamples": [
+        "same prior Boolean closure but divergent correct updated closure",
+        "passing stale-version check does not prevent nine stale false positives",
+        "ordinary sparse affected-source DFS matches every exact output and stores fewer bytes"
+      ],
+      "separate_claims": {
+        "executed_capability": "204/204 answers after a fresh restore; 37/37 retained positive, 9/9 invalidated correctly",
+        "same_system_growth": "No new capability frontier; revision only",
+        "mechanism_causality": "Boolean-only input indistinguishability; sufficient state repairs exactly without a source replay in candidate",
+        "strong_baseline_advantage": "None; ordinary exact maintenance matches."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

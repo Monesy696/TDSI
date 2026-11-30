@@ -274,6 +274,20 @@
       "status": "bounded-execution-ordinary-equivalent",
       "result": "Persisted relation called from isolated process with no source rows and used in new routine; 44/384 equals ordinary list and once-rebuild.",
       "reference": "cycles/C11-persistent-node/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C12-LOCAL-DAG-SUPPORT",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-retention-ordinary-exact",
+      "result": "Identical Boolean states/event but distinct new truth; real exact revision 204/204, selective safe refusal 14 and stale false positives 9. Ordinary affected-source matches and stores less. No growth claim.",
+      "reference": "cycles/C12-local-revision/CYCLE-REPORT.md"
     }
   ]
 }
