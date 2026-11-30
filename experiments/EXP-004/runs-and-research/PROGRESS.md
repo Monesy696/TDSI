@@ -166,3 +166,6 @@
 - 2026-11-30 16:46 UTC — [ARC-P03](cycles/ARC-REPRESENTATION/P03-REPORT.md): topological learner and exact comparator pass constructive/open-boundary controls. Real ConceptARC 0/30 exact; 2 truly ambiguous fitted sets, 5 shape, 23 no-model. No real-case ability, independently audited and replayed. Next one lawful diagnostic label with separate terminal examples.
 
 - 2026-11-30 17:00 UTC — [ARC-P04](cycles/ARC-REPRESENTATION/P04-REPORT.md): active methods solve registered distinguishing fixture with one legal label, refuse without valid information. Real: 0/30 all arms; fixed wastes two labels, both active methods spend zero; both legal inputs yield identical predictions from the conflicting plans. Close fixed ARC label menus and pivot to independently labeled generated queries.
+
+## GQCA-01: 自生成实验问题
+[实跑与复算](cycles/GENERATED-QUERY-CA/REPORT.md)。同给定表示和额度，两种主动方法均自行构造缺失输入；各得 2/5 个可执行规则，固定菜单和不查均 0/5，全部误答 0。额度不足、查询域不覆盖及表示冲突都拒答。普通主动方法打平；类别压缩缩减候选检查，但非 TDSI 独有。下一步以已学规则作可调用基础，研究能否在版本变化后学会必要的几何例外。

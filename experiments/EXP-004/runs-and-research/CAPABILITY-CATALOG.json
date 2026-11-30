@@ -633,6 +633,21 @@
       ],
       "boundary": "one 2012 UCI corpus with authored release regimes, special index not needed, no external human confirmation",
       "confirmed": false
+    },
+    {
+      "id": "GQCA-01-LIFE-LIKE-TRANSITION",
+      "level": "E2",
+      "status": "development-pass",
+      "origin": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+      "applicability": "Frozen Life/HighLife local observation contracts, sufficient center/count quotient and legal class probe",
+      "trace": [
+        "actual received labels and learned program saved in raw transcripts",
+        "494 local checks per callable, 784 independent cell-steps per callable; exact matched ordinary tie",
+        "three unresolved, scope and contradiction controls refuse"
+      ],
+      "cost": "17 free labels and one paid legal simulator response per successful world; abstract 18 physical representative inspections, ordinary 512 per active case",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

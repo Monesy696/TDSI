@@ -534,6 +534,13 @@
       "status": "P04-reviewed-closed",
       "result": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
       "next": "Independent legal active-input-generation experiment rather than repeated ARC queries."
+    },
+    {
+      "id": "GQCA-REABSTRACTION",
+      "priority": 1,
+      "status": "GQCA-01-reviewed-GQCA-02-proposed",
+      "result": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "next": "Real prior executable node plus version-change evidence; test rotation-relative spatial exceptions against matched ordinary refinement."
     }
   ]
 }

@@ -376,5 +376,12 @@
       "primary_sha256": "6bfb2445a94340917b6550581d04f9c4c71d52d07f5b6d64a2bc122ac43e1492",
       "next": "Distinct experiment: let the solver generate a lawful distinguishing input and query independent process; ordinary matched experimental-design baseline."
     }
+  },
+  "generated_query_ca": {
+    "phase": "GQCA-01-reviewed-and-completed",
+    "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+    "report": "cycles/GENERATED-QUERY-CA/REPORT.md",
+    "primary_sha256": "5efc6c4036ea206e37f45c2fdf2ddda772200fd8de35fcadf4e1a2c2afd714a2",
+    "next": "Bounded version-change experiment: inherit prior fitted callable table and learn a newly necessary geometric feature; include ordinary version-space refinement and ablate inherited table."
   }
 }

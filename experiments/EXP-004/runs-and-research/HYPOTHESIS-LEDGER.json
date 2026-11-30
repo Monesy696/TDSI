@@ -601,6 +601,13 @@
       "status": "supported-as-fixture-boundary",
       "evidence": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
       "negative": "Two real tasks remained ambiguous even with an available label. Constructive controls only; no real capability."
+    },
+    {
+      "id": "GQCA-CONSTRUCTIVE-ACCESS",
+      "hypothesis": "A generated lawful physical probe can separate unknown local map bits when the fixed observation menu cannot. Quotient compression is valid only while the grouping is sufficient.",
+      "status": "supported-in-engineered-simulator-not-unique",
+      "evidence": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "negative": "Two-hole, forbidden class and geometry conflict controls all refuse; exact ordinary experiment-design ties."
     }
   ]
 }

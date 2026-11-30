@@ -862,6 +862,14 @@
       "freeze": "30fdc72fc61a9b42bbcb5e50fdbf8df5c082065d",
       "report": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
       "raw_sha256": "6bfb2445a94340917b6550581d04f9c4c71d52d07f5b6d64a2bc122ac43e1492"
+    },
+    {
+      "run": "GQCA-01",
+      "status": "reviewed",
+      "judgment": "E2 in scoped mathematical simulator: generated probe causal vs fixed access; ordinary exact ties; strong cap and misspecification negative controls",
+      "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+      "report": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "raw_sha256": "5efc6c4036ea206e37f45c2fdf2ddda772200fd8de35fcadf4e1a2c2afd714a2"
     }
   ]
 }
