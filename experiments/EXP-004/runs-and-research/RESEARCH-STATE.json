@@ -229,9 +229,11 @@
       "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
     },
     "main_kernel": {
-      "phase": "public-kernel-implemented-not-integrated-or-run",
+      "phase": "runtime-integrated-not-run",
       "design": "cycles/CL-DELAYED-EVIDENCE/KERNEL-DESIGN.md",
-      "next": "Complete kernel review and calibrate on fully public test scenarios; seal independent semantic family before opening main. Wire common budget to W00 and M01 with real M02 capability call, then freeze and execute."
+      "next": "Verify frozen runtime on one D1 execution and clean replay; audit transaction receipts / contract scores before reporting. D2 unopened.",
+      "registration": "cycles/CL-DELAYED-EVIDENCE/D1-RUNTIME-REGISTRATION.md",
+      "replication_seal": "cycles/CL-DELAYED-EVIDENCE/REPLICATION-SEAL.md"
     }
   }
 }
