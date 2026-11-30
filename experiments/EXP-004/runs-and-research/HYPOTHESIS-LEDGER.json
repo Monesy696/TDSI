@@ -692,6 +692,13 @@
       "status": "no-growth-effect-in-this-economic-design",
       "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
       "negative": "Priority changed order not holdings. Fully matched ordinary exact dominates under tighter cap. Stale c not exposed."
+    },
+    {
+      "id": "BYTE-P02-BINDING-SLOT-NESTED-VALUE",
+      "hypothesis": "The reserve helps only when time-limited evidence unlocks enough verified downstream reuse to offset lost immediate contract.",
+      "status": "conditionally-supported-no-ordinary-advantage",
+      "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "negative": "25% prior goes below ordinary; below/above threshold vanish when excluding R; stale legal receipt grants neither A nor R."
     }
   ]
 }

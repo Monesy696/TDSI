@@ -783,6 +783,20 @@
       ],
       "cost": "4 total legal receipts; 133–142 reply bytes in fresh active trajectories; 227 final state bytes",
       "confirmed": false
+    },
+    {
+      "id": "BYTE-P02-A-THEN-K-R",
+      "level": "E1",
+      "status": "heldout-executable-synthetic-scoped",
+      "origin": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "applicability": "Controlled affine contract, given typed R composition and two relearnable packets for A plus K packet; current version only.",
+      "trace": [
+        "Early a stored in isolated process; later c verifies A; node R invokes A and K on 5 fresh inputs after snapshot reload",
+        "No hidden label or source in learner; invalid c rejects A and R"
+      ],
+      "cost": "521 actual charged simulated wire bytes in successful chain, no real charges",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

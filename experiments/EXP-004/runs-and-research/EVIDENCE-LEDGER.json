@@ -998,6 +998,14 @@
       "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
       "freeze": "e4f7c1eecbe062ceaf1e86d6455f5b38a2098cbf",
       "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7"
+    },
+    {
+      "run": "BYTE-P02",
+      "status": "reviewed-reserve-contrast-active-stale-exposed",
+      "judgment": "48 actual trajectories, first-slot contrast; threshold 2+2p vs 3; ordinary Bayes weakly dominates fixed reserve; verified R reuse and five real stale rejections.",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d"
     }
   ]
 }

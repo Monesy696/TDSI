@@ -505,12 +505,12 @@
       "freeze": "e4f7c1eecbe062ceaf1e86d6455f5b38a2098cbf",
       "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7"
     },
-    "next": "New preregistered economic exposure gate. Need mutually exclusive early allocation, convergent actual complement purchase, and independent stale negative. No retune P01.",
+    "next": "Seek externally anchored arrival/expiry, or bounded theoretical question not already equivalent to finite planning. No additional affine tests.",
     "p02": {
-      "phase": "frozen-awaiting-run",
-      "parent": "0a0c97dc486fe743cc8810497ef05de6be7363ae",
-      "lease": "2026-11-30T21:28:00Z",
-      "registration": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REGISTRATION.md"
+      "phase": "reviewed-affine-line-closed",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d"
     }
   }
 }

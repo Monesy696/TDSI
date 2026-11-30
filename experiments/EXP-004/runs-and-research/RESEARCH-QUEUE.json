@@ -594,9 +594,15 @@
     {
       "id": "NOVEL-EVIDENCE-ECONOMICS",
       "priority": 1,
-      "status": "BYTE-P01-reviewed",
-      "next": "Separate new exposure-sharpened design: fixed phase-0 choice exclusion, independently exact fixed total bytes, explicit action coverage precondition before terminal efficacy, comparable strong robust planning. Keep P01 raw results.",
-      "result": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md"
+      "status": "fixed-prior-affine-line-closed",
+      "next": "No new sample or respecification in this setup.",
+      "result": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md"
+    },
+    {
+      "id": "EXTERNALLY-ANCHORED-ARRIVAL-BYTES",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Qualify real public timestamp/release causal sequence, true payload sizes, restricted custody and genuine downstream independent tasks. Same-information ordinary waiting/keeping/compiler baseline. Exclude UI polling and not naturally rescanned data as made-up bandwidth savings."
     }
   ]
 }

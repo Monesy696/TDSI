@@ -1,0 +1,652 @@
+{
+  "exhaustive_bound": {
+    "a": [
+      4,
+      4,
+      2
+    ],
+    "i": [
+      3,
+      3,
+      3
+    ]
+  },
+  "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d",
+  "rows": {
+    "1/bayes/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/bayes/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/bayes/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/bayes/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/no-reserve/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/no-reserve/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/no-reserve/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/no-reserve/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/reserve/0": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/reserve/1": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/reserve/2": {
+      "bytes": 385,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [],
+      "without_R": 2
+    },
+    "1/reserve/3": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [
+        "c"
+      ],
+      "without_R": 2
+    },
+    "1/robust/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/robust/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/robust/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "1/robust/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/bayes/0": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/bayes/1": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/bayes/2": {
+      "bytes": 385,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [],
+      "without_R": 2
+    },
+    "2/bayes/3": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [
+        "c"
+      ],
+      "without_R": 2
+    },
+    "2/no-reserve/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/no-reserve/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/no-reserve/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/no-reserve/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/reserve/0": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/reserve/1": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/reserve/2": {
+      "bytes": 385,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [],
+      "without_R": 2
+    },
+    "2/reserve/3": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [
+        "c"
+      ],
+      "without_R": 2
+    },
+    "2/robust/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/robust/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/robust/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "2/robust/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/bayes/0": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/bayes/1": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/bayes/2": {
+      "bytes": 385,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [],
+      "without_R": 2
+    },
+    "3/bayes/3": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [
+        "c"
+      ],
+      "without_R": 2
+    },
+    "3/no-reserve/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/no-reserve/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/no-reserve/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/no-reserve/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/reserve/0": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/reserve/1": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 10,
+        "K": 10,
+        "R": 5
+      },
+      "net": 4,
+      "refused": 5,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/reserve/2": {
+      "bytes": 385,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [],
+      "without_R": 2
+    },
+    "3/reserve/3": {
+      "bytes": 521,
+      "first": "a",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 2,
+      "refused": 15,
+      "stale": [
+        "c"
+      ],
+      "without_R": 2
+    },
+    "3/robust/0": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/robust/1": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/robust/2": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    },
+    "3/robust/3": {
+      "bytes": 425,
+      "first": "i",
+      "invoked": {
+        "A": 0,
+        "K": 5,
+        "R": 0
+      },
+      "net": 3,
+      "refused": 10,
+      "stale": [],
+      "without_R": 3
+    }
+  },
+  "status": "PASS"
+}
