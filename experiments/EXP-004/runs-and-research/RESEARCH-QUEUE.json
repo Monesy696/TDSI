@@ -151,8 +151,8 @@
     },
     {
       "id": "PERSISTENT-GROWTH-LOOP",
-      "priority": 0,
-      "status": "candidate-gate-next",
+      "priority": 1,
+      "status": "C09-E2-precursor-run",
       "question": "固定外部合同下，同一系统能否在三批持续经历中借助已形成可依赖能力，探索并形成初态无、可独立执行的新能力？净节省能否在同预算内改变这条轨迹？",
       "competing": [
         "ordinary persistent program synthesis and active evidence collection",
@@ -165,7 +165,20 @@
         "external holdout, no follow-up feedback, refusals and preserved failures",
         "acquired abilities recorded separately from benchmark advantage"
       ],
-      "reference": "calibration/DIRECTION-CALIBRATION.md"
+      "reference": "calibration/DIRECTION-CALIBRATION.md",
+      "result": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
+    },
+    {
+      "id": "VERIFY-SAVINGS-REINVESTMENT",
+      "status": "candidate-next",
+      "priority": 0,
+      "question": "同总预算下，依赖有效范围与版本省去的净检查能否购买额外证据并形成下一项可验证能力？",
+      "controls": [
+        "普通版本缓存/持续重学同获资源",
+        "同证据回放与固定的非即时探索保底",
+        "合法原始输入至可执行新增合同和撤回后的边界负控"
+      ],
+      "prior": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
     }
   ]
 }

@@ -230,6 +230,20 @@
         "evidence equivalent regardless of route"
       ],
       "reference": "calibration/DIRECTION-CALIBRATION.md"
+    },
+    {
+      "id": "C09-PERSISTENT-GRAPH-A01",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-growth-with-ordinary-explanation",
+      "result": "Same fixed external contract adds 61 after first checkpoint; ordinary continuous SCC precisely matches; neither trust financing nor independent goal formation yet tested.",
+      "reference": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
     }
   ]
 }

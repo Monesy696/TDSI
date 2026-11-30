@@ -10,3 +10,5 @@
 - C02-A01：登记的传输限额截断原始 JSON，退出 1。保存失败前缀/错误。C02-A02 在新冻结记录中用带上限的 gzip 传输，未更改代码、种子、指标或算法；两次执行和 SQLite 复算通过。见 `cycles/C02-relational-composition/REGISTRATION-A02.md`。
 
 - C05-A01 平坦拟合尚未按终评规范排序即提交，严格检查报错，没有可用结果。C05-A02 修复规范序列化并重新冻结/运行，原 traceback 保留。详见 [修复登记](cycles/C05-two-stage/REGISTRATION-A02.md)。
+
+- C09 descriptive only: an early posthoc assertion confused use of both action types with novelty. Tabulated actual new-at-B3 subset separately with no execution or scoring changes.

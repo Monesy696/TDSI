@@ -59,3 +59,6 @@ From a checkout of the frozen revision in the C07 report, obtain archive with `c
 
 ## C08 gas drift
 Open the author's archive from the C08 preregistration and verify SHA-256 (10,118,308 bytes). In a checkout of the frozen revision, set R to its cycle directory and run `set -o pipefail; timeout 45s python "$R/controller.py" /tmp/shift.zip 2>primary.stderr | gzip -n | head -c 524288 >primary.json.gz`. Require zero exit, empty stderr and valid gzip below the cap; repeat once in clean absolute-path detached worktree. Decode JSON (below 4 MiB) and run `python "$R/audit.py" primary.json replay.json /tmp/shift.zip`. Archived raw copies are `base64 -d FILE | gzip -dc`; audit ignores physical timing. Compare results/SHA256SUMS.
+
+## C09 graph persistence
+Check out the freeze in the C09 report. Set R to cycle directory; run `set -o pipefail; timeout 55s python "$R/controller.py" 2>primary.stderr | gzip -n | head -c 524288 > primary.json.gz`. Require zero exit, empty stderr, valid gzip under cap. Repeat in an absolute-path detached worktree for replay. Decode both JSONs under 4 MiB and run `python "$R/audit.py" primary.json replay.json`. Reports may differ on physical times. Optional descriptive breakdown: `python "$R/posthoc.py" primary.json`. Raw base64 archive files are decoded via `base64 -d FILE | gzip -dc`.

@@ -84,6 +84,29 @@
         "mechanism_causality": "Cross replay attributes equal-evidence outcomes to evidence selection, not retained-object fit.",
         "strong_baseline_advantage": "Not shown on full costs; ordinary exact planner explains benefit."
       }
+    },
+    {
+      "id": "C09-INDEPENDENT-GRAPH-POLICY",
+      "level": "E2",
+      "freeze": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
+      "report": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "lineage": [
+        "paid action-0 transitions",
+        "discovered components used to distribute later probes",
+        "append-only persistent new edges",
+        "compiled externally executable action plans"
+      ],
+      "counterexamples": [
+        "40 refused at final checkpoint",
+        "ordinary SCC identical",
+        "fixed externally supplied action types"
+      ],
+      "separate_claims": {
+        "executed_capability": "Raw start/goal to exact sequence without source object.",
+        "same_system_growth": "27→51→88/128 with first-stage successes all retained.",
+        "mechanism_causality": "Fixed query caps; grouped selection changes probe coverage and outcomes vs hash, not same-evidence solver novelty.",
+        "strong_baseline_advantage": "None, ordinary SCC exactly equal."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

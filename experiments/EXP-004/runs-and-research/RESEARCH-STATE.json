@@ -3,90 +3,54 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "18c6ff4e9c542480091d0b857ee0f692ae598132",
-  "run": "C08",
+  "run": "C09",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "6cdb1be7e0277d84ec6c9224a6ae39fc46bd51bc",
-  "prior_result_checkpoint": "19e428cc4e9256659e6587fa0a6e02d7efec0a54",
-  "result": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+  "frozen_code": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
+  "prior_result_checkpoint": "7162f56652936a06f73e5ca34395f35e5708c81b",
+  "result": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "dd43c9722ee02255f3ae16cc412d32323baf91e46cbd45378bab967958466846",
-    "replay.json": "6f10abd9feedcaee9cc2c56186141c68c8c5b9f160c68f125b9099453ab8109f",
-    "audit.json": "53f9e6b1ae438f5de5b055721b22180bf46241aa722004a74f8392c9137ae5ce"
+    "primary.json": "da1b9eec1e250f924f9b16cc6cbacdb0ab59c8a7824a00a8c18b910fc54cb6f4",
+    "replay.json": "b60ba729214a2828543849b2105989731f8ce72fcbdcf427c1f433e3958823bd",
+    "audit.json": "6d9c2c0f41983180ab5cbccc11896480fe3d1070c925c301872649f1ed88298d",
+    "posthoc.json": "9245c1998b4ca0abf34fe91c826d382076e0feeb9153b838b6d5f6f9ee55d4aa"
   },
   "resource": {
     "actual_runs": 2,
-    "target_rows": 4364,
-    "review_prefix_per_block": [
-      8,
-      32
-    ],
-    "block_count": 3,
-    "historical_labels": 9101,
-    "base_labels": 445,
+    "paired_worlds": 4,
+    "observations_per_trajectory": 28,
+    "target_pairs_per_world": 32,
+    "total_observations_per_run": 336,
+    "counts": {
+      "quotient": [
+        27,
+        51,
+        88
+      ],
+      "ordinary_scc": [
+        27,
+        51,
+        88
+      ],
+      "raw_hash": [
+        27,
+        43,
+        76
+      ]
+    },
     "primary": {
-      "child_rss_kib": 20816,
-      "cpu_s": 0.5734789999999998,
-      "rss_kib": 29756,
-      "wall_s": 0.8516644660003294
+      "child_peak_kib": 9208,
+      "cpu_s": 0.19528399999999999,
+      "parent_peak_kib": 13296,
+      "wall_s": 0.9161040899999762
     },
     "replay": {
-      "child_rss_kib": 20816,
-      "cpu_s": 0.503331,
-      "rss_kib": 29756,
-      "wall_s": 0.7910392889998548
-    },
-    "audit_metrics": {
-      "confidence:32": {
-        "support_rate": 0.6927340212015423,
-        "unchecked_rate": 0.6775667125481186
-      },
-      "confidence:8": {
-        "support_rate": 0.694195840263256,
-        "unchecked_rate": 0.6790795816408288
-      },
-      "distance:32": {
-        "support_rate": 0.7073693718930851,
-        "unchecked_rate": 0.6919665803172114
-      },
-      "distance:8": {
-        "support_rate": 0.6944535146236239,
-        "unchecked_rate": 0.6792651792651793
-      },
-      "pooled:32": {
-        "support_rate": 0.6979230365048641,
-        "unchecked_rate": 0.6826746158913322
-      },
-      "pooled:8": {
-        "support_rate": 0.6911887558910645,
-        "unchecked_rate": 0.6760088772895009
-      },
-      "recent:32": {
-        "support_rate": 0.685397139221715,
-        "unchecked_rate": 0.670243056418503
-      },
-      "recent:8": {
-        "support_rate": 0.690682478045783,
-        "unchecked_rate": 0.6755448832286248
-      },
-      "trust:32": {
-        "support_rate": 0.7040229354208248,
-        "unchecked_rate": 0.6887745148072929
-      },
-      "trust:8": {
-        "support_rate": 0.6911887558910645,
-        "unchecked_rate": 0.6760088772895009
-      },
-      "uniform:32": {
-        "support_rate": 0.6976343137516422,
-        "unchecked_rate": 0.6826160494371343
-      },
-      "uniform:8": {
-        "support_rate": 0.6963896682997807,
-        "unchecked_rate": 0.6812986877018058
-      }
+      "child_peak_kib": 9216,
+      "cpu_s": 0.163072,
+      "parent_peak_kib": 13300,
+      "wall_s": 0.8442975389999674
     }
   },
-  "next": "PERSISTENT-GROWTH-LOOP：先冻结可复查的共同持续合同，实际验证形成/预算/撤回/恢复和终评隔离，再推进同一状态轨迹。外部 ARC 输入预检只是锚点；旧数据不继续调参。",
+  "next": "VERIFY-SAVINGS-REINVESTMENT；需真实分臂全账、普通版本缓存和同证据反事实，不能在 C09 未测结果上声称上行融资。保留可独立推进的新问题生成。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json"

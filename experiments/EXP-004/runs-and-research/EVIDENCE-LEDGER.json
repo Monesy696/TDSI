@@ -503,6 +503,14 @@
       "report": "calibration/DIRECTION-CALIBRATION.md",
       "artifact": "calibration/ARC-INPUT-PREFLIGHT.json",
       "scope": "original experimental records retained; proof obligations separated"
+    },
+    {
+      "id": "C09-A01",
+      "level": "E2",
+      "verdict": "bounded-same-system-growth-no-unique-advantage",
+      "source": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
+      "report": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "raw": "cycles/C09-persistent-graph/results/primary.json.gz.b64"
     }
   ]
 }

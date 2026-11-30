@@ -1,0 +1,232 @@
+{
+  "cost": 336,
+  "logical_exact": true,
+  "ordinary_equal": true,
+  "status": "pass",
+  "worlds": {
+    "6601": {
+      "hash": {
+        "added_B3_vs_B1": 11,
+        "checkpoints": [
+          {
+            "refused": 23,
+            "valid": 9
+          },
+          {
+            "refused": 18,
+            "valid": 14
+          },
+          {
+            "refused": 12,
+            "valid": 20
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "ordinary_scc": {
+        "added_B3_vs_B1": 11,
+        "checkpoints": [
+          {
+            "refused": 23,
+            "valid": 9
+          },
+          {
+            "refused": 18,
+            "valid": 14
+          },
+          {
+            "refused": 12,
+            "valid": 20
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "quotient": {
+        "added_B3_vs_B1": 11,
+        "checkpoints": [
+          {
+            "refused": 23,
+            "valid": 9
+          },
+          {
+            "refused": 18,
+            "valid": 14
+          },
+          {
+            "refused": 12,
+            "valid": 20
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      }
+    },
+    "6602": {
+      "hash": {
+        "added_B3_vs_B1": 6,
+        "checkpoints": [
+          {
+            "refused": 27,
+            "valid": 5
+          },
+          {
+            "refused": 26,
+            "valid": 6
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "ordinary_scc": {
+        "added_B3_vs_B1": 15,
+        "checkpoints": [
+          {
+            "refused": 27,
+            "valid": 5
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          },
+          {
+            "refused": 12,
+            "valid": 20
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "quotient": {
+        "added_B3_vs_B1": 15,
+        "checkpoints": [
+          {
+            "refused": 27,
+            "valid": 5
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          },
+          {
+            "refused": 12,
+            "valid": 20
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      }
+    },
+    "6603": {
+      "hash": {
+        "added_B3_vs_B1": 16,
+        "checkpoints": [
+          {
+            "refused": 25,
+            "valid": 7
+          },
+          {
+            "refused": 20,
+            "valid": 12
+          },
+          {
+            "refused": 9,
+            "valid": 23
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "ordinary_scc": {
+        "added_B3_vs_B1": 18,
+        "checkpoints": [
+          {
+            "refused": 25,
+            "valid": 7
+          },
+          {
+            "refused": 17,
+            "valid": 15
+          },
+          {
+            "refused": 7,
+            "valid": 25
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "quotient": {
+        "added_B3_vs_B1": 18,
+        "checkpoints": [
+          {
+            "refused": 25,
+            "valid": 7
+          },
+          {
+            "refused": 17,
+            "valid": 15
+          },
+          {
+            "refused": 7,
+            "valid": 25
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      }
+    },
+    "6604": {
+      "hash": {
+        "added_B3_vs_B1": 16,
+        "checkpoints": [
+          {
+            "refused": 26,
+            "valid": 6
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          },
+          {
+            "refused": 10,
+            "valid": 22
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "ordinary_scc": {
+        "added_B3_vs_B1": 17,
+        "checkpoints": [
+          {
+            "refused": 26,
+            "valid": 6
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          },
+          {
+            "refused": 9,
+            "valid": 23
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      },
+      "quotient": {
+        "added_B3_vs_B1": 17,
+        "checkpoints": [
+          {
+            "refused": 26,
+            "valid": 6
+          },
+          {
+            "refused": 21,
+            "valid": 11
+          },
+          {
+            "refused": 9,
+            "valid": 23
+          }
+        ],
+        "lost_B3_vs_B1": 0
+      }
+    }
+  }
+}

@@ -19,3 +19,5 @@
 - C07 [实体光学外部锚点](cycles/C07-optical-anchor/CYCLE-REPORT.md)：固定相位基线被跨亮度相位校准改进，普通同标签本地校准仍更强；不能主张形成超出普通方法的新能力。
 
 - C08 [现实漂移下等复查](cycles/C08-gas-drift/CYCLE-REPORT.md)：最差历史信任弱于同信息汇总及普通近期校准，没有证据表明能安全省复查；不代表所有信任机制无效。
+
+- C09 [固定合同下的三阶段真可执行成长](cycles/C09-persistent-graph/CYCLE-REPORT.md)，E2限域。普通强持续图方法完全匹配；无独有优势、真实节省融资或自主提出新问题的主张。

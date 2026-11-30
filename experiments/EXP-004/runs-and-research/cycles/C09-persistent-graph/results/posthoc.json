@@ -1,0 +1,32 @@
+{
+  "hash": {
+    "final_calls_with_both_upper_actions": 14,
+    "lost_since_checkpoint1": 0,
+    "new_from_checkpoint2_calls_with_both_upper_actions": 14,
+    "new_total_from_checkpoint2": 33,
+    "source_group_probe_coverage_count_by_upper_stage": {
+      "1": 11,
+      "2": 12
+    }
+  },
+  "ordinary_scc": {
+    "final_calls_with_both_upper_actions": 16,
+    "lost_since_checkpoint1": 0,
+    "new_from_checkpoint2_calls_with_both_upper_actions": 15,
+    "new_total_from_checkpoint2": 37,
+    "source_group_probe_coverage_count_by_upper_stage": {
+      "1": 16,
+      "2": 16
+    }
+  },
+  "quotient": {
+    "final_calls_with_both_upper_actions": 16,
+    "lost_since_checkpoint1": 0,
+    "new_from_checkpoint2_calls_with_both_upper_actions": 15,
+    "new_total_from_checkpoint2": 37,
+    "source_group_probe_coverage_count_by_upper_stage": {
+      "1": 16,
+      "2": 16
+    }
+  }
+}
