@@ -488,5 +488,13 @@
       "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
     },
     "next": "Do not tune English-CLDR pair. Qualify actual drift independently or perform cross-study evidence audit."
+  },
+  "cross_cycle_causal_evidence_audit": {
+    "p01": {
+      "phase": "frozen-awaiting-run",
+      "parent": "d6ec9db2fa30ee0225c2b6b41f79c46736bf6f04",
+      "lease": "2026-11-30T20:58:00Z",
+      "registration": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REGISTRATION.md"
+    }
   }
 }
