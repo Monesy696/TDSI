@@ -774,6 +774,18 @@
         "replay.json": "46753bef28e4b929505da36408b03308e677780ec03283b49c08b9aa418866d1",
         "audit.json": "73af8780c2750c038c6a1228608427cc172b132534a3a282b1396932e851b0d7"
       }
+    },
+    {
+      "run": "LAU-WAKE-L01",
+      "status": "reviewed",
+      "judgment": "E1 gate only: persistent record actually used, ordinary equivalent",
+      "freeze": "e26d30e6961f2c3b6b75a6ec5b524e6344a3acff",
+      "report": "cycles/CL-LAU-WAKE/GATE-REPORT.md",
+      "raw": {
+        "audit.json": "0a1850634a250063841ca9b53dd6a7af7296617a3b5cc99ee20a6c6d9d33a89a",
+        "primary.json": "b02aa6a09a60124f6c06113423d42c55def702d373e90e81118e71d1a8217610",
+        "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
+      }
     }
   ]
 }

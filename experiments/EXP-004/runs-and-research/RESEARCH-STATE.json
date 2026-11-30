@@ -262,8 +262,15 @@
     }
   },
   "lau_wake": {
-    "phase": "gate-registered-not-run",
+    "phase": "gate-executed-E1-no-external-contract-yet",
     "registration": "cycles/CL-LAU-WAKE/PREREG-GATE.md",
-    "next": "Run exact frozen dispatch/expiry/version gates twice before using held-out external callable; no new capability in gateway check alone."
+    "next": "Attach this persisted lookup to a new independent external callable via complementary metered observations. Keep ordinary index and rebuild; no D1/D2 repeat.",
+    "freeze": "e26d30e6961f2c3b6b75a6ec5b524e6344a3acff",
+    "report": "cycles/CL-LAU-WAKE/GATE-REPORT.md",
+    "raw": {
+      "audit.json": "0a1850634a250063841ca9b53dd6a7af7296617a3b5cc99ee20a6c6d9d33a89a",
+      "primary.json": "b02aa6a09a60124f6c06113423d42c55def702d373e90e81118e71d1a8217610",
+      "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
+    }
   }
 }

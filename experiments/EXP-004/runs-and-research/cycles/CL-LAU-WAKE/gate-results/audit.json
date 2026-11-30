@@ -1,0 +1,71 @@
+{
+  "candidate": {
+    "callbacks_by_event": [
+      278,
+      84,
+      125,
+      125,
+      126
+    ],
+    "linked": [
+      [
+        "alpha",
+        1,
+        6
+      ],
+      [
+        "beta",
+        2,
+        7
+      ]
+    ],
+    "scanned_or_returned_sum": 2,
+    "total_actual_records": 9
+  },
+  "ordinary": {
+    "callbacks_by_event": [
+      227,
+      91,
+      134,
+      134,
+      135
+    ],
+    "linked": [
+      [
+        "alpha",
+        1,
+        6
+      ],
+      [
+        "beta",
+        2,
+        7
+      ]
+    ],
+    "scanned_or_returned_sum": 2,
+    "total_actual_records": 9
+  },
+  "rebuild": {
+    "callbacks_by_event": [
+      197,
+      84,
+      143,
+      143,
+      143
+    ],
+    "linked": [
+      [
+        "alpha",
+        1,
+        6
+      ],
+      [
+        "beta",
+        2,
+        7
+      ]
+    ],
+    "scanned_or_returned_sum": 16,
+    "total_actual_records": 9
+  }
+}

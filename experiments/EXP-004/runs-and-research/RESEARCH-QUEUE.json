@@ -501,8 +501,8 @@
     {
       "id": "LAU-PARTIAL-CAUSAL",
       "priority": 1,
-      "status": "next-design",
-      "result": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "status": "E1-gate-executed-choose-external-contract",
+      "result": "cycles/CL-LAU-WAKE/GATE-REPORT.md",
       "next": "Freeze actual dormant record consume vs ordinary fair rebuild. Count event lineage, real receipts, raw reconstruction, missed/false wakes, costs. Do not rerun D1 or D2."
     }
   ]

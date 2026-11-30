@@ -110,3 +110,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - [D1-R1 主比较及必要性回归复现](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-D1.md)。
 
 - [D2 独立 Git 事件语义复验](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-D2.md)。
+
+- [L01 持久缺口门控复现](cycles/CL-LAU-WAKE/REPRODUCE-GATE.md)。
