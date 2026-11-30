@@ -138,14 +138,34 @@
     {
       "id": "EXECUTABLE-NEW-RULE",
       "status": "planned",
-      "priority": 0,
+      "priority": 1,
       "question": "在不提供任务变换模板或隐藏答案的外部合同上，保留的自主关系能否组合出可独立执行的新规则并扩张可解域？",
       "controls": [
         "公开任务池按仅看输入的规则冻结，题族分离，不把公开数据当外部密封",
         "同信息普通程序合成与原始经验检索，完全计入来源构建及目标求解",
         "候选真正运行；对照拷贝、内联和直接重学，独立目标输出判定"
       ],
-      "prior": "cycles/C08-gas-drift/CYCLE-REPORT.md"
+      "prior": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "role": "standalone environment anchor, not persistent growth proof",
+      "input_preflight": "calibration/ARC-INPUT-PREFLIGHT.json"
+    },
+    {
+      "id": "PERSISTENT-GROWTH-LOOP",
+      "priority": 0,
+      "status": "candidate-gate-next",
+      "question": "固定外部合同下，同一系统能否在三批持续经历中借助已形成可依赖能力，探索并形成初态无、可独立执行的新能力？净节省能否在同预算内改变这条轨迹？",
+      "competing": [
+        "ordinary persistent program synthesis and active evidence collection",
+        "same-source persistent rebuilding",
+        "direct inlining with equal semantics",
+        "same-evidence replay"
+      ],
+      "controls": [
+        "shared registered compute/label budgets and bounded non-immediate exploration allotment",
+        "external holdout, no follow-up feedback, refusals and preserved failures",
+        "acquired abilities recorded separately from benchmark advantage"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md"
     }
   ]
 }

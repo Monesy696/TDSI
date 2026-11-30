@@ -191,6 +191,45 @@
       "hypothesis": "Worst historical cell risk identifies more future errors than same-information pooled score at fixed review budget.",
       "result": "68.877% vs 68.267% macro unchecked error; ordinary recent 67.024%; equally poor automatic adequacy.",
       "reference": "cycles/C08-gas-drift/CYCLE-REPORT.md"
+    },
+    {
+      "id": "GROW-PERSISTENT-01",
+      "level": "E0",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "H8",
+        "Q2",
+        "Q3"
+      ],
+      "status": "candidate-unrun",
+      "hypothesis": "An actual earlier executable capability enables active observations and contributes to independent later callable capacity in the same system under a frozen external contract.",
+      "competing": [
+        "fixed grammar plus cheap synthesis",
+        "same raw experience and persistent reinduction",
+        "simple memorization or expanded search"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md"
+    },
+    {
+      "id": "TRUST-FUNDED-EXPLORATION-01",
+      "level": "E0",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "status": "candidate-unrun",
+      "hypothesis": "Net savings from dependent execution can finance previously unaffordable lawful evidence and add a verified capability at the same total resources and an exploration floor.",
+      "competing": [
+        "ordinary version cache and exploration explain savings",
+        "increased evaluations but no new standalone ability",
+        "evidence equivalent regardless of route"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md"
     }
   ]
 }

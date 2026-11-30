@@ -494,6 +494,15 @@
       "report": "cycles/C08-gas-drift/CYCLE-REPORT.md",
       "raw": "cycles/C08-gas-drift/results/primary.json.gz.b64",
       "scope": "shared frozen classifier on three physical time blocks; 32 checks each, worse than pooled/recent"
+    },
+    {
+      "id": "CAL-2026-11-30",
+      "level": "E0",
+      "verdict": "direction-and-input-only-preflight-no-learner-trial",
+      "source": "18c6ff4e9c542480091d0b857ee0f692ae598132",
+      "report": "calibration/DIRECTION-CALIBRATION.md",
+      "artifact": "calibration/ARC-INPUT-PREFLIGHT.json",
+      "scope": "original experimental records retained; proof obligations separated"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "research/exp004-tirp",
   "pr": 7,
-  "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
+  "main": "18c6ff4e9c542480091d0b857ee0f692ae598132",
   "run": "C08",
   "phase": "reviewed-limited-E2",
   "frozen_code": "6cdb1be7e0277d84ec6c9224a6ae39fc46bd51bc",
@@ -86,5 +86,8 @@
       }
     }
   },
-  "next": "切换独立可执行新规则合同，先做外部来源、题族隔离、合法可见字段及普通等来源程序合成基线预检。旧终评禁止调参。"
+  "next": "PERSISTENT-GROWTH-LOOP：先冻结可复查的共同持续合同，实际验证形成/预算/撤回/恢复和终评隔离，再推进同一状态轨迹。外部 ARC 输入预检只是锚点；旧数据不继续调参。",
+  "direction_epoch": "CAL-2026-11-30",
+  "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
+  "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json"
 }

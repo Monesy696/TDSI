@@ -14,7 +14,13 @@
       "opportunities_per_arm": 4,
       "valid_per_arm": 3,
       "code_freeze": "72b7015c0494be7760ea72331dd56d6877e87b5f",
-      "snapshot": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802"
+      "snapshot": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802",
+      "separate_claims": {
+        "executed_capability": "Two accepted typed source paths executed in conjunction, 3/4 including the true limitations of the contract.",
+        "same_system_growth": "No demonstrated gain on a fixed same-system capability frontier.",
+        "mechanism_causality": "Renaming/materialization is not necessary; ordinary cold/other arms also 3/4.",
+        "strong_baseline_advantage": "No."
+      }
     },
     {
       "id": "C04-WITNESSED-CROSS-CODE",
@@ -29,7 +35,13 @@
         "drift: inconsistent transitions",
         "fragmented n: strict N-only partition wrongly excludes solvable tasks"
       ],
-      "license": "repository experiment; a supplied grammar and known primitive family are not new learned capacity"
+      "license": "repository experiment; a supplied grammar and known primitive family are not new learned capacity",
+      "separate_claims": {
+        "executed_capability": "Source witness permits actual cross-code evaluation, normal 4/4.",
+        "same_system_growth": "Conditioned transfer demonstrated, not sustained same-system growth.",
+        "mechanism_causality": "No-marker 7-way ambiguity; strict collapse misses ordinary constraint successes.",
+        "strong_baseline_advantage": "No."
+      }
     },
     {
       "id": "C05-FLAT-STANDALONE-LEARNED-ANF",
@@ -43,8 +55,37 @@
         "thin always rank deficient",
         "uncovered latent combination",
         "shift rejected by fixed old representation"
-      ]
+      ],
+      "separate_claims": {
+        "executed_capability": "Source-learned features fed fitting; final flattened rule executed without original objects, 5/18.",
+        "same_system_growth": "Later standalone output observed; no extra coverage versus genuine rebuild, no persistent multi-round frontier test.",
+        "mechanism_causality": "Retain and independent rebuild paired on identical evidence; 28.92% proxy saving only with per-condition cold rebuild comparator.",
+        "strong_baseline_advantage": "No; ordinary mixed covers 11/18."
+      }
+    },
+    {
+      "id": "C06-EVIDENCE-ACQUISITION-AND-TYPED-FIT",
+      "level": "E2",
+      "status": "executed-limited-contract",
+      "freeze": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "report": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "lineage": [
+        "acquired source decoding",
+        "budgeted evidence selection",
+        "independent standalone target fit with selected evidence"
+      ],
+      "counterexamples": [
+        "budget-matched ceiling has insufficient rank",
+        "selection work cost increases sharply"
+      ],
+      "separate_claims": {
+        "executed_capability": "12/18 exact contracts on the synthetic lens, including 6 enabled entry cases.",
+        "same_system_growth": "Evidence changed what is learnable in this staged diagnostic, not a persistent multi-stage capability frontier.",
+        "mechanism_causality": "Cross replay attributes equal-evidence outcomes to evidence selection, not retained-object fit.",
+        "strong_baseline_advantage": "Not shown on full costs; ordinary exact planner explains benefit."
+      }
     }
   ],
-  "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities."
+  "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
+  "reading_guide": "calibration/DIRECTION-CALIBRATION.md"
 }
