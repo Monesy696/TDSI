@@ -2,7 +2,7 @@
   "version": 1,
   "branch": "research/exp004-tirp",
   "pr": 7,
-  "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
+  "main": "42a7717dc8f18a3ee9dc82605b317c7cbe73fd93",
   "run": "CL-IDENTITY-BOUNDARY",
   "phase": "reviewed-limited-E2",
   "frozen_code": "e2aed53736ed62f9157e3a445a7771d69e7786af",
@@ -215,5 +215,11 @@
         "audit.json": "d5085bcb98c5e484769e41702ca1acbebfecd8b4bf6a929068c2f923b0eafd7f"
       }
     }
+  },
+  "delayed_evidence": {
+    "phase": "precheck-frozen-not-run",
+    "main": "42a7717dc8f18a3ee9dc82605b317c7cbe73fd93",
+    "registration": "cycles/CL-DELAYED-EVIDENCE/PREREG-PRECHECK.md",
+    "next": "Once this freeze is published, run exact comparator + actual metered small-world including lost-candidate path. Main and sealed family not yet run."
   }
 }
