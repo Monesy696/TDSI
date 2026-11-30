@@ -368,6 +368,13 @@
       "report": "cycles/ARC-REPRESENTATION/P03-REPORT.md",
       "primary_sha256": "cd305d550f7be9296e1b76ebd6367335ee30c2cb500fad939126ad25898dd76a",
       "next": "Freeze one legal extra label to disambiguate before independent final examples; all 30 as denom. No external capability yet."
+    },
+    "p04": {
+      "phase": "reviewed-identifiability-negative-close-corpus",
+      "freeze": "30fdc72fc61a9b42bbcb5e50fdbf8df5c082065d",
+      "report": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "primary_sha256": "6bfb2445a94340917b6550581d04f9c4c71d52d07f5b6d64a2bc122ac43e1492",
+      "next": "Distinct experiment: let the solver generate a lawful distinguishing input and query independent process; ordinary matched experimental-design baseline."
     }
   }
 }

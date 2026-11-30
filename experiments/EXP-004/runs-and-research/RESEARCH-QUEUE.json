@@ -531,9 +531,9 @@
     {
       "id": "ARC-REPRESENTATION",
       "priority": 1,
-      "status": "P03-reviewed",
-      "result": "cycles/ARC-REPRESENTATION/P03-REPORT.md",
-      "next": "Meter one legal label, retain independent reserved final examples; test if actual extensional ambiguity resolves."
+      "status": "P04-reviewed-closed",
+      "result": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "next": "Independent legal active-input-generation experiment rather than repeated ARC queries."
     }
   ]
 }

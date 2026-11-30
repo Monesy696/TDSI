@@ -164,3 +164,5 @@
 - 2026-11-30 16:29 UTC — [ARC-P02](cycles/ARC-REPRESENTATION/P02-REPORT.md): real color-role fits attempted with exact same-language CSP and absolute ablation, 36 independent public training IDs outside P01. All no-model refusals in every arm; no scope discard, no capability. No official evaluation access. Replay unchanged.
 
 - 2026-11-30 16:46 UTC — [ARC-P03](cycles/ARC-REPRESENTATION/P03-REPORT.md): topological learner and exact comparator pass constructive/open-boundary controls. Real ConceptARC 0/30 exact; 2 truly ambiguous fitted sets, 5 shape, 23 no-model. No real-case ability, independently audited and replayed. Next one lawful diagnostic label with separate terminal examples.
+
+- 2026-11-30 17:00 UTC — [ARC-P04](cycles/ARC-REPRESENTATION/P04-REPORT.md): active methods solve registered distinguishing fixture with one legal label, refuse without valid information. Real: 0/30 all arms; fixed wastes two labels, both active methods spend zero; both legal inputs yield identical predictions from the conflicting plans. Close fixed ARC label menus and pivot to independently labeled generated queries.

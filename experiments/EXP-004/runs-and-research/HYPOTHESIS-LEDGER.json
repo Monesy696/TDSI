@@ -594,6 +594,13 @@
       "status": "supported-within-candidate-relative-advantage-null",
       "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
       "negative": "Ordinary raw-ledger restart ties with fewer VM steps and bytes; withheld receipt favors fallback."
+    },
+    {
+      "id": "P04-FIXED-MENU-IDENTIFIABILITY",
+      "hypothesis": "An authorized label helps only if it separates terminal-distinct surviving programs (or reveals misspecification).",
+      "status": "supported-as-fixture-boundary",
+      "evidence": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "negative": "Two real tasks remained ambiguous even with an available label. Constructive controls only; no real capability."
     }
   ]
 }
