@@ -142,3 +142,5 @@
 - L02 用持久缺口确实取得 3 个独立可执行关系，真正读断流派缺口只得 2；公平普通索引和重建也得 3。[报告](cycles/CL-LAU-WAKE/CYCLE-REPORT.md)。
 
 - 2026-11-30 13:48 UTC — [OQ0](cycles/DISCOVER-OPEN-QUERY/OQ0-REPORT.md) froze and ran the Mondial support/discrimination assay; SQLite and exhaustive reference agree, replay byte-identical. Joint gate failed: island-via-river had two held-out positive roots, below frozen three; no learner ran. Preserve the gate and register a genuinely different family, not a new split or lowered threshold.
+
+- 2026-11-30 14:10 UTC — [OQ1](cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md) frozen boxed reverse-first nomination test: same complete profiles and workload, different third query, two shared. Replayed byte-for-byte. No evidence acquisition, external tests, or learned capabilities yet.

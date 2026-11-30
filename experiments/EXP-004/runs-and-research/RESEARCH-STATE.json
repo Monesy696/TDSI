@@ -291,6 +291,13 @@
     "next": "Keep failing three-contract panel; preregister a distinct family before measuring; no split or threshold tuning.",
     "freeze": "cb4198a6aa0766a96c9b0c353ec94a8d9b8f5ec4",
     "report": "cycles/DISCOVER-OPEN-QUERY/OQ0-REPORT.md",
-    "raw_sha256": "35c9a6b0e6f0dab96db19250e75ed244a11ec5dc144b1a075a2d66541eb47108"
+    "raw_sha256": "35c9a6b0e6f0dab96db19250e75ed244a11ec5dc144b1a075a2d66541eb47108",
+    "oq1": {
+      "phase": "reviewed-distinct-proposals-no-evidence-or-terminal",
+      "freeze": "5c9fa21cb7d4a1e055942b628ff0b3e4a2bbaa0e",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md",
+      "raw_sha256": "ccd8fadae08beb098e58e0ca703363d6fd718498052613c684118ad934710783",
+      "next": "Prespecify independently motivated relation family, finite metered probe menu, acquired lower capability, and terminal matching; keep OQ0 failure; no tuning based on nomination ranking."
+    }
   }
 }
