@@ -1062,6 +1062,14 @@
       "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
       "report": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
       "raw_sha256": "429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167"
+    },
+    {
+      "run": "SCHEMA-P01",
+      "status": "reviewed-normative-and-masked-dialect-gate",
+      "judgment": "6/6 exact official across two scoped endpoints; equal ordinary; declaration-aware uses zero extra observations; unsafe 1 wrong.",
+      "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
+      "report": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "raw_sha256": "0d78ea90c7b2f7275695b11b482fb31a9f6201292cce7e91f3f21985ebd476c0"
     }
   ]
 }

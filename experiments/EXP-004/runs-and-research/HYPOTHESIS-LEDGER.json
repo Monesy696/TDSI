@@ -741,6 +741,13 @@
       "status": "supported-only-in-family-misspecification-failed",
       "evidence": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
       "negative": "Hybrid equals all legal teaching inputs but 16 wrong; ordinary same outcome with 2 fewer bytes."
+    },
+    {
+      "id": "SCHEMA-P01-PRIOR-TO-INFORMATIVE-LOCAL-PROBE",
+      "hypothesis": "A learned standalone predicate can nominate a useful probe of a bounded new composition and support scoped semantic transfer.",
+      "status": "supported-under-declared-two-mode-bank-no-ordinary-advantage",
+      "evidence": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "negative": "Fixed/expired refuse; unsafe old version wrong on one known official paired fixture. Real metadata avoids query."
     }
   ]
 }

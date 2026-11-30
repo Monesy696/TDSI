@@ -886,6 +886,21 @@
       ],
       "cost": "74 B learner query wire, 47 B committed snapshot, ordinary 72 B",
       "confirmed": false
+    },
+    {
+      "id": "SCHEMA-P01-SCOPED-DIRECT-REFERENCE-SIBLING",
+      "level": "E1",
+      "status": "development-pass-official-bounded-fixture",
+      "origin": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
+      "applicability": "Authorized fixed local pointer and checked integer/array assertion family, version-bound; not general JSON Schema.",
+      "trace": [
+        "Persisted roles matched six legal stand-alone observations",
+        "Proposed real separating numerical probe on masked endpoint",
+        "Executed learned composition with existing array predicate on disjoint official fixture; unsupported refuses"
+      ],
+      "cost": "298 B common stage, added 65/66 B per masked endpoint; equal ordinary",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

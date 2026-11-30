@@ -635,9 +635,16 @@
     },
     {
       "id": "EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION",
+      "status": "reviewed-official-fixture-gate-closed",
+      "priority": 1,
+      "next": "Do not scale the declared sibling selector for positives.",
+      "result": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md"
+    },
+    {
+      "id": "ABILITY-CONDITIONED-LEGAL-OBSERVATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Select an external heldout family with real legitimate interface ambiguity; let a checked capability nominate a bounded next scope and test competing ordinary safe exploration. Avoid simply disclosing previous hidden model."
+      "next": "Select a real compositional source where an actually executed previously validated ability changes the admissible observation menu. Match ordinary on legal information, record access boundary and causal no-spend/reinvest interventions; do not author a tautological custom quota."
     }
   ]
 }
