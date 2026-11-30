@@ -58,3 +58,5 @@
 - C15 将事前保留、事后唤醒和实际执行分别控制：容量受限时合法预测信息有价值，普通期望效用同样利用它；没有预测信息时，复杂选择不能从同一线索获得更多。见 [C15](cycles/C15-capacity-admission/CYCLE-REPORT.md)。
 
 - C16 区分选择事先未知的关系实例与创造全新关系语言；三条候选来自真实运行，普通关系归纳也能做。见 [C16](cycles/C16-relation-nomination/CYCLE-REPORT.md)。
+
+- C17 使旧关系的输出作为下一轮可调用的输入，并独立验证全部输入角色有实质影响；普通可组合算法同样做到，不是新原语证明。见 [C17](cycles/C17-derived-interface/CYCLE-REPORT.md)。

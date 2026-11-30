@@ -276,6 +276,31 @@
         "mechanism_causality": "Needed mapper removal blocks two positive families without fallback.",
         "strong_baseline_advantage": "None in coverage; residue computations are implementation-specific."
       }
+    },
+    {
+      "id": "C17-TWO-LEVEL-DERIVED-CONTEXT-RULE",
+      "level": "E2",
+      "freeze": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
+      "report": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "lineage": [
+        "original hashed C16 artifact",
+        "callable acquired relation",
+        "independent new lawful observations",
+        "learned higher relation with derived field",
+        "isolated whole-chain application"
+      ],
+      "counterexamples": [
+        "one-field alias not growth",
+        "noise refused",
+        "ordinary inlining/rederivation equal",
+        "without derived feature, fixed restricted grammar refuses"
+      ],
+      "separate_claims": {
+        "executed_capability": "64/128, zero wrong, both positive true contexts.",
+        "same_system_growth": "Prior then downstream learned field+context function, all three inputs essential.",
+        "mechanism_causality": "Functional no-fallback treatment implicates derived representation; ordinary equivalents explain it.",
+        "strong_baseline_advantage": "None over primitive inlining."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

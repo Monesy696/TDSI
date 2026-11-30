@@ -344,6 +344,21 @@
       "status": "bounded-nomination-ordinary-equal",
       "reference": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
       "result": "96/144 versus equal ordinary and 48/144 under no-fallback mapper removal; ambiguous global abstains, limited view can execute one surviving law."
+    },
+    {
+      "id": "C17-RECURSIVE-FIELD",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-recursive-application-ordinary-equal",
+      "reference": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "result": "Actual C16 node informs second law and 64/128 complete. Ordinary exact inline/rederive match; no-fallback loss, alias rejected."
     }
   ]
 }

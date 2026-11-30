@@ -567,6 +567,14 @@
       "source": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
       "report": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
       "raw": "cycles/C16-relation-nomination/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C17-A01",
+      "level": "E2",
+      "verdict": "actual-prior-node-input-of-later-rule-ordinary-equivalent",
+      "source": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
+      "report": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "raw": "cycles/C17-derived-interface/results/primary.json.gz.b64"
     }
   ]
 }

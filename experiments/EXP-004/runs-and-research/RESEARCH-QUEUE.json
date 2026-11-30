@@ -279,14 +279,27 @@
     {
       "id": "RECURSIVE-DERIVED-INTERFACE",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "经过独立验收的两个输入关系，能否成为下一个新关系的实际输入和可持续生长的表示？",
       "controls": [
         "普通等信息组合与原语重建；移除首层结点",
         "新表示和旧表达的语义等价对照，拒绝仅缩短表达",
         "留出输入与表达契约固定，保留歧义或无关系负例"
       ],
-      "prior": "cycles/C16-relation-nomination/CYCLE-REPORT.md"
+      "prior": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "result": "cycles/C17-derived-interface/CYCLE-REPORT.md"
+    },
+    {
+      "id": "DEPENDENT-REVISION",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "真实持久的多级依赖遇到一项局部证据变化时，是否能仅撤回受影响的上层调用，再从合法新证据局部恢复？",
+      "controls": [
+        "共享依赖和独立依赖；普通依赖传播和完整重算",
+        "旧版本错误正报、未受影响旧能力、重启和有界修复后再验证",
+        "只干预一项局部范围或语义；预算和全部失败分开"
+      ],
+      "prior": "cycles/C17-derived-interface/CYCLE-REPORT.md"
     }
   ]
 }

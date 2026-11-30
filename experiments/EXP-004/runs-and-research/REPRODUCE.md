@@ -78,3 +78,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C15: [capped archive](cycles/C15-capacity-admission/REPRODUCE.md), independent capped-snapshot, choice-table and contract-output audit.
 
 - C16: [relation nomination](cycles/C16-relation-nomination/REPRODUCE.md), A01 failure and A02 original plus detached replay.
+
+- C17: [recursive derived interface](cycles/C17-derived-interface/REPRODUCE.md), verifies C16 archive SHA and actual lower calls.

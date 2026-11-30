@@ -35,3 +35,5 @@
 - C15 E2: a known informative cue changes downstream access under a binding archive cap; ordinary expected utility matches. Unknown/no cue, all-retain and genuine misses marked; no evidence of self-generated prospective cues.
 
 - C16 E2: independently executable unnamed two-input relations on disjoint pairs; ordinary induction matches. Not unrestricted goal or primitive invention.
+
+- C17 E2: a previously learned two-input law becomes a tested input of a higher law; ordinary primitives and re-derivation match. Selected alias and unrelated outputs refuse.
