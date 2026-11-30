@@ -1,0 +1,2 @@
+primary exit=1 stderr_bytes=412 compressed_bytes=20
+The gzip exhausts to zero bytes. No per-world aggregate was emitted. The first three worlds reached the end of their isolated passes according to control flow (21 child launches); raw stage data were not flushed before the failure. Candidate effects are not reportable. Detached replay not started.

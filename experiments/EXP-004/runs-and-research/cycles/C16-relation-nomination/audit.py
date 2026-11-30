@@ -66,7 +66,7 @@ def analyse(a,b):
             assert d["read_bytes"]==k["prior_meta"]["size"]
             ans=k["execution"]
             assert ans["read_bytes"]==k["execute_meta"]["size"] and ans["answers"][-2:]==["denied"]*2
-            assert len(ans["answers"])==34
+            assert len(ans["answers"])==len(test)+2 and len(test)==(16 if world=="ambiguous" else 32)
             s=Counter(decode_calls=d["decoder_calls"],fit_residual_ops=d["residual_ops"],
                       templates=d["templates"],candidates=len(test_candidates),prior_bytes=d["read_bytes"],
                       bundle_bytes=ans["read_bytes"],apply_map_calls=ans["mapper_calls"],denials=2)

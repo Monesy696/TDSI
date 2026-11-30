@@ -78,7 +78,7 @@ def main():
     worlds={}
     for ix,world in enumerate(WORLDS):
         maps,train,test,split=instance(world,ix)
-        assert len(train)==48 and len(test)==32
+        assert len(train)==48 and len(test)==(16 if world=="ambiguous" else 32)
         calibrated=[[[x,m[x]] for x in (0,1,2,4)] for m in maps]
         fitted=one(dict(phase="prior",examples=calibrated))["fits"]
         adapters=[]
@@ -111,7 +111,7 @@ def main():
                           and all(old["maps"][z] is not None for z in (i,j,k)))
                 nominal=[r[k] for r in hidden_rows]
             else:
-                semantic=False; nominal=[None]*32
+                semantic=False; nominal=[None]*len(test)
             marks=["refuse" if x is None else "exact" if semantic and x==y else "wrong"
                    for x,y in zip(ans["answers"][:-2],nominal,strict=True)]
             result[arm]=dict(prior=old,prior_meta=src,nomination=d,execute_meta=export,execution=ans,
