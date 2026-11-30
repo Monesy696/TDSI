@@ -70,3 +70,8 @@
 ## Y01 · 有环结构与不确定性
 
 不确定性本身能成为经过终评的输出类型；把未知当不存在在保留包误判 284 次。没有证明专属优势或净增长。 [报告](cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md)。
+
+
+## D01 · 有界行动证据
+
+影子执行与独立复算支持有限证据价值，保留零效应和成熟算法同结果。 [报告](cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md)。

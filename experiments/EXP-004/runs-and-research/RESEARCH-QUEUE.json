@@ -460,6 +460,13 @@
       "status": "reviewed-limited-E2",
       "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
       "next": "Stop further closed graph labels unless they lead to genuinely new goals and actions."
+    },
+    {
+      "id": "CL-DISCOVER-ACTION",
+      "status": "reviewed-limited-E2",
+      "priority": 1,
+      "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "next": "Retire static import graph fixture."
     }
   ]
 }

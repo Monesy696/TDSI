@@ -502,6 +502,13 @@
       "evidence": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
       "rival": "ordinary closure matches; not due to custom learner vs mathematical monotonicity",
       "negative": "treating unknown as absent makes 284 actual holdout errors"
+    },
+    {
+      "id": "D01-USEFUL-OBSERVATION",
+      "hypothesis": "Under a fixed ledger an informative optional-edge observation can unlock a previously inadmissible useful action.",
+      "evidence": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "boundary": "known optional set and fixed objective; no effect in asyncio; ordinary exact VOI matches"
     }
   ]
 }

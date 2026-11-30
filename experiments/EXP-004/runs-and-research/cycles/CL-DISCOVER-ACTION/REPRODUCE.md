@@ -1,0 +1,3 @@
+# Reproduce D01
+
+Use two worktrees of `c58473d943d3408875549da5c6a7b7d8f6c8195f`. Set `p=experiments/EXP-004/runs-and-research/cycles/CL-DISCOVER-ACTION`. Existing W00 bubblewrap/libseccomp and system Python required. From each tree run `(ulimit -v 524288; ulimit -f 4096; LC_ALL=C PYTHONHASHSEED=0 timeout 45s python "$p/controller.py") > NAME.json`. Run `python "$p/audit.py" primary.json replay.json`. For archived raw files use `base64 -d "$p/results/NAME.json.gz.b64" | gzip -dc > NAME.json` and verify SHA-256 in `results/run-status.txt`. No package source is edited; inputs are the previously frozen data projection.

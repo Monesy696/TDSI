@@ -66,3 +66,8 @@ v0 旧终评仅覆盖正例，v1/v2 才有正反；训练与终评仅根锚点�
 ## Y01 · 有环结构与不确定性
 
 四条可能边清单人为设计且封闭，不估计现实缺失率；静态导入不等于运行时依赖。 [报告](cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md)。
+
+
+## D01 · 有界行动证据
+
+目标效用与可操作原语是提供的；不把边删除当实际修复、长期能力或自主发明。 [报告](cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md)。

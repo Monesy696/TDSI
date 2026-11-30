@@ -682,6 +682,15 @@
       "report": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
       "scope": "closed optional edges, static imports, three packages in one build",
       "ordinary": "matched bitset closure exact and equal"
+    },
+    {
+      "run": "CL-DISCOVER-ACTION",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
+      "report": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "scope": "safe graph action selection, no new persistent ability",
+      "ordinary": "same average, one less query on actual importlib"
     }
   ]
 }

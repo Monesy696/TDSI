@@ -3,28 +3,29 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
-  "run": "CL-CYCLIC-TRANSFER",
+  "run": "CL-DISCOVER-ACTION",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
-  "prior_result_checkpoint": "2ac5245f83a7aafefed084757a91b36c72bf6503",
-  "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+  "frozen_code": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
+  "prior_result_checkpoint": "a6533ee24198e6a78a04aa2b52675de7978650b8",
+  "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "952a550f63f0e8298b79ec2cf0e3367046fd2f6b88b17bb68894db32ba49be88",
-    "replay.json": "99a6b13e3f14194748575db45218ad51610dc5d527ea1ddcdf888eb14741739e",
-    "audit.json": "6d5755712adab68f31e8b40bc5aed43198cae4ad7af2ab2a09fcb55fd01b1e68"
+    "primary.json": "f4d76271be43931f173b1963fb39a9e4615cdff4dec7dedd2198a74d42118b6d",
+    "replay.json": "ef140696caadbaf2c35b6135bab228aa1beab46651c937b47ccd5536766127fb",
+    "audit.json": "70976c1266a2c39cb48c5d466271d3fe49191d2d23268dddb5847c45e7427eac"
   },
   "resource": {
-    "successful_runs": 2,
-    "isolated_phases_per_run": 15,
-    "queries_per_fit": 2,
-    "limit_per_fit": 5,
-    "worlds_checked": 48,
-    "heldout_pairs": 1412
+    "runs": 2,
+    "workers_per_run": 12,
+    "package_blocks": 3,
+    "paired_completions_per_block": 16,
+    "arm_count": 4,
+    "credits": 3,
+    "compiled_counterfactuals_per_run": 15744
   },
-  "next": "把可执行不确定性接到新的、可证伪的目标发现：冻结候选生成规则与探索资金，在同资源中区分主动辨别是否解锁有外部价值的新行为，而不是只给标签。",
+  "next": "停止静态导入图复刷。下一轮从不同真实关系源生成候选结构和目标，设预冻结的普通结构发现对照，区分新任务表示与等价重排。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Frozen G01 paid origin and exact class; 2 legal training queries, matched ordinary, 1412/1412 heldout; 486 correct unresolved, negative closed-world 284 realized wrong.",
+  "artifact_preflight": "Same 4 optional moves, exact action guard, 3 common credits. Email 0→16 admissible via selective evidence, asyncio zero uplift, ordinary matches.",
   "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
   "side_diagnostic": {
     "run": "C25",
@@ -116,6 +117,25 @@
         280,
         312
       ]
+    }
+  },
+  "prior_cyclic_transfer": {
+    "run": "CL-CYCLIC-TRANSFER",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+    "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "952a550f63f0e8298b79ec2cf0e3367046fd2f6b88b17bb68894db32ba49be88",
+      "replay.json": "99a6b13e3f14194748575db45218ad51610dc5d527ea1ddcdf888eb14741739e",
+      "audit.json": "6d5755712adab68f31e8b40bc5aed43198cae4ad7af2ab2a09fcb55fd01b1e68"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "isolated_phases_per_run": 15,
+      "queries_per_fit": 2,
+      "limit_per_fit": 5,
+      "worlds_checked": 48,
+      "heldout_pairs": 1412
     }
   }
 }

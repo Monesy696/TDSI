@@ -91,3 +91,8 @@
 ## Y01 · 有环结构与不确定性
 
 从真实 Git 学出的可达对象经显式适配迁到有环静态模块图；2 次训练查询，两个保留包上 1412/1412，含 486 个未知。普通位集闭包同结果。 [报告](cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md)。
+
+
+## D01 · 有界行动证据
+
+同一额度内，email 选问从 0 到 16 个可合法执行的影子动作；asyncio 选问零收益；普通信息价值同总体收益。 [报告](cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md)。
