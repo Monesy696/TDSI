@@ -460,5 +460,13 @@
       "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
       "primary_sha256": "28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782"
     }
+  },
+  "safe_abstraction_identifiability": {
+    "p01": {
+      "phase": "frozen-awaiting-run",
+      "parent": "f0aba666226efce7d9770d94ed0bb0ae7215222d",
+      "registration": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REGISTRATION.md",
+      "lease": "2026-11-30T20:13:00Z"
+    }
   }
 }
