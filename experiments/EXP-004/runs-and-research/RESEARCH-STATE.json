@@ -361,6 +361,13 @@
       "report": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
       "primary_sha256": "8e79071f7cf6ea1fc7063631132169d04c76886cba9df00582e269bd445d1cde",
       "next": "Prespecified nontrivial positive and negative with a much more expressive object DSL and no official eval; not another palette sweep."
+    },
+    "p03": {
+      "phase": "reviewed-constructive-controls-pass-external-zero-two-ambiguous",
+      "freeze": "6c9fb9c966e69133f5f556b9effb440e3b18c744",
+      "report": "cycles/ARC-REPRESENTATION/P03-REPORT.md",
+      "primary_sha256": "cd305d550f7be9296e1b76ebd6367335ee30c2cb500fad939126ad25898dd76a",
+      "next": "Freeze one legal extra label to disambiguate before independent final examples; all 30 as denom. No external capability yet."
     }
   }
 }

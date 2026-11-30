@@ -162,3 +162,5 @@
 - 2026-11-30 16:15 UTC — [ARC-P01](cycles/ARC-REPRESENTATION/PILOT-REPORT.md): 48 boxed trials on disjoint hash-selected public training cohorts. Fixed two-step grammar scores 1/24 exact in each, 46 principled refusals, pilot gate failed. No transferred objects or official eval. Archive evidence before changing representation.
 
 - 2026-11-30 16:29 UTC — [ARC-P02](cycles/ARC-REPRESENTATION/P02-REPORT.md): real color-role fits attempted with exact same-language CSP and absolute ablation, 36 independent public training IDs outside P01. All no-model refusals in every arm; no scope discard, no capability. No official evaluation access. Replay unchanged.
+
+- 2026-11-30 16:46 UTC — [ARC-P03](cycles/ARC-REPRESENTATION/P03-REPORT.md): topological learner and exact comparator pass constructive/open-boundary controls. Real ConceptARC 0/30 exact; 2 truly ambiguous fitted sets, 5 shape, 23 no-model. No real-case ability, independently audited and replayed. Next one lawful diagnostic label with separate terminal examples.
