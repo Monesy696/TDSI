@@ -982,6 +982,14 @@
       "report": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md",
       "freeze": "6f45bf02281cc79fd88c3c4dc3d5e1d64f95750c",
       "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
+    },
+    {
+      "run": "XA-P01",
+      "status": "reviewed-retrospective-audit",
+      "judgment": "All selected matched ordinary ties/negative retained; D1/D2 same 28 / 28 complete decision/contract trajectories, semantic transfer not independent economic replication; GT-P03 actual paid topology far larger than skipped receipt",
+      "freeze": "6f0787ae97edad05f7ae09eeb6a1947689b22e93",
+      "report": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md",
+      "raw_sha256": "a1a2b3d427f735294a91c374997523c390013b62ffba94c97e0e9180b7c42d3d"
     }
   ]
 }

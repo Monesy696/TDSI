@@ -586,9 +586,16 @@
     },
     {
       "id": "CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT",
-      "status": "candidate-new-question",
+      "status": "done",
       "priority": 1,
-      "next": "Re-score normalized event traces from real composition series to separate lawful evidence gains, ordinary ties, byte savings, blind guard faults and eligibility. Seek actual divergent strong comparison from changing graph structure, or record evidence limit."
+      "next": "Re-score normalized event traces from real composition series to separate lawful evidence gains, ordinary ties, byte savings, blind guard faults and eligibility. Seek actual divergent strong comparison from changing graph structure, or record evidence limit.",
+      "result": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md"
+    },
+    {
+      "id": "NOVEL-EVIDENCE-ECONOMICS",
+      "priority": 1,
+      "status": "candidate-new-question",
+      "next": "Choose a genuine new event-economic causal design: either independent real arrival/expiry or documented trace-controlled variation with legal packet bytes, repeated channel rules and equal total costs; exact strong planner must be able to wait/keep partial evidence. Compare plateau/loss and inspect when hard reserve or adaptable exploration helps on horizons not just seen D1/D2."
     }
   ]
 }
