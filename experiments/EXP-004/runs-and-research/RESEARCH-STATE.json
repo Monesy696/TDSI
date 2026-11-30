@@ -22,7 +22,7 @@
     "credits": 3,
     "compiled_counterfactuals_per_run": 15744
   },
-  "next": "停止静态导入图复刷。下一轮从不同真实关系源生成候选结构和目标，设预冻结的普通结构发现对照，区分新任务表示与等价重排。",
+  "next": "CL-FLIGHT-SCHEMA：来源已核验，匿名键发现、作用域失效、跨表再组合；独立冻结再实跑，见 source_preflight。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "Same 4 optional moves, exact action guard, 3 common credits. Email 0→16 admissible via selective evidence, asyncio zero uplift, ordinary matches.",
@@ -137,5 +137,12 @@
       "worlds_checked": 48,
       "heldout_pairs": 1412
     }
+  },
+  "source_preflight": {
+    "run": "CL-FLIGHT-SCHEMA",
+    "stage": "verified-acquisition-not-fit",
+    "report": "cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md",
+    "source": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "projection_sha256": "a07f04ce560404332c7d35186a297a2ad0eda09f6398ce6a658a68ee38e37918"
   }
 }

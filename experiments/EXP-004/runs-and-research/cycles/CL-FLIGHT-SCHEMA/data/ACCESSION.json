@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "flights": {
+      "1": 192,
+      "7": 192,
+      "11": 192
+    },
+    "matched_aircraft_training_or_holdout_rows": 403,
+    "planes": 3322,
+    "weather": {
+      "1": 2226,
+      "7": 2228,
+      "11": 2141
+    }
+  },
+  "duplicate_local": [
+    {
+      "count": 2,
+      "local": 2013110301,
+      "station": "EWR"
+    },
+    {
+      "count": 2,
+      "local": 2013110301,
+      "station": "JFK"
+    },
+    {
+      "count": 2,
+      "local": 2013110301,
+      "station": "LGA"
+    }
+  ],
+  "projection_bytes": 452287,
+  "projection_sha": "a07f04ce560404332c7d35186a297a2ad0eda09f6398ce6a658a68ee38e37918",
+  "projection_weather_join_match": {
+    "1": 192,
+    "7": 192,
+    "11": 191
+  },
+  "raw_weather_key_match": 26115,
+  "source": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
+  "source_sha": {
+    "flights": "30252b3d787e832c1f7c9cb5adf270ea595f54e5dcb1d96778463a58ff79e714",
+    "planes": "64851bb6f3b84d104841687ba55b0da3d4aa446d8839fd35584f8521b2001966",
+    "weather": "898f2fe9d78cf22dfb16e8275d5fdb59468a4a5b5ec3917fc47e52054c29397b"
+  },
+  "source_size": {
+    "flights": 336776,
+    "planes": 3322,
+    "weather": 26115
+  }
+}

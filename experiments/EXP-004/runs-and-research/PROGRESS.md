@@ -96,3 +96,8 @@
 ## D01 · 有界行动证据
 
 同一额度内，email 选问从 0 到 16 个可合法执行的影子动作；asyncio 选问零收益；普通信息价值同总体收益。 [报告](cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md)。
+
+
+## CL-FLIGHT-SCHEMA · 新来源预检
+
+真实公开数据已冻结校验，三个天气站在本地时钟回拨发生真实重复键。未开展候选训练和终评。[校验记录](cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md)。

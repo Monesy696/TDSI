@@ -467,6 +467,13 @@
       "priority": 1,
       "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
       "next": "Retire static import graph fixture."
+    },
+    {
+      "id": "CL-FLIGHT-SCHEMA",
+      "status": "source-verified-fit-pending",
+      "priority": 0,
+      "result": "cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md",
+      "question": "Autonomously propose typed join roles; detect real time-zone key drift; compose already learned joins."
     }
   ]
 }
