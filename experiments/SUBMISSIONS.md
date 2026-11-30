@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新进行中研究 · EXP-004 C02–C08
+## 最新进行中研究 · EXP-004 C09
+
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/513871386b99a6be6b65b1ee53b4adcec5b3a3cb/experiments/EXP-004/runs-and-research/PROGRESS.md) · [规模审查](EXP-004/C09-SCALE-REVIEW.md)。C09为E2受控合成连续积累：27→51→88/128，普通SCC等价；无分组76。三批共享原始边状态而非持久学习抽象，未测真实授信资源转移。未独立重跑，不合并。
+
+## 此前进行中研究 · EXP-004 C02–C08
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/24855659a970ec177b7ea5933ddc453218aba022/experiments/EXP-004/runs-and-research/PROGRESS.md) · [概念纠偏](EXP-004/C02-C08-CONCEPT-REVIEW.md)。C02–C06有限合成能力/信任/探索诊断，C07/C08真实公开测量锚点。普通强方法仍能解释或优于候选；C05重复重建口径敏感性、C08高基础错误率与模拟复查边界保留。无完整成长净增益或确认证据，继续自主研究，不合并草稿。
 
