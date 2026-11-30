@@ -247,10 +247,11 @@
       }
     },
     "replication": {
-      "phase": "external-source-accessioned-no-oracle-or-learning",
+      "phase": "native-runtime-registered-not-run",
       "accession": "cycles/CL-DELAYED-EVIDENCE/D2-ACCESSION.md",
       "source": "934813e4d421071a1b3db3973c02fe2721359a6e",
-      "next": "Freeze untouched D2 native oracle/worker adapter, same policy and budget, then run and independently analyze."
+      "next": "Freeze untouched D2 native oracle/worker adapter, same policy and budget, then run and independently analyze.",
+      "runtime": "cycles/CL-DELAYED-EVIDENCE/D2-RUNTIME-REGISTRATION.md"
     }
   }
 }
