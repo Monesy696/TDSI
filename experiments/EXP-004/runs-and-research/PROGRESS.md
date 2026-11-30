@@ -223,3 +223,6 @@
 
 ## NHC-P00：真实外源及实际行字节
 [冻结来源、配对、复算](cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md)。11 个官方名义周期、87 条最终真值匹配、对齐的50次修订17改善/16相同/17恶化。只通过来源门，不证明实时发行可用；学习者未跑。
+
+## NHC-P01：一份延迟证据多次使用
+[冻结、实跑与纠错复算](cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md)。两份官方证据在1582 B下授权8个差异对，普通最优打平而所选键不同；盲目说新版好错17，早调及真实实付过期受控拒绝。结束NHC线。

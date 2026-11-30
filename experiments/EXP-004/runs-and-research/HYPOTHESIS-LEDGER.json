@@ -699,6 +699,13 @@
       "status": "conditionally-supported-no-ordinary-advantage",
       "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
       "negative": "25% prior goes below ordinary; below/above threshold vanish when excluding R; stale legal receipt grants neither A nor R."
+    },
+    {
+      "id": "NHC-P01-LATE-WITNESS-FANOUT",
+      "hypothesis": "Later verified carrier can attest multiple distinct newly compiled historical comparisons without granting unrestricted inference.",
+      "status": "supported-within-contract-no-ordinary-advantage",
+      "evidence": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "negative": "Unsafe latest condition 17 wrong; stale costs budget but can source zero authorizations for affected tasks."
     }
   ]
 }

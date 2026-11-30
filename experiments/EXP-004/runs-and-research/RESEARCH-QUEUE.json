@@ -600,10 +600,16 @@
     },
     {
       "id": "EXTERNALLY-ANCHORED-ARRIVAL-BYTES",
-      "status": "nominal-source-gate-pass-not-publication-clock",
+      "status": "nominal-NOAA-line-closed",
       "priority": 1,
       "next": "Use if fresh hypothesis distinguishes conditional safety or late-label consumption; confirmed original publication clock still missing.",
-      "result": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md"
+      "result": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md"
+    },
+    {
+      "id": "CLEARED-CALLABLE-RECONSTRUCTION",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "CART safety gate: isolate genuine loss of a compiled callable and all backup-equivalent evidence, then compare rebuilding from separately verified surviving witnesses vs cold and matched ordinary incremental. Claim valid only if old survivors and newly recovered independent tasks tested; no hidden backup."
     }
   ]
 }

@@ -1014,6 +1014,14 @@
       "freeze": "a32655c0f9dc63ac590588c27cdee5b5e20ac00c",
       "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md",
       "raw_sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07"
+    },
+    {
+      "run": "NHC-P01",
+      "status": "reviewed-external-derived-contract-ordinary-tie",
+      "judgment": "2 actual NOAA evidentiary locations support 8 disputed comparisons at 1582 B, matches exact ordinary upper; fixed 3; stale 4; unsafe 17 errors. Correct audit separates lucky guesses.",
+      "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "raw_sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16"
     }
   ]
 }

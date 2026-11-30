@@ -797,6 +797,20 @@
       ],
       "cost": "521 actual charged simulated wire bytes in successful chain, no real charges",
       "confirmed": false
+    },
+    {
+      "id": "NHC-P01-VERSIONED-REVISION-COMPARISON",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
+      "applicability": "Real archived NOAA OFCL/BEST with nominal cycles and declared exact wind-error comparison, not live access or forecasts.",
+      "trace": [
+        "Saved 6-snapshot callable receives remaining 5 then selects 2 legal B-deck rows bundles",
+        "8 dependent comparisons pass by current proofs, ordinary same count with different chosen keys; 4 older calls retained"
+      ],
+      "cost": "1582 B lab wire including original 1296 B underlying records, no real fees",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

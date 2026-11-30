@@ -42,3 +42,6 @@
 
 ## ID-P01 source coverage
 原冻结样本源列不满足 Hangul 预定覆盖，在任何被测进程与评分前停止。保存错误日志；追加官方 NFD 合规输入列，冻结新版本，未改模型、阈值或样本额。[详情](cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-CORRECTION-FREEZE.md)。
+
+## NHC-P01 authorization versus lucky prediction
+初版独立复算把正确猜测的非平局案例与合法证据授权混为一谈而失败。保留原始失败和分离重放；复算独立拆成两列、未改原始成绩。[纠错登记](cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-AUDIT-CORRECTION.md)。

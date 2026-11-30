@@ -1,0 +1,81 @@
+{
+  "disputed_pairs": 34,
+  "distinct_eligible_valid_times": 13,
+  "optimal_disputed_cases": 8,
+  "scores": {
+    "blind": {
+      "authorized_dependent_correct": 0,
+      "dependent_correct": 0,
+      "exact": 16,
+      "keys": 0,
+      "old": 4,
+      "paid_bytes": 0,
+      "payload_bytes": 0,
+      "purchases": 0,
+      "refuse": 34,
+      "wrong": 0
+    },
+    "fixed": {
+      "authorized_dependent_correct": 3,
+      "dependent_correct": 3,
+      "exact": 19,
+      "keys": 2,
+      "old": 4,
+      "paid_bytes": 1582,
+      "payload_bytes": 1296,
+      "purchases": 2,
+      "refuse": 31,
+      "wrong": 0
+    },
+    "gain": {
+      "authorized_dependent_correct": 8,
+      "dependent_correct": 8,
+      "exact": 24,
+      "keys": 2,
+      "old": 4,
+      "paid_bytes": 1582,
+      "payload_bytes": 1296,
+      "purchases": 2,
+      "refuse": 26,
+      "wrong": 0
+    },
+    "ordinary": {
+      "authorized_dependent_correct": 8,
+      "dependent_correct": 8,
+      "exact": 24,
+      "keys": 2,
+      "old": 4,
+      "paid_bytes": 1582,
+      "payload_bytes": 1296,
+      "purchases": 2,
+      "refuse": 26,
+      "wrong": 0
+    },
+    "stale": {
+      "authorized_dependent_correct": 4,
+      "dependent_correct": 4,
+      "exact": 20,
+      "keys": 1,
+      "old": 4,
+      "paid_bytes": 1582,
+      "payload_bytes": 1296,
+      "purchases": 2,
+      "refuse": 30,
+      "wrong": 0
+    },
+    "unsafe": {
+      "authorized_dependent_correct": 0,
+      "dependent_correct": 17,
+      "exact": 33,
+      "keys": 0,
+      "old": 4,
+      "paid_bytes": 0,
+      "payload_bytes": 0,
+      "purchases": 0,
+      "refuse": 0,
+      "wrong": 17
+    }
+  },
+  "sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16",
+  "status": "PASS"
+}
