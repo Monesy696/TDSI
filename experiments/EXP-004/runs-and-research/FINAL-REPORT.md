@@ -65,3 +65,8 @@
 ## G01 · 真实提交图
 
 新增有界证据：真实嵌套图上的一个可调用组合合同，普通 SQL 可复现；不属独立族或净增长优势。 [报告](cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md)。
+
+
+## Y01 · 有环结构与不确定性
+
+不确定性本身能成为经过终评的输出类型；把未知当不存在在保留包误判 284 次。没有证明专属优势或净增长。 [报告](cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md)。

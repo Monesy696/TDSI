@@ -453,6 +453,13 @@
       "status": "reviewed-limited-E2",
       "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
       "next": "Switch relation semantics; stop ancestry repetition."
+    },
+    {
+      "id": "CL-CYCLIC-TRANSFER",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "next": "Stop further closed graph labels unless they lead to genuinely new goals and actions."
     }
   ]
 }

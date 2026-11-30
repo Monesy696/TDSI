@@ -494,6 +494,14 @@
       "risk": "typed grammar and nested histories; no general innovation claim",
       "evidence": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
       "ordinary": "recursive closure exact and equal"
+    },
+    {
+      "id": "Y01-ADAPTED-UNCERTAINTY",
+      "status": "limited-E2",
+      "hypothesis": "A known reachability operation supports sound learned mutual reachability under declared alternatives.",
+      "evidence": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "rival": "ordinary closure matches; not due to custom learner vs mathematical monotonicity",
+      "negative": "treating unknown as absent makes 284 actual holdout errors"
     }
   ]
 }

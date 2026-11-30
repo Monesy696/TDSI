@@ -473,6 +473,16 @@
       "confirmed": false,
       "grade": "limited E2",
       "result": "1248/1248; 624 new-anchor rows; ordinary equal, wrong dependency refuses"
+    },
+    {
+      "id": "Y01-robust-static-import-cycles",
+      "source": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+      "evidence": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "scope": "static CPython package relation, four optional candidate edges with exhaustive coverage",
+      "origin": "G01 paid lower object, exact class, new typed adapter and 2 paid three-valued observations",
+      "result": "1412/1412 on two other packages, including 486 uncertain; ordinary matches; old 254/254",
+      "confirmed": false,
+      "grade": "limited E2"
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

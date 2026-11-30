@@ -673,6 +673,15 @@
       "freeze": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
       "report": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
       "ordinary": "equal coverage and paid labels"
+    },
+    {
+      "run": "CL-CYCLIC-TRANSFER",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+      "report": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "scope": "closed optional edges, static imports, three packages in one build",
+      "ordinary": "matched bitset closure exact and equal"
     }
   ]
 }

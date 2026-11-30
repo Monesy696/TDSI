@@ -3,34 +3,28 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
-  "run": "CL-GIT-PROVENANCE",
+  "run": "CL-CYCLIC-TRANSFER",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
-  "prior_result_checkpoint": "b4649dc54eb3ddba15b92f7f74da8702fc743a3d",
-  "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+  "frozen_code": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+  "prior_result_checkpoint": "2ac5245f83a7aafefed084757a91b36c72bf6503",
+  "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "73c66aec0ec0e48bcdc25f13b6364520b2095f8098639f10401562afdac587e9",
-    "replay.json": "daff70140e1ada274decec45e04b9c9f02c3f5cb12493daa4ad9d9f0c51acd51",
-    "audit.json": "f7c7f1292e95ebd7417a675cbe7e481300d8303084d38fce955124e8a3b82e0b"
+    "primary.json": "952a550f63f0e8298b79ec2cf0e3367046fd2f6b88b17bb68894db32ba49be88",
+    "replay.json": "99a6b13e3f14194748575db45218ad51610dc5d527ea1ddcdf888eb14741739e",
+    "audit.json": "6d5755712adab68f31e8b40bc5aed43198cae4ad7af2ab2a09fcb55fd01b1e68"
   },
   "resource": {
     "successful_runs": 2,
-    "isolated_phases_per_run": 17,
-    "trajectory_query_limit": 10,
-    "hypothesis_options_per_stage": 7,
-    "candidate_paid": 6,
-    "ordinary_paid": 6,
-    "masked_paid": 3,
-    "holdout_versions": [
-      267,
-      280,
-      312
-    ]
+    "isolated_phases_per_run": 15,
+    "queries_per_fit": 2,
+    "limit_per_fit": 5,
+    "worlds_checked": 48,
+    "heldout_pairs": 1412
   },
-  "next": "改变语义和失败边界：有向非祖先关系、循环或资格边不确定时，检验旧对象能否成为新抽象的输入，避免重复 Git/C25/手工预算例。",
+  "next": "把可执行不确定性接到新的、可证伪的目标发现：冻结候选生成规则与探索资金，在同资源中区分主动辨别是否解锁有外部价值的新行为，而不是只给标签。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Native Git terminal + topological audit match; 267/280/312 real nested nodes; 3+3 paid, 624/624 new anchors at v2; ordinary matches; masked upper refuses.",
+  "artifact_preflight": "Frozen G01 paid origin and exact class; 2 legal training queries, matched ordinary, 1412/1412 heldout; 486 correct unresolved, negative closed-world 284 realized wrong.",
   "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
   "side_diagnostic": {
     "run": "C25",
@@ -97,6 +91,31 @@
       "releases": 2,
       "shared_full_publish_per_release": 1,
       "sqlite": "3.53.1"
+    }
+  },
+  "prior_git_provenance": {
+    "run": "CL-GIT-PROVENANCE",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+    "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "73c66aec0ec0e48bcdc25f13b6364520b2095f8098639f10401562afdac587e9",
+      "replay.json": "daff70140e1ada274decec45e04b9c9f02c3f5cb12493daa4ad9d9f0c51acd51",
+      "audit.json": "f7c7f1292e95ebd7417a675cbe7e481300d8303084d38fce955124e8a3b82e0b"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "isolated_phases_per_run": 17,
+      "trajectory_query_limit": 10,
+      "hypothesis_options_per_stage": 7,
+      "candidate_paid": 6,
+      "ordinary_paid": 6,
+      "masked_paid": 3,
+      "holdout_versions": [
+        267,
+        280,
+        312
+      ]
     }
   }
 }

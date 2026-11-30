@@ -61,3 +61,8 @@
 ## G01 · 真实提交图
 
 v0 旧终评仅覆盖正例，v1/v2 才有正反；训练与终评仅根锚点隔离，目标节点有重叠；无跨项目结论。 [报告](cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md)。
+
+
+## Y01 · 有环结构与不确定性
+
+四条可能边清单人为设计且封闭，不估计现实缺失率；静态导入不等于运行时依赖。 [报告](cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md)。
