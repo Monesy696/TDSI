@@ -711,6 +711,21 @@
       ],
       "cost": "3 actual packet attempts, 1433 request/response bytes per guarded arm",
       "confirmed": false
+    },
+    {
+      "id": "GT-P03-NEW-CONNECTION-UNDER-REINVESTMENT",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "freeze": "82c645e30460b294f88fdeef6963b774aefb7863",
+      "applicability": "Pinned Blue↔Orange via State schedule only, exact four-date Orange reuse and legal Blue/topology scoped data",
+      "trace": [
+        "actual P02 references consumed in scorer for 4 dates",
+        "two real fetched packets produced 32 exact new schedule cells, 32 previous corridor cells retained",
+        "matched ordinary gives same capability; only save or no prior cannot under request cap"
+      ],
+      "cost": "9 requests and 392132 wire bytes across 5 cases per successful policy; no net byte savings",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

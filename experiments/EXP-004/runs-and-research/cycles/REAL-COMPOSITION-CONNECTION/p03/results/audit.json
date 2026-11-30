@@ -1,0 +1,43 @@
+{
+  "arms": {
+    "cold": {
+      "new_cells": 0,
+      "old_local_calls": 0,
+      "paid": 10,
+      "read_topology": 0,
+      "refuse": 5,
+      "wire": 3354,
+      "work": 0
+    },
+    "ordinary": {
+      "new_cells": 32,
+      "old_local_calls": 4,
+      "paid": 9,
+      "pass": 1,
+      "read_topology": 3,
+      "refuse": 4,
+      "wire": 392132,
+      "work": 9724
+    },
+    "ref": {
+      "new_cells": 32,
+      "old_local_calls": 4,
+      "paid": 9,
+      "pass": 1,
+      "read_topology": 3,
+      "refuse": 4,
+      "wire": 392132,
+      "work": 589444
+    },
+    "save": {
+      "new_cells": 0,
+      "old_local_calls": 0,
+      "paid": 6,
+      "read_topology": 0,
+      "refuse": 5,
+      "wire": 1874,
+      "work": 0
+    }
+  },
+  "reachable_test_cells": 32
+}

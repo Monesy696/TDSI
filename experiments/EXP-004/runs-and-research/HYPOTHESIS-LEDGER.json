@@ -650,6 +650,13 @@
       "status": "supported-in-development-no-unique-advantage",
       "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
       "negative": "Stale and missing cases refuse; blind reuse wrong three."
+    },
+    {
+      "id": "GT-REINVEST-NEW-TOPOLOGY",
+      "hypothesis": "Reusing a proven scoped service component under a request cap can buy a new required topology observation.",
+      "status": "supported-for-fixed-interface-no-unique-advantage",
+      "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "negative": "No proof of better bytes/runtime; ordinary cached join ties, missing/stale fail closed."
     }
   ]
 }

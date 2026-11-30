@@ -551,10 +551,16 @@
     },
     {
       "id": "REAL-COMPOSITION-CONNECTION",
-      "status": "P02-correction-closed-next-topology",
+      "status": "P03-reviewed-series-closed",
       "priority": 1,
       "next": "New topology composition and verified reinvestment versus ordinary exact, no same-feed date retuning.",
-      "result": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md"
+      "result": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md"
+    },
+    {
+      "id": "EXTERNAL-TYPED-DISCOVERY",
+      "status": "needs-source-selection",
+      "priority": 1,
+      "next": "Choose real inspectable domain for discovery/representation with callable lineage, held-out structure, strong conventional algorithm and real cost."
     }
   ]
 }
