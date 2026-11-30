@@ -1,0 +1,42 @@
+{
+  "aligned": {
+    "fit_work": 38,
+    "jump": 7706,
+    "old": 128,
+    "receipt_bytes": 1461,
+    "refuse": 0,
+    "reloaded_atom_uses": 30,
+    "test_execution_calls": 33340,
+    "wrong": 0
+  },
+  "literal": {
+    "fit_work": 0,
+    "jump": 0,
+    "old": 0,
+    "receipt_bytes": 1461,
+    "refuse": 7706,
+    "reloaded_atom_uses": 0,
+    "test_execution_calls": 0,
+    "wrong": 0
+  },
+  "no_jump": {
+    "fit_work": 38,
+    "jump": 0,
+    "old": 128,
+    "receipt_bytes": 1456,
+    "refuse": 7706,
+    "reloaded_atom_uses": 30,
+    "test_execution_calls": 33340,
+    "wrong": 0
+  },
+  "ordinary": {
+    "fit_work": 548,
+    "jump": 7706,
+    "old": 128,
+    "receipt_bytes": 1461,
+    "refuse": 0,
+    "reloaded_atom_uses": 30,
+    "test_execution_calls": 33340,
+    "wrong": 0
+  }
+}

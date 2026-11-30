@@ -942,6 +942,14 @@
       "freeze": "82c645e30460b294f88fdeef6963b774aefb7863",
       "report": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
       "raw_sha256": "1829b92a7d5b93c6e3967165b97df622708b58501d40214ebfa619dfe7ff9331"
+    },
+    {
+      "run": "SCAN-P01",
+      "status": "reviewed-development",
+      "judgment": "26 actual observations, 7706 official new and 128 withheld old exact, no-jump/no-compose controls refuse; ordinary exact ties",
+      "freeze": "17eabdef6436fbcdd3f0f41066cde7ad173ada35",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "raw_sha256": "ab2d9cc32c433f2f622a14a7328c130a8e827b0fe36fa671e6c4fba077e35789"
     }
   ]
 }

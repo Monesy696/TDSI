@@ -657,6 +657,13 @@
       "status": "supported-for-fixed-interface-no-unique-advantage",
       "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
       "negative": "No proof of better bytes/runtime; ordinary cached join ties, missing/stale fail closed."
+    },
+    {
+      "id": "SCAN-TYPED-SLOT-TRANSFER",
+      "hypothesis": "Induced operators over known executable slots compose to a previously unobserved verb family.",
+      "status": "supported-in-official-scaffolded-benchmark-no-unique-advantage",
+      "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "negative": "Withheld novel primitive or no operator acquisition prevented execution of any official new example."
     }
   ]
 }

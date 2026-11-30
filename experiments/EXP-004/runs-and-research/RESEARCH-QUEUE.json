@@ -558,9 +558,10 @@
     },
     {
       "id": "EXTERNAL-TYPED-DISCOVERY",
-      "status": "needs-source-selection",
+      "status": "SCAN-P01-reviewed-template-next",
       "priority": 1,
-      "next": "Choose real inspectable domain for discovery/representation with callable lineage, held-out structure, strong conventional algorithm and real cost."
+      "next": "Orthogonal official template holdout, with provenance-filtered primitive lineage and exact conventional grammar control.",
+      "result": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md"
     }
   ]
 }

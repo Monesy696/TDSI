@@ -726,6 +726,21 @@
       ],
       "cost": "9 requests and 392132 wire bytes across 5 cases per successful policy; no net byte savings",
       "confirmed": false
+    },
+    {
+      "id": "SCAN-P01-ACQUIRED-OPERATOR-COMPOSITION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "freeze": "17eabdef6436fbcdd3f0f41066cde7ad173ada35",
+      "applicability": "Official SCAN primitive-addition jump with supplied grammar scaffold and coded candidate family",
+      "trace": [
+        "ten actually observed atomic functions serialized and reloaded; sixteen lawful non-jump observations fit role operators",
+        "7706 official holdouts and 128 old holdouts exact; both independent mechanisms exact tie",
+        "no standalone jump or no composition refuse on new family"
+      ],
+      "cost": "26 receipts, 1461 reply bytes, 30 reloaded dependency uses in fit; 33340 evaluation calls",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
