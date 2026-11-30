@@ -226,3 +226,6 @@
 
 ## NHC-P01：一份延迟证据多次使用
 [冻结、实跑与纠错复算](cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md)。两份官方证据在1582 B下授权8个差异对，普通最优打平而所选键不同；盲目说新版好错17，早调及真实实付过期受控拒绝。结束NHC线。
+
+## CART-P01：实删后重建
+[删改隔离、原始记录和独立枚举](cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md)。旧关系不满秩，留101个候选；仅一次独立新回执重建A/R并各7/7，普通同样，冷启动需两次。重复/过期不放行，保住O/K。结束仿射门。

@@ -531,10 +531,11 @@
   },
   "cleared_callable_reconstruction": {
     "p01": {
-      "phase": "frozen-awaiting-run",
-      "parent": "9f14d236432f4b45a76650591cfa7567e86ff93d",
-      "lease": "2026-11-30T22:13:00Z",
-      "registration": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REGISTRATION.md"
-    }
+      "phase": "reviewed-affine-gate-line-closed",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
+    },
+    "next": "Find an independent public capability archive where a real surviving relation leaves multiple hypotheses, or choose a distinct W10/W11 gate. No more affine rows."
   }
 }

@@ -1,0 +1,70 @@
+{
+  "arms": [
+    {
+      "accepted": 1,
+      "arm": "candidate",
+      "left": 101,
+      "recovered": true,
+      "remaining": 1,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 1,
+      "arm": "ordinary",
+      "left": 101,
+      "recovered": true,
+      "remaining": 1,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 1,
+      "arm": "cold",
+      "left": 10201,
+      "recovered": false,
+      "remaining": 101,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 0,
+      "arm": "no_probe",
+      "left": 101,
+      "recovered": false,
+      "remaining": 101,
+      "wire_bytes": 0
+    },
+    {
+      "accepted": 1,
+      "arm": "repeat",
+      "left": 101,
+      "recovered": false,
+      "remaining": 101,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 0,
+      "arm": "stale_receipt",
+      "left": 101,
+      "recovered": false,
+      "remaining": 101,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 1,
+      "arm": "stale_anchor",
+      "left": 10201,
+      "recovered": false,
+      "remaining": 101,
+      "wire_bytes": 43
+    },
+    {
+      "accepted": 2,
+      "arm": "cold_two",
+      "left": 10201,
+      "recovered": true,
+      "remaining": 1,
+      "wire_bytes": 88
+    }
+  ],
+  "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f",
+  "status": "PASS"
+}

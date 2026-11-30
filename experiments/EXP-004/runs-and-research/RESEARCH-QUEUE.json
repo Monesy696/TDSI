@@ -607,9 +607,16 @@
     },
     {
       "id": "CLEARED-CALLABLE-RECONSTRUCTION",
+      "status": "affine-gate-reviewed-line-closed",
+      "priority": 1,
+      "next": "No extra tests on same two coefficient family.",
+      "result": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md"
+    },
+    {
+      "id": "CART-EXTERNAL-NONIDENTIFYING-RELATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "CART safety gate: isolate genuine loss of a compiled callable and all backup-equivalent evidence, then compare rebuilding from separately verified surviving witnesses vs cold and matched ordinary incremental. Claim valid only if old survivors and newly recovered independent tasks tested; no hidden backup."
+      "next": "Qualify external frozen source preserving lawful partial relations and demonstrate clone is genuinely nonidentifiable; distinguish cross-scope reconstruction from mere solved inverse or accidental answer path."
     }
   ]
 }

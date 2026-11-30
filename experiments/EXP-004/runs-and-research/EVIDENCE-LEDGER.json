@@ -1022,6 +1022,14 @@
       "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
       "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
       "raw_sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16"
+    },
+    {
+      "run": "CART-P01",
+      "status": "reviewed-controlled-deprivation-and-regeneration",
+      "judgment": "No old A/R source mounted in recovery; 101 prior candidates; verified relation+one new receipt uniquely rebuilds; ordinary identical, cold needs two; repeats/stale refuse.",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
     }
   ]
 }

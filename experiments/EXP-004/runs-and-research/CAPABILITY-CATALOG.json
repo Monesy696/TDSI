@@ -811,6 +811,21 @@
       ],
       "cost": "1582 B lab wire including original 1296 B underlying records, no real fees",
       "confirmed": false
+    },
+    {
+      "id": "CART-P01-REGENERATED-A-R",
+      "level": "E1",
+      "status": "restored-not-new-growth",
+      "origin": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "applicability": "Declared finite affine semantics with invertible retained K and valid independent fresh receipt.",
+      "trace": [
+        "A and R called in genuine empty-dependency clone first and both refuse all",
+        "Nonidentifying live relation constrains space to 101; a second equation reconstructs A and executable R",
+        "O/K and reconstructed A/R each pass 7 disjoint inputs; matched conventional ties"
+      ],
+      "cost": "43 bytes fresh, 84 bytes requisite retained state; cold calibration 88 bytes fresh",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

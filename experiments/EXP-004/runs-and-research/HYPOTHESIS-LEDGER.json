@@ -706,6 +706,13 @@
       "status": "supported-within-contract-no-ordinary-advantage",
       "evidence": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
       "negative": "Unsafe latest condition 17 wrong; stale costs budget but can source zero authorizations for affected tasks."
+    },
+    {
+      "id": "CART-P01-ORTHOGONAL-SURVIVOR",
+      "hypothesis": "Surviving non-identifying relations can reduce fresh evidence required for actual recovering lost capability.",
+      "status": "supported-in-affine-family-no-ordinary-advantage",
+      "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "negative": "Repeated or stale receipt and stale relation under one-query cap do not authorize recovery; no storage compression claim."
     }
   ]
 }
