@@ -886,6 +886,14 @@
       "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
       "report": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
       "raw_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0"
+    },
+    {
+      "run": "TZ-P00",
+      "status": "reviewed-engineering-source-gate",
+      "judgment": "IANA pinned source cross-check 352 UTC and 20 local inverse agreements; genuine changes and controls. No learning yet.",
+      "freeze": "1eb39224b52b5d5fa0d4dea4a99960aa02567d04",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md",
+      "raw_sha256": "e8899a942a2dda479c02c6e109e7df1c01eb6f18f4e586d46404da1f35dfd834"
     }
   ]
 }

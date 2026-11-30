@@ -397,5 +397,14 @@
       "primary_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0",
       "next": "Real independently specified version-change source preflight, e.g. IANA timezone releases, with ordinary exact incremental verification."
     }
+  },
+  "real_version_observability": {
+    "p00": {
+      "phase": "reviewed-engineering-source-gate",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md",
+      "freeze": "1eb39224b52b5d5fa0d4dea4a99960aa02567d04",
+      "raw_sha256": "e8899a942a2dda479c02c6e109e7df1c01eb6f18f4e586d46404da1f35dfd834"
+    },
+    "next": "TZ-P01: actual isolated learner, retained old executable time transition and scope-priced observation or transition fragment, true offset and inverse ambiguity, ordinary matched exact incremental; use distinct unexposed release windows when feasible."
   }
 }

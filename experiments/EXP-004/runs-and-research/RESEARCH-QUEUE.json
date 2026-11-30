@@ -545,8 +545,9 @@
     {
       "id": "REAL-VERSION-OBSERVABILITY",
       "priority": 1,
-      "status": "source-preflight-needed",
-      "next": "Pin calibrated real versioned contracts and lawful probes; candidate public IANA releases; ordinary exact incremental baseline with actual costs."
+      "status": "P00-source-ready-P01-needed",
+      "next": "Isolated metered version-learning and inverse-local composition using real releases, ordinary exact matched comparison.",
+      "result": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md"
     }
   ]
 }
