@@ -1,0 +1,42 @@
+{
+  "aligned": {
+    "bridge": true,
+    "exact": 4476,
+    "fit_work": 34,
+    "old": 7,
+    "provenance_commands": 12,
+    "refuse": 0,
+    "reply_bytes": 503,
+    "wrong": 0
+  },
+  "asymmetric": {
+    "bridge": false,
+    "exact": 0,
+    "fit_work": 34,
+    "old": 7,
+    "provenance_commands": 12,
+    "refuse": 4476,
+    "reply_bytes": 503,
+    "wrong": 0
+  },
+  "ordinary": {
+    "bridge": true,
+    "exact": 4476,
+    "fit_work": 544,
+    "old": 7,
+    "provenance_commands": 12,
+    "refuse": 0,
+    "reply_bytes": 503,
+    "wrong": 0
+  },
+  "separate": {
+    "bridge": false,
+    "exact": 0,
+    "fit_work": 34,
+    "old": 7,
+    "provenance_commands": 12,
+    "refuse": 4476,
+    "reply_bytes": 503,
+    "wrong": 0
+  }
+}

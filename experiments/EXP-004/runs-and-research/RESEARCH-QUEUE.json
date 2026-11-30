@@ -558,10 +558,16 @@
     },
     {
       "id": "EXTERNAL-TYPED-DISCOVERY",
-      "status": "SCAN-P01-reviewed-template-next",
+      "status": "SCAN-P02-closed",
       "priority": 1,
       "next": "Orthogonal official template holdout, with provenance-filtered primitive lineage and exact conventional grammar control.",
-      "result": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md"
+      "result": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md"
+    },
+    {
+      "id": "SAFE-ABSTRACTION-IDENTIFIABILITY",
+      "status": "new-question",
+      "priority": 1,
+      "next": "Observation-identifiable safe induction versus shared-assumption baseline equivalents. Prove/measure structural alias and seek real independently grounded costs."
     }
   ]
 }

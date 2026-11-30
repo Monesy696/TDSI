@@ -36,3 +36,6 @@
 - D1：首跑候选非最小组合将即时/重验价值错归给无关回执，急迫性预留因此误买。已隔离主结果，见[原始复算与修复门](cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md)。
 
 - D1-R1：必要性回归、冻结重跑和独立复算通过，缺失时不再消耗预留，真正的机会成本仍保留。[校验](cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md)。
+
+## SCAN-P02 retained-atom counter
+[Report](cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md). Frozen audit caught output field prior_atoms measured after dictionary mutation. It is final size (10/9); true retained count eight verified from original P01 receipts. Raw unchanged; corrected audit only, independently checked all decisions.

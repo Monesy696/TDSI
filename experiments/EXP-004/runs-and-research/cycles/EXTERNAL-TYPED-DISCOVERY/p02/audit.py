@@ -45,8 +45,9 @@ for row in data['rows']:
         patterns['around right']=patterns['around left']
         atoms['turn around right']=atoms['turn right']*(len(atoms['turn around left'])//len(atoms['turn left']))
     m=dict(atoms=atoms,direction=patterns,unary=retained['unary'],binary=retained['binary'],scope=data['scope'])
+    # Frozen metric was computed after mutation of the shared atom dictionary.
     assert row['commit']==dict(op='commit',program=m,bridge=permit,fit_work=w,
-                               admitted_siblings=s,prior_atoms=len(retained['atoms']))
+                               admitted_siblings=s,prior_atoms=len(atoms))
     def eval(q):
         xs=re.split(r' (and|after) ',q,maxsplit=1)
         if len(xs)>1:

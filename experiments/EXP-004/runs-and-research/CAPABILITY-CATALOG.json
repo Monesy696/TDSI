@@ -741,6 +741,20 @@
       ],
       "cost": "26 receipts, 1461 reply bytes, 30 reloaded dependency uses in fit; 33340 evaluation calls",
       "confirmed": false
+    },
+    {
+      "id": "SCAN-P02-ACQUIRED-DIRECTION-PARAMETER",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
+      "applicability": "Official SCAN around_right, supplied structural factoring with held-out entire modifier-direction template",
+      "trace": [
+        "12 source commands retained by actual lineage and 7 new receipts; eight retained base atoms",
+        "4476 full held-out and 7 old controls exact; strong ordinary version-space ties; unpooled and conflicting receipt refuse"
+      ],
+      "cost": "7 receipts, 503 reply bytes; 34/544 defined fit proxies, no actual speed claim",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

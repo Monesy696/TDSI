@@ -453,6 +453,12 @@
       "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
       "primary_sha256": "ab2d9cc32c433f2f622a14a7328c130a8e827b0fe36fa671e6c4fba077e35789"
     },
-    "next": "Distinct official around_right template split. Retain provenance-audited atoms only; never carry learned around-right operators or examples. Learn direction-parametric factoring from legal receipts vs exact ordinary."
+    "next": "New identifiability/abstraction-selection problem rather than more SCAN positives.",
+    "p02": {
+      "phase": "reviewed-series-closed-audit-counter-corrected",
+      "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "primary_sha256": "28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782"
+    }
   }
 }

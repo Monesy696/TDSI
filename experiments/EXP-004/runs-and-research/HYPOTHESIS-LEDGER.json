@@ -664,6 +664,13 @@
       "status": "supported-in-official-scaffolded-benchmark-no-unique-advantage",
       "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
       "negative": "Withheld novel primitive or no operator acquisition prevented execution of any official new example."
+    },
+    {
+      "id": "SCAN-DIRECTION-TRANSFER",
+      "hypothesis": "Direction-parameter role pooling conditioned on observed sibling consistency admits a new template.",
+      "status": "supported-conditionally-no-unique-advantage",
+      "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "negative": "Uncoupled and known asymmetric sibling both refuse all unsupplied templates. Hidden counterexample not ruled out."
     }
   ]
 }
