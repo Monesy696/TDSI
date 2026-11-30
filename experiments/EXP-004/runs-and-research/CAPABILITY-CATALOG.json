@@ -769,6 +769,20 @@
       ],
       "cost": "4 observation requests total per fully evidenced trial, <=202 actual nominal response bytes",
       "confirmed": false
+    },
+    {
+      "id": "FMA-P01-SCOPED-ROUNDING-POLICY",
+      "level": "E2",
+      "status": "attained-under-declared-scope",
+      "origin": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "applicability": "Bounded finite decimal operands and known candidate family, current signed probes and retained native decimal primitives",
+      "trace": [
+        "Boot receipts persist verified calls, second stage queries nonzero contrast, third stage executes specific local compositions",
+        "1,025/1,025 policy correct incl 22 disputed, no ordinary advantage; stale accepts none of disputed"
+      ],
+      "cost": "4 total legal receipts; 133–142 reply bytes in fresh active trajectories; 227 final state bytes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

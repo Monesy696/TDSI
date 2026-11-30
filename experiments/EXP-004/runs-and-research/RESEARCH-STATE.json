@@ -473,10 +473,11 @@
   },
   "active_model_falsification": {
     "p01": {
-      "phase": "frozen-awaiting-run",
-      "parent": "c25f0d70461317662bd82b05986d23b1bfcde5e2",
-      "lease": "2026-11-30T20:28:00Z",
-      "registration": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REGISTRATION.md"
-    }
+      "phase": "reviewed-series-closed-matched-active-tie",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "report": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "raw_sha256": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9"
+    },
+    "next": "Do not enlarge decimal menu. Move to observable partial proof invalidation in a sustained pipeline."
   }
 }

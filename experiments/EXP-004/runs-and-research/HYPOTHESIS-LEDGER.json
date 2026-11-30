@@ -678,6 +678,13 @@
       "status": "supported-conditional-absolute-assurance-falsified",
       "evidence": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
       "negative": "Same full receipts at two model-conflicting deployments give 128 wrong of 160 for both methods in out-of-family fault."
+    },
+    {
+      "id": "FMA-P01-BOUNDARY-CHALLENGE",
+      "hypothesis": "A verified local primitive supports constructing an active challenge of composition, without itself granting composition trust.",
+      "status": "conditionally-supported-ordinary-tie",
+      "evidence": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "negative": "Stale answers cannot confer new ability. First valid observation cannot justify universal composition; 10 wrong under sign-selective service."
     }
   ]
 }

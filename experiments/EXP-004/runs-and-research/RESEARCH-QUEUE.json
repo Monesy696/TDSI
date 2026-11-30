@@ -573,8 +573,15 @@
     {
       "id": "ACTIVE-MODEL-FALSIFICATION",
       "priority": 1,
+      "status": "decimal-line-closed",
+      "next": "Constructed challenge ties matched ordinary exact query; do not enlarge menu purely to reduce a proxy ratio.",
+      "result": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md"
+    },
+    {
+      "id": "PARTIAL-PROOF-BOUNDARY-DRIFT",
+      "priority": 1,
       "status": "candidate-new-question",
-      "next": "Compare cost of self-generated boundary challenges against matched ordinary active test selection. Require independent real contract, fresh source support, scientifically realistic unseen structural alternative, stop if no genuine discriminator."
+      "next": "Find independent release/contract where a composition changes only in one verified context. Retain actual unaffected dependency, observe changed boundary, compare local reverse-dependency repair with exact mature incremental and exhaustively check invalidation/fault cost. Require new design distinction from TZ/GT."
     }
   ]
 }

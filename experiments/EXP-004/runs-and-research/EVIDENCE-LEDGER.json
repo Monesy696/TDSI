@@ -966,6 +966,14 @@
       "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
       "report": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
       "raw_sha256": "06a2027403abb3dfc687b11e1f63d6bba9854b40d048d882a4bbae70ad07f412"
+    },
+    {
+      "run": "FMA-P01",
+      "status": "reviewed-active-v-fixed-positive-ordinary-tie",
+      "judgment": "Two actual signed cancellation probes, 22/22 disputed cases per deployment with active and matched ordinary, fixed/stale refuse all; unsafe single-scope pooling wrong on ten.",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "report": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "raw_sha256": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9"
     }
   ]
 }
