@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "experiments/EXP-004/runs-and-research/cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/p01/run.py", line 78, in <module>
+    print(enc(suite(iso,sys.argv[1])).decode())
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "experiments/EXP-004/runs-and-research/cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/p01/run.py", line 37, in suite
+    official,frame,cases=corpus(f)
+                         ~~~~~~^^^
+  File "experiments/EXP-004/runs-and-research/cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/p01/run.py", line 34, in corpus
+    assert list(map(len,groups))==[64,64,32]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+real_seconds=0.173 user_seconds=0.121 sys_seconds=0.052

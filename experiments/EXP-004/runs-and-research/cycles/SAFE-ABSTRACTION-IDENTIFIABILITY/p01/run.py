@@ -19,13 +19,15 @@ def corpus(f):
     for line in source.decode('utf-8').splitlines():
         s=line.split('#')[0].strip()
         if not s or s.startswith('@'):continue
-        x,y,*_=s.split(';')
-        s,v=[''.join(chr(int(w,16)) for w in a.split()) for a in (x,y)]
-        assert norm(s)==v
+        x,y,z,*_=s.split(';')
+        s,v,z=[''.join(chr(int(w,16)) for w in a.split()) for a in (x,y,z)]
         official+=1
-        for i in range(1,len(s)):
-            pair=(s[:i],s[i:])
-            if pair not in OLD+PROBES:rows[pair]=v
+        for source_text in (s,z):
+            assert norm(source_text)==v
+            for i in range(1,len(source_text)):
+                pair=(source_text[:i],source_text[i:])
+                if pair not in OLD+PROBES:
+                    assert rows.setdefault(pair,v)==v
     groups=[[],[],[]]
     for (x,y),v in sorted(rows.items(),key=lambda p:sha(enc(p[0]))):
         k=family(y); a=norm(x)+norm(y)

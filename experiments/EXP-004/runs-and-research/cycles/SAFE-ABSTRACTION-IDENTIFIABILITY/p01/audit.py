@@ -8,10 +8,12 @@ pairs={}; official=0
 for l in fixture.decode().splitlines():
     l=l.partition('#')[0]
     if ';' in l and not l.lstrip().startswith('@'):
-        s,v=map(cp,l.split(';')[:2]); official+=1
-        for i in range(1,len(s)):
-            k=(s[:i],s[i:])
-            if list(k) not in a['old']+a['probes']:pairs[k]=v
+        s,v,z=map(cp,l.split(';')[:3]); official+=1
+        for entry in [z,s]:
+            for i in range(1,len(entry)):
+                k=(entry[:i],entry[i:])
+                if list(k) not in a['old']+a['probes']:
+                    assert pairs.setdefault(k,v)==v
 assert (official,len(pairs))==(a['official'],a['frame'])
 def classify(y):
     return int(y[0] in ''.join(map(chr,[*range(4449,4470),*range(4520,4547)])))
