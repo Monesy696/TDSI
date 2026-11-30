@@ -179,6 +179,30 @@
         "mechanism_causality": "Boolean-only input indistinguishability; sufficient state repairs exactly without a source replay in candidate",
         "strong_baseline_advantage": "None; ordinary exact maintenance matches."
       }
+    },
+    {
+      "id": "C13-USE-DIRECTED-TYPED-ROUTE",
+      "level": "E2",
+      "freeze": "e596678bc877c6d021bb0167f7644d87fd5799a6",
+      "report": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "lineage": [
+        "independently certified ordinary DAG path index",
+        "recorded workload and actual route calls",
+        "two isolated budgeted bridge acquisition phases",
+        "persisted paid evidence",
+        "standalone route application and independent edge execution"
+      ],
+      "counterexamples": [
+        "cross-wired focused world targeted null at second window",
+        "flat coverage wins at final checkpoint on unweighted and weighted metrics",
+        "ordinary weighted method emits exactly the same routes"
+      ],
+      "separate_claims": {
+        "executed_capability": "32/64 exact explicit one-bridge paths, no wrong, 32 refuse.",
+        "same_system_growth": "Fixed held-out pairs 0→16→32; plain DAG inputs cannot satisfy the new external contract.",
+        "mechanism_causality": "Demand reversal changes the real evidence tape conditional on wiring; supports mediation without monotone performance benefit.",
+        "strong_baseline_advantage": "None: ordinary expected coverage exact same tape and outputs."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

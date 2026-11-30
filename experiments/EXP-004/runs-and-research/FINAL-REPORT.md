@@ -27,3 +27,5 @@
 - C11 [有向关系节点的独立恢复](cycles/C11-persistent-node/CYCLE-REPORT.md)：可调用组件真实参与下一能力形成；普通持久索引和一次性重算同覆盖，没有独立优势，不声称自主发现。
 
 - C12 E2: persisted directed lookup can retain still-valid relations and remove stale positives after a trusted delete without original source rows if sufficient support was stored. Ordinary affected-source DFS fully matches; closure-only cannot distinguish the paired worlds. No newly expanded ability frontier.
+
+- C13 E2: same-system callable route coverage increases 0→16→32 on fixed external pairs; ordinary expected coverage identical. Workload weights helped early and hurt at final relative to flat in this design. No autonomous goal or latent reactivation was tested.

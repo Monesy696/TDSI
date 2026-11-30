@@ -535,6 +535,14 @@
       "source": "9d04ec21d5fd8e901a727de814d38292dc36956e",
       "report": "cycles/C12-local-revision/CYCLE-REPORT.md",
       "raw": "cycles/C12-local-revision/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C13-A01",
+      "level": "E2",
+      "verdict": "actual-growth-ordinary-equivalent-weighted-policy-not-better",
+      "source": "e596678bc877c6d021bb0167f7644d87fd5799a6",
+      "report": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "raw": "cycles/C13-use-directed-growth/results/primary.json.gz.b64"
     }
   ]
 }

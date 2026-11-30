@@ -288,6 +288,21 @@
       "status": "bounded-retention-ordinary-exact",
       "result": "Identical Boolean states/event but distinct new truth; real exact revision 204/204, selective safe refusal 14 and stale false positives 9. Ordinary affected-source matches and stores less. No growth claim.",
       "reference": "cycles/C12-local-revision/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C13-USE-DIRECTED-COVERAGE",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-growth-weighted-final-negative-ordinary-equal",
+      "result": "New executable route 0→16→32/64; ordinary weighted equal; flat 36 and final in-profile 100 vs 96. Reversal shifts choices in one of two wiring families.",
+      "reference": "cycles/C13-use-directed-growth/CYCLE-REPORT.md"
     }
   ]
 }

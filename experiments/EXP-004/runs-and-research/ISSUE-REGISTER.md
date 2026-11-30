@@ -21,3 +21,5 @@
 - C08-TRANSPORT-01：25 秒下载只收到 8,858,435 字节，未作为输入；一次有界重试校验通过。C08 共同分类器基准很弱，不外推可靠性，另保留时段与类/浓度分布混淆。
 
 - C12: Version denial is not semantic freshness. Equal-closure fixtures with a trusted deletion falsify equivalence of Boolean state for revision. Multi-event and cycle validity untested. Analysis boundary correction documented, no learner rerun.
+
+- C13: Workload-aware targeting may allocate early probes usefully but ends below flat on this fixed horizon. Authored wiring and public outcome-support heuristic limit inference. Reserve-only replay is descriptive, not an intervention. No retuning.

@@ -27,15 +27,16 @@
     "C09-A01",
     "C10-A01",
     "C11-A01",
-    "C12-A01"
+    "C12-A01",
+    "C13-A01"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
   "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
   "W02LatestDiagnostic": "cycles/C10-invest-savings/CYCLE-REPORT.md",
   "W03LatestDiagnostic": "cycles/C12-local-revision/CYCLE-REPORT.md",
-  "W07LatestDiagnostic": "cycles/C12-local-revision/CYCLE-REPORT.md",
-  "W06LatestDiagnostic": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+  "W07LatestDiagnostic": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+  "W06LatestDiagnostic": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
   "W04LatestDiagnostic": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
   "directionCalibration": "calibration/DIRECTION-CALIBRATION.md"
 }
