@@ -647,7 +647,11 @@
         "three unresolved, scope and contradiction controls refuse"
       ],
       "cost": "17 free labels and one paid legal simulator response per successful world; abstract 18 physical representative inspections, ordinary 512 per active case",
-      "confirmed": false
+      "confirmed": false,
+      "version_follow_up": {
+        "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+        "result": "Persisted original HighLife callable retained; geometry child failed zero-error gate and is not admitted."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -608,6 +608,13 @@
       "status": "supported-in-engineered-simulator-not-unique",
       "evidence": "cycles/GENERATED-QUERY-CA/REPORT.md",
       "negative": "Two-hole, forbidden class and geometry conflict controls all refuse; exact ordinary experiment-design ties."
+    },
+    {
+      "id": "GQCA-RISK-DISTANCE-ALIAS",
+      "hypothesis": "Same-distance groups are interchangeable after an upgrade",
+      "status": "falsified-in-alias-control-under-frozen-menu",
+      "evidence": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "negative": "Positive and negative worlds produce identical legal data but distinct terminal rules. Do not promote geometry."
     }
   ]
 }

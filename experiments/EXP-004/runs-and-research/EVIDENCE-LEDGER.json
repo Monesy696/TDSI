@@ -870,6 +870,14 @@
       "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
       "report": "cycles/GENERATED-QUERY-CA/REPORT.md",
       "raw_sha256": "5efc6c4036ea206e37f45c2fdf2ddda772200fd8de35fcadf4e1a2c2afd714a2"
+    },
+    {
+      "run": "GQCA-02",
+      "status": "reviewed-no-promotion",
+      "judgment": "Actual old-callable retention plus fitted spatial relation gives generalization within assumed model but negative control is observationally aliased; 2 wrong new masks and 13 wrong cell-steps, exact ordinary ties",
+      "freeze": "c4a418003ffb20fc61236277a2d1ce667032e508",
+      "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "raw_sha256": "f3a78c9d6654d5c7bd8642663a3e33288307ad99d64f3e0dbdaa64e8a557adb3"
     }
   ]
 }

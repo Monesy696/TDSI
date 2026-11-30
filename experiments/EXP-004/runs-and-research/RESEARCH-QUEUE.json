@@ -538,9 +538,9 @@
     {
       "id": "GQCA-REABSTRACTION",
       "priority": 1,
-      "status": "GQCA-01-reviewed-GQCA-02-proposed",
-      "result": "cycles/GENERATED-QUERY-CA/REPORT.md",
-      "next": "Real prior executable node plus version-change evidence; test rotation-relative spatial exceptions against matched ordinary refinement."
+      "status": "GQCA-02-reviewed-no-promotion",
+      "result": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "next": "Different geometry family, active alias detection vs budget-matched ordinary exact planner; do not replay old terminal pairs."
     }
   ]
 }
