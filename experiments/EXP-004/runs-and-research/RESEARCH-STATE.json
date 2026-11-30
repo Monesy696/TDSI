@@ -271,6 +271,10 @@
       "audit.json": "0a1850634a250063841ca9b53dd6a7af7296617a3b5cc99ee20a6c6d9d33a89a",
       "primary.json": "b02aa6a09a60124f6c06113423d42c55def702d373e90e81118e71d1a8217610",
       "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
+    },
+    "l02": {
+      "phase": "external-contract-runtime-frozen-not-run",
+      "registration": "cycles/CL-LAU-WAKE/L02-PREREG.md"
     }
   }
 }
