@@ -33,3 +33,5 @@
 - C17 is not an inability theorem for raw ternary induction. Prior source is reused, fresh context fits and audits are actual, and typing/alias checks preserve the limited contract.
 
 - C18 assumes trusted locality and complete finite projection checks. Unknown scope, side effects, extrapolation and reinvestment were not tested.
+
+- C19 truthful finite scope supplied; no external population, physical net savings or inaccurate scope inference. Broad schedule supports no incremental terminal gain.

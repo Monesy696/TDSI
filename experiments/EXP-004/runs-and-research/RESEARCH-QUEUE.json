@@ -305,14 +305,27 @@
     {
       "id": "CLOSED-LOOP-BUDGET-REINVESTMENT",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-limited",
       "question": "多层变化中的实际证据复用节省，扣除审查成本后能否在共用预算里转为独立验收的新能力，而非仅少算？",
       "controls": [
         "持续世界的全验证、只节省不再投入、普通依赖增量；每组保留非即时收益份额",
         "不同结构的冻结任务与外部评估；误报、拒答、节省、全部维护和新能力分别计量",
         "多个阶段真实持久状态，不为阳性扩样"
       ],
-      "prior": "cycles/C18-dependent-revision/CYCLE-REPORT.md"
+      "prior": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "result": "cycles/C19-budget-growth/CYCLE-REPORT.md"
+    },
+    {
+      "id": "IMPERFECT-SCOPE-TRUST",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "作用域提示有遗漏时，哪些有界验证仍支持净探索，什么时候必须退回普通保守复查？",
+      "controls": [
+        "冻结无遗漏、真实遗漏与不可区分的负控；等信息普通分层复查和全验证",
+        "包含实际错误、撤回、可计价、独立增长指标",
+        "避免沿已有玩具调整到正效应，给未验证区域合法小额探索"
+      ],
+      "prior": "cycles/C19-budget-growth/CYCLE-REPORT.md"
     }
   ]
 }

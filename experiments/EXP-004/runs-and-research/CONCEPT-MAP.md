@@ -62,3 +62,5 @@
 - C17 使旧关系的输出作为下一轮可调用的输入，并独立验证全部输入角色有实质影响；普通可组合算法同样做到，不是新原语证明。见 [C17](cycles/C17-derived-interface/CYCLE-REPORT.md)。
 
 - C18 区分下层版本变化与上层实际取用的语义变化；在有限可证范围保留调用，局部受影响用真实观测修复。见 [C18](cycles/C18-dependent-revision/CYCLE-REPORT.md)。
+
+- C19 将向下验证净节省、向上有界取得新证据、以及新可执行能力分开测；省下预算不一定变成成长。见 [C19](cycles/C19-budget-growth/CYCLE-REPORT.md)。

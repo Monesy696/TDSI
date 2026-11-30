@@ -583,6 +583,14 @@
       "source": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
       "report": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
       "raw": "cycles/C18-dependent-revision/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C19-A01",
+      "level": "E2",
+      "verdict": "measured-credit-reinvestment-conditional-capability-growth",
+      "source": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
+      "report": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "raw": "cycles/C19-budget-growth/results/primary.json.gz.b64"
     }
   ]
 }

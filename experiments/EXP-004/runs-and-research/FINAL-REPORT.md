@@ -39,3 +39,5 @@
 - C17 E2: a previously learned two-input law becomes a tested input of a higher law; ordinary primitives and re-derivation match. Selected alias and unrelated outputs refuse.
 
 - C18 E2: proof retains unchanged dependent outputs; local observations restore changed outputs. Ordinary equality pruning matches; no new goal inferred.
+
+- C19 E2: net simulator-credit savings can support executable growth in sparse, not broad, exact scopes; ordinary incremental matches.

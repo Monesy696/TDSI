@@ -1,0 +1,5 @@
+primary exit=0 stderr_bytes=0 compressed_bytes=4943
+replay exit=0 stderr_bytes=0 compressed_bytes=4944
+a3f78256c405f008755fb3ab708dd449e9153aeb7c6048a6da1d73a16786af9a  primary.json
+dce51dbb28f79f5ad1ff1122a946b1fc2044462ec1359a4465de5adba6edd300  replay.json
+8dc3886818be1160009246c71d05cfd8ae998dfa0a51a5a12492b74e9699467f  audit.json

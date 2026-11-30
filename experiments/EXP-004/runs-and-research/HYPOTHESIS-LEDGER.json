@@ -374,6 +374,21 @@
       "status": "bounded-semantic-retention-ordinary-equal",
       "reference": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
       "result": "64 extra proof-retained calls vs conservative; both affected scopes fully repaired; ordinary equality matches."
+    },
+    {
+      "id": "C19-BUDGET-CONVERSION",
+      "parent": "TRUST-FUNDED-EXPLORATION-01",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "sparse-growth-broad-null-ordinary-equal",
+      "reference": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "result": "Sparse validation 12 vs 32 and exact 24 vs 12; broad extra two observations no executable gain; ordinary equivalent."
     }
   ]
 }

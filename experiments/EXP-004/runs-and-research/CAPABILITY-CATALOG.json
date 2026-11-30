@@ -325,6 +325,31 @@
         "mechanism_causality": "Projection proof retains 64 true visible results in high-bit case.",
         "strong_baseline_advantage": "None over ordinary equality cutoff."
       }
+    },
+    {
+      "id": "C19-FINANCED-CHART-COMPOSITION",
+      "level": "E2",
+      "freeze": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
+      "report": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "lineage": [
+        "actual prior two-layer rule",
+        "paid versioned scoped verification",
+        "persistent exploration tape",
+        "exact independently checked charter",
+        "fresh terminal composition"
+      ],
+      "counterexamples": [
+        "broad update produces no extra executable abilities",
+        "sham charts refused",
+        "saved-only does not grow more",
+        "ordinary incremental matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "Sparse final 24/32 vs 12/32 full/save; broad 12 for all.",
+        "same_system_growth": "Three fixed checkpoints, 0→12→24 sparse reinstating; core remains exact.",
+        "mechanism_causality": "Scopes buy additional evidence under actual shared simulator ledger; broad shows insufficiency.",
+        "strong_baseline_advantage": "None over ordinary scoped incremental policy."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

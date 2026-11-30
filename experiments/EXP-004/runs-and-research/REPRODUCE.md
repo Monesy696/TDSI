@@ -82,3 +82,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C17: [recursive derived interface](cycles/C17-derived-interface/REPRODUCE.md), verifies C16 archive SHA and actual lower calls.
 
 - C18: [scoped dependent revision](cycles/C18-dependent-revision/REPRODUCE.md), uses C17 archive and three isolated checkpoints.
+
+- C19: [shared ledger](cycles/C19-budget-growth/REPRODUCE.md), preserves partially and fully acquired charters and invalid debits.

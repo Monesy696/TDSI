@@ -3,111 +3,583 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C18",
+  "run": "C19",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
-  "prior_result_checkpoint": "3a17438f909ed81ae400ffee61dc2116d673890f",
-  "result": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+  "frozen_code": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
+  "prior_result_checkpoint": "d9b50bbba789bfe6523bdcf4ad12b4387dd12147",
+  "result": "cycles/C19-budget-growth/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "eee273e4a5f87f5fa1825156a74c6dfa77bb1ddeb90ee436d2302d5868257cc2",
-    "replay.json": "5436210c11460c774ff92be69034e8757c251a9b8d624b8c4f2ccbce1a9c87a6",
-    "audit.json": "1994e968e37e822fb8e9b0ad3c23e3773b46142c7d1363fe6f4d6d3d9dd35512"
+    "primary.json": "a3f78256c405f008755fb3ab708dd449e9153aeb7c6048a6da1d73a16786af9a",
+    "replay.json": "dce51dbb28f79f5ad1ff1122a946b1fc2044462ec1359a4465de5adba6edd300",
+    "audit.json": "8dc3886818be1160009246c71d05cfd8ae998dfa0a51a5a12492b74e9699467f"
   },
   "resource": {
     "successful_runs": 2,
     "authored_worlds": 2,
     "old_source_sha": "118de38b3f1f2a237980bc788c5ad768c3090794954e097395c06ddd7856549a",
     "learner_processes_per_run": 40,
-    "legal_terminal_calls_per_complete_run": 36864,
-    "split_phase_costs": {
-      "high": {
-        "conservative": {
-          "application_bytes_read": 433,
-          "lower_application_calls": 2944,
-          "proof_rows_inspected": 0,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 433,
-          "transition_bytes_read": 281
+    "legitimate_terminal_goals_per_run": 768,
+    "metrics": {
+      "broad": {
+        "fresh": {
+          "costs": {
+            "release_read": 314,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 586,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 24,
+              "denied": 1,
+              "spent": 24
+            },
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 48,
+              "denied": 1,
+              "spent": 24
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 48
         },
         "ordinary": {
-          "application_bytes_read": 451,
-          "lower_application_calls": 3008,
-          "proof_rows_inspected": 8,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 451,
-          "transition_bytes_read": 288
+          "costs": {
+            "release_read": 336,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 627,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 10,
+              "core": 12,
+              "cum": 24,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 24
+            },
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 48,
+              "denied": 1,
+              "spent": 24
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 48
         },
-        "semantic": {
-          "application_bytes_read": 451,
-          "lower_application_calls": 3008,
-          "proof_rows_inspected": 8,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 451,
-          "transition_bytes_read": 288
+        "save-only": {
+          "costs": {
+            "release_read": 322,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 598,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 8,
+              "core": 12,
+              "cum": 22,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 22
+            },
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 46,
+              "denied": 1,
+              "spent": 24
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 46
         },
-        "stale": {
-          "application_bytes_read": 399,
-          "lower_application_calls": 3072,
-          "proof_rows_inspected": 0,
-          "repair_rows_used": 0,
-          "serialized_bytes_written": 399,
-          "transition_bytes_read": 267
+        "scoped": {
+          "costs": {
+            "release_read": 332,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 621,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 10,
+              "core": 12,
+              "cum": 24,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 24
+            },
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 48,
+              "denied": 1,
+              "spent": 24
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 48
         }
       },
-      "low": {
-        "conservative": {
-          "application_bytes_read": 430,
-          "lower_application_calls": 2944,
-          "proof_rows_inspected": 0,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 430,
-          "transition_bytes_read": 279
+      "sparse": {
+        "fresh": {
+          "costs": {
+            "release_read": 314,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 586,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 24,
+              "denied": 1,
+              "spent": 24
+            },
+            {
+              "chart": 8,
+              "core": 16,
+              "cum": 48,
+              "denied": 1,
+              "spent": 24
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 48
         },
         "ordinary": {
-          "application_bytes_read": 418,
-          "lower_application_calls": 2944,
-          "proof_rows_inspected": 8,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 418,
-          "transition_bytes_read": 271
+          "costs": {
+            "release_read": 410,
+            "runtime_read": 340,
+            "runtime_write": 340,
+            "state_write": 843,
+            "terminal_core_calls": 228
+          },
+          "ledger": [
+            {
+              "chart": 18,
+              "core": 4,
+              "cum": 24,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 24
+            },
+            {
+              "chart": 14,
+              "core": 4,
+              "cum": 44,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 20
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 12,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            },
+            {
+              "core_exact": 64,
+              "exact": 24,
+              "formed_groups": [
+                "0",
+                "1",
+                "3",
+                "4",
+                "5",
+                "7"
+              ],
+              "lost": 0,
+              "newly": 12,
+              "refuse": 8,
+              "rejected": [
+                2,
+                6
+              ]
+            }
+          ],
+          "total": 44
         },
-        "semantic": {
-          "application_bytes_read": 418,
-          "lower_application_calls": 2944,
-          "proof_rows_inspected": 8,
-          "repair_rows_used": 8,
-          "serialized_bytes_written": 418,
-          "transition_bytes_read": 271
+        "save-only": {
+          "costs": {
+            "release_read": 322,
+            "runtime_read": 300,
+            "runtime_write": 300,
+            "state_write": 598,
+            "terminal_core_calls": 212
+          },
+          "ledger": [
+            {
+              "chart": 8,
+              "core": 4,
+              "cum": 14,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 14
+            },
+            {
+              "chart": 8,
+              "core": 4,
+              "cum": 28,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 14
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 8,
+              "formed_groups": [
+                "0",
+                "1"
+              ],
+              "lost": 0,
+              "newly": 8,
+              "refuse": 24,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 4,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            }
+          ],
+          "total": 28
         },
-        "stale": {
-          "application_bytes_read": 396,
-          "lower_application_calls": 3072,
-          "proof_rows_inspected": 0,
-          "repair_rows_used": 0,
-          "serialized_bytes_written": 396,
-          "transition_bytes_read": 265
+        "scoped": {
+          "costs": {
+            "release_read": 406,
+            "runtime_read": 340,
+            "runtime_write": 340,
+            "state_write": 837,
+            "terminal_core_calls": 228
+          },
+          "ledger": [
+            {
+              "chart": 18,
+              "core": 4,
+              "cum": 24,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 24
+            },
+            {
+              "chart": 14,
+              "core": 4,
+              "cum": 44,
+              "denied": 1,
+              "partition": 1,
+              "receipt": 1,
+              "spent": 20
+            }
+          ],
+          "terminal": [
+            {
+              "core_exact": 64,
+              "formed_groups": [],
+              "lost": 0,
+              "newly": 0,
+              "refuse": 32,
+              "rejected": []
+            },
+            {
+              "core_exact": 64,
+              "exact": 12,
+              "formed_groups": [
+                "0",
+                "1",
+                "3"
+              ],
+              "lost": 0,
+              "newly": 12,
+              "refuse": 20,
+              "rejected": [
+                2
+              ]
+            },
+            {
+              "core_exact": 64,
+              "exact": 24,
+              "formed_groups": [
+                "0",
+                "1",
+                "3",
+                "4",
+                "5",
+                "7"
+              ],
+              "lost": 0,
+              "newly": 12,
+              "refuse": 8,
+              "rejected": [
+                2,
+                6
+              ]
+            }
+          ],
+          "total": 44
         }
       }
     },
     "ipc_per_run": {
-      "from_child": 80248,
+      "from_child": 21763,
       "processes": 40,
-      "to_child": 1094116
+      "to_child": 29276
     },
     "primary": {
-      "child_rss_kib": 10008,
-      "cpu_s": 0.235623,
-      "rss_kib": 14080,
-      "wall_s": 1.024386026000002
+      "child_rss_kib": 9468,
+      "cpu_s": 0.21168599999999999,
+      "rss_kib": 13568,
+      "wall_s": 1.1083517509999865
     },
     "replay": {
-      "child_rss_kib": 10016,
-      "cpu_s": 0.213215,
-      "rss_kib": 14080,
-      "wall_s": 0.9487826000000155
+      "child_rss_kib": 9572,
+      "cpu_s": 0.22073099999999998,
+      "rss_kib": 13568,
+      "wall_s": 1.0390806340000154
     }
   },
-  "next": "CLOSED-LOOP-BUDGET-REINVESTMENT：持续世界共享验证与探索资源。实际依赖证明开销、合法节省、探索证据和新可执行能力成因分离；普通增量与等信息固定保留份额。",
+  "next": "IMPERFECT-SCOPE-TRUST：同一机制逐步去掉准确作用域假设；使用合法范围外挑战和有界复查，保留普通强基线、错误和净探索收益。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
   "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",
