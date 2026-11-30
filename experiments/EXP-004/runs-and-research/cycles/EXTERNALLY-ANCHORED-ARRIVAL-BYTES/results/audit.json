@@ -1,0 +1,14 @@
+{
+  "bytes": 32550,
+  "candidate_valid_targets": 87,
+  "final_targets": 87,
+  "matched_revisions": 50,
+  "packets": 11,
+  "sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07",
+  "status": "PASS",
+  "wind_error": {
+    "equal": 16,
+    "improved": 17,
+    "worse": 17
+  }
+}

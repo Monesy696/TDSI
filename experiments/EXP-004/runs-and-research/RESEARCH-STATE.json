@@ -515,10 +515,11 @@
   },
   "externally_anchored_arrival_bytes": {
     "p00": {
-      "phase": "frozen-awaiting-run",
-      "parent": "d6462df9789533728b987c1ae0e7305eec689153",
-      "lease": "2026-11-30T21:43:00Z",
-      "registration": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REGISTRATION.md"
-    }
+      "phase": "reviewed-nominal-source-pass-exact-issue-unqualified",
+      "freeze": "a32655c0f9dc63ac590588c27cdee5b5e20ac00c",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md",
+      "raw_sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07"
+    },
+    "next": "Either prove original issue clock from preserved public bulletin packets, or evaluate safe posthoc improvement classification with release boundaries explicitly simulated; no new model from 50 dependent checks."
   }
 }

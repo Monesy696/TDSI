@@ -1006,6 +1006,14 @@
       "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
       "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
       "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d"
+    },
+    {
+      "run": "NHC-P00",
+      "status": "reviewed-source-qualification-only",
+      "judgment": "11 real NOAA nominal cycles, 32550 scoped original bytes, 87 exact end-source joins and 50 real revisions (17 improve/16 equal/17 worse). No verified issuance access and no learner ran.",
+      "freeze": "a32655c0f9dc63ac590588c27cdee5b5e20ac00c",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md",
+      "raw_sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07"
     }
   ]
 }

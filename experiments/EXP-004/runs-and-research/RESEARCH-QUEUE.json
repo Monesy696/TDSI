@@ -600,9 +600,10 @@
     },
     {
       "id": "EXTERNALLY-ANCHORED-ARRIVAL-BYTES",
-      "status": "candidate-new-question",
+      "status": "nominal-source-gate-pass-not-publication-clock",
       "priority": 1,
-      "next": "Qualify real public timestamp/release causal sequence, true payload sizes, restricted custody and genuine downstream independent tasks. Same-information ordinary waiting/keeping/compiler baseline. Exclude UI polling and not naturally rescanned data as made-up bandwidth savings."
+      "next": "Use if fresh hypothesis distinguishes conditional safety or late-label consumption; confirmed original publication clock still missing.",
+      "result": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md"
     }
   ]
 }
