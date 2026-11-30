@@ -531,9 +531,9 @@
     {
       "id": "ARC-REPRESENTATION",
       "priority": 1,
-      "status": "P01-gate-failed",
-      "result": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
-      "next": "Use a materially changed representation learner and same-expressivity baseline. Keep untouched public evaluation."
+      "status": "P02-reviewed-no-model",
+      "result": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
+      "next": "Scoped demonstrable constructive controls with more expressive relational operators; frozen independently supported cohort."
     }
   ]
 }

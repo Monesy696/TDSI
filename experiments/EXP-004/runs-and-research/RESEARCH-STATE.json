@@ -354,6 +354,13 @@
     "freeze": "e9c26c495ccaf9c9dd6c45ca721930b5e1f47ea2",
     "report": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
     "primary_sha256": "059c3152020d59d52fe45be129a198727e1e02d96ad2d4d4d49f6ba294f25291",
-    "next": "Register actual synthesized correspondence or object roles with strong direct same-expressivity comparator on a separately fixed public training cohort. Do not repeat P01 or inspect official eval."
+    "next": "Register actual synthesized correspondence or object roles with strong direct same-expressivity comparator on a separately fixed public training cohort. Do not repeat P01 or inspect official eval.",
+    "p02": {
+      "phase": "reviewed-no-model-across-arms",
+      "freeze": "2f5727abdc565ae96a2547e497a58cfbfe2b697c",
+      "report": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
+      "primary_sha256": "8e79071f7cf6ea1fc7063631132169d04c76886cba9df00582e269bd445d1cde",
+      "next": "Prespecified nontrivial positive and negative with a much more expressive object DSL and no official eval; not another palette sweep."
+    }
   }
 }

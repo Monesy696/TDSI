@@ -160,3 +160,5 @@
 - 2026-11-30 16:00 UTC — [CSB2](cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md): complete strategies avoid actual duplicate calendar revalidation and purchase complementary role, 2 verified new behaviors vs cold 0; both preserve old. Ordinary ties under changes and withholding, with lower VM/File measures. Exact replay and independent audit of 802 references. Close this fixture.
 
 - 2026-11-30 16:15 UTC — [ARC-P01](cycles/ARC-REPRESENTATION/PILOT-REPORT.md): 48 boxed trials on disjoint hash-selected public training cohorts. Fixed two-step grammar scores 1/24 exact in each, 46 principled refusals, pilot gate failed. No transferred objects or official eval. Archive evidence before changing representation.
+
+- 2026-11-30 16:29 UTC — [ARC-P02](cycles/ARC-REPRESENTATION/P02-REPORT.md): real color-role fits attempted with exact same-language CSP and absolute ablation, 36 independent public training IDs outside P01. All no-model refusals in every arm; no scope discard, no capability. No official evaluation access. Replay unchanged.

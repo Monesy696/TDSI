@@ -838,6 +838,14 @@
       "freeze": "e9c26c495ccaf9c9dd6c45ca721930b5e1f47ea2",
       "report": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
       "raw_sha256": "059c3152020d59d52fe45be129a198727e1e02d96ad2d4d4d49f6ba294f25291"
+    },
+    {
+      "run": "ARC-P02",
+      "status": "reviewed",
+      "judgment": "E1 36 no-fit refusals in all; no comparative transfer or capability",
+      "freeze": "2f5727abdc565ae96a2547e497a58cfbfe2b697c",
+      "report": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
+      "raw_sha256": "8e79071f7cf6ea1fc7063631132169d04c76886cba9df00582e269bd445d1cde"
     }
   ]
 }

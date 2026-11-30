@@ -1,0 +1,30 @@
+{
+  "n": 36,
+  "out_of_domain": {
+    "absolute": 0,
+    "direct-csp": 0,
+    "relative": 0
+  },
+  "scores": {
+    "absolute": {
+      "refused": 36
+    },
+    "direct-csp": {
+      "refused": 36
+    },
+    "relative": {
+      "refused": 36
+    }
+  },
+  "status": {
+    "absolute": {
+      "no-model": 36
+    },
+    "direct-csp": {
+      "no-model": 36
+    },
+    "relative": {
+      "no-model": 36
+    }
+  }
+}
