@@ -123,7 +123,7 @@
     },
     {
       "id": "PUBLIC-SHIFT-CHECKS",
-      "status": "planned",
+      "status": "reviewed-E2-limited",
       "priority": 0,
       "question": "外部真实机制漂移下，能否省掉重复判断且维持可靠性，同时胜过普通带不确定性的验证？",
       "controls": [
@@ -131,7 +131,21 @@
         "匹配信息、权限、失败分母和累计预算",
         "普通不确定性验证及固定采样同为基线"
       ],
-      "prior": "cycles/C07-optical-anchor/CYCLE-REPORT.md"
+      "prior": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+      "result": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "next": "等复查最差历史落后，现有分类器不宜无监督复用；不在终评批反复调参。"
+    },
+    {
+      "id": "EXECUTABLE-NEW-RULE",
+      "status": "planned",
+      "priority": 0,
+      "question": "在不提供任务变换模板或隐藏答案的外部合同上，保留的自主关系能否组合出可独立执行的新规则并扩张可解域？",
+      "controls": [
+        "公开任务池按仅看输入的规则冻结，题族分离，不把公开数据当外部密封",
+        "同信息普通程序合成与原始经验检索，完全计入来源构建及目标求解",
+        "候选真正运行；对照拷贝、内联和直接重学，独立目标输出判定"
+      ],
+      "prior": "cycles/C08-gas-drift/CYCLE-REPORT.md"
     }
   ]
 }

@@ -176,6 +176,21 @@
       "hypothesis": "Fitted source phase lowers eight-label MAE versus fixed zero phase in physical command/response data.",
       "result": "9.036 vs 16.347 macro MAE; ordinary same-label local adjustment 6.529 and best in four conditions, no distinctive reuse gain.",
       "reference": "cycles/C07-optical-anchor/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C08-WORST-HISTORY",
+      "mechanisms": [
+        "W02",
+        "H1",
+        "H4",
+        "Q1",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "negative-limited",
+      "hypothesis": "Worst historical cell risk identifies more future errors than same-information pooled score at fixed review budget.",
+      "result": "68.877% vs 68.267% macro unchecked error; ordinary recent 67.024%; equally poor automatic adequacy.",
+      "reference": "cycles/C08-gas-drift/CYCLE-REPORT.md"
     }
   ]
 }

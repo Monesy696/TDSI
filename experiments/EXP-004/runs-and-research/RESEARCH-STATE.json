@@ -3,43 +3,88 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec",
-  "run": "C07",
+  "run": "C08",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "24ab8b55c4d940da1fa69c8218dddfac4896e517",
-  "prior_result_checkpoint": "4b4f9bd87c0bd52e2ff77bdcc4d05fac0d4f06fe",
-  "result": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+  "frozen_code": "6cdb1be7e0277d84ec6c9224a6ae39fc46bd51bc",
+  "prior_result_checkpoint": "19e428cc4e9256659e6587fa0a6e02d7efec0a54",
+  "result": "cycles/C08-gas-drift/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "c9ba2766d109d39aa3511354dd1747d4d9f53c9a7b381b150b6ec5ece6d778c7",
-    "replay.json": "8f37452beaa4f057b8208b784cec12bcc9d183bb92b8165e65a1f34bbe737a94",
-    "audit.json": "2c997619d3755830f8eb07ffe40e9c13ef91b7156efb15606235a30e3ab448e2",
-    "replay-path-attempt.stderr": "ffc70720af77343d673dc1d5444558139e01679123902357d80f5e13bdb60ab9"
+    "primary.json": "dd43c9722ee02255f3ae16cc412d32323baf91e46cbd45378bab967958466846",
+    "replay.json": "6f10abd9feedcaee9cc2c56186141c68c8c5b9f160c68f125b9099453ab8109f",
+    "audit.json": "53f9e6b1ae438f5de5b055721b22180bf46241aa722004a74f8392c9137ae5ce"
   },
   "resource": {
     "actual_runs": 2,
-    "failed_launches_without_learner": 1,
-    "source_rows_per_run": 8000,
-    "target_labels_per_condition": 8,
-    "conditions": 4,
-    "final_rows": 774,
+    "target_rows": 4364,
+    "review_prefix_per_block": [
+      8,
+      32
+    ],
+    "block_count": 3,
+    "historical_labels": 9101,
+    "base_labels": 445,
     "primary": {
-      "child_rss_kib": 11524,
-      "cpu_s": 0.24665799999999996,
-      "rss_kib": 15872,
-      "wall_s": 0.3735118040000316
+      "child_rss_kib": 20816,
+      "cpu_s": 0.5734789999999998,
+      "rss_kib": 29756,
+      "wall_s": 0.8516644660003294
     },
     "replay": {
-      "child_rss_kib": 11524,
-      "cpu_s": 0.244169,
-      "rss_kib": 15872,
-      "wall_s": 0.39920293800003037
+      "child_rss_kib": 20816,
+      "cpu_s": 0.503331,
+      "rss_kib": 29756,
+      "wall_s": 0.7910392889998548
     },
-    "macro_mae": {
-      "free_phase": 6.5289279612792965,
-      "learned": 9.036336460047051,
-      "malus": 16.347434695254016,
-      "pooled": 9.32236779322655,
-      "raw_periodic": 55.647322652232134
+    "audit_metrics": {
+      "confidence:32": {
+        "support_rate": 0.6927340212015423,
+        "unchecked_rate": 0.6775667125481186
+      },
+      "confidence:8": {
+        "support_rate": 0.694195840263256,
+        "unchecked_rate": 0.6790795816408288
+      },
+      "distance:32": {
+        "support_rate": 0.7073693718930851,
+        "unchecked_rate": 0.6919665803172114
+      },
+      "distance:8": {
+        "support_rate": 0.6944535146236239,
+        "unchecked_rate": 0.6792651792651793
+      },
+      "pooled:32": {
+        "support_rate": 0.6979230365048641,
+        "unchecked_rate": 0.6826746158913322
+      },
+      "pooled:8": {
+        "support_rate": 0.6911887558910645,
+        "unchecked_rate": 0.6760088772895009
+      },
+      "recent:32": {
+        "support_rate": 0.685397139221715,
+        "unchecked_rate": 0.670243056418503
+      },
+      "recent:8": {
+        "support_rate": 0.690682478045783,
+        "unchecked_rate": 0.6755448832286248
+      },
+      "trust:32": {
+        "support_rate": 0.7040229354208248,
+        "unchecked_rate": 0.6887745148072929
+      },
+      "trust:8": {
+        "support_rate": 0.6911887558910645,
+        "unchecked_rate": 0.6760088772895009
+      },
+      "uniform:32": {
+        "support_rate": 0.6976343137516422,
+        "unchecked_rate": 0.6826160494371343
+      },
+      "uniform:8": {
+        "support_rate": 0.6963896682997807,
+        "unchecked_rate": 0.6812986877018058
+      }
     }
   },
-  "next": "不刷相位任务；优先实测或预检可审查的真实机制漂移信任/省复判合同，先锁独立变化单元和普通强验证基线。"
+  "next": "切换独立可执行新规则合同，先做外部来源、题族隔离、合法可见字段及普通等来源程序合成基线预检。旧终评禁止调参。"
 }

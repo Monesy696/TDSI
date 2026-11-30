@@ -485,6 +485,15 @@
       "report": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
       "raw": "cycles/C07-optical-anchor/results/primary.json.gz.b64",
       "scope": "single external physical apparatus, normalized phase helps fixed optics, loses to equal-label local free phase"
+    },
+    {
+      "id": "C08-A01",
+      "level": "E2",
+      "verdict": "negative-reuse-diagnostic",
+      "source": "6cdb1be7e0277d84ec6c9224a6ae39fc46bd51bc",
+      "report": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "raw": "cycles/C08-gas-drift/results/primary.json.gz.b64",
+      "scope": "shared frozen classifier on three physical time blocks; 32 checks each, worse than pooled/recent"
     }
   ]
 }
