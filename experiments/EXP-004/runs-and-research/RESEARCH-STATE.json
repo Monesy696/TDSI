@@ -497,5 +497,13 @@
       "raw_sha256": "a1a2b3d427f735294a91c374997523c390013b62ffba94c97e0e9180b7c42d3d"
     },
     "next": "New economic intervention, not another same-menu semantic replication."
+  },
+  "byte_economics": {
+    "p01": {
+      "phase": "frozen-awaiting-run",
+      "parent": "12895a3cc577c08c7bc7d823dea0396e6266ff8f",
+      "lease": "2026-11-30T21:13:00Z",
+      "registration": "cycles/NOVEL-EVIDENCE-ECONOMICS/REGISTRATION.md"
+    }
   }
 }
