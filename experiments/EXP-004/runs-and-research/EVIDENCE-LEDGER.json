@@ -742,6 +742,13 @@
         "primary.json": "93d1978bf68c0588f8a8f56f01984c3bc63734491c3e787aff651bacb2edc391",
         "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
       }
+    },
+    {
+      "run": "CL-DELAYED-EVIDENCE-D1-original",
+      "status": "reviewed",
+      "judgment": "primary quarantined: candidate minimal-combination defect",
+      "freeze": "a4330470402e3ea9293c5dc17a06a937df90149b",
+      "report": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md"
     }
   ]
 }

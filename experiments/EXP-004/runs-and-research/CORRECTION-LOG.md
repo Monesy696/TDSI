@@ -32,3 +32,5 @@
 - C25 [原始正负数据](cycles/C25-chinook-questions/CYCLE-REPORT.md)：按艺人复算一致、设计未改。
 
 - [CL-A01](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：原始执行、重放与复算一致；保留无净增、无复用控制及无效候选。
+
+- D1：首跑候选非最小组合将即时/重验价值错归给无关回执，急迫性预留因此误买。已隔离主结果，见[原始复算与修复门](cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md)。

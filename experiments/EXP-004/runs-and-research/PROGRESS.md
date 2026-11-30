@@ -130,3 +130,5 @@
 ## CL-DELAYED-EVIDENCE · 差异预检
 
 同账实跑、普通精确规划及独立复算通过。四条受控路径包含候选落后；尚未进行主比较。[报告](cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md)。
+
+- D1 首跑发现候选购买无贡献的证据；主推断不采纳，首跑两份原件与复算保留。[缺陷报告](cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md)
