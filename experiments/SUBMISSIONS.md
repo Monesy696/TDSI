@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新进行中研究 · EXP-004 W00/C01
+## 最新进行中研究 · EXP-004 C02–C08
+
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/24855659a970ec177b7ea5933ddc453218aba022/experiments/EXP-004/runs-and-research/PROGRESS.md) · [概念纠偏](EXP-004/C02-C08-CONCEPT-REVIEW.md)。C02–C06有限合成能力/信任/探索诊断，C07/C08真实公开测量锚点。普通强方法仍能解释或优于候选；C05重复重建口径敏感性、C08高基础错误率与模拟复查边界保留。无完整成长净增益或确认证据，继续自主研究，不合并草稿。
+
+## 此前进行中研究 · EXP-004 W00/C01
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/074ba6acc06e5e68bb0f24d1d3f4b423dfa9fa15/experiments/EXP-004/runs-and-research/PROGRESS.md) · [主研究室阶段检查](EXP-004/W00-C01-PROGRESS-REVIEW.md)。部分测量构念实跑、历史复核及自主C01实验；同槽命名与内联一致，前置/后置交换歧义对错，含获取成本不优于平坦。本轮仅E1固定合成诊断，RA真实新族复验及W01/W02仍未运行，E5未授权；不合并草稿。
 
