@@ -517,6 +517,13 @@
       "status": "limited-E2",
       "negative": "stale wall time 3 confident errors on 6 real duplicate examples",
       "rival": "ordinary full reprofile matches"
+    },
+    {
+      "id": "I01-SAME-BYTES-NOT-SEMANTICS",
+      "hypothesis": "Unique keys and unchanged observed facts do not identify an external remap.",
+      "evidence": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "negative": "structure replay misidentifies 2 or 4, simple active ties, no-witness remains ambiguous"
     }
   ]
 }

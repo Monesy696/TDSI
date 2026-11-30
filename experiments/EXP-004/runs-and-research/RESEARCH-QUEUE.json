@@ -475,6 +475,13 @@
       "result": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
       "question": "Autonomously propose typed join roles; detect real time-zone key drift; compose already learned joins.",
       "next": "Real alias-loss control delivered, no same-clock repeats."
+    },
+    {
+      "id": "CL-IDENTITY-BOUNDARY",
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "priority": 1,
+      "next": "Retire aircraft fixture; consider process-budget native gate."
     }
   ]
 }

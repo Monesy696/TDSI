@@ -700,6 +700,15 @@
       "report": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
       "scope": "role discovery, real clock fold, generic fork, one source",
       "ordinary": "equal correctness and information; more index rows in this reprofile implementation"
+    },
+    {
+      "run": "CL-IDENTITY-BOUNDARY",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "e2aed53736ed62f9157e3a445a7771d69e7786af",
+      "report": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "scope": "simulated declared identity contracts on actual source; positive only with legal witnesses",
+      "ordinary": "partitions match"
     }
   ]
 }

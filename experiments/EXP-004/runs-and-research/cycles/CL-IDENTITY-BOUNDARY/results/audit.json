@@ -1,0 +1,1058 @@
+{
+  "basis": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710",
+  "fork_refused": 63,
+  "pairs": [
+    [
+      837,
+      1471
+    ],
+    [
+      1798,
+      1931
+    ]
+  ],
+  "result": {
+    "no-witness": {
+      "same_public": "3e41f7abc33d95b0b3a625f6df7efafc908ae6bcaac49c7b0ebd8cdd002348a8",
+      "worlds": {
+        "0": {
+          "active": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235156,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235157,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235158,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235160,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "active": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235156,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235157,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235158,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 61,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 62,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "request_bytes": 235160,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "2": {
+          "active": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235156,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235157,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235158,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 61,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 62,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "request_bytes": 235160,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "3": {
+          "active": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235156,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235157,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": null,
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235158,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 252,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 0,
+              "wrong": 4
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 0,
+              "wrong": 4
+            },
+            "request_bytes": 235160,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        }
+      }
+    },
+    "witness": {
+      "same_public": "ccac4bbe74b01d90d32d0a45a027bffb7ce9049f6f75aaa20a3d02b05108f3b6",
+      "worlds": {
+        "0": {
+          "active": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235380,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235381,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235382,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235384,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "active": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 1
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235380,
+            "support": [
+              1
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235381,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 1
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235382,
+            "support": [
+              1
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 61,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 62,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "request_bytes": 235384,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "2": {
+          "active": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 2
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235380,
+            "support": [
+              2
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235381,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 2
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235382,
+            "support": [
+              2
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 61,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 62,
+              "refuse": 0,
+              "wrong": 2
+            },
+            "request_bytes": 235384,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "3": {
+          "active": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 3
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235380,
+            "support": [
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "guarded": {
+            "compiled": null,
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 4,
+              "wrong": 0
+            },
+            "request_bytes": 235381,
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "ordinary": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [
+                73945,
+                68217
+              ],
+              "type": "pair-normalizer/v1",
+              "world": 3
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 63,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "paid": 2,
+            "physical": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            },
+            "request_bytes": 235382,
+            "support": [
+              3
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          },
+          "structural": {
+            "compiled": {
+              "depends": "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0",
+              "probes": [],
+              "type": "pair-normalizer/v1",
+              "world": 0
+            },
+            "cost": {
+              "calls": 256,
+              "index_rows": 7604
+            },
+            "fork": {
+              "exact": 59,
+              "refuse": 0,
+              "wrong": 4
+            },
+            "paid": 0,
+            "physical": {
+              "exact": 60,
+              "refuse": 0,
+              "wrong": 4
+            },
+            "request_bytes": 235384,
+            "support": [
+              0
+            ],
+            "weather": {
+              "exact": 64,
+              "refuse": 0,
+              "wrong": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
