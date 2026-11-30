@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新进行中研究 · EXP-004 C10–C24
+## 最新开发进展 · M02 与 CL-DELAYED-EVIDENCE
+
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) 固定执行点 `dcfd6471924d2fbac7da358f401fe8233fbd8124`。[M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md) 同一实际扣款账本，候选和普通增量各 6 项新增，累计各 38 条记录。全量复查 4 项，累计 78 条。各组旧任务 216/216。证据限于有限 E2。[延迟与互补证据任务](EXP-004/DELAYED-EVIDENCE-TASK.md)已发布，待按同预算预登记、执行及复验。
+
+## 此前进行中研究 · EXP-004 C10–C24
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) · [固定进度](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md) · [EXP-004-CL-DEV-001 任务](EXP-004/CONTINUOUS-LEARNING-TASK.md)。有限 E2：C19 稀疏变更时，复查节余支持新目标 24/32，普通增量同结果。C20 漏报反例产生错误。C22 调用真实下层关系，普通融合同覆盖。C24 播放列表 250/250（8 正例），艺人歧义 400 次拒答。新任务已发布，待运行。W00/W01 整链与正式确认尚未通过。
 

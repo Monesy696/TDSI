@@ -57,3 +57,7 @@
 ## 2026-11-30 · EXP-004 持续能力学习任务发布
 
 用户要求把方向审查转为库内任务，并自行转交小荔枝。基于 main `a47831495bfb14774e5e14147227c56136b41bea` 与实验室 `bf301db5dea8bc3e172f73a40085f01240464a93`（C24）发布 [EXP-004-CL-DEV-001 任务书](../experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)。先贯通 W00/W01，再在共同环境测已验能力怎样支撑进一步学习及变更后保持。Chinook 主动辨别安排一轮独立诊断。主研究室核对了关键报告、源码及归档复算，并用 C24 冻结投影预检候选区分力。持续学习主实验待执行，PR #7 保持开发草稿状态。
+
+## 2026-11-30 · 延迟与互补证据任务发布
+
+用户要求在库内发布可执行设计，并自行交给小荔枝。根据 main `bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe` 和实验室 `dcfd6471924d2fbac7da358f401fe8233fbd8124` 的 [M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)，发布 [CL-DELAYED-EVIDENCE](../experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)。任务固定候选组合评分、LAU 留存唤醒及有界预留，普通多步规划拥有同信息、同动作和同总预算。两期可手算控制、强对照、弃用索引消融、独立族复验及停止条件已写入。等待执行者运行，PR #7 为开发草稿。

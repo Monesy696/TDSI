@@ -8,7 +8,9 @@
 
 ## 当前总任务 · EXP-004 / TIRP
 
-**当前优先 · EXP-004-CL-DEV-001**：[任务书](experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)已发布，待小荔枝执行登记。P0 贯通 W00/W01 真实学习、外评与累计账本，再在同一轨迹验证持久能力、变更与再投入。P1 是一轮独立 Chinook 主动辨别诊断。执行交接以 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 实际 HEAD 为准，[本次阅读点](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md)到 C24。
+**当前优先 · CL-DELAYED-EVIDENCE** [任务书](experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)已发布。冻结互补/延迟环境、TDSI 组合评分与 LAU 唤醒、普通多步信息价值对照和真实同预算。先运行精确规划校验和区分力测试，再开展主要比较，保留负效应。待小荔枝执行，沿用 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 开发分支。
+
+**此前任务 · EXP-004-CL-DEV-001**：[任务书](experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)已发布，待小荔枝执行登记。P0 贯通 W00/W01 真实学习、外评与累计账本，再在同一轨迹验证持久能力、变更与再投入。P1 是一轮独立 Chinook 主动辨别诊断。执行交接以 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 实际 HEAD 为准，[本次阅读点](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md)到 C24。
 
 C09阶段：[规模审查](experiments/EXP-004/C09-SCALE-REVIEW.md)。真实三阶段有限连续学习已实测，普通SCC强基线完全等价；下一队列检验向下净节省能否资助后续探索。建议渐进增加结构异质性、持久节点与多阶段依赖，先验测量有效性再扩样本。不是新增固定工作包或资源授权。
 
