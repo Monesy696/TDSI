@@ -545,6 +545,13 @@
       "evidence": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
       "status": "precheck-supported-E1",
       "negative": "At q=3/4 candidate buys I; ordinary chooses A. Missing-complement and version change controls preserved. Candidate full LAU/reserve not tested."
+    },
+    {
+      "id": "D1-R1-RESERVE-AND-INDEX",
+      "hypothesis": "Bounded early purchase can convert slack into new contract under complementary availability, but may lose on regret.",
+      "status": "limited-E2-negative-relative-to-ordinary",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "negative": "ordinary 23 vs 22; no-index ties outcomes and uses much less space, with 531 more logical operations; no E3"
     }
   ]
 }

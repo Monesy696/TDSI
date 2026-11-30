@@ -1,0 +1,36 @@
+{
+  "both": [
+    "a",
+    {
+      "reserved": true,
+      "score": "2/3",
+      "scored": 4,
+      "stopped": false
+    }
+  ],
+  "no_complement": [
+    "i",
+    {
+      "reserved": false,
+      "score": "1",
+      "scored": 1,
+      "stopped": false
+    }
+  ],
+  "ordinary_deferred_positive": [
+    "a",
+    {
+      "depth": 3,
+      "stopped": false
+    }
+  ],
+  "revoked_scope": [
+    "refresh",
+    {
+      "reserved": false,
+      "score": "1/2",
+      "scored": 1,
+      "stopped": false
+    }
+  ]
+}

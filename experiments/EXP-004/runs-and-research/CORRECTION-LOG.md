@@ -34,3 +34,5 @@
 - [CL-A01](cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md)：原始执行、重放与复算一致；保留无净增、无复用控制及无效候选。
 
 - D1：首跑候选非最小组合将即时/重验价值错归给无关回执，急迫性预留因此误买。已隔离主结果，见[原始复算与修复门](cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md)。
+
+- D1-R1：必要性回归、冻结重跑和独立复算通过，缺失时不再消耗预留，真正的机会成本仍保留。[校验](cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md)。

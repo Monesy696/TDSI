@@ -514,6 +514,21 @@
       "evidence": "96/96 candidate/ordinary, pooled full 64/96 correct with 32 refusals, masked 80/96 with no guessed answers",
       "boundary": "faithful finite designed profile family on embargoed countries from real Gapminder; no general empirical claim; wrong lower version refuses all",
       "confirmed": false
+    },
+    {
+      "id": "D1-R1-AFFINE-DELAYED-COMPARISON",
+      "level": "limited E2",
+      "freeze": "dab873dcd043d548d1a782a08f6fd728379a4cd6",
+      "report": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "scope": "authored receipt semantics on untouched Gapminder subset",
+      "lineage": [
+        "original M02 ratio object",
+        "actual leased parent and legally purchased masked witness",
+        "later complement / version revalidation",
+        "independent holdout comparator calls"
+      ],
+      "boundary": "ordinary parity in 6/7 worlds and outperforms candidate in regret world; no external confirmation",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

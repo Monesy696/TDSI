@@ -229,14 +229,22 @@
       "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
     },
     "main_kernel": {
-      "phase": "correction-registered-not-run",
+      "phase": "reviewed-limited-E2-D1-D2-unopened",
       "design": "cycles/CL-DELAYED-EVIDENCE/KERNEL-DESIGN.md",
-      "next": "Correct actual non-minimal witness/refresh inheritance (per-effect necessity and paid regression, frozen controls, same four arms and ordinary code); rerun D1; D2 stays unopened.",
+      "next": "Do not tune D1. Open independent Click ancestry/event family accession; preserve policy/caps, freeze native scoring and cohort before execution.",
       "registration": "cycles/CL-DELAYED-EVIDENCE/D1-RUNTIME-REGISTRATION.md",
       "replication_seal": "cycles/CL-DELAYED-EVIDENCE/REPLICATION-SEAL.md",
       "freeze": "a4330470402e3ea9293c5dc17a06a937df90149b",
       "defect": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md",
-      "correction": "cycles/CL-DELAYED-EVIDENCE/D1-CORRECTION-REGISTRATION.md"
+      "correction": "cycles/CL-DELAYED-EVIDENCE/D1-CORRECTION-REGISTRATION.md",
+      "verified_freeze": "dab873dcd043d548d1a782a08f6fd728379a4cd6",
+      "report": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "data_sha256": {
+        "primary.json": "001d18407e95b93f61750a3380b96a87167a7967b3cc4685cc99ba9f2d567057",
+        "replay.json": "6f95551e0d3ed9d57a14b7d05c1c70f8b3ec4447dfd8f2ebde7738edb26857f1",
+        "audit.json": "6951543c31531dc24b800f854807db1e6543f38ccca7f7d2f27e9cf84d950316",
+        "regression.json": "58ec21bc8095e007149488424e1bfadf66ba81e4ddef0dba75b57762669ca8a7"
+      }
     }
   }
 }

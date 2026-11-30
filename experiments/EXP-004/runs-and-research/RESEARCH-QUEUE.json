@@ -494,9 +494,9 @@
     {
       "id": "CL-DELAYED-EVIDENCE-MAIN",
       "priority": 0,
-      "status": "precheck-passed-main-not-run",
-      "result": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
-      "next": "Run sealed 3-stage developmental comparison then untouched task family. Main task 42a7717."
+      "status": "D1-reviewed-D2-unopened",
+      "result": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "next": "Independent native Git event contract on sealed Click family; freeze and execute without D1 tuning."
     }
   ]
 }
