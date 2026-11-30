@@ -552,6 +552,13 @@
       "status": "limited-E2-negative-relative-to-ordinary",
       "evidence": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
       "negative": "ordinary 23 vs 22; no-index ties outcomes and uses much less space, with 531 more logical operations; no E3"
+    },
+    {
+      "id": "D2-MATCHED-SEMANTIC-TRANSFER",
+      "hypothesis": "Independent Git event family can realize same delayed policies as Gapminder under identical observation structure.",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "status": "supported-limited-development-only",
+      "negative": "Ordinary still 23 vs candidate 22; no inference about new arrival schedules, no causal dormant object."
     }
   ]
 }

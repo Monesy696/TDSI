@@ -497,6 +497,13 @@
       "status": "D1-reviewed-D2-unopened",
       "result": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
       "next": "Independent native Git event contract on sealed Click family; freeze and execute without D1 tuning."
+    },
+    {
+      "id": "LAU-PARTIAL-CAUSAL",
+      "priority": 1,
+      "status": "next-design",
+      "result": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "next": "Freeze actual dormant record consume vs ordinary fair rebuild. Count event lineage, real receipts, raw reconstruction, missed/false wakes, costs. Do not rerun D1 or D2."
     }
   ]
 }

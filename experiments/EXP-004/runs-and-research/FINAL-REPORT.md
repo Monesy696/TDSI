@@ -89,3 +89,5 @@
 - M01 事务门（E1）：发布及教学的实际记录同账并发、回滚、跨阶段断言通过；尚无新能力结论。[实测](cycles/CL-SHARED-OBSERVATION/METER-REPORT.md)。
 
 - M02（有限 E2）：有效节余实付两个额外合同见证，普通增量对照相同；学习和生产协议是冻结的有限范围。 [原始记录与报告](cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)。
+
+- 延迟证据主比较及外部语义复验：候选 22、普通 23；相同观察结构限定外部推广，不证明潜伏记录的因果唤醒。[D1](cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md) · [D2](cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md)。

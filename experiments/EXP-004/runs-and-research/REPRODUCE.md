@@ -108,3 +108,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - [延迟证据小预检](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-PRECHECK.md)，不是主比较。
 
 - [D1-R1 主比较及必要性回归复现](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-D1.md)。
+
+- [D2 独立 Git 事件语义复验](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-D2.md)。

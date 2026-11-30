@@ -134,3 +134,5 @@
 - D1 首跑发现候选购买无贡献的证据；主推断不采纳，首跑两份原件与复算保留。[缺陷报告](cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md)
 
 - D1-R1 修正后：候选 22、普通 23、无索引 22、无预留 21；旧合同全保留，真实低到货概率造成落后。 [实跑与复算](cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md)。
+
+- D2 用 Click 真实历史复现不同任务语义，候选 22、普通 23；零误答、84/84 旧调用，错绑定阻断 28 个依赖输出。[报告](cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md)。
