@@ -66,3 +66,5 @@
 - C19 将向下验证净节省、向上有界取得新证据、以及新可执行能力分开测；省下预算不一定变成成长。见 [C19](cycles/C19-budget-growth/CYCLE-REPORT.md)。
 
 - C20 [来源与完备性](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：证据来源可靠不代表断言覆盖全部依赖。严格撤回应通过新旧能力的实际可调用性和探索结果共同衡量。
+
+- C21 [方向和共享变量](cycles/C21-typed-relations/CYCLE-REPORT.md)：同一底层事实可组织成正向链或汇聚结构；两者在先期合法标签上相同，新增可辨别证据才形成可靠可调用的视图。不是发明词汇或目标。

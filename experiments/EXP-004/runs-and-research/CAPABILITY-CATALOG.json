@@ -363,6 +363,20 @@
       ],
       "evidence": "Only observed-cell joins answered; 0 wrong throughout, but benign/missed v2 8/32 composed and 24/64 routine; 3 previously successful combinations become unavailable.",
       "boundary": "Not a universal capability improvement; full verifier gave 12/32 and 64/64."
+    },
+    {
+      "id": "C21-ORIENTED-TYPED-VIEW",
+      "freeze": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
+      "level": "E2",
+      "report": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+      "lineage": [
+        "actual typed adjacency built from 64 observed edges",
+        "disclosure 4+4 example relations",
+        "unique learned orientation and relation symbols in immutable checkpoint",
+        "fresh held-out witness execution"
+      ],
+      "evidence": "C21 chain and converge distinct selected views, 32/32 each; alias and context no callable view.",
+      "boundary": "Fixed grammar, lawful base facts of unlabelled components already visible; ordinary join equals."
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

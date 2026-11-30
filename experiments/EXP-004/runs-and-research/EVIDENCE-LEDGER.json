@@ -599,6 +599,14 @@
       "source": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
       "report": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
       "notes": "No E3/E5. Ordinary full validation retains routine coverage under incomplete reports; clean/missed observational equivalence."
+    },
+    {
+      "id": "C21-A01",
+      "level": "E2",
+      "verdict": "two-distinct-typed-views-ordinary-equal",
+      "source": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
+      "report": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+      "notes": "64 correct/128 v2, 64 safe refusals, no wrong, including ambiguous and mixed positives excluded; unchanged ordinary joins, no formal confirmation."
     }
   ]
 }

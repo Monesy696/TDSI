@@ -3,45 +3,47 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C20",
+  "run": "C21",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
-  "prior_result_checkpoint": "721db7d5a964c6d15ec685b27f5cc14304bfe223",
-  "result": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+  "frozen_code": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
+  "prior_result_checkpoint": "0ca619d55a9cb3a526791e3f67d2a5ad7f26a41a",
+  "result": "cycles/C21-typed-relations/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "457a13ba2f8913a6fa42dde2bfd3a4f7db0b0350704226411dffbd6b69fc3c98",
-    "replay.json": "4d5e7aae8677bbbd62fd5912be78b75995fdb6927acbcb93e554545841a4793a",
-    "audit.json": "c5e5ce3b0d72d6903d3dee30dd1bdcec7725e5150ace3e5bef397aeea256153e"
+    "primary.json": "d2bf22555a87534e935899d19721be690bfe50fa1e9a720435043cd816a12262",
+    "replay.json": "0c4e0ec10f942509500db8fc19582aa3224b60df7cf634673887e508be35b007",
+    "audit.json": "e2bce37cc9e183a6facd704ab2a49daec0cad3391cfd097dd6c8a57f3f3bedf2"
   },
   "resource": {
     "successful_runs": 2,
-    "authored_worlds": 3,
-    "learner_processes_per_run": 60,
-    "legitimate_terminal_goals_per_run": 1152,
+    "worlds": 4,
+    "nodes_per_world": 80,
+    "processes_per_run": 96,
+    "terminal_requests_per_run": 1536,
+    "typed_challenges_per_run": 48,
+    "observation_cap": 72,
     "physical": [
       {
-        "child_rss_kib": 9924,
-        "cpu_s": 0.29639000000000004,
-        "rss_kib": 13952,
-        "wall_s": 1.4556078470000102
+        "child_rss_kib": 9772,
+        "cpu_s": 0.380388,
+        "rss_kib": 13696,
+        "wall_s": 2.2464197409999542
       },
       {
-        "child_rss_kib": 9852,
-        "cpu_s": 0.250842,
-        "rss_kib": 13952,
-        "wall_s": 1.40704970500002
+        "child_rss_kib": 9772,
+        "cpu_s": 0.362959,
+        "rss_kib": 13696,
+        "wall_s": 2.351371599999993
       }
     ],
     "ipc": {
-      "from_child": 36427,
-      "processes": 60,
-      "to_child": 44574
-    },
-    "max_per_retained_trajectory": 48
+      "from_child": 61171,
+      "processes": 96,
+      "to_child": 31508
+    }
   },
-  "next": "TYPED-RELATIONAL-TRANSFER：换独立关系族；冻结新视图候选与强普通关系法，拒绝用再多同表种子冒充结构增长。",
+  "next": "RECURSIVE-TYPED-VIEW：核对原始结果后实际迁入已学习视图，加入一个新关系角色，冻结普通融合对照和负控；先不扩大同构样本。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "C17 result 118de38b3f1f2a237980bc788c5ad768c3090794954e097395c06ddd7856549a verified; clean/missed identical released evidence. No tuning or outside authorization.",
+  "artifact_preflight": "Two unique distinct oriented joins persisted; other worlds refuse. No terminal feedback.",
   "freeze_main": "a47831495bfb14774e5e14147227c56136b41bea"
 }

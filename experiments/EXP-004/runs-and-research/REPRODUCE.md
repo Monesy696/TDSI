@@ -86,3 +86,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - C19: [shared ledger](cycles/C19-budget-growth/REPRODUCE.md), preserves partially and fully acquired charters and invalid debits.
 
 - C20: [incomplete authenticated scope](cycles/C20-imperfect-scope/REPRODUCE.md), preserved clean/missed paired transcripts and branch freeze.
+
+- C21: [typed relation discovery](cycles/C21-typed-relations/REPRODUCE.md), frozen fitted orientations, full fixture and witness oracle.
