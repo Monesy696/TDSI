@@ -81,3 +81,8 @@
 ## CL-CERTIFICATE-ECONOMICS · 端到端台账诊断
 
 普通 SQLite 事务日志在同步发布一次、双副本下，稀疏/宽变更的含发布方总 VM 回调少 60.2% / 31.6%，全部验证正确。没有将 SQLite 计量兑换成学习额度。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。
+
+
+## G01 · 真实提交图
+
+真实 Git 图 267→280→312 个节点；3 次旧 + 3 次新合法查询，形成并调用冻结的发布归属能力；新锚点 624/624，普通递归 SQL 同结果。 [报告](cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md)。

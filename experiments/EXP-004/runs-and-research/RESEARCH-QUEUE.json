@@ -446,6 +446,13 @@
       ],
       "result": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
       "next": "窄台账诊断完成，未建立可花费预算或增长。"
+    },
+    {
+      "id": "CL-GIT-PROVENANCE",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "next": "Switch relation semantics; stop ancestry repetition."
     }
   ]
 }

@@ -664,6 +664,15 @@
       "report": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
       "scope": "cost and exact membership; no downstream new capability",
       "ordinary": "transaction journal vs shared publisher snapshot"
+    },
+    {
+      "run": "CL-GIT-PROVENANCE",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "scope": "pinned real nested Git history only",
+      "freeze": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+      "report": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "ordinary": "equal coverage and paid labels"
     }
   ]
 }

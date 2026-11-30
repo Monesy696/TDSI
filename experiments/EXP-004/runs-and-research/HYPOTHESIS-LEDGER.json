@@ -486,6 +486,14 @@
       "status": "actual-paid-growth-ordinary-equal-with-wide-and-incomplete-null",
       "reference": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
       "evidence": "Sparse: source verification 6, purchased labels 34 vs 24 save-only, exact new capabilities 3 vs 2. All old 64/64. Ordinary same contracts, lower counted operations."
+    },
+    {
+      "id": "G01-GIT-SET-DIFF",
+      "status": "limited-E2",
+      "hypothesis": "Frozen learned lower ancestry supports learning tip-specific provenance on a true nested commit graph.",
+      "risk": "typed grammar and nested histories; no general innovation claim",
+      "evidence": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "ordinary": "recursive closure exact and equal"
     }
   ]
 }

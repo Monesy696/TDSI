@@ -462,6 +462,17 @@
       ],
       "evidence": "One more usable capability vs save-only and full when sparse, no earlier capability loss and no wrong; ordinary achieved equivalent.",
       "boundary": "Fixture conditional on cheap complete scope, no E3/E5."
+    },
+    {
+      "id": "G01-release-provenance",
+      "source": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+      "scope": "inclusive ancestors in first tip but not comparison tip; pinned real DAG",
+      "evidence": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "origin": "three paid native ancestry probes + three paid native difference probes",
+      "dependency": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+      "confirmed": false,
+      "grade": "limited E2",
+      "result": "1248/1248; 624 new-anchor rows; ordinary equal, wrong dependency refuses"
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

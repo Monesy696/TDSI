@@ -60,3 +60,8 @@
 ## CL 发布方增量诊断
 
 有限工程证据：普通原子更新日志用更少的 VM 回调和传输字节维持相同源状态。未计作新能力或正式确认。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。
+
+
+## G01 · 真实提交图
+
+新增有界证据：真实嵌套图上的一个可调用组合合同，普通 SQL 可复现；不属独立族或净增长优势。 [报告](cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md)。

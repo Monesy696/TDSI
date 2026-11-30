@@ -56,3 +56,8 @@
 ## CL 证据费用边界
 
 复查生成费用现已纳入一个工程对照，仍缺相同货币的下游新能力因果实验。共享全量对照是一次查询、两次替换，不是 SQLite 原生检查点最优界。 [证据和复现](cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md)。
+
+
+## G01 · 真实提交图
+
+v0 旧终评仅覆盖正例，v1/v2 才有正反；训练与终评仅根锚点隔离，目标节点有重叠；无跨项目结论。 [报告](cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md)。
