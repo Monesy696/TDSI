@@ -538,6 +538,13 @@
       "status": "supported-limited-E2-ordinary-ties",
       "evidence": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
       "negative": "No extra lawful evidence yields no missing profiled ability. SQLite incremental matches. Authored menus and labels; no production efficiency or autonomous goal claim."
+    },
+    {
+      "id": "DELAY-UNIT-GAIN-REGRET",
+      "hypothesis": "Local gain-per-credit ranking can lose to matched ordinary finite-horizon information value even when both know the possible complementary receipt.",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
+      "status": "precheck-supported-E1",
+      "negative": "At q=3/4 candidate buys I; ordinary chooses A. Missing-complement and version change controls preserved. Candidate full LAU/reserve not tested."
     }
   ]
 }

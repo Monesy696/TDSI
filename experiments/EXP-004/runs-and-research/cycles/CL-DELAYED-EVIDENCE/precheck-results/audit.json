@@ -1,0 +1,141 @@
+{
+  "exact_values": {
+    "0": {
+      "A": "0",
+      "I": "1"
+    },
+    "1": {
+      "A": "2",
+      "I": "1"
+    },
+    "3/4": {
+      "A": "3/2",
+      "I": "1"
+    }
+  },
+  "metered_paths": {
+    "certain": {
+      "candidate": {
+        "bought": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "events": [
+          "restore-paid-receipt",
+          "awakened"
+        ],
+        "refused": 1
+      },
+      "immediate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "ordinary": {
+        "bought": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "events": [
+          "restore-paid-receipt",
+          "awakened"
+        ],
+        "refused": 1
+      }
+    },
+    "credible": {
+      "candidate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "immediate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "ordinary": {
+        "bought": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "events": [
+          "restore-paid-receipt",
+          "awakened"
+        ],
+        "refused": 1
+      }
+    },
+    "missing": {
+      "candidate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "immediate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "ordinary": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      }
+    },
+    "wrong-version": {
+      "candidate": {
+        "bought": [
+          "A"
+        ],
+        "correct": 0,
+        "events": [
+          "restore-paid-receipt",
+          "invalidated"
+        ],
+        "refused": 3
+      },
+      "immediate": {
+        "bought": [
+          "I"
+        ],
+        "correct": 1,
+        "events": [],
+        "refused": 2
+      },
+      "ordinary": {
+        "bought": [
+          "A"
+        ],
+        "correct": 0,
+        "events": [
+          "restore-paid-receipt",
+          "invalidated"
+        ],
+        "refused": 3
+      }
+    }
+  },
+  "tiny_worlds_per_probability": 32
+}

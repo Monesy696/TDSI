@@ -104,3 +104,5 @@ Use C11 frozen commit. Set R to cycle directory and run `set -o pipefail; timeou
 - [M01 同账门控双跑及独立复算](cycles/CL-SHARED-OBSERVATION/REPRODUCE-METER.md)，不是能力确认。
 
 - [M02 同账生长：运行、原始校验和复算](cycles/CL-SHARED-OBSERVATION/REPRODUCE-GROWTH.md)。
+
+- [延迟证据小预检](cycles/CL-DELAYED-EVIDENCE/REPRODUCE-PRECHECK.md)，不是主比较。

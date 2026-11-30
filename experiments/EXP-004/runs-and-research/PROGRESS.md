@@ -126,3 +126,7 @@
 ## M02 · 同账实际长出两个额外合同
 
 真实 Gapminder 面板、受控版本：增量再投 6 个、共享全量 4 个、只节省 0 个，普通 SQLite 增量同为 6；216/216 旧能力，无误答。 [实测](cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)。
+
+## CL-DELAYED-EVIDENCE · 差异预检
+
+同账实跑、普通精确规划及独立复算通过。四条受控路径包含候选落后；尚未进行主比较。[报告](cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md)。
