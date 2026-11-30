@@ -244,6 +244,21 @@
       "status": "bounded-growth-with-ordinary-explanation",
       "result": "Same fixed external contract adds 61 after first checkpoint; ordinary continuous SCC precisely matches; neither trust financing nor independent goal formation yet tested.",
       "reference": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C10-SCOPED-REINVEST",
+      "parent": "TRUST-FUNDED-EXPLORATION-01",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-simulator-support-ordinary-equivalent",
+      "result": "84 simulated checks avoided vs fresh, 72 additional observations acquired, 175 versus 64 valid; exact ordinary cache same.",
+      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md"
     }
   ]
 }

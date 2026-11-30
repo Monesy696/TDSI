@@ -2,56 +2,76 @@
   "version": 1,
   "branch": "research/exp004-tirp",
   "pr": 7,
-  "main": "18c6ff4e9c542480091d0b857ee0f692ae598132",
-  "run": "C09",
+  "main": "a47831495bfb14774e5e14147227c56136b41bea",
+  "run": "C10",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
-  "prior_result_checkpoint": "7162f56652936a06f73e5ca34395f35e5708c81b",
-  "result": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+  "frozen_code": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
+  "prior_result_checkpoint": "513871386b99a6be6b65b1ee53b4adcec5b3a3cb",
+  "result": "cycles/C10-invest-savings/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "da1b9eec1e250f924f9b16cc6cbacdb0ab59c8a7824a00a8c18b910fc54cb6f4",
-    "replay.json": "b60ba729214a2828543849b2105989731f8ce72fcbdcf427c1f433e3958823bd",
-    "audit.json": "6d9c2c0f41983180ab5cbccc11896480fe3d1070c925c301872649f1ed88298d",
-    "posthoc.json": "9245c1998b4ca0abf34fe91c826d382076e0feeb9153b838b6d5f6f9ee55d4aa"
+    "primary.json": "96526e0efbc936a9e16d92234ae43a548ce2a0e236f6952c1cd3bab6eb353905",
+    "replay.json": "46c1f2385f055542a5ec9b0d87e0bdb3297368302ed7f2130d8807016994b4da",
+    "audit.json": "ef73a37d097bb93544870ea93badc90036175c9bf65b43b67b8078e6d8b92e54"
   },
   "resource": {
     "actual_runs": 2,
-    "paired_worlds": 4,
-    "observations_per_trajectory": 28,
+    "paired_worlds": 6,
     "target_pairs_per_world": 32,
-    "total_observations_per_run": 336,
-    "counts": {
-      "quotient": [
-        27,
-        51,
-        88
-      ],
-      "ordinary_scc": [
-        27,
-        51,
-        88
-      ],
-      "raw_hash": [
-        27,
-        43,
-        76
-      ]
+    "shared_cap_per_trajectory": 40,
+    "arms": {
+      "dependency": {
+        "all_paid": 228,
+        "checks": 12,
+        "new_reads": 96,
+        "refused": 17,
+        "reused": 84,
+        "unused": 12,
+        "valid": 175
+      },
+      "fresh": {
+        "all_paid": 240,
+        "checks": 96,
+        "new_reads": 24,
+        "refused": 128,
+        "reused": 0,
+        "unused": 0,
+        "valid": 64
+      },
+      "ordinary": {
+        "all_paid": 228,
+        "checks": 12,
+        "new_reads": 96,
+        "refused": 17,
+        "reused": 84,
+        "unused": 12,
+        "valid": 175
+      },
+      "save_only": {
+        "all_paid": 156,
+        "checks": 12,
+        "new_reads": 24,
+        "refused": 128,
+        "reused": 84,
+        "unused": 84,
+        "valid": 64
+      }
     },
     "primary": {
-      "child_peak_kib": 9208,
-      "cpu_s": 0.19528399999999999,
-      "parent_peak_kib": 13296,
-      "wall_s": 0.9161040899999762
+      "child_rss_kib": 10160,
+      "cpu_s": 0.378722,
+      "rss_kib": 14336,
+      "wall_s": 1.930139699999927
     },
     "replay": {
-      "child_peak_kib": 9216,
-      "cpu_s": 0.163072,
-      "parent_peak_kib": 13300,
-      "wall_s": 0.8442975389999674
+      "child_rss_kib": 10160,
+      "cpu_s": 0.343121,
+      "rss_kib": 14336,
+      "wall_s": 1.9056802439999956
     }
   },
-  "next": "VERIFY-SAVINGS-REINVESTMENT；需真实分臂全账、普通版本缓存和同证据反事实，不能在 C09 未测结果上声称上行融资。保留可独立推进的新问题生成。",
+  "next": "PERSISTENT-CALLABLE-NODE：优先有向非可逆结构中真实保存、恢复和调用能力对象；普通持久索引同权；之后逐个引入节点更新、潜伏边界、问题提名。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json"
+  "artifact_preflight": "calibration/ARC-INPUT-PREFLIGHT.json",
+  "freeze_main": "18c6ff4e9c542480091d0b857ee0f692ae598132"
 }

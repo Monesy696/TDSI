@@ -1,0 +1,273 @@
+{
+  "exact_replay": true,
+  "same_evidence_independent_closure": true,
+  "summary": {
+    "dependency": {
+      "all_paid": 228,
+      "checks": 12,
+      "new_reads": 96,
+      "refused": 17,
+      "reused": 84,
+      "unused": 12,
+      "valid": 175
+    },
+    "fresh": {
+      "all_paid": 240,
+      "checks": 96,
+      "new_reads": 24,
+      "refused": 128,
+      "reused": 0,
+      "unused": 0,
+      "valid": 64
+    },
+    "ordinary": {
+      "all_paid": 228,
+      "checks": 12,
+      "new_reads": 96,
+      "refused": 17,
+      "reused": 84,
+      "unused": 12,
+      "valid": 175
+    },
+    "save_only": {
+      "all_paid": 156,
+      "checks": 12,
+      "new_reads": 24,
+      "refused": 128,
+      "reused": 84,
+      "unused": 84,
+      "valid": 64
+    }
+  },
+  "verified": true,
+  "worlds": {
+    "7611": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 2,
+        "reused": 14,
+        "unused": 2,
+        "valid": 30
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 16,
+        "reused": 0,
+        "unused": 0,
+        "valid": 16
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 2,
+        "reused": 14,
+        "unused": 2,
+        "valid": 30
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 16,
+        "reused": 14,
+        "unused": 14,
+        "valid": 16
+      }
+    },
+    "7612": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 4,
+        "reused": 14,
+        "unused": 2,
+        "valid": 28
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 0,
+        "unused": 0,
+        "valid": 9
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 4,
+        "reused": 14,
+        "unused": 2,
+        "valid": 28
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 14,
+        "unused": 14,
+        "valid": 9
+      }
+    },
+    "7613": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 1,
+        "reused": 14,
+        "unused": 2,
+        "valid": 31
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 19,
+        "reused": 0,
+        "unused": 0,
+        "valid": 13
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 1,
+        "reused": 14,
+        "unused": 2,
+        "valid": 31
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 19,
+        "reused": 14,
+        "unused": 14,
+        "valid": 13
+      }
+    },
+    "7614": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 1,
+        "reused": 14,
+        "unused": 2,
+        "valid": 31
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 0,
+        "unused": 0,
+        "valid": 9
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 1,
+        "reused": 14,
+        "unused": 2,
+        "valid": 31
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 14,
+        "unused": 14,
+        "valid": 9
+      }
+    },
+    "7615": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 3,
+        "reused": 14,
+        "unused": 2,
+        "valid": 29
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 24,
+        "reused": 0,
+        "unused": 0,
+        "valid": 8
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 3,
+        "reused": 14,
+        "unused": 2,
+        "valid": 29
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 24,
+        "reused": 14,
+        "unused": 14,
+        "valid": 8
+      }
+    },
+    "7616": {
+      "dependency": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 6,
+        "reused": 14,
+        "unused": 2,
+        "valid": 26
+      },
+      "fresh": {
+        "all_paid": 40,
+        "checks": 16,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 0,
+        "unused": 0,
+        "valid": 9
+      },
+      "ordinary": {
+        "all_paid": 38,
+        "checks": 2,
+        "new_reads": 16,
+        "refused": 6,
+        "reused": 14,
+        "unused": 2,
+        "valid": 26
+      },
+      "save_only": {
+        "all_paid": 26,
+        "checks": 2,
+        "new_reads": 4,
+        "refused": 23,
+        "reused": 14,
+        "unused": 14,
+        "valid": 9
+      }
+    }
+  }
+}

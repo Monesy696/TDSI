@@ -511,6 +511,14 @@
       "source": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
       "report": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
       "raw": "cycles/C09-persistent-graph/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C10-A01",
+      "level": "E2",
+      "verdict": "bounded-resource-mediation-ordinary-cache-equivalent",
+      "source": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
+      "report": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "raw": "cycles/C10-invest-savings/results/primary.json.gz.b64"
     }
   ]
 }

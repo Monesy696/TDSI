@@ -170,15 +170,41 @@
     },
     {
       "id": "VERIFY-SAVINGS-REINVESTMENT",
-      "status": "candidate-next",
-      "priority": 0,
+      "status": "C10-E2-precursor-run",
+      "priority": 1,
       "question": "同总预算下，依赖有效范围与版本省去的净检查能否购买额外证据并形成下一项可验证能力？",
       "controls": [
         "普通版本缓存/持续重学同获资源",
         "同证据回放与固定的非即时探索保底",
         "合法原始输入至可执行新增合同和撤回后的边界负控"
       ],
-      "prior": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
+      "prior": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "result": "cycles/C10-invest-savings/CYCLE-REPORT.md"
+    },
+    {
+      "id": "RELATION-TO-QUESTION",
+      "priority": 1,
+      "status": "candidate-next",
+      "question": "能力状态中的旧变量能否让系统提名未给定的新关系问题，并使所收证据支持一个独立可执行的新能力？",
+      "controls": [
+        "事前冻结外部的新颖性与合法性标准；不让学习器自己划定成功",
+        "同通用语言、行动、预算下普通结构发现/分区细化与主动选实验",
+        "保留前态、同源同证据、无法区分关系的负例"
+      ],
+      "prior": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "role": "parallel conceptual branch after feasible persistent callable nodes"
+    },
+    {
+      "id": "PERSISTENT-CALLABLE-NODE",
+      "priority": 0,
+      "status": "candidate-next",
+      "question": "先验收并持久化的有向关系表示能否在下一轮作为真正被调用的节点，帮助获得后续可独立执行能力？",
+      "controls": [
+        "从非可逆有向结构逐步扩展；隔离启动、源日志移除、记录真实调用",
+        "普通持久索引与同经验每版本一次重算对照",
+        "方向和版本反例、证据匹配及完整成本"
+      ],
+      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md"
     }
   ]
 }

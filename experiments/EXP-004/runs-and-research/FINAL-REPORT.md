@@ -21,3 +21,5 @@
 - C08 [现实漂移下等复查](cycles/C08-gas-drift/CYCLE-REPORT.md)：最差历史信任弱于同信息汇总及普通近期校准，没有证据表明能安全省复查；不代表所有信任机制无效。
 
 - C09 [固定合同下的三阶段真可执行成长](cycles/C09-persistent-graph/CYCLE-REPORT.md)，E2限域。普通强持续图方法完全匹配；无独有优势、真实节省融资或自主提出新问题的主张。
+
+- C10 [模拟节省再投入确实改变能力](cycles/C10-invest-savings/CYCLE-REPORT.md)，E2限域，普通版本缓存完全等价；真实全成本和自主目标仍未测。

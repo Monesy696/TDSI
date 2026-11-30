@@ -107,6 +107,29 @@
         "mechanism_causality": "Fixed query caps; grouped selection changes probe coverage and outcomes vs hash, not same-evidence solver novelty.",
         "strong_baseline_advantage": "None, ordinary SCC exactly equal."
       }
+    },
+    {
+      "id": "C10-DRIFT-BOUND-POLICY-EXTENSION",
+      "level": "E2",
+      "freeze": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
+      "report": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "lineage": [
+        "paid lower walk observations",
+        "scope-version admissible reuse",
+        "actual extra paid action observations",
+        "bounded executable flat policies verified at final version"
+      ],
+      "counterexamples": [
+        "expired metadata denied",
+        "save-only has same 64/192 as fresh",
+        "free exact version metadata restricts scope"
+      ],
+      "separate_claims": {
+        "executed_capability": "175/192 final exact action paths, versus 64/192 with common reserve only.",
+        "same_system_growth": "Continuity and track retained by three serialized snapshots; world drifts; conclusions are paired at same final contract.",
+        "mechanism_causality": "Reinvestment intervention increases actual evidence by 72 calls, 111 additional correct acquisition; fixed same evidence closure.",
+        "strong_baseline_advantage": "None; ordinary exact cache identical."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
