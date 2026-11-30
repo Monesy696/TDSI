@@ -508,10 +508,18 @@
     {
       "id": "DISCOVER-OPEN-QUERY",
       "priority": 1,
-      "status": "source-accessioned-no-learning",
+      "status": "OQ3-reviewed-closed",
       "prior": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
       "next": "Choose unknown external family; compare actual autonomous hypothesis proposal against conventional active structural selection, same budgets and independent admissibility/terminal.",
-      "source": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md"
+      "source": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md",
+      "result": "cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md"
+    },
+    {
+      "id": "SEMANTIC-ROLE-GIT",
+      "priority": 1,
+      "status": "SRG01-reviewed",
+      "result": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "next": "test new dependent callable and scope invalidation without rerunning binary role fitting"
     }
   ]
 }

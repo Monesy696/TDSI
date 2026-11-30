@@ -557,6 +557,24 @@
       ],
       "boundary": "three designed operations in one music catalogue, indexed/rebuild comparison equivalent, no human independent confirmation",
       "confirmed": false
+    },
+    {
+      "id": "SRG01-ORDERED-GIT-ANCESTRY",
+      "level": "limited E2",
+      "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
+      "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "available": [
+        "first-parent-chain",
+        "merged-side-exclusive"
+      ],
+      "lineage": [
+        "metered native Git commit-header role",
+        "scoped callable binding",
+        "native Git complete held-out sets and independent recomputation"
+      ],
+      "boundary": "5,375-node Flask DAG, 20 binary merge roots, two mirrored adapter labelings; ordinary exact filter equal; no independence across mirrors",
+      "counterexample": "withheld, opposite, and wrong-scope",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

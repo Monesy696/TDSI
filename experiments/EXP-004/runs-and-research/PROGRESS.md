@@ -148,3 +148,5 @@
 - 2026-11-30 14:25 UTC — [OQ2-SCOPE](cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md) raw and replay confirm matching opaque, cumulative observation ledger and distinguish complete scoped emptiness from unknown. Frozen requests produced no positive receipt, so the positive branch and actual learning still need a registered comparison.
 
 - 2026-11-30 14:50 UTC — [OQ3](cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md) compared true scoped observation purchases and independent terminal behavior: 17 units each, two witness-backed expressions each, 0 intended contracts each. Both real positives and terminal misses retained; replay byte-identical and raw-scan independent audit matched.
+
+- 2026-11-30 15:03 UTC — [SRG01](cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md) used an actual metered Git header-role witness on Flask to form two exact external behaviors, tested on 20 unseen merge roots in each mirrored adapter. Both candidate and ordinary exact filter score 40/40 each at cost one; no receipt refuses, swapped role always wrong. Detached replay exact; independent audit 400 outcomes.

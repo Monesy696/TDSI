@@ -566,6 +566,13 @@
       "status": "supported-limited-E2-no-relative-advantage",
       "evidence": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
       "negative": "Ordinary covering and raw rebuild close identical paid relations; materialized gaps cost more dispatch VM callbacks in this sample."
+    },
+    {
+      "id": "SRG01-ROLE-EVIDENCE",
+      "hypothesis": "A separately acquired relation-role witness can make a generic reusable representation answer independently specified ancestry contracts.",
+      "status": "supported-in-fixture-exact-ordinary-tied",
+      "evidence": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "negative": "Zero with withheld evidence; wrong labels give wrong sets; does not identify a relative advantage or general structural barrier."
     }
   ]
 }

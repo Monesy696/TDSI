@@ -798,6 +798,14 @@
         "replay.json": "d2fffbe1e96b7e6f603ceb1565bb620e63bb7e533496b4cad6a4b040c997c210",
         "audit.json": "6f1a875083bb188166cd25fa4caf723133fa6cf17d8f4a9ba02e5105f24ec86d"
       }
+    },
+    {
+      "run": "SRG01",
+      "status": "reviewed",
+      "judgment": "limited E2; same two abilities after one actual role receipt; exact baseline tied",
+      "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
+      "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "raw_sha256": "cc69437ff806989a5fb9dda535cd2a36393a18d8e3c749a834490e7dcb7e3271"
     }
   ]
 }

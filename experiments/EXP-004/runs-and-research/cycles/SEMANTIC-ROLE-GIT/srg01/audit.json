@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "0:exact-filter": {
+      "exact": 40
+    },
+    "0:scoped-binding": {
+      "exact": 40
+    },
+    "0:topology-abstain": {
+      "refuse": 40
+    },
+    "0:withheld": {
+      "refuse": 40
+    },
+    "0:witness-substitute": {
+      "wrong": 40
+    },
+    "1:exact-filter": {
+      "exact": 40
+    },
+    "1:scoped-binding": {
+      "exact": 40
+    },
+    "1:topology-abstain": {
+      "refuse": 40
+    },
+    "1:withheld": {
+      "refuse": 40
+    },
+    "1:witness-substitute": {
+      "wrong": 40
+    }
+  },
+  "expected_hashes_recomputed": 40,
+  "terminal_realizations_audited": 400,
+  "unique_roots": 20
+}
