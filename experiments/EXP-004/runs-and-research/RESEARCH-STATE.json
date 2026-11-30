@@ -305,6 +305,13 @@
       "report": "cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md",
       "raw_sha256": "0c4b301aafca60cbbc3d0df1226c35bdca2ec0fc9adb6e8efb07b52644e3cf1d",
       "next": "Freeze joint strategy run without tuning opportunity; add separately declared positive meter control and complete-scoped forward/reverse terminal. Count behavior, not pairs or opened slots."
+    },
+    "oq3": {
+      "phase": "reviewed-zero-terminal-tie-despite-real-witnesses",
+      "freeze": "5e366ee3aebd8f428d8875027d680cf1e2fcda4a",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md",
+      "raw_sha256": "186a6f5aef34277156538503e7dfcfb5704ca7ad79bb1a0f3be21a63f17c1f32",
+      "next": "Stop OQ3 fixture. Test new family with metered independent semantic-role evidence and ordinary information-gain selection; no post hoc ranking tuning."
     }
   }
 }

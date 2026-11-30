@@ -146,3 +146,5 @@
 - 2026-11-30 14:10 UTC — [OQ1](cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md) frozen boxed reverse-first nomination test: same complete profiles and workload, different third query, two shared. Replayed byte-for-byte. No evidence acquisition, external tests, or learned capabilities yet.
 
 - 2026-11-30 14:25 UTC — [OQ2-SCOPE](cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md) raw and replay confirm matching opaque, cumulative observation ledger and distinguish complete scoped emptiness from unknown. Frozen requests produced no positive receipt, so the positive branch and actual learning still need a registered comparison.
+
+- 2026-11-30 14:50 UTC — [OQ3](cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md) compared true scoped observation purchases and independent terminal behavior: 17 units each, two witness-backed expressions each, 0 intended contracts each. Both real positives and terminal misses retained; replay byte-identical and raw-scan independent audit matched.
