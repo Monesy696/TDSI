@@ -20,3 +20,5 @@
 - C20-A01 [完整记录](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：原始和洁净重放分别保存，复算一致，无源码或指标修正。负结果并非测量缺陷，保留。
 
 - C21-A01 [实跑/复算一致](cycles/C21-typed-relations/CYCLE-REPORT.md)：保存别名/语义不稳负例，未做修正或追加样本。
+
+- C22-A01 [同数据复算修正](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：空查询先返回零计数，不解包空规则。保留原始错误，不重跑学习或终评。

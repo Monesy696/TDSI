@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-c22/repo/experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/audit.py", line 159, in <module>
+    print(json.dumps(analyse(*(json.load(open(p)) for p in sys.argv[1:])),indent=2,sort_keys=True))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-c22/repo/experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/audit.py", line 112, in analyse
+    cnt=qcounts(None,None,[])
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-c22/repo/experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/audit.py", line 84, in qcounts
+    r,o,s,e=t; ct=Counter(tests=0,queries=0,lookups=0,visits=0,prior_calls=0)
+    ^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object

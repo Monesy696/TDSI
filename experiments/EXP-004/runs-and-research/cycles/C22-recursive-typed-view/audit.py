@@ -81,7 +81,10 @@ def analyse(a,b):
             ext=built["state"]["link"]; lab=[]; winner=None; seen=[]; snapcount=Counter()
             saved=[]
             def qcounts(t,d,pairs):
-                r,o,s,e=t; ct=Counter(tests=0,queries=0,lookups=0,visits=0,prior_calls=0)
+                ct=Counter(tests=0,queries=0,lookups=0,visits=0,prior_calls=0)
+                if not pairs:
+                    return ct
+                r,o,s,e=t
                 for x,z in pairs:
                     ct["queries"]+=1
                     hs={h for a,h in rel[r][o] if a==x}; hn={h for h in hs if h%5 in (1,2)}

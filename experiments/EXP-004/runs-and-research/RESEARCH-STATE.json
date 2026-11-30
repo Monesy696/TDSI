@@ -3,47 +3,45 @@
   "branch": "research/exp004-tirp",
   "pr": 7,
   "main": "a47831495bfb14774e5e14147227c56136b41bea",
-  "run": "C21",
+  "run": "C22",
   "phase": "reviewed-limited-E2",
-  "frozen_code": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
-  "prior_result_checkpoint": "0ca619d55a9cb3a526791e3f67d2a5ad7f26a41a",
-  "result": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+  "frozen_code": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
+  "prior_result_checkpoint": "f7d95ff3a5179012529b0d50828cbf6cfbaa3d78",
+  "result": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
   "data_sha256": {
-    "primary.json": "d2bf22555a87534e935899d19721be690bfe50fa1e9a720435043cd816a12262",
-    "replay.json": "0c4e0ec10f942509500db8fc19582aa3224b60df7cf634673887e508be35b007",
-    "audit.json": "e2bce37cc9e183a6facd704ab2a49daec0cad3391cfd097dd6c8a57f3f3bedf2"
+    "primary.json": "fc0b369ac1526b21fa0449385d89b5f805a1f84e7deadba121528761a93c77ca",
+    "replay.json": "db3c71e69216176ffc9897e1299382c64a8c196435a51bfa48e955eac20d4787",
+    "audit.json": "e8875800e315c33a53a797a236a4e66be6572d1e2471095a545aec040c8f4c91"
   },
   "resource": {
     "successful_runs": 2,
     "worlds": 4,
-    "nodes_per_world": 80,
     "processes_per_run": 96,
-    "terminal_requests_per_run": 1536,
-    "typed_challenges_per_run": 48,
-    "observation_cap": 72,
     "physical": [
       {
-        "child_rss_kib": 9772,
-        "cpu_s": 0.380388,
-        "rss_kib": 13696,
-        "wall_s": 2.2464197409999542
+        "child_rss_kib": 11360,
+        "cpu_s": 0.393173,
+        "rss_kib": 15488,
+        "wall_s": 2.289859213999989
       },
       {
-        "child_rss_kib": 9772,
-        "cpu_s": 0.362959,
-        "rss_kib": 13696,
-        "wall_s": 2.351371599999993
+        "child_rss_kib": 11368,
+        "cpu_s": 0.36241,
+        "rss_kib": 15488,
+        "wall_s": 2.299836330000005
       }
     ],
     "ipc": {
-      "from_child": 61171,
+      "from_child": 126245,
       "processes": 96,
-      "to_child": 31508
-    }
+      "to_child": 52540
+    },
+    "charged_new_credits_per_trajectory": 72,
+    "retained_prior_source_sha": "d2bf22555a87534e935899d19721be690bfe50fa1e9a720435043cd816a12262"
   },
-  "next": "RECURSIVE-TYPED-VIEW：核对原始结果后实际迁入已学习视图，加入一个新关系角色，冻结普通融合对照和负控；先不扩大同构样本。",
+  "next": "COUNTEREXAMPLE-QUESTION-OBJECT：先登记两种合法观察菜单，检验能否把抽象歧义转成可检验的新问题，不加量刷同题；保持强普通分歧对照。",
   "direction_epoch": "CAL-2026-11-30",
   "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
-  "artifact_preflight": "Two unique distinct oriented joins persisted; other worlds refuse. No terminal feedback.",
+  "artifact_preflight": "C21 raw source SHA checked. Original A01 analysis-only failure on null/empty work preserved; same primary/replay recomputed.",
   "freeze_main": "a47831495bfb14774e5e14147227c56136b41bea"
 }

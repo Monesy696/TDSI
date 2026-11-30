@@ -68,3 +68,5 @@
 - C20 [来源与完备性](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：证据来源可靠不代表断言覆盖全部依赖。严格撤回应通过新旧能力的实际可调用性和探索结果共同衡量。
 
 - C21 [方向和共享变量](cycles/C21-typed-relations/CYCLE-REPORT.md)：同一底层事实可组织成正向链或汇聚结构；两者在先期合法标签上相同，新增可辨别证据才形成可靠可调用的视图。不是发明词汇或目标。
+
+- C22 [递归输入](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：已学的共享变量关系作为下一次组合的可调用接口，跨组件形成新的语义输出；等价融合也能实现同一角色。

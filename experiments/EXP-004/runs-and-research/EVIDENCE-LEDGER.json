@@ -607,6 +607,14 @@
       "source": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
       "report": "cycles/C21-typed-relations/CYCLE-REPORT.md",
       "notes": "64 correct/128 v2, 64 safe refusals, no wrong, including ambiguous and mixed positives excluded; unchanged ordinary joins, no formal confirmation."
+    },
+    {
+      "id": "C22-A01",
+      "level": "E2",
+      "verdict": "audited-fitted-view-composition-marginal-search-difference",
+      "source": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
+      "report": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "notes": "Original audit-only exception archived; same two raw executions independently recomputed by corrected guard."
     }
   ]
 }

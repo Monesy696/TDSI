@@ -36,14 +36,15 @@
     "C18-A01",
     "C19-A01",
     "C20-A01",
-    "C21-A01"
+    "C21-A01",
+    "C22-A01"
   ],
   "W01Draft": "W01/REGISTRATION-DRAFT.md",
   "W02Draft": "W02/REGISTRATION-DRAFT.md",
   "W02MathematicalCandidate": "W02/TRUST-AND-OBSERVABILITY.md",
   "W02LatestDiagnostic": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
-  "W03LatestDiagnostic": "cycles/C21-typed-relations/CYCLE-REPORT.md",
-  "W07LatestDiagnostic": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+  "W03LatestDiagnostic": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+  "W07LatestDiagnostic": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
   "W06LatestDiagnostic": "cycles/C19-budget-growth/CYCLE-REPORT.md",
   "W04LatestDiagnostic": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
   "directionCalibration": "calibration/DIRECTION-CALIBRATION.md"

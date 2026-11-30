@@ -45,3 +45,5 @@
 - C20 [不完整作用域反例](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：抽样通过不证明可靠；只复用逐点验证结果则覆盖成本真实存在。限定 C19 成长收益于可靠适用证据，未成立普遍相对于普通方法的优势。
 
 - C21 [独立新环境有限检验](cycles/C21-typed-relations/CYCLE-REPORT.md)：旧关系事实、辨别样本可形成两种定向视图；外部终评实用，普通 join 等效，固定语法、没有独立总体优势。
+
+- C22 [连续两层关系谱系](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：复用独立 C21 输出形成跨组件新关系；否认先验且不允许重学时没有新能力，允许联合重学时同样达到，不宣称必要或相对普通方法独占。

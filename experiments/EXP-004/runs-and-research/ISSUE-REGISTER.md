@@ -39,3 +39,5 @@
 - C20 [结构性负例](cycles/C20-imperfect-scope/CYCLE-REPORT.md)：匹配的干净和漏报环境对抽样策略不可区分，禁止把零观测差异当作未观测部分有效。外推条件包括可验证覆盖证书或明确降低可调用范围。
 
 - C21 [局部不可识别](cycles/C21-typed-relations/CYCLE-REPORT.md)：别名需有合法的区分反例；上下文混合需新假说或拒答，不能从现有类中强选。
+
+- C22 [可解释节省](cycles/C22-recursive-typed-view/CYCLE-REPORT.md)：有可验证旧知识时缩小搜索；不与未计整个历史成本的净用时混同。候选域不足时保留拒答。

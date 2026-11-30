@@ -347,7 +347,7 @@
     {
       "id": "RECURSIVE-TYPED-VIEW",
       "priority": 0,
-      "status": "candidate-next",
+      "status": "reviewed-E2-actual-lineage",
       "question": "实际已学的 C21 视图能否成为跨分量新关系的输入，在相同新证据预算下导出真实可调用能力？",
       "deps": [
         "冻结并核对 C21 原始数据与所选视图哈希",
@@ -358,17 +358,30 @@
         "普通融合/展开，等信息、等资源",
         "真实去掉旧视图；禁止错误接口降级后伪造答案",
         "歧义或类型交叉负控"
-      ]
+      ],
+      "result": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "next": "保存实际已学的两个下层/上层接口；不继续堆预定标签。"
     },
     {
       "id": "COUNTEREXAMPLE-QUESTION-OBJECT",
-      "priority": 2,
-      "status": "candidate",
+      "priority": 0,
+      "status": "candidate-next",
       "question": "在现有证据支持多种解释时，能否持久化一个具体可合法检验的辨别问题，并在有限探索资源内解决？",
       "controls": [
         "等预算普通最小分歧查询和固定顺序",
         "无可用鉴别证据负控",
         "区分开放的未知目标与固定合同的主动学习"
+      ],
+      "design": "匹配可问/不可问的区分点；双方只收到固定合同允许的 Boolean；另列见证可选性，见证不同只在独一或允许集不相交时区分；不改 C21 评分。",
+      "rivals": [
+        "普通假说委员会挑分歧",
+        "同预算固定顺序",
+        "一致猜测作为独立的按题选择，不等于晋升整条规则"
+      ],
+      "negative": [
+        "无区分权限",
+        "候选语法外",
+        "终评与提问对严格分离"
       ]
     }
   ]

@@ -1,0 +1,6 @@
+primary exit=0 stderr_bytes=0 compressed_bytes=11468
+replay exit=0 stderr_bytes=0 compressed_bytes=11468
+A01 frozen audit exit=1; primary/replay retained and unchanged
+fc0b369ac1526b21fa0449385d89b5f805a1f84e7deadba121528761a93c77ca  primary.json
+db3c71e69216176ffc9897e1299382c64a8c196435a51bfa48e955eac20d4787  replay.json
+e8875800e315c33a53a797a236a4e66be6572d1e2471095a545aec040c8f4c91  audit.json

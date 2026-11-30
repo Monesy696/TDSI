@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T06:31:26+00:00
+Freeze SHA and tree: b1ecf7cdecc98df6e8c77895b93dccca11d99de4 17e7e140cd250e51f0082cdf8f0a81ed36bef5a1
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+c43c612d8b9545b283c87556ec138595b441dd33199f566da4cfd0ef96f32b94  experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/audit.py
+7b064dc690fccdd22bd81f054a94198affac2172ac1b0e6fc08889a82bc9928b  experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/controller.py
+1af973297dc2bc25e2168d4e2ea6c47ce032ad94109ca0301da6ca31f31c7831  experiments/EXP-004/runs-and-research/cycles/C22-recursive-typed-view/learner.py

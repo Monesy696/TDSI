@@ -418,6 +418,20 @@
       "prediction": "唯一消歧后学会链式/汇聚关系；别名或混合语义时拒答。",
       "evidence": "稳定世界各32/32，负控各32拒答，无基底全拒答，普通双向连接等效。",
       "reference": "cycles/C21-typed-relations/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C22-PERSISTED-TYPED-COMPOSITION",
+      "parent": "RECURSIVE-TYPED-VIEW",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H5",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "actual-composition-with-ordinary-equivalence",
+      "reference": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "evidence": "two stable worlds 32/32 each; denied 0, joint relearn matches with 256 instead of 4 hypothesis evaluations; fused matches with four."
     }
   ]
 }
