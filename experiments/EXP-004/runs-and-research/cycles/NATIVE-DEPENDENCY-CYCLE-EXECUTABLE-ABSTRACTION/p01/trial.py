@@ -52,7 +52,10 @@ def main(iso):
                 return reply
             iso.child(dict(nodes=list(ns),edges=[(a,b) for a,b,d in es],scope=name,arm=a),call)
             assert len(row)==1
-            model=row[0];p=model['order'];r=[trial(ns,es,p,i) if p else None for i in (111,203)]
+            model=row[0];snap=iso.HERE/'model.json';snap.write_bytes(e(model));reopen=[]
+            iso.child(dict(phase='reopen'),lambda m:reopen.append(m),snap)
+            assert len(reopen)==1 and reopen[0]==dict(op='order',order=model['order'])
+            p=reopen[0]['order'];r=[trial(ns,es,p,i) if p else None for i in (111,203)]
             arm[a]=dict(program=model,trace=ledger,terminal=r,stored=len(e(model)))
         o[name]=dict(nodes=ns,edges=es,arms=arm)
     return dict(sqlite=sqlite3.sqlite_version,results=o,source=PRIOR,terminal_keys=[111,203])

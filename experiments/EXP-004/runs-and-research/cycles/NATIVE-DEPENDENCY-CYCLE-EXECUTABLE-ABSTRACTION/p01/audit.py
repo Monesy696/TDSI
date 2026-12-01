@@ -29,7 +29,12 @@ for name,r in x['results'].items():
         for s in ledger:
             assert s['bytes']==cost(s['req'])+cost(s['reply'])
             assert s['reply']['event']==('commit' if es[s['req']['i']][2] else 'statement')
-        if k in ('typed','ordinary'):assert p==(possible[0] if possible else None)
+        if k in ('typed','ordinary'):
+            assert (p in possible) if possible else p is None
+            if k=='typed' and possible:
+                g=n['program']['bundles']
+                assert [v for group in g for v in group]==p
+                assert sorted(map(sorted,g))==n['program']['scc']
         elif k in ('missing','stale'):assert p is None and not n['program']['complete']
         elif k=='flat':assert p==list(ns)
         assert len(natives)==len(x['terminal_keys'])
