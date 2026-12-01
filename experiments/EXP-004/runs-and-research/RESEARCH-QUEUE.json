@@ -768,9 +768,16 @@
     },
     {
       "id": "CONTRAST-DRIVEN-REPRESENTATION-REPAIR",
+      "status": "reviewed-evidence-local-edits-closed",
+      "priority": 1,
+      "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives.",
+      "result": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md"
+    },
+    {
+      "id": "OBSERVABLE-RESIDUAL-STATE-INDUCTION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives."
+      "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states."
     }
   ]
 }

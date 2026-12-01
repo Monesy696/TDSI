@@ -1,0 +1,154 @@
+{
+  "audit": [
+    3,
+    13,
+    5
+  ],
+  "metrics": {
+    "s17": {
+      "authority": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "native_error_right": 3,
+          "ok_right": 5
+        },
+        "state": 95,
+        "wire": 1260
+      },
+      "flat": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "ok_right": 1,
+          "wrong": 7
+        },
+        "state": 107,
+        "wire": 1245
+      },
+      "indexed": {
+        "fresh_reads": 6,
+        "physical": 144,
+        "score": {
+          "native_error_right": 3,
+          "ok_right": 5
+        },
+        "state": 99,
+        "wire": 1597
+      },
+      "none": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "refuse": 8
+        },
+        "state": 107,
+        "wire": 1104
+      },
+      "ordinary": {
+        "fresh_reads": 6,
+        "physical": 144,
+        "score": {
+          "native_error_right": 3,
+          "ok_right": 5
+        },
+        "state": 99,
+        "wire": 1599
+      },
+      "shallow": {
+        "fresh_reads": 2,
+        "physical": 88,
+        "score": {
+          "ok_right": 3,
+          "refuse": 5
+        },
+        "state": 111,
+        "wire": 1302
+      },
+      "stale": {
+        "fresh_reads": 6,
+        "physical": 144,
+        "score": {
+          "native_error_right": 2,
+          "ok_right": 4,
+          "refuse": 2
+        },
+        "state": 102,
+        "wire": 1582
+      }
+    },
+    "s32": {
+      "authority": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "ok_right": 8
+        },
+        "state": 94,
+        "wire": 1257
+      },
+      "flat": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "ok_right": 1,
+          "wrong": 7
+        },
+        "state": 107,
+        "wire": 1211
+      },
+      "indexed": {
+        "fresh_reads": 6,
+        "physical": 157,
+        "score": {
+          "ok_right": 8
+        },
+        "state": 97,
+        "wire": 1599
+      },
+      "none": {
+        "fresh_reads": 0,
+        "physical": 48,
+        "score": {
+          "refuse": 8
+        },
+        "state": 107,
+        "wire": 1087
+      },
+      "ordinary": {
+        "fresh_reads": 6,
+        "physical": 157,
+        "score": {
+          "ok_right": 8
+        },
+        "state": 97,
+        "wire": 1601
+      },
+      "shallow": {
+        "fresh_reads": 2,
+        "physical": 90,
+        "score": {
+          "ok_right": 3,
+          "refuse": 5
+        },
+        "state": 109,
+        "wire": 1285
+      },
+      "stale": {
+        "fresh_reads": 6,
+        "physical": 157,
+        "score": {
+          "ok_right": 6,
+          "refuse": 2
+        },
+        "state": 100,
+        "wire": 1580
+      }
+    }
+  },
+  "primary": [
+    3,
+    12,
+    14
+  ]
+}

@@ -888,6 +888,13 @@
       "status": "supported-bounded-family-ordinary-ties-source-aware-less-acquisition",
       "negative": "Public C3 rules directly solve; single diamond underidentifies; standalone super wrong in receiver context.",
       "evidence": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "CSV-P01-LOCAL-CONTRAST-PARSER-STATE-EDIT",
+      "hypothesis": "A native counterexample to the old stateless lexer can select a scoped context role and decomposed local repair preserving old behavior.",
+      "status": "supported-in-supplied-local-grammar-exact-ordinary-tie",
+      "evidence": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+      "negative": "State topology supplied, stale witness loses affected cases, authoritative dialect options bypass acquisition."
     }
   ]
 }

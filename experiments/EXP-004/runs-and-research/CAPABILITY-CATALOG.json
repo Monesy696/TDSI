@@ -1113,6 +1113,21 @@
       ],
       "cost": "8 actual receipts 152 B native return values, 4047 B indexed cumulative IPC, baseline similar, authority uses six, 227 B state",
       "confirmed": false
+    },
+    {
+      "id": "CSV-P01-CONTRAST-DERIVED-QUOTE-TRANSITIONS",
+      "level": "E2",
+      "status": "native-scoped-new-contextual-lexer",
+      "origin": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+      "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
+      "applicability": "Two configured native csv.reader scopes, provided finite action template and candidate delimiters/quote markers, no empty/multiline records.",
+      "trace": [
+        "Qualified old splitter from legal actual outputs",
+        "Two paired native rows uncover quote marker; four local observation rows identify supported edits",
+        "Persisted state handles 16 new native cases, six old retained, selective stale refusal"
+      ],
+      "cost": "3+6 native reads each world, 1597/1599 cumulative application IPC B indexed, exact ordinary +2",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

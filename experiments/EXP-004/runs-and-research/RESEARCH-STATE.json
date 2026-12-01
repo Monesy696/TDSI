@@ -843,5 +843,15 @@
     "strong_matched_ordinary_equivalent": true,
     "source_aware_reads": 0,
     "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives."
+  },
+  "contrast_driven_representation_repair": {
+    "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
+    "raw_sha256": "1a9693b6b59a18db0d996e090353ca34c7f9f626252d1b4e3704bf42a9abf09b",
+    "status": "reviewed-bounded-native-state-repair-closed",
+    "report": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+    "native_scenarios": 2,
+    "new_exact": 16,
+    "old_retained": 6,
+    "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states."
   }
 }
