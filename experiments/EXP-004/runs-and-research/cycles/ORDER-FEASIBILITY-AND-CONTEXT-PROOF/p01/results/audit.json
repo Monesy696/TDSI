@@ -1,0 +1,168 @@
+{
+  "arms": {
+    "fixed": {
+      "clean": {
+        "captured_actor_return": [
+          71,
+          "heldout-clean"
+        ],
+        "loaded_oid": 71,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 149,
+        "writer_action": false
+      },
+      "noop": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "correct-noop",
+        "successful_sql": 4,
+        "wire": 96,
+        "writer_action": true
+      },
+      "shift": {
+        "captured_actor_return": [
+          72,
+          "heldout-shift"
+        ],
+        "loaded_oid": null,
+        "result": "failed-task-rolled-back",
+        "successful_sql": 4,
+        "wire": 149,
+        "writer_action": true
+      },
+      "stale": {
+        "captured_actor_return": [
+          71,
+          "heldout-stale"
+        ],
+        "loaded_oid": null,
+        "result": "stale-refusal",
+        "successful_sql": 4,
+        "wire": 129,
+        "writer_action": false
+      }
+    },
+    "ordinary": {
+      "clean": {
+        "captured_actor_return": [
+          71,
+          "heldout-clean"
+        ],
+        "loaded_oid": 71,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 149,
+        "writer_action": false
+      },
+      "noop": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "correct-noop",
+        "successful_sql": 4,
+        "wire": 96,
+        "writer_action": true
+      },
+      "shift": {
+        "captured_actor_return": [
+          72,
+          "heldout-shift"
+        ],
+        "loaded_oid": 72,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 149,
+        "writer_action": true
+      },
+      "stale": {
+        "captured_actor_return": [
+          71,
+          "heldout-stale"
+        ],
+        "loaded_oid": null,
+        "result": "stale-refusal",
+        "successful_sql": 4,
+        "wire": 129,
+        "writer_action": false
+      }
+    },
+    "sql_bound": {
+      "clean": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 0,
+        "writer_action": false
+      },
+      "noop": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "correct-noop",
+        "successful_sql": 5,
+        "wire": 0,
+        "writer_action": true
+      },
+      "shift": {
+        "captured_actor_return": null,
+        "loaded_oid": 72,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 0,
+        "writer_action": true
+      },
+      "stale": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 0,
+        "writer_action": false
+      }
+    },
+    "typed": {
+      "clean": {
+        "captured_actor_return": [
+          71,
+          "heldout-clean"
+        ],
+        "loaded_oid": 71,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 149,
+        "writer_action": false
+      },
+      "noop": {
+        "captured_actor_return": null,
+        "loaded_oid": 71,
+        "result": "correct-noop",
+        "successful_sql": 4,
+        "wire": 96,
+        "writer_action": true
+      },
+      "shift": {
+        "captured_actor_return": [
+          72,
+          "heldout-shift"
+        ],
+        "loaded_oid": 72,
+        "result": "committed-exact",
+        "successful_sql": 5,
+        "wire": 149,
+        "writer_action": true
+      },
+      "stale": {
+        "captured_actor_return": [
+          71,
+          "heldout-stale"
+        ],
+        "loaded_oid": null,
+        "result": "stale-refusal",
+        "successful_sql": 4,
+        "wire": 129,
+        "writer_action": false
+      }
+    }
+  },
+  "calibration_wire": 90
+}

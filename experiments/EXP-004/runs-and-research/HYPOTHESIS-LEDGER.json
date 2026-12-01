@@ -797,6 +797,13 @@
       "status": "supported-with-authored-budget-ordinary-tie",
       "evidence": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
       "negative": "Blind model fails event class but conservatively commits all; no practical gain from timing proved yet."
+    },
+    {
+      "id": "RETURN-P01-POST-ACTION-IDENTITY",
+      "hypothesis": "At fixed early observation with interposed allocation, late execution receipt is required to bind an exact companion id.",
+      "status": "supported-scoped-native-sqlite-ordinary-equal-or-fewer-ipc",
+      "evidence": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "negative": "Literal early allocation fails, standard in-engine guard needs no IPC. PostgreSQL unsupported in this environment."
     }
   ]
 }

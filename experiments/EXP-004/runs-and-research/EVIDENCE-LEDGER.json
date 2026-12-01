@@ -1126,6 +1126,14 @@
       "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
       "report": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
       "raw_sha256": "8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790"
+    },
+    {
+      "run": "RETURN-P01",
+      "status": "reviewed-real-two-connection-late-bind",
+      "judgment": "71/72 on equal early prefix, one fixed integrity rollback; typed and ordinary match; SQL guard has no split-worker IPC; no-op/stale preserved.",
+      "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+      "report": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "raw_sha256": "56dd1da56325c1cb3644e354b31fa3341ccec75ef6f6050ad2a60c81d218201e"
     }
   ]
 }

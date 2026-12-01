@@ -677,9 +677,16 @@
     },
     {
       "id": "ORDER-FEASIBILITY-AND-CONTEXT-PROOF",
+      "status": "reviewed-native-sqlite-late-id-closed-postgresql-blocked",
+      "priority": 1,
+      "next": "No retest on another seed. If PostgreSQL allowed on a future authorized environment treat queue assay as separate.",
+      "result": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Test an external stateful task where a late observation is truly only available downstream, and always-early conservative scheduling actually cannot implement the contract; compare matched strong active plans."
+      "next": "Contrast a true dependency-cycle component and acyclic fragments using scoped native deferral proof; synthesize and independently execute a repair schedule rather than choosing a hard-coded order. Strong SCC baseline, partial unavailable evidence, scope mismatch and actual commit."
     }
   ]
 }

@@ -688,5 +688,20 @@
     "checkall_plans": 3,
     "wire": 344,
     "next": "A new task needs genuine order-dependent access or deadline that makes conservative always-early execution infeasible. Do not repeat same known flags."
+  },
+  "order_feasibility_and_context_proof": {
+    "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+    "report": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+    "phase": "reviewed-late-native-binding-ordinary-tie-id-line-closed",
+    "raw_sha256": "56dd1da56325c1cb3644e354b31fa3341ccec75ef6f6050ad2a60c81d218201e",
+    "sqlite": "3.53.1",
+    "postgresql": "not-run-private-unix-socket-EPERM",
+    "calibration_wire": 90,
+    "planned_pair_outcomes": [
+      71,
+      72
+    ],
+    "fixed_shift": "integrity-rollback",
+    "next": "Test whether composition needs a genuinely new representation or dependency transformation, not a different generated ID."
   }
 }

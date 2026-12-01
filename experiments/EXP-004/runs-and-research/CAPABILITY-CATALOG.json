@@ -961,6 +961,21 @@
       ],
       "cost": "4 receipts, 344 serialized bytes",
       "confirmed": false
+    },
+    {
+      "id": "RETURN-P01-NATIVE-LATE-ID-BINDER",
+      "level": "E1",
+      "status": "development-pass-scoped-ordinary-recipe",
+      "origin": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+      "applicability": "SQLite one insertion to one scoped companion transaction, fixed reproducible schedule and transport.",
+      "trace": [
+        "Learned need for late binding from two actual results",
+        "Bound real native returned id and request",
+        "Ordinary split ties and server-native late binding equally safe; stale and duplicate controls handled"
+      ],
+      "cost": "90 B measured calibration; 149 B split-worker IPC on normal committed case; five successful actor SQL statements",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
