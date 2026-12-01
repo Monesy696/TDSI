@@ -1013,11 +1013,21 @@
     },
     {
       "id": "NATIVE-GETTEXT-PLURAL-TRANSFER",
-      "status": "preflight-pending",
+      "status": "reviewed-real-catalog-legal-menu-identifiability-null",
       "priority": 1,
-      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
+      "next": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE: distinguish exact model separability with a legal menu from mere unspent budget and from true hypothesis-class sufficiency, on disjoint actual sources. Certified incomplete scope may need new native metadata or targeted query authorization, not relabel/refit old held. Strong ordinary cover/partition and direct header roles. Only proceed with a definite fresh prospective comparison.",
       "deps": [
         "NATIVE-EXACT-RAY-RETENTION"
+      ],
+      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE: distinguish exact model separability with a legal menu from mere unspent budget and from true hypothesis-class sufficiency, on disjoint actual sources. Certified incomplete scope may need new native metadata or targeted query authorization, not relabel/refit old held. Strong ordinary cover/partition and direct header roles. Only proceed with a definite fresh prospective comparison.",
+      "deps": [
+        "NATIVE-GETTEXT-PLURAL-TRANSFER"
       ]
     }
   ]

@@ -356,3 +356,6 @@
 
 ## DYADIC-P02
 [只去掉尺度的冷重启实测](cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md)。192 B 上限，重复方向 24 条 82 B 全保留；不重复和极端混合组普通 zlib 分别保留 23、19，候选 20、12。只存舍入后的方向在极端组错四条新方位。封存此线。
+
+## MO-P01
+[真实复数目录的可识别性](cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md)。四个源模型各保住 60/60；四个新目录各用 3/24 笔即停，双方都留两个候选。唯一能区分的计数只在预先封存题中，余 21 笔也不能买。只套旧规则在两个目录共错 30；授权读元数据常规法全对。

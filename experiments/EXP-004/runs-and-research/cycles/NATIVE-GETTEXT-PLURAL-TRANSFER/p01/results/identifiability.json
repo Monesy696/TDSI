@@ -1,0 +1,106 @@
+{
+  "pl": {
+    "disagreement": [
+      5
+    ],
+    "legal": [],
+    "routes": [
+      [
+        "copy",
+        "cs"
+      ],
+      [
+        "join",
+        "lt",
+        "cs",
+        6
+      ]
+    ]
+  },
+  "ro": {
+    "disagreement": [
+      5
+    ],
+    "legal": [],
+    "routes": [
+      [
+        "permute",
+        [
+          "copy",
+          "ru"
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        "permute",
+        [
+          "join",
+          "lt",
+          "ru",
+          6
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "sl": {
+    "disagreement": [
+      5
+    ],
+    "legal": [],
+    "routes": [
+      [
+        "permute",
+        [
+          "copy",
+          "cs"
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      [
+        "permute",
+        [
+          "join",
+          "lt",
+          "cs",
+          6
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    ]
+  },
+  "uk": {
+    "disagreement": [
+      5
+    ],
+    "legal": [],
+    "routes": [
+      [
+        "copy",
+        "ru"
+      ],
+      [
+        "join",
+        "lt",
+        "ru",
+        6
+      ]
+    ]
+  }
+}
