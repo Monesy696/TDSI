@@ -1203,5 +1203,19 @@
     "new_exact": 3,
     "comparison_new_exact": 3,
     "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast."
+  },
+  "native_partial_domain_composition": {
+    "run": "DOMAIN-P01",
+    "freeze": "a0334caad169264746f0d054758d331839a9f811",
+    "raw_sha256": "07f67934288b4e8c7b3d4a7adfd35f5d6cd70ac27793434823d1b437ba4ed230",
+    "audit_sha256": "dba652bfb988f02e046ce06e278a474030abd5af95c27c5fb5b11142745c770a",
+    "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+    "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+    "cap_per_path": 160,
+    "new_reinvest": 2,
+    "new_ordinary": 2,
+    "old_retained": 4,
+    "erasure_wrong": 5,
+    "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot."
   }
 }

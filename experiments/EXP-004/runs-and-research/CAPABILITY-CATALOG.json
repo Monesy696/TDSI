@@ -1347,6 +1347,23 @@
         "same_system_growth": "Extends executable contract using a researcher-supplied phase layer, not proof of autonomous growth.",
         "comparison": "Native dateutil ties exact outputs; no measured same-budget superiority."
       }
+    },
+    {
+      "id": "DOMAIN-P01-WITNESSED-RATIONAL-COMPOSITION",
+      "version": "a0334caad169264746f0d054758d331839a9f811",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Current native version; finite rational holes of cubic denominator, invertible affine-over-affine bridge with finite pole and exact arithmetic.",
+      "dependency": "Two old 32 B SymPy receipts and typed certified reuse; two 32 B late new authoritative frames; retained on actual fsynced data.",
+      "reference": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+      "counterexample": "Two identical normalized values require distinct excluded sets; missing/wrong epoch refuse and erased domains produce five wrong.",
+      "independent_evaluation": "Exact fraction unreduced behavior plus independent policy-ledger recount and detached replay; not external.",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two distinct newly earned live artifact contracts.",
+        "growth": "Two/zero paired reinvest vs do not reinvest; staged effect for fixed menu.",
+        "advantage": "None; ordinary equivalent measured."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

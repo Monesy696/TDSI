@@ -1471,6 +1471,15 @@
       "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
       "raw_sha256": "ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17",
       "audit_sha256": "0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873"
+    },
+    {
+      "run": "DOMAIN-P01",
+      "freeze": "a0334caad169264746f0d054758d331839a9f811",
+      "raw_sha256": "07f67934288b4e8c7b3d4a7adfd35f5d6cd70ac27793434823d1b437ba4ed230",
+      "audit_sha256": "dba652bfb988f02e046ce06e278a474030abd5af95c27c5fb5b11142745c770a",
+      "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "judgment": "Two late genuine SymPy witnesses under 160 B shared per-path cap. Reuse and ordinary 2 new, four old retained, zero wrong; no-reinvestment and full review zero new; unsafe erasure five wrong. Missing or wrong version refuse. Detached audit exact."
     }
   ]
 }

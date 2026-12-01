@@ -1054,10 +1054,20 @@
     {
       "id": "NATIVE-PARTIAL-DOMAIN-COMPOSITION",
       "priority": 1,
-      "status": "preflight-pending",
-      "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast.",
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot.",
       "deps": [
         "NATIVE-RECURRENCE-PHASE-PROOF"
+      ],
+      "result": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "NATIVE-REACHABILITY-WITNESS",
+      "priority": 1,
+      "status": "preflight-pending",
+      "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot.",
+      "deps": [
+        "NATIVE-PARTIAL-DOMAIN-COMPOSITION"
       ]
     }
   ]

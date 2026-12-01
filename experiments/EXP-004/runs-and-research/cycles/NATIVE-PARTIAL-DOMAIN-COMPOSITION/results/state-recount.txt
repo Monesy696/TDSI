@@ -1,0 +1,1 @@
+42 persisted state objects verified

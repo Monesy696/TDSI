@@ -1091,6 +1091,13 @@
       "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
       "negative": "25052 wrong under wrapped phase, nondivisor 0/3; wrong anchor 31802 wrong. Mature ordinary native ties correct reuse.",
       "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "DOMAIN-P01-NORMAL-FORM-DOES-NOT-DETERMINE-DOMAIN",
+      "hypothesis": "Reuse of applied old evidence can purchase enough complementary v2 source witnesses to execute exact value-and-domain on new input.",
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "negative": "One missing bridge and one purchased stale bridge withheld capability; dropping domain makes five mistakes; ordinary cache and solver match.",
+      "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md"
     }
   ]
 }
