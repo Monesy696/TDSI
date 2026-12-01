@@ -1217,5 +1217,23 @@
     "old_retained": 4,
     "erasure_wrong": 5,
     "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot."
+  },
+  "native_reachability_witness": {
+    "run": "DOMAIN-P02",
+    "freeze": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+    "raw_sha256": "a2308aff56d60dff2e02fc7ac311a0121c68718951833525fcc0ce1916cd4fad",
+    "audit_sha256": "5e8098a716e3988797265ba75eacacd4170c5f43aafa2177564d44685110d36f",
+    "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+    "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+    "path_cap": 64,
+    "prior_common": 256,
+    "base_exact": 3,
+    "scaled_exact": 2,
+    "ordinary_scaled_exact": 2,
+    "always_scaled_exact": 1,
+    "no_reinvest_scaled_exact": 0,
+    "open_edge_wrong": 4,
+    "open_edge_unauthorized": 20,
+    "next": "NATIVE-BUILD-DEPENDENCY-COMPOSITION: preflight only, actual managed pkgconf 1.8.1 and cc confirmed. Seek at least three staged distinct real build/metadata contracts: public/shared closure vs hidden static transitive relationship, same-snapshot changed prefix/version, and a compiled non-network C task outside the training modules. Use native pkgconf as strong ordinary and link+execute as independent terminal authority. No extra install or synthetic attempt if native inputs are insufficient; reject if merely a renamed guard or no meaningful later autonomous choice."
   }
 }

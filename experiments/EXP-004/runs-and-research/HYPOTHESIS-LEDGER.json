@@ -1098,6 +1098,13 @@
       "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
       "negative": "One missing bridge and one purchased stale bridge withheld capability; dropping domain makes five mistakes; ordinary cache and solver match.",
       "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "DOMAIN-P02-PROVE-WITNESS-IRRELEVANT-BEFORE-REALLOCATION",
+      "hypothesis": "Current range can exclude all inputs where pending domain hypotheses disagree. This permits advancing a different callable under the same 64 B cap without guessing the missing data.",
+      "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+      "negative": "Closed edge disproves open-end shortcut (4 wrong, 20 unauthorized); always-buy works when absent irrelevant receipt has zero bytes; ordinary exact ties.",
+      "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md"
     }
   ]
 }

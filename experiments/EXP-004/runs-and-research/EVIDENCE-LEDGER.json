@@ -1480,6 +1480,15 @@
       "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
       "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
       "judgment": "Two late genuine SymPy witnesses under 160 B shared per-path cap. Reuse and ordinary 2 new, four old retained, zero wrong; no-reinvestment and full review zero new; unsafe erasure five wrong. Missing or wrong version refuse. Detached audit exact."
+    },
+    {
+      "run": "DOMAIN-P02",
+      "freeze": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+      "raw_sha256": "a2308aff56d60dff2e02fc7ac311a0121c68718951833525fcc0ce1916cd4fad",
+      "audit_sha256": "5e8098a716e3988797265ba75eacacd4170c5f43aafa2177564d44685110d36f",
+      "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+      "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+      "judgment": "Two old actual artifact domains differ. With restricted square range, explicit reachability reallocates expenditure to calibrated new scope in one world versus always-buy; strongest ordinary exact method ties. Closed edge loses both answers when unsafe; missing and stale correctly refuse. Independent audit plus detached replay."
     }
   ]
 }

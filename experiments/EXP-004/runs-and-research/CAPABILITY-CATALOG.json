@@ -1364,6 +1364,23 @@
         "growth": "Two/zero paired reinvest vs do not reinvest; staged effect for fixed menu.",
         "advantage": "None; ordinary equivalent measured."
       }
+    },
+    {
+      "id": "DOMAIN-P02-RANGE-AWARE-NESTED-CALIBRATION",
+      "version": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Exactly two staged saved candidate rational partial functions, original reduced value fixed; quadratic shift has witnessed current closed range and calibrated affine parameters sealed until later.",
+      "dependency": "DOMAIN-P01 two independently archived artifact scopes, actual hashed trace; current versioned range, domain reachability restriction, source only when relevant, separate calibration bytes.",
+      "reference": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+      "counterexample": "At offset 9/2 closed edge makes uncertainty relevant; missing selector means refuse. Stale epoch must never authorize.",
+      "independent_evaluation": "Independent proved range condition, true unnormalized exact formula execution, byte ledger and detached exact replay.",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Accepted three new base-scope and two new calibrated-scope contracts.",
+        "growth": "Extra calibrated outcome from genuinely different receipt at equal 64 B cap vs eager control in one world.",
+        "advantage": "None relative to ordinary exact preimage."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
