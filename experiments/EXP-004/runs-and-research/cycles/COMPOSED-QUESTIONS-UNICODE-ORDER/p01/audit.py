@@ -31,7 +31,7 @@ for k,s in r['qual']['out']['out'].items():
     assert s==r['qual_truth'][k]==[icu(K[k],'|'.join(f)) for f in r['qual']['input']['cases']]
 assert set(r['admitted'])==set(K)
 rows={}
-for i,j in itertools.combinations(k for k in sorted(K) if k!='k5'):
+for i,j in itertools.combinations((k for k in sorted(K) if k!='k5'),2):
     ans=[]
     for c in a:
         mid=(m[i][c],m[j][c])
