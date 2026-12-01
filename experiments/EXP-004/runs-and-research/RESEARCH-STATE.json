@@ -959,5 +959,15 @@
     "ordinary_exact": 8,
     "cold_refused": 8,
     "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality."
+  },
+  "native_imported_object_lifetime": {
+    "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
+    "raw_sha256": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a",
+    "report": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md",
+    "status": "reviewed-native-distinct-lifetimes-ordinary-parity-closed",
+    "old_exact": 8,
+    "new_exact": 8,
+    "blind_wrong": 7,
+    "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability."
   }
 }

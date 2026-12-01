@@ -1,0 +1,261 @@
+{
+  "audit": [
+    3,
+    13,
+    5
+  ],
+  "results": {
+    "0-arrival": {
+      "blind-refresh": {
+        "native_actions": 3,
+        "new_correct": 1,
+        "old": 4,
+        "processes": 0,
+        "refused": 0,
+        "source_bytes": 71,
+        "subprocess_stdout": 0,
+        "wrong": 3
+      },
+      "no-fresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 71,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 4,
+        "new_correct": 4,
+        "old": 4,
+        "processes": 1,
+        "refused": 0,
+        "source_bytes": 71,
+        "subprocess_stdout": 56,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 4,
+        "new_correct": 4,
+        "old": 4,
+        "processes": 1,
+        "refused": 0,
+        "source_bytes": 71,
+        "subprocess_stdout": 56,
+        "wrong": 0
+      }
+    },
+    "0-drift": {
+      "blind-refresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "no-fresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      }
+    },
+    "0-sham": {
+      "blind-refresh": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "no-fresh": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      }
+    },
+    "1-arrival": {
+      "blind-refresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 0,
+        "source_bytes": 70,
+        "subprocess_stdout": 0,
+        "wrong": 4
+      },
+      "no-fresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 70,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 4,
+        "new_correct": 4,
+        "old": 4,
+        "processes": 1,
+        "refused": 0,
+        "source_bytes": 70,
+        "subprocess_stdout": 55,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 4,
+        "new_correct": 4,
+        "old": 4,
+        "processes": 1,
+        "refused": 0,
+        "source_bytes": 70,
+        "subprocess_stdout": 55,
+        "wrong": 0
+      }
+    },
+    "1-drift": {
+      "blind-refresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "no-fresh": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 3,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 72,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      }
+    },
+    "1-sham": {
+      "blind-refresh": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "no-fresh": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      },
+      "typed": {
+        "native_actions": 2,
+        "new_correct": 0,
+        "old": 4,
+        "processes": 0,
+        "refused": 4,
+        "source_bytes": 0,
+        "subprocess_stdout": 0,
+        "wrong": 0
+      }
+    }
+  }
+}

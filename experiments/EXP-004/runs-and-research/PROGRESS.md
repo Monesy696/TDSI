@@ -317,3 +317,5 @@
 - **MIGR-P01**: [real SQLite middle-table rebuild](cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md). Retained old image, same grandchild DDL but two changed writes; 1 vs 5 rechecks, 10 exact, plain local reuse wrong 2 and ordinary exact ties.
 
 - **NS-P01**: [late native PEP420 composition](cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md). Real directory marker + authorized unchanged bytes and cache refresh admit both composition orders, 8/8. Warm stale/cold repeat/only save no new calls; ordinary same.
+
+- **OBJ-P01**: [distinguish finder and live object lifetime](cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md). Old retained; separately qualified fresh execution 8/8, blindly relabeling old object wrong seven; ordinary exact ties. Local line closed.

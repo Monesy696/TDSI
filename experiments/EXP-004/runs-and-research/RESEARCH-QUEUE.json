@@ -859,11 +859,22 @@
     },
     {
       "id": "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
-      "status": "candidate-new-question",
+      "status": "reviewed-native-bound-object-closed",
       "priority": 1,
-      "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality.",
+      "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability.",
       "deps": [
         "NEW-NATIVE-LATE-COMPOSABILITY"
+      ],
+      "result": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md"
+    },
+    {
+      "id": "OBSERVED-ARRIVAL-PRIOR-PROVENANCE",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability.",
+      "deps": [
+        "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
+        "CL-DELAYED-EVIDENCE"
       ]
     }
   ]

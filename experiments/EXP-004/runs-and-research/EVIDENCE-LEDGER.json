@@ -1310,6 +1310,14 @@
       "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
       "report": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
       "raw_sha256": "941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14"
+    },
+    {
+      "run": "OBJ-P01",
+      "status": "reviewed-native-object-lifetime-and-byte-qualification",
+      "judgment": "Old native module remains while raw finder sees different approved regular package. Fresh qualified scope 8 exact, refresh-only wrong seven; matching ordinary ties and unsupported refuse.",
+      "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
+      "report": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md",
+      "raw_sha256": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a"
     }
   ]
 }

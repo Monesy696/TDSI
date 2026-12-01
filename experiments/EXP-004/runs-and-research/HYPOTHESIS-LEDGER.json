@@ -958,6 +958,13 @@
       "status": "supported-bounded-retention-and-ordinary-tie",
       "negative": "Physical cache invalidation prerequisite; sham/no change and payload drift safely refuse; known ordinary retained does same.",
       "evidence": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "OBJ-P01-LOOKUP-DOES-NOT-REBIND-LIVE-OBJECT",
+      "hypothesis": "Authentication of changed native lookup alone does not revoke or replace already bound objects; a separately qualified capability context avoids confusion.",
+      "status": "supported-bounded-native-ordinary-ties",
+      "negative": "Refresh-only wrong seven, one accidental output equality. Proper conventional same exact lifecycle. No claim on any arbitrary Python definitions.",
+      "evidence": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md"
     }
   ]
 }
