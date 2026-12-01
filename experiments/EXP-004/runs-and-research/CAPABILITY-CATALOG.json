@@ -1329,6 +1329,24 @@
       ],
       "cost": "3 native calls and 224 serialized B; separate 19200 independent monthly evaluations, 7 boundaries",
       "confirmed": false
+    },
+    {
+      "id": "CAL-P02-PHASE-BOUND-MONTHLY-ORDINAL",
+      "version": "88be0a57e7316eead863a6b59c9557b59170929f",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Fixed naive Gregorian monthly rules with typed inner masks, valid DTSTART, finite window and predeclared interval 3,7,11.",
+      "dependency": "CAL-P01 typed proof archive by SHA plus declared absolute anchor and stage interval; phase constructor is supplied, not autonomously inferred.",
+      "counterexample": "Wrapping both layers at 4800 months breaks all three nondivisor scopes; stale anchor breaks all four.",
+      "independent_evaluation": "Separate Gregorian iterator with interval stepping and date rank before independent slicing; mature dateutil ties; detached replay byte exact; no external reviewer.",
+      "reference": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+      "resources": "3 historical native learning calls reused; zero new paid learning observations; 16009 primary scope table lookups; selected JSON 98646 B.",
+      "incremental_gain": 3,
+      "separate_claims": {
+        "executed_capability": "3/3 newly exercised interval-and-anchor scopes plus retained divisor control.",
+        "same_system_growth": "Extends executable contract using a researcher-supplied phase layer, not proof of autonomous growth.",
+        "comparison": "Native dateutil ties exact outputs; no measured same-budget superiority."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -1188,5 +1188,20 @@
     "boundary_exact": 7,
     "early_rank_wrong": 13385,
     "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar."
+  },
+  "native_recurrence_phase_proof": {
+    "freeze": "88be0a57e7316eead863a6b59c9557b59170929f",
+    "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+    "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+    "raw_sha256": "ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17",
+    "audit_sha256": "0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873",
+    "failed_freeze": "a4599c3ad72c2370a739bafcd93d98f469bf1c0d",
+    "correct_month_scope_checks": 124830,
+    "view_exact": 8,
+    "wrong_wrapped": 25052,
+    "wrong_stale": 31802,
+    "new_exact": 3,
+    "comparison_new_exact": 3,
+    "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast."
   }
 }

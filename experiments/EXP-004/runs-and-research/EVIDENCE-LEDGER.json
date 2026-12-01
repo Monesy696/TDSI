@@ -1462,6 +1462,15 @@
       "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
       "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
       "raw_sha256": "cb4cb74f7785b8e5da981c1186d5e39663435103f158ec8bc669c17bcafd6214"
+    },
+    {
+      "run": "CAL-P02",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+      "judgment": "124830 exact and 8/8 views for both native and persistent phased reuse; 3/3 added tested scopes with 1/1 divisor retained. Unsafe wrap 25052 wrong and stale anchor 31802 wrong. Recovery preserved.",
+      "freeze": "88be0a57e7316eead863a6b59c9557b59170929f",
+      "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17",
+      "audit_sha256": "0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873"
     }
   ]
 }

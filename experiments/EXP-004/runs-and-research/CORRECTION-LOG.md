@@ -69,3 +69,5 @@ Preserved online bootstrap DNS and first offline host Java-property errors. Fixe
 
 ## GEO-P02 | 2026-12-01
 [初次审查失败记录](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md)。Python OpenEx 单独使用选项未按 CLI 实际路径加载 worldfile。持久保留第一次原始轨迹、审计错误及摘要；两路明确统一文档化选项，先重新冻结，原预算、数据、判定不改。
+
+- CAL-P02 2026-12-01: initial public freeze a4599c3ad72c2370a739bafcd93d98f469bf1c0d stopped before stdout after one frozen view exceeded full-cycle padding. Independent range implementations fixed before second public freeze 88be0a57e7316eead863a6b59c9557b59170929f; no view, rule, target or score changed. [Failure/recovery](cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/p02/RECOVERY.md).

@@ -1084,6 +1084,13 @@
       "status": "supported-ordinary-native-tied-full-inner-audit",
       "negative": "Wrong rank order wrong 13385/19200; clipping/count controls pass full inner but fail two boundaries each; ordinary full dateutil ties.",
       "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "CAL-P02-INNER-REPEAT-DOES-NOT-ENTAIL-PHASE-REPEAT",
+      "hypothesis": "An inner proof can be reused without observations if the independent outer phase binds to absolute elapsed months and the real anchor; rolling only 4800 months breaks nondivisor rules.",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+      "negative": "25052 wrong under wrapped phase, nondivisor 0/3; wrong anchor 31802 wrong. Mature ordinary native ties correct reuse.",
+      "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md"
     }
   ]
 }

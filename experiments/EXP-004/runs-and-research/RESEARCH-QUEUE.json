@@ -1043,11 +1043,21 @@
     },
     {
       "id": "NATIVE-RECURRENCE-PHASE-PROOF",
-      "status": "preflight-pending",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
       "priority": 1,
-      "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar.",
+      "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast.",
       "deps": [
         "NATIVE-CALENDAR-ORDINAL-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-PARTIAL-DOMAIN-COMPOSITION",
+      "priority": 1,
+      "status": "preflight-pending",
+      "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast.",
+      "deps": [
+        "NATIVE-RECURRENCE-PHASE-PROOF"
       ]
     }
   ]
