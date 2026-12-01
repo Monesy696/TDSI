@@ -789,11 +789,21 @@
     },
     {
       "id": "REINVEST-PHYSICAL-SAVING-STREAMING",
-      "status": "candidate-new-question",
+      "status": "reviewed-funded-but-no-new-capability",
       "priority": 1,
-      "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately.",
+      "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign.",
       "deps": [
         "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE"
+      ],
+      "result": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md"
+    },
+    {
+      "id": "STREAM-BOUNDED-HORIZON-CORRECTION",
+      "status": "candidate-one-corrective-run",
+      "priority": 1,
+      "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign.",
+      "deps": [
+        "REINVEST-PHYSICAL-SAVING-STREAMING"
       ]
     }
   ]

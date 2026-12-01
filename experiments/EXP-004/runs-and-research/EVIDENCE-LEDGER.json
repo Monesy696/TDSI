@@ -1254,6 +1254,14 @@
       "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
       "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
       "raw_sha256": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b"
+    },
+    {
+      "run": "STREAM-P01",
+      "status": "reviewed-actual-physical-acquisition-no-opaque-growth",
+      "judgment": "200/198 fresh native calls from physical savings, all preserve 2187 old. No new acquired callable; inherited hard horizon stops both while funds remain. Supplied standard passes all 243 at 0 new calls.",
+      "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
+      "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md",
+      "raw_sha256": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1"
     }
   ]
 }

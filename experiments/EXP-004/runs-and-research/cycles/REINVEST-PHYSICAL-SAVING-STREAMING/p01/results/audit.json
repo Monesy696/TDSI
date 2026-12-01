@@ -1,0 +1,146 @@
+{
+  "arms": {
+    "W-known-standard": {
+      "denied_budget": 0,
+      "dev_new_native": 0,
+      "dev_old_native": 90,
+      "fit_reason": "authored-standard",
+      "ipc_bytes": 0,
+      "native_spent": 90,
+      "net_growth": 1,
+      "new": [
+        243,
+        0,
+        0
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 638,
+      "state_count": null,
+      "unseen_new_shapes": [
+        243,
+        0,
+        0
+      ]
+    },
+    "W-only-save": {
+      "denied_budget": 0,
+      "dev_new_native": 0,
+      "dev_old_native": 90,
+      "fit_reason": "only-save",
+      "ipc_bytes": 3515,
+      "native_spent": 90,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        243
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 638,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        243
+      ]
+    },
+    "W-prefix-reinvest": {
+      "denied_budget": 0,
+      "dev_new_native": 198,
+      "dev_old_native": 90,
+      "fit_reason": "derived-horizon",
+      "ipc_bytes": 4946,
+      "native_spent": 288,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        243
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 5,
+      "remaining": 440,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        238
+      ]
+    },
+    "W-suffix-reinvest": {
+      "denied_budget": 0,
+      "dev_new_native": 200,
+      "dev_old_native": 90,
+      "fit_reason": "derived-horizon",
+      "ipc_bytes": 4752,
+      "native_spent": 290,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        243
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 3,
+      "remaining": 438,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        240
+      ]
+    },
+    "full-then-attempt": {
+      "denied_budget": 1,
+      "dev_new_native": 0,
+      "dev_old_native": 728,
+      "fit_reason": "native-budget",
+      "ipc_bytes": 3523,
+      "native_spent": 728,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        243
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 0,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        243
+      ]
+    }
+  },
+  "audit_terminal_native_calls": 5103,
+  "independent": [
+    3,
+    13,
+    5
+  ],
+  "main_terminal_native_calls": 5832
+}

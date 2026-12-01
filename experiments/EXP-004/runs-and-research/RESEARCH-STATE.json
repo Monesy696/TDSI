@@ -877,5 +877,17 @@
     "stale_wrong": 1,
     "changed_refused": 2187,
     "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately."
+  },
+  "reinvest_physical_saving_streaming": {
+    "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
+    "raw_sha256": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1",
+    "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md",
+    "status": "reviewed-real-acquisition-no-qualified-growth",
+    "old_exact": 2187,
+    "suffix_new_native": 200,
+    "prefix_new_native": 198,
+    "learned_new": 0,
+    "reason": "derived-horizon",
+    "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign."
   }
 }
