@@ -14,11 +14,12 @@ for p in r['stages']:
         for msg in a['ledger']:
             n=sum(len(json.dumps(msg[z],sort_keys=True,separators=(',',':')).encode())+1 for z in ('req','reply'))
             assert msg['wire']==n;c['wire']+=n
-        if k in ('typed','refresh'):
+        if k in ('typed','ordinary_delta','refresh'):
             assert not c['extra'] and not c['missing'] and c['exact_output']
         if i==4 and k=='stale':assert c['refused']
         if i==4 and k=='blind-old':assert c['missing']==['dash','viz'] and not c['exact_output']
         if i in (1,3) and k=='flat':assert c['extra']
         scores.setdefault(k,[]).append(c)
 assert all(len(x)==5 for x in scores.values())
+assert scores['typed']==scores['ordinary_delta']
 print(json.dumps(dict(scores=scores,trace=[p['native'] for p in r['stages']]),indent=2,sort_keys=True))

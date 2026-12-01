@@ -12,7 +12,7 @@ M={
 RAW=['rawA','rawB','rawC','rawD','rawClock','rawPrep']
 GOALS=['viz','ledger']
 STAGES=[None,'rawClock','rawA','rawPrep','rawClock']
-ARMS=('typed','refresh','flat','stale','blind-old')
+ARMS=('typed','ordinary_delta','refresh','flat','stale','blind-old')
 START=1500000000
 RECIPE="""import hashlib,sys,os
 from pathlib import Path
