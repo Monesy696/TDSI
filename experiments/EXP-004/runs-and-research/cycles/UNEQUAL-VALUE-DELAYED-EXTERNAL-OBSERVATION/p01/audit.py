@@ -5,8 +5,8 @@ r=json.loads(Path(sys.argv[1]).read_bytes());src=Path(sys.argv[2]);out={}
 for ev,d in r.items():
     v={n:(src/(ev+'-'+n+'.json')).read_bytes() for n in ('pager','contour','alert')}
     p,c,a=[json.loads(v[k]) for k in ('pager','contour','alert')]
-    f={};f['f']=dict((r['country_code'],len(tuple(r['rates']))) for r in p['empirical_fatality']['country_fatalities'])
-    f['d']=dict((r['country_code'],len(tuple(r['rates']))) for r in p['empirical_economic']['country_dollars'])
+    f={};f['f']=dict((r['country_code'],r['rates'].index(max(r['rates']))) for r in p['empirical_fatality']['country_fatalities'])
+    f['d']=dict((r['country_code'],r['rates'].index(max(r['rates']))) for r in p['empirical_economic']['country_dollars'])
     for k in ('lines','vertices','minLon','maxLat'):f[k]={}
     for x in c['features']:
         lev=str(float(x['properties']['value']));paths=x['geometry']['coordinates']

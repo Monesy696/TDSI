@@ -47,7 +47,7 @@ def run(iso,B):
                     log.append(dict(phase=k,req=q,scope=msg['scope'],n=n,sha=sha,wire=ticks))
                     wire+=ticks;sz+=n;assert wire<=150000
                     return msg
-                iso.child(dict(phase=k,scope=ev,arm=arm,cost=dict(pager=pc,contour=cc),p4=u,activated=slot<u,requests=req),cb,state)
+                iso.child(dict(phase=k,scope=ev,arm=arm,cost=dict(pager=pc,contour=cc),p4=u,activated=slot<u if k=='late' else False,requests=req),cb,state)
                 assert len(rer)==1
                 return rer[0]
             a=phase('buy',baseline[0])['state']

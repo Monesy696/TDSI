@@ -24,7 +24,7 @@ elif p=='buy':
         x=ask('pager')
         if x['scope']==r['scope']:
             v=x['body']
-            m['compiled']={z:{t['country_code']:len(t['rates']) for t in v[a][b]}
+            m['compiled']={z:{t['country_code']:max(range(len(t['rates'])),key=lambda i:t['rates'][i]) for t in v[a][b]}
                            for z,a,b in [('f','empirical_fatality','country_fatalities'),('d','empirical_economic','country_dollars')]}
 elif p=='late':
     m=json.load(open('/snapshot.json'))
