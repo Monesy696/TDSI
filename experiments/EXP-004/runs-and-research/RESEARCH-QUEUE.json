@@ -184,7 +184,7 @@
     {
       "id": "RELATION-TO-QUESTION",
       "priority": 1,
-      "status": "candidate-next",
+      "status": "reviewed-proposal-null-one-causal-follow-up",
       "question": "能力状态中的旧变量能否让系统提名未给定的新关系问题，并使所收证据支持一个独立可执行的新能力？",
       "controls": [
         "事前冻结外部的新颖性与合法性标准；不让学习器自己划定成功",
@@ -193,7 +193,8 @@
       ],
       "prior": "cycles/C10-invest-savings/CYCLE-REPORT.md",
       "role": "parallel conceptual branch after feasible persistent callable nodes",
-      "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff."
+      "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign.",
+      "result": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
     },
     {
       "id": "PERSISTENT-CALLABLE-NODE",
@@ -918,6 +919,15 @@
         "CAUSAL-INDEPENDENT-PREUSE-GATE"
       ],
       "result": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "RELATION-DISAGREEMENT-VS-CONSENSUS",
+      "status": "candidate-one-causal-assay",
+      "priority": 1,
+      "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign.",
+      "deps": [
+        "RELATION-TO-QUESTION"
+      ]
     }
   ]
 }

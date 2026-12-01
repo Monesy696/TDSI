@@ -329,3 +329,5 @@
 - **GATE-P01**: [independent gate before paid native ZIP](cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md). Six mixed-scope fallbacks yield 24 exact vs after-spend refuses under fixed cap. Exact ordinary ties; byte counts higher in successful early path.
 
 - **RESERVE-P01**: [native historical vs current reservation](cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md). Actual Git branch advances. Held old 32/32; new authority 24/24 and 8 refusals. Same blob cannot authorize wrong role; ordinary exact ties. Move to a distinct goal generation question.
+
+- **QID-P01**: [actual question-nomination null](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md). 280 candidate relations from prior learned scalar tables, actual paid 144 per arm, no two-valid-profile reversal. Invalid vs unequal deliberately kept separate.

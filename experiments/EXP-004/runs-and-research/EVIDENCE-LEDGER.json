@@ -1358,6 +1358,14 @@
       "freeze": "95d223e60cdcb4208260e1f3a597d3c9e92318c3",
       "report": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md",
       "raw_sha256": "688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4"
+    },
+    {
+      "run": "QID-P01",
+      "status": "reviewed-actual-proposal-gate-null",
+      "judgment": "426 real old stems ->280 candidates ->144 independent native encode calls per paid arm -> zero qualified new questions. No terminal score; no causal rank win or failure generalization.",
+      "freeze": "f93c3c59bcac8b21e777ad736fa0bad914140738",
+      "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md",
+      "raw_sha256": "568783c78e397df5d74b0a826c48d6b351c9bc0a65846fb7e1c82d72c35923e4"
     }
   ]
 }

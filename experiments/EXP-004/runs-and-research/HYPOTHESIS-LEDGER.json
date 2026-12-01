@@ -993,6 +993,13 @@
       "status": "supported-bounded-native-ordinary-equivalent",
       "negative": "Moving read matches 24 numerically but no exact historical proof. Same blob under diagnostic role refuses. Ordinary commit/path validation identical.",
       "evidence": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "QID-P01-CONSENSUS-DONOR-ALIAS-FINDS-NOVELTY",
+      "hypothesis": "Old native transform aliases ranked by consensus can nominate a new verified cross-profile callable question under a strict actual budget.",
+      "status": "not-supported-in-frozen-native-batch",
+      "negative": "280 proposals shrink to 12 acquisitions/144 calls per arm; none reveal two-accepted reversal; invalid is not inequality. Both ordinary controls and fixed equal endpoint zero.",
+      "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
     }
   ]
 }

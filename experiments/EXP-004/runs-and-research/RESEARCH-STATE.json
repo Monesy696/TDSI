@@ -1026,5 +1026,15 @@
     "current_exact": 24,
     "current_refused": 8,
     "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff."
+  },
+  "relation_to_question_qid": {
+    "freeze": "f93c3c59bcac8b21e777ad736fa0bad914140738",
+    "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md",
+    "status": "reviewed-novelty-qualification-null",
+    "raw_sha256": "568783c78e397df5d74b0a826c48d6b351c9bc0a65846fb7e1c82d72c35923e4",
+    "generated_pairs": 280,
+    "actual_reads": 144,
+    "qualified_new_goals": 0,
+    "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign."
   }
 }
