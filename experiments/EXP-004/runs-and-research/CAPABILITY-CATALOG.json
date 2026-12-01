@@ -1197,6 +1197,22 @@
       ],
       "cost": "7/5 native acquisitions; 1 further out-of-grammar receipt, 393852 IPC B across three scopes including re-open; carry prior 3375 options observations",
       "confirmed": false
+    },
+    {
+      "id": "FK-P01-DERIVED-PARENT-EQUALITY-AND-TWO-EDGE-TRANSFER",
+      "level": "E2",
+      "status": "new-native-role-binding-with-scoped-write-transfer",
+      "origin": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
+      "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+      "applicability": "SQLite enforced deferred TEXT FK with BINARY/NOCASE keys, valid chain and unchanged CASCADE operator. Nontext and disabled enforcement excluded.",
+      "trace": [
+        "Reopened BINARY and NOCASE learned equality relations",
+        "Proposed two mixed-role dialects using same generated ASCII case contrast",
+        "Grounded parent ownership from real commit/rollback, reused within supplied cascade law",
+        "Independent 12+12 exact; raw byte-only semantics miss three"
+      ],
+      "cost": "two paid staged transactions and 23 exposed SQL invocations, 135231 application bytes indexed; explicit source baseline zero acquisition",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

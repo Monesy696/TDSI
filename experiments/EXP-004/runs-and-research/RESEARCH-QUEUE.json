@@ -829,11 +829,21 @@
     },
     {
       "id": "NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION",
-      "status": "candidate-new-question",
+      "status": "reviewed-native-role-and-transfer-closed",
       "priority": 1,
-      "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes.",
+      "next": "Use the admitted FK role and staged/cascade contracts to test selective requalification across one genuine local SQLite schema collation migration. Diagnostic: unchanged third-level schema can exhibit changed write trace through transitive dependency. Keep true persistence, a full-recheck and strong ordinary change evaluator, compare qualified coverage, exact bytes, physical SQL work and authentic off/stale failures.",
       "deps": [
         "INDUCED-CROSS-LAYER-WITNESS-FAMILY"
+      ],
+      "result": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "SELECTIVE-NATIVE-CASCADE-REQUALIFICATION",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Use the admitted FK role and staged/cascade contracts to test selective requalification across one genuine local SQLite schema collation migration. Diagnostic: unchanged third-level schema can exhibit changed write trace through transitive dependency. Keep true persistence, a full-recheck and strong ordinary change evaluator, compare qualified coverage, exact bytes, physical SQL work and authentic off/stale failures.",
+      "deps": [
+        "NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION"
       ]
     }
   ]

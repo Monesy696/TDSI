@@ -937,6 +937,13 @@
       "status": "supported-native-limited-vocabulary-ordinary-exact-ties",
       "negative": "Global misses 10 changed results; wrong grammar properly refuses after common sentinel; explicit source informed solves all three with no fresh native queries.",
       "evidence": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md"
+    },
+    {
+      "id": "FK-P01-ACQUIRED-EQUALITY-ROLE-TRANSFERS-TO-CASCADE",
+      "hypothesis": "Contrasting trusted equality leaf relations can select an interface owner that composes to predict native two-edge writes.",
+      "status": "supported-bounded-grammar-and-SQLite-text-scope",
+      "negative": "Ordinary exact ties, documented rule costs no probes, no evidence for purely induced cascade semantics; raw write triggers wrong three.",
+      "evidence": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md"
     }
   ]
 }

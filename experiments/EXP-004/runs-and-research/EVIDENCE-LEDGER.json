@@ -1286,6 +1286,14 @@
       "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
       "report": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
       "raw_sha256": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f"
+    },
+    {
+      "run": "FK-P01",
+      "status": "reviewed-native-transaction-owner-and-two-hop-cascade",
+      "judgment": "Two paid deferred writes distinguish owner; validate 12 held-out insert outcomes and 12 exact chained update outputs without additional acquisition. Ordinary matches; raw transfer wrong three; off-scope refuses.",
+      "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+      "report": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "6fa750b5d44a76b4d92b4ed5b91657bf8737a0352822bc21b9950312a3bf935f"
     }
   ]
 }

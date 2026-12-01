@@ -311,3 +311,5 @@
 - **BRIDGE-P01**: [actual decoded-emission bridge](cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md). Reused two learned operators under real codec change; 16/16 both scopes with 2 acquired probes each. Blind stale wrong three, byte-gate ablation wrong one each, ordinary exact same.
 
 - **EQ-P01**: [derived native SQLite join-equality scope](cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md). Native 24/24 old and changed with 7 and 5 observations from 390 generated candidates. Global misses 10, blind misses 8, genuine outside grammar refuses. Exact ordinary ties, source-informed solves all.
+
+- **FK-P01**: [native learned owner and chained writes](cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md). Two generated opposite bindings discriminate real commit/rollback; 12 admission and 12 two-edge cascade outputs exact, ordinary ties. Raw propagation wrong three and OFF refuses.
