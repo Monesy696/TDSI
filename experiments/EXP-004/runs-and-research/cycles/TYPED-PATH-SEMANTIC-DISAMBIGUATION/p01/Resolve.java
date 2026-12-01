@@ -34,6 +34,7 @@ class Resolve {
     });
     RepositorySystem sys=Objects.requireNonNull(locator.getService(RepositorySystem.class));
     DefaultRepositorySystemSession session=MavenRepositorySystemUtils.newSession();
+    session.setSystemProperties(System.getProperties());
     session.setArtifactDescriptorPolicy(new SimpleArtifactDescriptorPolicy(false,false));
     session.setLocalRepositoryManager(sys.newLocalRepositoryManager(session,new LocalRepository(args[2])));
     RemoteRepository repo=new RemoteRepository.Builder("frozen","default",Path.of(args[1]).toAbsolutePath().toUri().toString())
