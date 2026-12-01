@@ -1142,7 +1142,13 @@
         "Reopened 6/4 state machines all 2916 heldout per dialect; exact ordinary agrees and clamp safely refuses"
       ],
       "cost": "728 fresh actual native parse calls per successful arm including bounded conformance; several fewer logical membership requests but no physical savings",
-      "confirmed": false
+      "confirmed": false,
+      "later_evidence": {
+        "run": "PROOF-P01",
+        "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+        "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+        "judgment": "Same old strict callable requalified at 90 vs 728 physical reader calls for native development. Scope/build provenance conditional, no newly acquired capability."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

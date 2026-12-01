@@ -866,5 +866,16 @@
     "heldout_per_scope": 2916,
     "physical_native_parses_per_completed_trajectory": 728,
     "next": "Test total physical observation savings in active conformance, not membership-only savings. Compare mature state/suffix-cover exact method under explicit proof bound, include version/context where hidden extra state violates bound and evaluate legal sparse verification vs independent blind outcomes."
+  },
+  "physical_cost_proof_bounded_conformance": {
+    "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+    "raw_sha256": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b",
+    "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+    "status": "reviewed-conditional-native-observation-saving",
+    "native_w": 90,
+    "native_full": 728,
+    "stale_wrong": 1,
+    "changed_refused": 2187,
+    "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately."
   }
 }

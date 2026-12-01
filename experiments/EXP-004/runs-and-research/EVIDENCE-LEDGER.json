@@ -1246,6 +1246,14 @@
       "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
       "report": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
       "raw_sha256": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105"
+    },
+    {
+      "run": "PROOF-P01",
+      "status": "reviewed-native-proof-conditional-verification-and-stale-negative",
+      "judgment": "90 versus 728 actual development native reader calls; valid arms both 2187/2187. Blind stale bound gets one authored counterexample wrong; qualified guard refuses. Ordinary W explains saving, growth and total economics untested.",
+      "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+      "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+      "raw_sha256": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b"
     }
   ]
 }

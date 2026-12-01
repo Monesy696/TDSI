@@ -902,6 +902,13 @@
       "status": "supported-bounded-topology-physical-cost-null",
       "evidence": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
       "negative": "Teacher exhaustive pass equalizes actual end-to-end native parse observations. Not full CSV parsing or generalized equivalence."
+    },
+    {
+      "id": "PROOF-P01-BOUND-SAVES-PHYSICAL-NATIVE-READS",
+      "hypothesis": "Independent target-state limit and bound version metadata can permit conformance at reduced physical observation cost while preventing stale carryover.",
+      "status": "supported-within-source-build-and-scope-condition",
+      "negative": "Ordinary informed W obtains identical saving. Authored stale scope passes W but has a wrong terminal receipt. All-in proof cost and reinvestment not established.",
+      "evidence": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md"
     }
   ]
 }

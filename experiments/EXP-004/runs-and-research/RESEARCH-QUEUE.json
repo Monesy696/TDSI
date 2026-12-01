@@ -782,9 +782,19 @@
     },
     {
       "id": "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE",
+      "status": "reviewed-conditional-cost-result-closed",
+      "priority": 1,
+      "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately.",
+      "result": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md"
+    },
+    {
+      "id": "REINVEST-PHYSICAL-SAVING-STREAMING",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Test total physical observation savings in active conformance, not membership-only savings. Compare mature state/suffix-cover exact method under explicit proof bound, include version/context where hidden extra state violates bound and evaluate legal sparse verification vs independent blind outcomes."
+      "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately.",
+      "deps": [
+        "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE"
+      ]
     }
   ]
 }
