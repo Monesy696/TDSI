@@ -1398,6 +1398,23 @@
         "growth": "Adds executable fixture composition with scoped inference; no iso-resource exploration claim.",
         "advantage": "None over mature pkgconf."
       }
+    },
+    {
+      "id": "BUILD-P02-WITNESSED-NATIVE-CXX-REPORT",
+      "version": "8f9cdcf2b6e48957900e4791b399067000c35978",
+      "status": "contract-demonstrated-ordinary-cheaper",
+      "level": "E2",
+      "applicability": "Two exact current matching archived build profiles and scoped C++ report dependency under bounded native response layer.",
+      "dependency": "BUILD-P01 exact scope digest and native public/private/GMP++ receipts; separate C++ compilation/streamed factorial.",
+      "counterexample": "Old-version transport fails scope; ordinary native direct query meets cap cheaper in both legitimate profiles.",
+      "independent_evaluation": "Independent Python integer/hash/primality/factorial semantics plus exact receipt recount and detached replay.",
+      "reference": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two newly exercised downstream builds, each 3/3.",
+        "growth": "Call-through keeps old tests; scoped budget method beats eager recheck only.",
+        "advantage": "No: strongest ordinary ties exact output with 21 B and 3 B less."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

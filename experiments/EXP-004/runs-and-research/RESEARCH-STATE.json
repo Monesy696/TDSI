@@ -1248,5 +1248,26 @@
     "unauthorized_exact_stale": 3,
     "first_seen_failed": 2,
     "next": "NATIVE-SCOPED-BUILD-ATTESTATION: preflight a differentiated inventory of legitimate reusable archive/export proofs, actual late build diagnostics with largest-useful ambiguity, and held downstream compilation under common capped receipt interface. Ordinary dependency/version-aware incremental resolver must have same access and strongest native tool; focus authorized exact-build adoption, not fabricating unavailable libraries or pretending matched total cost. Pivot if same source contract offers direct cheap exact answer or no new coverage is possible."
+  },
+  "native_scoped_build_attestation": {
+    "run": "BUILD-P02",
+    "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+    "freeze": "8f9cdcf2b6e48957900e4791b399067000c35978",
+    "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+    "raw_sha256": "7b7e44f8316e27240114d4c5bad7d6815d01f77f4b9049f55d382dc6e92cdff9",
+    "audit_sha256": "9057dbaa76ab9aa06cbbd7a0464e46d65ab9e09786734c506bdcf03801b6a9f8",
+    "cap": 80,
+    "ordinary_valid_bytes": [
+      57,
+      75
+    ],
+    "scoped_valid_bytes": [
+      78,
+      78
+    ],
+    "ordinary_exact": 6,
+    "scoped_exact": 6,
+    "full_review_exact": 0,
+    "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5."
   }
 }

@@ -1112,6 +1112,13 @@
       "status": "reviewed-native-static-closure-ordinary-parity",
       "negative": "Stale fails codec switch and authorizes outdated numerically exact output; naive DFS fails actual GNU linker. Mature ordinary ties.",
       "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "BUILD-P02-ORDINARY-DIRECT-CAN-BEAT-REUSE-DELTA-BYTES",
+      "hypothesis": "Reuse can beat eager full review but not necessarily direct current exact information; ordinary aggregate current witness may be cheaper.",
+      "negative": "Actual ordinary direct matched six held outputs with fewer bytes in both worlds, rejecting scoped mechanism advantage for this scope.",
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md"
     }
   ]
 }

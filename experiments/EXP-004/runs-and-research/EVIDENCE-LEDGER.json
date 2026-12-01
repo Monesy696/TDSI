@@ -1498,6 +1498,15 @@
       "raw_sha256": "fa10e126410fccac75a0c8de5d8183ca82e820840809fe660596dbb5afc30922",
       "audit_sha256": "7b8c4884f14cfa2bc97ea9b13ac1f470c3384d745696531d615b09c0cc3981c7",
       "judgment": "Actual archive static link and independent execution: scoped closure and ordinary 6/6. Wrong root-only closure fails changed child and admits 3 exact outdated. Naive first DFS fails due shared transitive GMP order. Old native leaves retained."
+    },
+    {
+      "run": "BUILD-P02",
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "freeze": "8f9cdcf2b6e48957900e4791b399067000c35978",
+      "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "7b7e44f8316e27240114d4c5bad7d6815d01f77f4b9049f55d382dc6e92cdff9",
+      "audit_sha256": "9057dbaa76ab9aa06cbbd7a0464e46d65ab9e09786734c506bdcf03801b6a9f8",
+      "judgment": "Real expanded C++ tasks and both actual codecs: scoped history and ordinary native both exact6/6 under80 B. Ordinary 57/75 B vs 78/78 B; full review zero due blocked new payload. Preserve all version negatives and old. Closed."
     }
   ]
 }

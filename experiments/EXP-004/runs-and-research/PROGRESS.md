@@ -377,3 +377,6 @@
 
 ## BUILD-P01
 [真实静态链接、传递依赖和错误授权](cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md)。两个后端各 3/3，普通 pkgconf 持平。只看根模块使后端切换时链接失败，且会放过版本不合格但 3/3 数值正确的子模块。首次出现即去重的 DFS 在两个有效构建均真实失败。旧叶子调用保留。
+
+## BUILD-P02
+[下游 C++ 真编译与普通直接法门控](cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md)。每条路径 80 B，复用和普通直接法同为 6/6，旧能力保留；普通用了 57/75 B，复用两种均 78 B；全复查后没有额度拿到新回执。保留普通直接法，关闭该线，下轮重新核对主线证据边界。

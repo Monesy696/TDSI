@@ -1084,10 +1084,20 @@
     {
       "id": "NATIVE-SCOPED-BUILD-ATTESTATION",
       "priority": 1,
-      "status": "preflight-pending",
-      "next": "NATIVE-SCOPED-BUILD-ATTESTATION: preflight a differentiated inventory of legitimate reusable archive/export proofs, actual late build diagnostics with largest-useful ambiguity, and held downstream compilation under common capped receipt interface. Ordinary dependency/version-aware incremental resolver must have same access and strongest native tool; focus authorized exact-build adoption, not fabricating unavailable libraries or pretending matched total cost. Pivot if same source contract offers direct cheap exact answer or no new coverage is possible.",
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5.",
       "deps": [
         "NATIVE-BUILD-DEPENDENCY-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "CL-EVIDENCE-FRONTIER-AUDIT",
+      "priority": 1,
+      "status": "bounded-review-pending",
+      "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5.",
+      "deps": [
+        "NATIVE-SCOPED-BUILD-ATTESTATION"
       ]
     }
   ]
