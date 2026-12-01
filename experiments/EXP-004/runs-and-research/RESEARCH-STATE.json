@@ -641,5 +641,15 @@
     "extra_receipt_bytes": 146,
     "total_receipt_bytes": 491,
     "next": "Add a genuine alternative route with identical endpoint types and different semantics; test learned authorization of equality or robust abstention."
+  },
+  "typed_path_semantic_disambiguation": {
+    "freeze": "ceac4172157634226f50a39270a3e9cfb7ab70fb",
+    "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+    "phase": "held-frozen-terminal-failure-real-offline-resolver",
+    "raw_sha256": "0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca",
+    "terminal_wrong_active": 1,
+    "terminal_wrong_ordinary": 1,
+    "native_graph_calls": 12,
+    "next": "Freeze root-order swap and separate actual CLI parity; no scope claims or promotion until then."
   }
 }

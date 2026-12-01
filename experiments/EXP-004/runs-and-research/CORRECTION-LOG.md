@@ -51,3 +51,6 @@ A command-name preflight observed that the original cold-only count witness did 
 
 ## ZIP-P01 sequencing qualification
 Internal CRC/scope preceded the subsequent purchases; the independent native archive comparison occurred in the final audit, not before purchase. Report now separates the two. No modification of frozen code or data, no rerun. [Qualification](cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md#ordering-qualification).
+
+## MAVEN-P01 original gate failed
+Preserved online bootstrap DNS and first offline host Java-property errors. Fixed engineering only, then original terminal expectation disagreed with actual offline resolver graph. Marked held, kept raw/declaration, used secondary descriptive audit without passing the frozen gate. [Original failures and diagnosis](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md).

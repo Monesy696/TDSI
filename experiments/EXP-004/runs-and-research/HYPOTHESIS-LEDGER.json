@@ -769,6 +769,13 @@
       "status": "supported-in-declared-unique-scope-no-ordinary-advantage",
       "evidence": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
       "negative": "No new evidence or stale scope yields all new refusals, ordinary SQL ties."
+    },
+    {
+      "id": "MAVEN-P01-PATH-LOCAL-TRANSFER",
+      "hypothesis": "Independent contributing branches are sufficient to determine joint downstream presence under pinned coordinate metadata.",
+      "status": "failed-observed-embedded-maven-resolver",
+      "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+      "negative": "Observed yes,yes,no,no vs expected yes,yes,yes,no; exact ordinary equally wrong; order hypothesis not yet tested."
     }
   ]
 }

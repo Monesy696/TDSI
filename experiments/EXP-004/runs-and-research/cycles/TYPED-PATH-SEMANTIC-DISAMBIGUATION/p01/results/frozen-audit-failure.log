@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/audit.py", line 14, in <module>
+    assert truth==[True,True,True,False,True,False,True,False]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+wall=0.027 user=0.022 sys=0.005

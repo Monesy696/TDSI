@@ -1094,6 +1094,14 @@
       "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
       "report": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
       "raw_sha256": "704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93"
+    },
+    {
+      "run": "MAVEN-P01",
+      "status": "held-frozen-assumption-counterexample-not-promoted",
+      "judgment": "12 native offline dependency collections; registered terminal fails; active and ordinary 7/8, distinct error in global veto, saved every raw tree.",
+      "freeze": "ceac4172157634226f50a39270a3e9cfb7ab70fb",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+      "raw_sha256": "0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca"
     }
   ]
 }

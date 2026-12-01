@@ -663,9 +663,10 @@
     },
     {
       "id": "TYPED-PATH-SEMANTIC-DISAMBIGUATION",
-      "status": "candidate-new-question",
+      "status": "held-real-offline-graph-counterexample",
       "priority": 1,
-      "next": "Extend actual graph with two legitimate compound paths to same endpoint, but differing relation semantics; match ordinary and quarantine sparse evidence equivalence. Use a separately specified external contract with positive/negative controls."
+      "next": "At fixed coordinates and exclusions swap only root order. Separate CLI model parity evidence; no promotion.",
+      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md"
     }
   ]
 }
