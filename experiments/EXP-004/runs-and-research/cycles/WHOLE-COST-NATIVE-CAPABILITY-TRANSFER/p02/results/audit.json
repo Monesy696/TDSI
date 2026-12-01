@@ -1,0 +1,404 @@
+{
+  "0": {
+    "cold-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 446,
+      "pre_new": 2111,
+      "total_bytes": 2159
+    },
+    "cold-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 446,
+      "pre_new": 2111,
+      "total_bytes": 2174
+    },
+    "digest-direct": {
+      "checkpoint_read": 32,
+      "checkpoint_written": 32,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1729,
+      "total_bytes": 1777
+    },
+    "digest-probe": {
+      "checkpoint_read": 32,
+      "checkpoint_written": 32,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 4,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1729,
+      "total_bytes": 1820
+    },
+    "none-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1665,
+      "total_bytes": 1713
+    },
+    "none-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 4,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1665,
+      "total_bytes": 1756
+    },
+    "plain-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 446,
+      "denied": [
+        "checkpoint-read"
+      ],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2111,
+      "total_bytes": 2159
+    },
+    "plain-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 446,
+      "denied": [
+        "checkpoint-read",
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2111,
+      "total_bytes": 2174
+    },
+    "zlib-direct": {
+      "checkpoint_read": 215,
+      "checkpoint_written": 215,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2095,
+      "total_bytes": 2143
+    },
+    "zlib-probe": {
+      "checkpoint_read": 215,
+      "checkpoint_written": 215,
+      "denied": [
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2095,
+      "total_bytes": 2158
+    }
+  },
+  "1": {
+    "cold-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 446,
+      "pre_new": 2111,
+      "total_bytes": 2159
+    },
+    "cold-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 446,
+      "pre_new": 2111,
+      "total_bytes": 2175
+    },
+    "digest-direct": {
+      "checkpoint_read": 32,
+      "checkpoint_written": 32,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1729,
+      "total_bytes": 1777
+    },
+    "digest-probe": {
+      "checkpoint_read": 32,
+      "checkpoint_written": 32,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 4,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1729,
+      "total_bytes": 1821
+    },
+    "none-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1665,
+      "total_bytes": 1713
+    },
+    "none-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 0,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 4,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 1665,
+      "total_bytes": 1757
+    },
+    "plain-direct": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 446,
+      "denied": [
+        "checkpoint-read"
+      ],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2111,
+      "total_bytes": 2159
+    },
+    "plain-probe": {
+      "checkpoint_read": 0,
+      "checkpoint_written": 446,
+      "denied": [
+        "checkpoint-read",
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 0,
+        "refused": 6,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2111,
+      "total_bytes": 2175
+    },
+    "zlib-direct": {
+      "checkpoint_read": 215,
+      "checkpoint_written": 215,
+      "denied": [],
+      "new": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 0
+      },
+      "observations": 0,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2095,
+      "total_bytes": 2143
+    },
+    "zlib-probe": {
+      "checkpoint_read": 215,
+      "checkpoint_written": 215,
+      "denied": [
+        "native-observation"
+      ],
+      "new": {
+        "correct": 0,
+        "refused": 8,
+        "wrong": 0
+      },
+      "observations": 3,
+      "old": {
+        "correct": 6,
+        "refused": 0,
+        "wrong": 0
+      },
+      "old_reread": 0,
+      "pre_new": 2095,
+      "total_bytes": 2159
+    }
+  }
+}

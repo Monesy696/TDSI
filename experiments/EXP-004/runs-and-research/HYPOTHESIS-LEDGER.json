@@ -1014,6 +1014,13 @@
       "status": "supported-resident-controlled-ordinary-equivalent",
       "negative": "Full re-read denies final observation; unusually small native direct source cheaper than either learner; no disk restore measured.",
       "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "BYTE-P02-COLD-RESTORE-PRESERVES-PROBE-MARGIN",
+      "hypothesis": "Under fixed cumulative application cap, exact old restart and separately discovered native capability fit together.",
+      "status": "not-supported-at-fixed-cap-for-registered-probe-arms",
+      "negative": "Compressed COTS snapshot saves 16 B, but still denies fourth probe. Authorized direct 48 B obtains both contracts at 2143 B with zlib.",
+      "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
     }
   ]
 }

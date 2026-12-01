@@ -335,3 +335,6 @@
 - **QID-P02**: [disjoint next-cohort rank comparison](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md). 11 of 12 choices differ; only the shared stem yields 2 verified profile contrasts/8 exact frames. Both ranks and ordinary exact tie; no further tuning.
 
 - **BYTE-P01**: [actual native capacity growth under byte ledger](cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md). 2,181 cap incl. producer/revalidation; 91/92 bytes of native evidence buy each new learned validator, 8/8 and old kept. Withheld or late re-read blocks; ordinary ties, direct 48 B cheaper.
+
+## BYTE-P02
+[实际冷启及双份账本](cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md)。每次执行 40 个子进程；压缩存取共 430 B，比按源重读少 16 B，但同一上限仍只买到 3/4 条证据。可直接读 48 B 新规则时，普通压缩存档方案共 2,143 B，旧 6/6、新 8/8；只存摘要不能恢复旧能力。停止对这条预算线调参。

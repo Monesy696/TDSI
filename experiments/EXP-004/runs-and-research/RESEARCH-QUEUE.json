@@ -933,20 +933,30 @@
     {
       "id": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER",
       "priority": 1,
-      "status": "reviewed-native-byte-cap-resident-contract",
-      "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence.",
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+      "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet.",
       "deps": [
         "RELATION-DISAGREEMENT-VS-CONSENSUS"
       ],
-      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md"
+      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
     },
     {
       "id": "NATIVE-DURABLE-RESTORE-COST-BOUNDARY",
-      "status": "candidate-causal-restore",
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
       "priority": 1,
-      "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence.",
+      "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet.",
       "deps": [
         "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER"
+      ],
+      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-COORDINATE-RELATION-GROUNDING",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet.",
+      "deps": [
+        "NATIVE-DURABLE-RESTORE-COST-BOUNDARY"
       ]
     }
   ]

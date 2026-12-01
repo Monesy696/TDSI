@@ -1057,5 +1057,18 @@
     "common_bytes": 1665,
     "byte_cap": 2181,
     "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence."
+  },
+  "native_durable_restore_cost_boundary": {
+    "freeze": "c3e8aba32e7dd70ea725665f7296ac8a4562f063",
+    "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md",
+    "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+    "raw_sha256": "9c0c12bb6f04f74c22d5426bddd65782f49910aafd909c828221c9a46b61fdc1",
+    "cap": 2181,
+    "child_processes_each": 40,
+    "zlib_roundtrip": 430,
+    "old_reread": 446,
+    "probe_dual_success": 0,
+    "ordinary_direct_best": 2143,
+    "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet."
   }
 }

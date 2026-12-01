@@ -1382,6 +1382,14 @@
       "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
       "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
       "raw_sha256": "2975ad0478de3ce373bcc1ae62c44088a50a5950873ec82cffd010880a99dd21"
+    },
+    {
+      "run": "BYTE-P02",
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+      "judgment": "40 fresh children/execution; metered compressed 215+215 B vs 446 B re-read. Neither funds all four observations, ordinary zlib-direct preserves six old and returns eight new both worlds. Digest does not restore.",
+      "freeze": "c3e8aba32e7dd70ea725665f7296ac8a4562f063",
+      "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md",
+      "raw_sha256": "9c0c12bb6f04f74c22d5426bddd65782f49910aafd909c828221c9a46b61fdc1"
     }
   ]
 }
