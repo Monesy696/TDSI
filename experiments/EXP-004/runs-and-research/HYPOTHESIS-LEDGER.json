@@ -1070,6 +1070,13 @@
       "status": "not-supported-four-frozen-targets-legal-menu-prohibits-separation",
       "negative": "Three transactions leave two models disagreeing only at holdout-only 5, 21 credits idle; ordinary same. Copy makes unjustified wrong calls in 2/4; actual metadata direct all exact.",
       "evidence": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "MO-P02-MENU-SEPARATION-DOES-NOT-CERTIFY-COVERAGE",
+      "hypothesis": "Input-only menu partitions predict what can be distinguished among known models, but a native target may be out of class.",
+      "status": "supported-in-five-disjoint-catalog-scopes-ordinary-equivalent",
+      "negative": "One granted split produced four wrong unique matches; three masked by perfect small sample. Sole true family remained ambiguous. Ordinary minimax exactly matches.",
+      "evidence": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
     }
   ]
 }

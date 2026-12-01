@@ -1013,21 +1013,31 @@
     },
     {
       "id": "NATIVE-GETTEXT-PLURAL-TRANSFER",
-      "status": "reviewed-real-catalog-legal-menu-identifiability-null",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
       "priority": 1,
-      "next": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE: distinguish exact model separability with a legal menu from mere unspent budget and from true hypothesis-class sufficiency, on disjoint actual sources. Certified incomplete scope may need new native metadata or targeted query authorization, not relabel/refit old held. Strong ordinary cover/partition and direct header roles. Only proceed with a definite fresh prospective comparison.",
+      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
       "deps": [
         "NATIVE-EXACT-RAY-RETENTION"
       ],
-      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md"
+      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
     },
     {
       "id": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE",
-      "status": "preflight-pending",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
       "priority": 1,
-      "next": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE: distinguish exact model separability with a legal menu from mere unspent budget and from true hypothesis-class sufficiency, on disjoint actual sources. Certified incomplete scope may need new native metadata or targeted query authorization, not relabel/refit old held. Strong ordinary cover/partition and direct header roles. Only proceed with a definite fresh prospective comparison.",
+      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
       "deps": [
         "NATIVE-GETTEXT-PLURAL-TRANSFER"
+      ],
+      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-CALENDAR-ORDINAL-COMPOSITION",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
+      "deps": [
+        "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE"
       ]
     }
   ]

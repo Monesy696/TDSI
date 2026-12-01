@@ -1446,6 +1446,14 @@
       "freeze": "d8419bfaa26c6777448f614554b07be6673b2798",
       "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md",
       "raw_sha256": "bb5f1dee2b68bcadee6df8cec071d30e56be74b9bd02b5366cf5c5d7b1ecc5f1"
+    },
+    {
+      "run": "MO-P02",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
+      "judgment": "38/15 blocked equivalence upfront, one granted split makes four false admissions (three perfect sampled). Exhaustive post-run truth catches all; actual header sampled300/300. Both active controls identical.",
+      "freeze": "30d25e62cbeb018ddd742deec008d06ae96a4aaf",
+      "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md",
+      "raw_sha256": "0637bc3e806848ed490741b79b34e15249ac0708e9eb413173ab9955766adbdb"
     }
   ]
 }
