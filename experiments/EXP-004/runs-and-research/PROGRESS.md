@@ -271,3 +271,6 @@
 
 ## SCC-P01：将真正的依赖环编成可调用组合
 [实跑与复算](cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md)。从原生逐边观察形成可延期范围，持久化组件和内部次序；4个可行图8次提交全部通过，不能调度的即时环拒绝。字母顺序只有完全延期图成功。普通穷举同结果，双 SQLite 版本各穷举144次核对。
+
+## MAKE-P01：13节点、五阶段中区分顺序与失效传播
+[原始、复跑与独立构建](cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md)。保持两目标一致，五阶段26次正确构建。把所有关系当成普通依赖多跑29次但哈希仍对；旧版本盲用漏两个输出并产生旧内容。只复查改过一条规则与普通精确增量同成本，正确性同原生 Make。

@@ -714,5 +714,21 @@
     "impossible_graphs": 1,
     "native_scoring_permutations": 144,
     "next": "Pick a different question that tests how a learned bundle can enable allowed observations in a changed context, not one more same-instance graph."
+  },
+  "proof_carrying_adaptive_repair_transfer": {
+    "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
+    "report": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+    "phase": "reviewed-make-five-phase-known-graph-closed",
+    "raw_sha256": "ab4695dcc7ddb052aec8a5d28478e6ee3e65a18eec4273c96b7fdd3d8984ceba",
+    "stages": 5,
+    "derived_nodes": 13,
+    "native_actions": 26,
+    "flat_extra": 29,
+    "blind_missed": [
+      "dash",
+      "viz"
+    ],
+    "wire": 545,
+    "next": "Seek partly observed heterogeneous context where earlier accepted behavior cannot identify needed renewal, but a legal trigger can wake a dormant reusable candidate."
   }
 }

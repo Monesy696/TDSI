@@ -1,0 +1,58 @@
+[
+  {
+    "hashes": 13,
+    "native": [
+      "clock",
+      "scanA",
+      "scanB",
+      "bloom",
+      "side",
+      "stats",
+      "dash",
+      "prep",
+      "cache",
+      "ops",
+      "viz",
+      "rank",
+      "ledger"
+    ],
+    "stage": 0
+  },
+  {
+    "hashes": 13,
+    "native": [
+      "clock"
+    ],
+    "stage": 1
+  },
+  {
+    "hashes": 13,
+    "native": [
+      "scanA",
+      "bloom",
+      "side",
+      "stats",
+      "dash",
+      "viz",
+      "rank",
+      "ledger"
+    ],
+    "stage": 2
+  },
+  {
+    "hashes": 13,
+    "native": [
+      "prep"
+    ],
+    "stage": 3
+  },
+  {
+    "hashes": 13,
+    "native": [
+      "clock",
+      "dash",
+      "viz"
+    ],
+    "stage": 4
+  }
+]

@@ -991,6 +991,21 @@
       ],
       "cost": "928 B summed across five fitted worlds for candidate, not system-wide benchmark",
       "confirmed": false
+    },
+    {
+      "id": "MAKE-P01-TYPED-REBUILD-RENEWAL",
+      "level": "E1",
+      "status": "development-pass-known-manifest-and-dag",
+      "origin": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+      "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
+      "applicability": "GNU Make 4.4.1 narrowly authored build graph, authority bound to manifest requiring re-observation.",
+      "trace": [
+        "Actual Make metadata stored and carried over between five phases",
+        "Revision buys one rule; isolated plan drives real target outputs in matched forks",
+        "Native output intact, full refresh correct but standard delta ties"
+      ],
+      "cost": "545 wire B, separate native reference; 26 actual candidate recipes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

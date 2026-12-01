@@ -811,6 +811,13 @@
       "status": "supported-in-insert-only-typed-graph-ordinary-tie",
       "evidence": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
       "negative": "Flat atomic ordering fails 4 worlds, impossible immediate ring refuses, mundane scheduler ties."
+    },
+    {
+      "id": "MAKE-P01-SEMANTIC-EDGE-REPAIR",
+      "hypothesis": "A version-bound typed repair can change which descendants are safely reused in a real multi-stage build.",
+      "status": "supported-known-manifest-ordinary-delta-tie",
+      "evidence": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+      "negative": "All order-only-as-normal overbuild; stale blind misses 2; ordinary delta same."
     }
   ]
 }
