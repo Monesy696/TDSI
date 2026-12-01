@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "experiments/EXP-004/runs-and-research/cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/p02/trial.py", line 88, in <module>
+    print(wire(run()).decode())
+               ~~~^^
+  File "experiments/EXP-004/runs-and-research/cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/p02/trial.py", line 74, in run
+    for d in dates(i, masks[i-row["left"]]):
+                      ~~~~~^^^^^^^^^^^^^^^
+IndexError: list index out of range
+real 0.26
+user 0.24
+sys 0.01

@@ -30,7 +30,7 @@ def run():
         a, stale = date(*start), date(*badstart)
         left = index(a) - 2
         period = lcm(interval, PERIOD)
-        right = index(a) + period + 2
+        right = max(index(a) + period + 2, max(index(date(*hi)) + 1 for _, n, _, hi, _ in VIEWS if n == name))
         y, m = month(right - 1)
         masks = {s: [0] * (right - left) for s in ("ordinary-native", "reuse-inner",
                                                    "wrapped-phase", "stale-anchor")}

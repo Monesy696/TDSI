@@ -26,11 +26,12 @@ def check(raw):
         a = y * 12 + m - 1
         joint = PERIOD * interval // gcd(PERIOD, interval)
         rec = raw["rows"][name]
-        assert (rec["left"], rec["right"], rec["period"]) == (a-2, a+joint+2, joint)
-        exact = [0] * (joint+4)
+        upper = max([a+joint+2] + [12*h[0]+h[1] for _, n, _, h, _ in VIEWS if n == name])
+        assert (rec["left"], rec["right"], rec["period"]) == (a-2, upper, joint)
+        exact = [0] * (upper - (a-2))
         assert date(*anchor) in bucket(a, key)
         truth[name] = []
-        for i in range(a, a+joint+2, interval):
+        for i in range(a, upper, interval):
             for d in bucket(i, key):
                 if d >= date(*anchor):
                     truth[name].append(d)
