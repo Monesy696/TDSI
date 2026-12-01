@@ -650,6 +650,21 @@
     "terminal_wrong_active": 1,
     "terminal_wrong_ordinary": 1,
     "native_graph_calls": 12,
-    "next": "Freeze root-order swap and separate actual CLI parity; no scope claims or promotion until then."
+    "next": "Freeze root-order swap and separate actual CLI parity; no scope claims or promotion until then.",
+    "p02": {
+      "freeze": "735210a1f51219ccb13682388663dd3c135b3f4d",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
+      "phase": "reviewed-embedded-declaration-order-causal-effect",
+      "raw_sha256": "77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f",
+      "paired_cases": 8,
+      "exact_flips": [
+        1,
+        2
+      ],
+      "primary_native_calls": 16,
+      "replay_native_calls": 16,
+      "cli_parity": "not_run",
+      "next": "One distinct exact CLI project-compile point test using a local authored metadata-only report mojo and pinned JARs, otherwise keep reported scope at embedded Resolver. No resampling."
+    }
   }
 }

@@ -663,10 +663,10 @@
     },
     {
       "id": "TYPED-PATH-SEMANTIC-DISAMBIGUATION",
-      "status": "held-real-offline-graph-counterexample",
+      "status": "reviewed-embedded-order-effect-cli-parity-open",
       "priority": 1,
-      "next": "At fixed coordinates and exclusions swap only root order. Separate CLI model parity evidence; no promotion.",
-      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md"
+      "next": "CLI context check only if reproducible without further external authorization; standalone route cannot certify joint presence.",
+      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md"
     }
   ]
 }

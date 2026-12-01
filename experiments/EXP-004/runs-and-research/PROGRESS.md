@@ -256,3 +256,6 @@
 
 ## MAVEN-P01：下游语义迁移遇到真实反例
 [源记录与冻结失败](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md)。版本固定的官方离线 Maven Resolver 上，单支路各自能工作但合并后只看局部有效路径会漏掉解析器消重的影响。两个等信息方法均错1/8，冻结验收不通过，不升格。下一批冻结交换声明顺序，验证是否真由顺序引起。
+
+## MAVEN-P02：声明顺序的因果干预
+[成对实跑与复算](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md)。同样两个真实包路径，仅交换声明顺序，两个单边排除条件的结果都翻转；无排除、双排除及四个单路控制不变。官方嵌入式 Resolver 精确版本范围内成立，标准命令行与运行时尚未验；不改之前失败判定。

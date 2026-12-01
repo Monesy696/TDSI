@@ -1102,6 +1102,14 @@
       "freeze": "ceac4172157634226f50a39270a3e9cfb7ab70fb",
       "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
       "raw_sha256": "0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca"
+    },
+    {
+      "run": "MAVEN-P02",
+      "status": "reviewed-order-only-causal-embedded",
+      "judgment": "Two predicted joint flips, six invariant paired controls, identical full native replay; no learner advantage measured.",
+      "freeze": "735210a1f51219ccb13682388663dd3c135b3f4d",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
+      "raw_sha256": "77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f"
     }
   ]
 }
