@@ -1,0 +1,104 @@
+{
+  "native_diagnostic": {
+    "actual": {
+      "0": [
+        false,
+        true,
+        false
+      ],
+      "1": [
+        false,
+        true
+      ],
+      "2": [
+        false,
+        true,
+        false
+      ],
+      "3": [
+        false,
+        true
+      ]
+    },
+    "expected": {
+      "0": [
+        false,
+        true,
+        true
+      ],
+      "1": [
+        false,
+        true
+      ],
+      "2": [
+        false,
+        true,
+        true
+      ],
+      "3": [
+        false,
+        true
+      ]
+    },
+    "outcome": [
+      8,
+      2,
+      0
+    ]
+  },
+  "no_reinvest": {
+    "bytes": 224,
+    "fit_input_bytes": 201,
+    "old": 6,
+    "outcome": [
+      0,
+      0,
+      10
+    ],
+    "refused_unsupported": 2
+  },
+  "ordinary": {
+    "bytes": 1568,
+    "fit_input_bytes": 1545,
+    "old": 6,
+    "outcome": [
+      10,
+      0,
+      0
+    ],
+    "refused_unsupported": 2
+  },
+  "stale": {
+    "bytes": 218,
+    "fit_input_bytes": 1486,
+    "old": 6,
+    "outcome": [
+      0,
+      0,
+      10
+    ],
+    "refused_unsupported": 2
+  },
+  "typed": {
+    "bytes": 577,
+    "fit_input_bytes": 1542,
+    "old": 6,
+    "outcome": [
+      10,
+      0,
+      0
+    ],
+    "refused_unsupported": 2
+  },
+  "unsafe": {
+    "bytes": 219,
+    "fit_input_bytes": 196,
+    "old": 6,
+    "outcome": [
+      8,
+      2,
+      0
+    ],
+    "refused_unsupported": 2
+  }
+}

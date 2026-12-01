@@ -1078,6 +1078,14 @@
       "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
       "report": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
       "raw_sha256": "2e42bc6abdc52b516ccc50099ca35e50e58d9e63baf068d1b524f6ce936fd3b7"
+    },
+    {
+      "run": "VOCAB-P01",
+      "status": "reviewed-real-reused-source-and-scoped-representation",
+      "judgment": "Official 10/10 and 6 old; ordinary ties; 2 wrong in installed default diagnostic and blanket, 2 controls refuse. Exact reused 889 raw bytes.",
+      "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+      "report": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "raw_sha256": "9793c3c7c7841a3b0cc35c6bb42328e1b038972b48b13dc764285d8fdbddd88e"
     }
   ]
 }

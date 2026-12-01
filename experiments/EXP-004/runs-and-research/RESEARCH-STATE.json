@@ -616,5 +616,18 @@
     "total_raw": 23999,
     "cold_total": 21714,
     "next": "Require post-reinvestment evidence to enable a different evaluated callable, not merely retrieval of two more resources."
+  },
+  "reinvested_observation_changes_representation": {
+    "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+    "report": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+    "phase": "reviewed-fixed-vocabulary-profile-line-closed",
+    "raw_sha256": "9793c3c7c7841a3b0cc35c6bb42328e1b038972b48b13dc764285d8fdbddd88e",
+    "official_exact": 10,
+    "retained": 6,
+    "known_vocabulary_unchecked_wrong": 2,
+    "represented_bytes": 577,
+    "old_source_raw": 889,
+    "added_source_raw": 0,
+    "next": "Select an experiment where an algorithm constructs a novel candidate representation and validates it against a comparable mature search, rather than gets the representation declaration."
   }
 }

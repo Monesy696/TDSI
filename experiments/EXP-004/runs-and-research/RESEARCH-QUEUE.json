@@ -649,9 +649,16 @@
     },
     {
       "id": "REINVESTED-OBSERVATION-CHANGES-REPRESENTATION",
+      "status": "reviewed-real-profile-compilation-closed",
+      "priority": 1,
+      "next": "Do not expand cases of the same known vocabulary rules.",
+      "result": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md"
+    },
+    {
+      "id": "CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Pick an external corpus on which paid unseen material changes the executable representation itself; include unchanged-representation and exact ordinary incremental controls with same physical cap."
+      "next": "Find an external repeatable process where earlier capabilities plus paid observations generate candidate relations, not just select declared modes. Freeze independent failure cases and conventional constructive equal-information control."
     }
   ]
 }

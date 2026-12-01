@@ -916,6 +916,21 @@
       ],
       "cost": "16,767 B persisted; 23,999 cumulative raw source B (32,521 B lab wire) on retained arms",
       "confirmed": false
+    },
+    {
+      "id": "VOCAB-P01-VERSIONED-KEYWORD-ACTIVATION",
+      "level": "E1",
+      "status": "development-pass-scoped-normative-profile",
+      "origin": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+      "applicability": "Specific locally declared schema profiles, 2019 and 2020, limited known keywords.",
+      "trace": [
+        "Real archived ZIP member independently verified before fitting",
+        "Scope representation compiled, fitter never receives cases/answers",
+        "Official 10 exact, old 6 retained and 2 unsupported controls denied; exact ordinary ties"
+      ],
+      "cost": "889 raw / 1315 wire historical; zero new source, 577 B serialized typed state",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

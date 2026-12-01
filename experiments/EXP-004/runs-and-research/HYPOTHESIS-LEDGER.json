@@ -755,6 +755,13 @@
       "status": "supported-for-archive-resource-acquisition-ordinary-tie",
       "evidence": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
       "negative": "No representation novelty; normal optimized ZipFile ties, no-reinvest/cold/stale refuse."
+    },
+    {
+      "id": "VOCAB-P01-REINVESTED-SOURCE-PROFILE",
+      "hypothesis": "Previously acquired external evidence can enable an executable validation representation not available in the old snapshot.",
+      "status": "supported-as-declared-activation-no-ordinary-advantage",
+      "evidence": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "negative": "Wrong identity and no data refuse. Blanket/default fixture diagnostic two wrong. No autonomous grammar discovery."
     }
   ]
 }
