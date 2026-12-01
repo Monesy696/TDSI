@@ -1350,6 +1350,14 @@
       "freeze": "fd57e05d0524511d8e779686f0d7417d057c0fd2",
       "report": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md",
       "raw_sha256": "e600865e5ca6ffdb52bfe46e013874e9a80b530904fc5ed4b978a2442744347d"
+    },
+    {
+      "run": "RESERVE-P01",
+      "status": "reviewed-native-scope-expiry-and-positive-reserved-control",
+      "judgment": "32 qualified historical outputs and 24 current, 8 current wrong-role refusals. Actual moving ref stale despite some exact numbers; ordinary ties. Budget nonbinding.",
+      "freeze": "95d223e60cdcb4208260e1f3a597d3c9e92318c3",
+      "report": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md",
+      "raw_sha256": "688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4"
     }
   ]
 }

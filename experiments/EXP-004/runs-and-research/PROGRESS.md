@@ -327,3 +327,5 @@
 - **LINEAGE-P01**: [12 exact isolated scorer replays and scope audit](cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md). Same frozen trial sources and raw outputs, one earlier documented audit-only fix. Distinguish verified growth from renewal, blocked cohorts and absence of ordinary-method advantage.
 
 - **GATE-P01**: [independent gate before paid native ZIP](cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md). Six mixed-scope fallbacks yield 24 exact vs after-spend refuses under fixed cap. Exact ordinary ties; byte counts higher in successful early path.
+
+- **RESERVE-P01**: [native historical vs current reservation](cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md). Actual Git branch advances. Held old 32/32; new authority 24/24 and 8 refusals. Same blob cannot authorize wrong role; ordinary exact ties. Move to a distinct goal generation question.

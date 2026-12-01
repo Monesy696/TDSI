@@ -1016,5 +1016,15 @@
     "late_refused": 24,
     "hash_scope_wrong": 8,
     "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim."
+  },
+  "native_version_bound_proof_reservation": {
+    "freeze": "95d223e60cdcb4208260e1f3a597d3c9e92318c3",
+    "report": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md",
+    "status": "reviewed-native-dual-contract-ordinary-equivalence-closed",
+    "raw_sha256": "688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4",
+    "historical_exact": 32,
+    "current_exact": 24,
+    "current_refused": 8,
+    "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff."
   }
 }

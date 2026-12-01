@@ -1,0 +1,19 @@
+# RESERVE-P01 | A valid historical reservation does not authorize the latest role
+2026-12-01 UTC. Managed Linux x86_64, native Git 2.56.1 driven by Python 3.12.14 and separately authored evaluator via Python 3.13.5, same Git binary. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93, freeze 95d223e60cdcb4208260e1f3a597d3c9e92318c3. [Registration](p01/REGISTRATION.md) · [Raw Git bundles and ledgers](p01/results/primary.json.xz.b64) · [Independent native reconstruction](p01/results/audit.json).
+
+Verified an actual old commit, route role, path and blob before a real authorized local branch advance. The approved old tuple is callable afterwards; moving head must acquire its own transaction-bound approval. Identical payload identity can save a repeated read **after** fresh role qualification but does not authenticate semantic role. No customer repository acted on; fixtures authored. Distinct from prior absolute Git ancestry task.
+
+Across 8 procedural trajectories, both typed and conventional Git commit/path routing gave **32/32 historical** exact. Of 8 current scopes, 6 authorized (24/24 exact) and 2 have only a wrong-role route (8/8 refused). Current-only safely refuses all 32 old endpoints; pin-only safely refuses all 32 current. Moving-ref historical yields 24/32 numerically equal, but all eight historical transactions lack the exact proof (and the actual version moved in six). Four numeric matches within each new same-scope revision are not enough to prove history. The wrong-role fixture's diagnostic path has the very same blob as the approved old file, yet it is not a qualified current capability. The test authenticates externally stated role restrictions: if a register falsely attests a role, this setup does not validate that authority.
+
+| Scope per fixture world | Typed and ordinary verified historical/current pair | Phase native stdout bytes / CLI calls |
+|---|---|---:|
+| Stable | 4/4 + 4/4 | 73 / 2 |
+| Legitimate new data | 4/4 + 4/4 | 195 / 5 |
+| New authorized commit, exact old blob | 4/4 + 4/4 | 163 / 4 |
+| New diagnostic role, old identical blob | 4/4 + 4 refused | 125 / 3 |
+
+Common initial qualification recorded 131 stdout B / three CLI calls per arm. With a new authorized same blob, verified metadata still costs proof; avoiding a second data read saves 32 bytes and one command relative to otherwise reading the complete new data response. No cap denial in these successful paths (256 maximum); no claim that this experiment establishes a scarce-budget effect or native filesystem speedup. Measured top-level command bytes exclude fixture creation, object pack decoding, and independent scorer replay. Both exact conventional and typed results and measured response costs tie; no TDSI algorithmic advantage. Current is defined as of the recorded phase head observation, not an indefinitely live guarantee.
+
+True Git fixture bundles and all paid command outputs are included. Alternate scorer clones without checkout and exercises exact requalification/hash/request identity from the actual objects. Primary and detached replay byte-identical 95,427 bytes SHA256 688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4; audit SHA256 7408eb7cc25aab8ac1af4c661bc4051229347ecca27a05d5f0bdc5339a840133. Real/user/sys 1.49/1.08/.44 s, replay 1.39/1.10/.32, audit 1.16/.92/.27. Reproduce at freeze: LC_ALL=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 timeout 30s python p01/trial.py > /tmp/reserve.json; /usr/bin/python3 p01/audit.py /tmp/reserve.json.
+
+Close local verification timing/expiry line. Reopen the older RELATION-TO-QUESTION priority: choose a genuinely new native question in which an existing model proposes an executable target or missing relationship (not only picks evidence for a supplied target), with input-only candidate generation, independent criterion and equally informed ordinary synthesis. Avoid additional static identity or same-Git drills.

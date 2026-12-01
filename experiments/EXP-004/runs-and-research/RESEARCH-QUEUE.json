@@ -192,7 +192,8 @@
         "保留前态、同源同证据、无法区分关系的负例"
       ],
       "prior": "cycles/C10-invest-savings/CYCLE-REPORT.md",
-      "role": "parallel conceptual branch after feasible persistent callable nodes"
+      "role": "parallel conceptual branch after feasible persistent callable nodes",
+      "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff."
     },
     {
       "id": "PERSISTENT-CALLABLE-NODE",
@@ -910,12 +911,13 @@
     },
     {
       "id": "NATIVE-VERSION-BOUND-PROOF-RESERVATION",
-      "status": "candidate-causal-mechanism",
+      "status": "reviewed-native-historic-current-closed",
       "priority": 1,
-      "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim.",
+      "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff.",
       "deps": [
         "CAUSAL-INDEPENDENT-PREUSE-GATE"
-      ]
+      ],
+      "result": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
     }
   ]
 }

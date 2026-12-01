@@ -986,6 +986,13 @@
       "status": "supported-controlled-real-receipts-ordinary-equivalent",
       "negative": "After-spend detects mismatch but no fallback; identical payload checksum passes numbers with incorrect scope; early need higher actual bytes and exact ordinary ties.",
       "evidence": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md"
+    },
+    {
+      "id": "RESERVE-P01-OLD-EXACT-STILL-NOT-CURRENT",
+      "hypothesis": "A verified old immutable tuple preserves authorized historical callable across actual ref movement but cannot be silently transferred to latest scope.",
+      "status": "supported-bounded-native-ordinary-equivalent",
+      "negative": "Moving read matches 24 numerically but no exact historical proof. Same blob under diagnostic role refuses. Ordinary commit/path validation identical.",
+      "evidence": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
     }
   ]
 }
