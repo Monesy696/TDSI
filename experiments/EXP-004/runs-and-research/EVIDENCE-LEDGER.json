@@ -1524,6 +1524,15 @@
       "raw_sha256": "4def1ae98e542338d8218f753929da3404c300913dda60e15cb7a55af8d27548",
       "audit_sha256": "afcc77ae175e477fac8fc6554b7c98ebf2aecf82416c23bf4fd73bd906492bef",
       "judgment": "Real IANA offset graph. 89 dev zones and 223 unopened, 545 explicit concordant transitions, 258 year ranges endpoint-equal despite interior. Direct complete annual native fits 88/89 at 96 B; no held policy run."
+    },
+    {
+      "run": "TZ-ROUTE-P0",
+      "freeze": "bb43a78b5d51fec5826f0c3bdfa102dc0056e397",
+      "status": "native-conditional-route-receipts-verified-no-held-comparison",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md",
+      "raw_sha256": "720b29ab9f0213e2a4a4d1fc157bf77292d234de4883035326e4d38ab7b421e2",
+      "audit_sha256": "a3bee446681071699d25d1a9699ea93e4e28db09932ef8ae457e664f356be648",
+      "judgment": "Native targeted authority feasible both cost directions (7 bulk cheaper, 9 separate cheaper). Exact ordinary optimal partition independently recomputed. This is chosen development structure and quotes, not matched held strategy result."
     }
   ]
 }

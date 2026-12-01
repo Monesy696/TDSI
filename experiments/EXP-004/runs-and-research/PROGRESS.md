@@ -386,3 +386,6 @@
 
 ## TZ-TOPO-P0
 [独立时区语料的取证预检](cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md)。89 个开发区，545 条两套实现一致的变更，258 个范围首尾偏移相同却中途变化。96 B 下现成年度精确查询已覆盖 88/89；不能把它留出普通对照。其余 223 个区未读；无策略跑分。
+
+## TZ-ROUTE-P0
+[跨时区分段取证预检](cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md)。旧逆映射确实决定了新接口的 UTC 查询范围。16 个开发条件中 7 个整段较便宜、9 个分开较便宜；两种方式算出的时间集合一致，普通精确拆分独立复算通过。只验证有合法可区分的路线，未做盲测或声称候选胜出。

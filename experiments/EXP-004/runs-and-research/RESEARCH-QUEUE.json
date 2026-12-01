@@ -1114,10 +1114,20 @@
     {
       "id": "TZ-COUPLED-INTERVAL-ROUTING",
       "priority": 1,
-      "status": "legality-preflight-pending",
-      "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot.",
+      "status": "native-conditional-route-receipts-verified-no-held-comparison",
+      "next": "TZ-COUPLED-HELD-ACQUISITION: register admissible fixed/auditable prices and new deterministic cohort from untouched names, excluding Chicago and all development. Test independently restarted verified A callable, UTC-component nomination, real B receipt use, complete held UTC overlap and refusal/false admission with equal-information ordinary exact/active search. Allow the same typed packet and direct/batched native sources; no free clairvoyant access to quote sizes. Include actual gap and empty, incomplete/version, disconnected cases. If all reasonable policies equivalent report exact ordinary mechanism, not advantage.",
       "deps": [
         "CL-INDEPENDENT-ACQUISITION-TOPOLOGY"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md"
+    },
+    {
+      "id": "TZ-COUPLED-HELD-ACQUISITION",
+      "priority": 1,
+      "status": "prospective-registration-pending",
+      "next": "TZ-COUPLED-HELD-ACQUISITION: register admissible fixed/auditable prices and new deterministic cohort from untouched names, excluding Chicago and all development. Test independently restarted verified A callable, UTC-component nomination, real B receipt use, complete held UTC overlap and refusal/false admission with equal-information ordinary exact/active search. Allow the same typed packet and direct/batched native sources; no free clairvoyant access to quote sizes. Include actual gap and empty, incomplete/version, disconnected cases. If all reasonable policies equivalent report exact ordinary mechanism, not advantage.",
+      "deps": [
+        "TZ-COUPLED-INTERVAL-ROUTING"
       ]
     }
   ]
