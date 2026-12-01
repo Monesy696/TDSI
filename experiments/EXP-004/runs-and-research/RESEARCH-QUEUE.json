@@ -184,7 +184,7 @@
     {
       "id": "RELATION-TO-QUESTION",
       "priority": 1,
-      "status": "reviewed-proposal-null-one-causal-follow-up",
+      "status": "reviewed-bounded-nomination-ordinary-equivalent-closed",
       "question": "能力状态中的旧变量能否让系统提名未给定的新关系问题，并使所收证据支持一个独立可执行的新能力？",
       "controls": [
         "事前冻结外部的新颖性与合法性标准；不让学习器自己划定成功",
@@ -193,7 +193,7 @@
       ],
       "prior": "cycles/C10-invest-savings/CYCLE-REPORT.md",
       "role": "parallel conceptual branch after feasible persistent callable nodes",
-      "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign.",
+      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
       "result": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
     },
     {
@@ -922,11 +922,21 @@
     },
     {
       "id": "RELATION-DISAGREEMENT-VS-CONSENSUS",
-      "status": "candidate-one-causal-assay",
+      "status": "reviewed-choices-diverge-yield-ties-closed",
       "priority": 1,
-      "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign.",
+      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
       "deps": [
         "RELATION-TO-QUESTION"
+      ],
+      "result": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md"
+    },
+    {
+      "id": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER",
+      "priority": 1,
+      "status": "candidate-physical-budget-mechanism",
+      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
+      "deps": [
+        "RELATION-DISAGREEMENT-VS-CONSENSUS"
       ]
     }
   ]

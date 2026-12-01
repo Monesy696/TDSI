@@ -331,3 +331,5 @@
 - **RESERVE-P01**: [native historical vs current reservation](cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md). Actual Git branch advances. Held old 32/32; new authority 24/24 and 8 refusals. Same blob cannot authorize wrong role; ordinary exact ties. Move to a distinct goal generation question.
 
 - **QID-P01**: [actual question-nomination null](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md). 280 candidate relations from prior learned scalar tables, actual paid 144 per arm, no two-valid-profile reversal. Invalid vs unequal deliberately kept separate.
+
+- **QID-P02**: [disjoint next-cohort rank comparison](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md). 11 of 12 choices differ; only the shared stem yields 2 verified profile contrasts/8 exact frames. Both ranks and ordinary exact tie; no further tuning.

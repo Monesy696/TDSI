@@ -1000,6 +1000,13 @@
       "status": "not-supported-in-frozen-native-batch",
       "negative": "280 proposals shrink to 12 acquisitions/144 calls per arm; none reveal two-accepted reversal; invalid is not inequality. Both ordinary controls and fixed equal endpoint zero.",
       "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
+    },
+    {
+      "id": "QID-P02-DISAGREEMENT-YIELDS-MORE-QUALIFIED-GOALS",
+      "hypothesis": "Given equal evidence cap, disagreement search yields more independently qualified newly nominated native relations than consensus ranking on a disjoint cohort.",
+      "status": "not-supported-choices-differ-yield-equal",
+      "negative": "11 exclusive candidates per policy did not yield any admitted goal. Same shared stem and two API roles succeed in both and ordinary.",
+      "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md"
     }
   ]
 }

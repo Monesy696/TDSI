@@ -1366,6 +1366,14 @@
       "freeze": "f93c3c59bcac8b21e777ad736fa0bad914140738",
       "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md",
       "raw_sha256": "568783c78e397df5d74b0a826c48d6b351c9bc0a65846fb7e1c82d72c35923e4"
+    },
+    {
+      "run": "QID-P02",
+      "status": "reviewed-distinct-native-query-policy-matched-retained-yield",
+      "judgment": "Genuine 11 exclusive paid queries per rank with 144 native calls, same shared stem reversal on two profile edges verified 8 unique framed local results, ordinary exact ties. Close local line.",
+      "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
+      "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
+      "raw_sha256": "c924ac1d0426593581611e60903857fab86c87e1af30adc021fb5dfb259bf1c9"
     }
   ]
 }

@@ -1233,6 +1233,22 @@
       ],
       "cost": "7 acquired transactions per positive fixture vs lost replay cannot activate; 70/68 member B; ordinary same",
       "confirmed": false
+    },
+    {
+      "id": "QID-P02-NATIVE-PAIR-POLICY-ALIAS-COMPATIBILITY",
+      "level": "E2",
+      "status": "bounded-known-relation-induced-ordinary-parity",
+      "origin": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
+      "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
+      "applicability": "One stem pair, three measured native conversion profiles with two validated reversal contrasts; guarded family of four frames; no general IDNA behavior.",
+      "trace": [
+        "Earlier observed scalar transform donor reopened",
+        "261 candidate alias pairs proposed without native canonicalization results",
+        "Under 144 native calls, observed qualifying reversal and persisted guarded callable",
+        "8/8 framed across two profile contrasts; same success in consensus and ordinary exact"
+      ],
+      "cost": "144 native per complete arm, 1993/2188 serialized receipts, scoped exact; prior donor not free",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
