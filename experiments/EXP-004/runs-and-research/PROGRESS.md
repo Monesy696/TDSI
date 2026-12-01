@@ -313,3 +313,5 @@
 - **EQ-P01**: [derived native SQLite join-equality scope](cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md). Native 24/24 old and changed with 7 and 5 observations from 390 generated candidates. Global misses 10, blind misses 8, genuine outside grammar refuses. Exact ordinary ties, source-informed solves all.
 
 - **FK-P01**: [native learned owner and chained writes](cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md). Two generated opposite bindings discriminate real commit/rollback; 12 admission and 12 two-edge cascade outputs exact, ordinary ties. Raw propagation wrong three and OFF refuses.
+
+- **MIGR-P01**: [real SQLite middle-table rebuild](cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md). Retained old image, same grandchild DDL but two changed writes; 1 vs 5 rechecks, 10 exact, plain local reuse wrong 2 and ordinary exact ties.

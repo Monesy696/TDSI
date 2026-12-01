@@ -936,5 +936,17 @@
     "heldout_cascade": 12,
     "bytes_control_wrong": 3,
     "next": "Use the admitted FK role and staged/cascade contracts to test selective requalification across one genuine local SQLite schema collation migration. Diagnostic: unchanged third-level schema can exhibit changed write trace through transitive dependency. Keep true persistence, a full-recheck and strong ordinary change evaluator, compare qualified coverage, exact bytes, physical SQL work and authentic off/stale failures."
+  },
+  "selective_native_cascade_requalification": {
+    "freeze": "b343b15193cbea8d8c177e6788ed9c60a1551efe",
+    "raw_sha256": "36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468",
+    "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+    "status": "reviewed-native-persisted-migration-parity-closed",
+    "old_manifest_retained": true,
+    "exact": 10,
+    "native_selective": 1,
+    "native_full": 5,
+    "blind_wrong": 2,
+    "next": "Close local SQLite line. Find a semantically distinct native setting with one real transition making a previously unimplemented composition newly possible. Reuse legal callable facts and a persistent ledger; compare ordinary incremental reuse, no-retain, and tied resource reinvestment. Reject new task if it merely relabels old family or requires synthetic reward logic."
   }
 }

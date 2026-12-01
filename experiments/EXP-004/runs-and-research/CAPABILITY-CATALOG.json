@@ -1212,7 +1212,12 @@
         "Independent 12+12 exact; raw byte-only semantics miss three"
       ],
       "cost": "two paid staged transactions and 23 exposed SQL invocations, 135231 application bytes indexed; explicit source baseline zero acquisition",
-      "confirmed": false
+      "confirmed": false,
+      "later_evidence": {
+        "run": "MIGR-P01",
+        "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+        "judgment": "Learned parent/equality survives real middle-table edit. Transitive semantic requalification 1 vs full 5, matched ordinary ties; not new grammar."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

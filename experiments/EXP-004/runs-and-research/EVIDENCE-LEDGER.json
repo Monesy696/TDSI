@@ -1294,6 +1294,14 @@
       "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
       "report": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
       "raw_sha256": "6fa750b5d44a76b4d92b4ed5b91657bf8737a0352822bc21b9950312a3bf935f"
+    },
+    {
+      "run": "MIGR-P01",
+      "status": "reviewed-file-backed-real-migration-and-old-reopening",
+      "judgment": "C rebuilt, P/G exact DDL and original values survive; selective one vs full five, all ten exact; local-only two wrong and bad/missing refuses. Exact ordinary ties.",
+      "freeze": "b343b15193cbea8d8c177e6788ed9c60a1551efe",
+      "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+      "raw_sha256": "36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468"
     }
   ]
 }
