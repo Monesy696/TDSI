@@ -36,12 +36,22 @@ def native(src,folder,target,adds,bans,records,id):
     where=folder/id;where.mkdir()
     f=where/'pom.xml';f.write_text(xml)
     b=where/'tree.json';log=where/'maven.log'
-    cmd=[str(src/'apache-maven-3.9.11/bin/mvn'),'-B','-ntp','-Dmaven.repo.local='+str(src/'local'),
-         '-f',str(f),'org.apache.maven.plugins:maven-dependency-plugin:3.9.0:tree','-DoutputType=json','-DoutputFile='+str(b)]
+    lib=str(src/'apache-maven-3.9.11/lib/*')
+    cmd=['java','-Xmx384m','-cp',str(src/'classes')+':'+lib,'Resolve',str(f),str(src/'offline'),str(src/'resolver-cache')]
     with log.open('wb') as lh:
-        rc=subprocess.run(cmd,timeout=75,stdout=lh,stderr=subprocess.STDOUT,env={**os.environ,'MAVEN_OPTS':'-Xmx384m'}).returncode
-    assert rc==0 and b.is_file(),str(log)
-    tree=json.loads(b.read_text())
+        rc=subprocess.run(cmd,timeout=75,stdout=lh,stderr=subprocess.STDOUT).returncode
+    assert rc==0,str(log)
+    raw=[line for line in log.read_text().splitlines() if line.startswith('row|')]
+    paths=[]
+    for line in raw:
+        _,depth,group,art,typ,scope,version=line.split('|')
+        curr=dict(groupId=group,artifactId=art,type=typ,scope=scope,version=version,children=[])
+        d=int(depth)
+        if d:paths[d-1]['children'].append(curr)
+        paths=paths[:d]+[curr]
+        if d==0:tree=curr
+    assert raw and tree['artifactId']==id
+    b.write_bytes(e(tree))
     got=set()
     def rec(t):
         if t['groupId']=='org.apache.httpcomponents' and t['type']=='jar' and t['scope']=='compile':
@@ -49,7 +59,7 @@ def native(src,folder,target,adds,bans,records,id):
         for c in t.get('children',[]):rec(c)
     rec(tree)
     ver='4.5.14' if target=='httpclient' else '4.4.16'
-    records[id]=dict(target=target,adds=adds,bans=bans,root_pom=xml,tree=tree,present=(target,ver) in got)
+    records[id]=dict(target=target,adds=adds,bans=bans,root_pom=xml,tree=tree,resolver_rows=raw,present=(target,ver) in got)
     return records[id]['present']
 def experiment(iso,src,folder,previous=None):
     g=graph(src);raw={} if previous is None else previous
@@ -86,6 +96,13 @@ if __name__=='__main__':
     src=Path(sys.argv[1]).resolve();folder=Path(sys.argv[2]).resolve();folder.mkdir()
     prior=json.loads(Path(sys.argv[3]).read_bytes())['native'] if len(sys.argv)>3 else None
     if prior is None:
+        for line in (P/'offline.manifest').read_text().splitlines():
+            digest,name=line.split('  ')
+            assert h((src/name).read_bytes())==digest
+        ecj=src/'ecj.jar';assert h(ecj.read_bytes())=='29f6d3918ee02db4400c103bc25dd90a22491c3a395867d9393070cb96a7dd29'
+        (src/'classes').mkdir(exist_ok=True)
+        lib=':'.join(map(str,sorted((src/'apache-maven-3.9.11/lib').glob('*.jar'))))
+        subprocess.run(['java','-Xmx384m','-jar',str(ecj),'-17','-nowarn','-cp',lib,'-d',str(src/'classes'),str(P/'Resolve.java')],check=True,timeout=40)
         ver=subprocess.check_output([str(src/'apache-maven-3.9.11/bin/mvn'),'-v'],text=True)
         assert '3.9.11' in ver and '3e54c93a704957b63ee3494413a2b544fd3d825b' in ver
     sys.path.insert(0,str(G)); iso=types.ModuleType('mavengate');iso.__file__=str(G/'run.py')
