@@ -1104,10 +1104,20 @@
     {
       "id": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY",
       "priority": 1,
-      "status": "preflight-pending",
-      "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope.",
+      "status": "native-development-gate-read-no-policy-comparison",
+      "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot.",
       "deps": [
         "CL-EVIDENCE-FRONTIER-AUDIT"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md"
+    },
+    {
+      "id": "TZ-COUPLED-INTERVAL-ROUTING",
+      "priority": 1,
+      "status": "legality-preflight-pending",
+      "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot.",
+      "deps": [
+        "CL-INDEPENDENT-ACQUISITION-TOPOLOGY"
       ]
     }
   ]

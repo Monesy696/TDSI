@@ -1515,6 +1515,15 @@
       "raw_sha256": "fe6be110a64ddd9d54abbf49ed66ae58a012115acf79cec53310477e3c0669cf",
       "status": "retrospective-recount-complete-no-new-experiment",
       "judgment": "P0, CL, D1-R1 and D2 archived auditors reproduced byte-exact; native checksums verified separately. Sparse reinvestment effect +1 vs save-only; tied or behind strongest controls. D2 new semantics but unchanged acquisition topology. Retrospective only."
+    },
+    {
+      "run": "TZ-TOPO-P0",
+      "freeze": "1e3760b7a3feef4a1204e160cb5b0a12ad30b675",
+      "status": "native-development-gate-read-no-policy-comparison",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md",
+      "raw_sha256": "4def1ae98e542338d8218f753929da3404c300913dda60e15cb7a55af8d27548",
+      "audit_sha256": "afcc77ae175e477fac8fc6554b7c98ebf2aecf82416c23bf4fd73bd906492bef",
+      "judgment": "Real IANA offset graph. 89 dev zones and 223 unopened, 545 explicit concordant transitions, 258 year ranges endpoint-equal despite interior. Direct complete annual native fits 88/89 at 96 B; no held policy run."
     }
   ]
 }

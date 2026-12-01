@@ -1280,5 +1280,19 @@
     "status": "retrospective-recount-complete-no-new-experiment",
     "reproduced_auditors": 4,
     "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope."
+  },
+  "cl_independent_acquisition_topology": {
+    "run": "TZ-TOPO-P0",
+    "freeze": "1e3760b7a3feef4a1204e160cb5b0a12ad30b675",
+    "status": "native-development-gate-read-no-policy-comparison",
+    "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md",
+    "raw_sha256": "4def1ae98e542338d8218f753929da3404c300913dda60e15cb7a55af8d27548",
+    "audit_sha256": "afcc77ae175e477fac8fc6554b7c98ebf2aecf82416c23bf4fd73bd906492bef",
+    "dev_zones": 89,
+    "unopened_names": 223,
+    "z_years": 712,
+    "endpoint_alias_scopes": 258,
+    "policy_run": false,
+    "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot."
   }
 }
