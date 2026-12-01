@@ -1533,6 +1533,15 @@
       "raw_sha256": "720b29ab9f0213e2a4a4d1fc157bf77292d234de4883035326e4d38ab7b421e2",
       "audit_sha256": "a3bee446681071699d25d1a9699ea93e4e28db09932ef8ae457e664f356be648",
       "judgment": "Native targeted authority feasible both cost directions (7 bulk cheaper, 9 separate cheaper). Exact ordinary optimal partition independently recomputed. This is chosen development structure and quotes, not matched held strategy result."
+    },
+    {
+      "run": "TZ-HELD-P1",
+      "freeze": "ea4747e0ce8b0baa90c5a1930537e231e9695d0b",
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md",
+      "raw_sha256": "40d7e52679324691f7fff74cb066b83a04e15ee3fdf35649d3717b6f17827871",
+      "audit_sha256": "63f6b00417505120e46ec28287d102126bf29c4bb7aea75a5c3463f842db5dd2",
+      "judgment": "Native held secondwise union, restored inverter, actual acquisition scope changes. Candidate/ordinary 16 exact and 8 refused; bulk same endpoints +103 B. No cap denial, no added capabilities vs matched ordinary, unsafe controls expose 4 wrong and 8 unauthorized."
     }
   ]
 }

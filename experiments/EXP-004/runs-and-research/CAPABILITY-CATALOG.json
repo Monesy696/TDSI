@@ -1415,6 +1415,22 @@
         "growth": "Call-through keeps old tests; scoped budget method beats eager recheck only.",
         "advantage": "No: strongest ordinary ties exact output with 21 B and 3 B less."
       }
+    },
+    {
+      "id": "TZ-HELD-P1-COUPLED-INTERVAL-UNION",
+      "version": "ea4747e0ce8b0baa90c5a1930537e231e9695d0b",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Pinned tzdata release, supported UTC coverage, exact finite interval labels, both applied version-bound native authorities.",
+      "dependency": "Current carried A executable inverse generated from real paid A frame; adaptive B offset packets, admitted version and full projection coverage.",
+      "counterexample": "Withdrawing last evidence yields 4 wrong empty claims if scope checks omitted; old-labelled packets can return numerically right but unauthorized.",
+      "independent_evaluation": "Fresh secondwise ZoneInfo PEP 495 roundtrip, exact science program and full byte-identical detached rerun.",
+      "reference": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md",
+      "separate_claims": {
+        "executed": "16 full authorized coupled outputs across fixed four pairs, safe refusal in 8 controls.",
+        "growth": "Genuinely reuses A across fresh processes to form B callable. Budget not binding; no count superiority.",
+        "advantage": "Ordinary exact partition matches; scoped query cheaper than fixed bulk in 2 cases."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

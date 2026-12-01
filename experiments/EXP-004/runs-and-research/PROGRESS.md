@@ -389,3 +389,6 @@
 
 ## TZ-ROUTE-P0
 [跨时区分段取证预检](cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md)。旧逆映射确实决定了新接口的 UTC 查询范围。16 个开发条件中 7 个整段较便宜、9 个分开较便宜；两种方式算出的时间集合一致，普通精确拆分独立复算通过。只验证有合法可区分的路线，未做盲测或声称候选胜出。
+
+## TZ-HELD-P1
+[未读区实跑、重启与逐秒终评](cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md)。候选/普通皆 16 条正确、8 条拒答，实际开销同为 2,372 B；普通整段也通过但多 103 B。固定上限未卡住任何路线，不能说多得到能力；撤掉检查出现 4 个实错、8 个未获授权输出。结束本时区队列。

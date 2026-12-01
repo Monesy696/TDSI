@@ -1124,10 +1124,20 @@
     {
       "id": "TZ-COUPLED-HELD-ACQUISITION",
       "priority": 1,
-      "status": "prospective-registration-pending",
-      "next": "TZ-COUPLED-HELD-ACQUISITION: register admissible fixed/auditable prices and new deterministic cohort from untouched names, excluding Chicago and all development. Test independently restarted verified A callable, UTC-component nomination, real B receipt use, complete held UTC overlap and refusal/false admission with equal-information ordinary exact/active search. Allow the same typed packet and direct/batched native sources; no free clairvoyant access to quote sizes. Include actual gap and empty, incomplete/version, disconnected cases. If all reasonable policies equivalent report exact ordinary mechanism, not advantage.",
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "next": "CL-DATA-NOMINATED-GOAL: choose next independent public native relational/measured corpus, not a repeated TZ quota. Use development-only mechanism calibrations to show that observations can generate a genuinely different executable target and an enforced common scarce option. Do not claim benefit from preset output groups or tighten a revealed budget. Preserve equal best exact/compressed ordinary route. Advance only if independently meaningful callable conditions and prospective fixed stop exist.",
       "deps": [
         "TZ-COUPLED-INTERVAL-ROUTING"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md"
+    },
+    {
+      "id": "CL-DATA-NOMINATED-GOAL",
+      "priority": 1,
+      "status": "new-source-legality-preflight",
+      "next": "CL-DATA-NOMINATED-GOAL: choose next independent public native relational/measured corpus, not a repeated TZ quota. Use development-only mechanism calibrations to show that observations can generate a genuinely different executable target and an enforced common scarce option. Do not claim benefit from preset output groups or tighten a revealed budget. Preserve equal best exact/compressed ordinary route. Advance only if independently meaningful callable conditions and prospective fixed stop exist.",
+      "deps": [
+        "TZ-COUPLED-HELD-ACQUISITION"
       ]
     }
   ]

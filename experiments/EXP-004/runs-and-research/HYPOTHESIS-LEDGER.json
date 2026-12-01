@@ -1119,6 +1119,13 @@
       "negative": "Actual ordinary direct matched six held outputs with fewer bytes in both worlds, rejecting scoped mechanism advantage for this scope.",
       "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
       "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "TZ-HELD-P1-SAVED-INVERTER-CHANGES-PAID-COVER",
+      "hypothesis": "Restarted inverse time map can restrict downstream acquisition without narrowing eligibility or deleting actual common instants.",
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "negative": "Compressed bulk fits all valid cases; no budget-limited extra completions. Ordinary exact ties costs and semantics; bypassed coverage injures 4 actual outputs.",
+      "evidence": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md"
     }
   ]
 }
