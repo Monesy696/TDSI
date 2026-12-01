@@ -1,0 +1,42 @@
+{
+  "cs": {
+    "bytes": 140539,
+    "path": "/usr/share/locale/cs/LC_MESSAGES/glib20.mo",
+    "sha256": "526ad33398c4257274cf0fd03bb8d5038850c01d4a130767744800443c281d36"
+  },
+  "fr": {
+    "bytes": 151405,
+    "path": "/usr/share/locale/fr/LC_MESSAGES/glib20.mo",
+    "sha256": "2d0aa6897ecf0c11a4a05630ad1e7ce376742ef9dc241d651bc95de736ee6245"
+  },
+  "lt": {
+    "bytes": 138448,
+    "path": "/usr/share/locale/lt/LC_MESSAGES/glib20.mo",
+    "sha256": "c738441a888d0e342b016c98f2d887e2c7a4e28cc77412a7f8c0a3cd75e9ff74"
+  },
+  "pl": {
+    "bytes": 145982,
+    "path": "/usr/share/locale/pl/LC_MESSAGES/glib20.mo",
+    "sha256": "6251d06ec325d51c6c4827aaacf56897dd9ccf6061f5c26070e05aa44939c33f"
+  },
+  "ro": {
+    "bytes": 144386,
+    "path": "/usr/share/locale/ro/LC_MESSAGES/glib20.mo",
+    "sha256": "803cab4dabee85c81a474318c7980f38a3ad02c8948d10bc8312de00bbe4da3f"
+  },
+  "ru": {
+    "bytes": 185386,
+    "path": "/usr/share/locale/ru/LC_MESSAGES/glib20.mo",
+    "sha256": "e67a6f83849c7ed5704e0544fc953f453b392c34e6204dab42b44e40a7586550"
+  },
+  "sl": {
+    "bytes": 138550,
+    "path": "/usr/share/locale/sl/LC_MESSAGES/glib20.mo",
+    "sha256": "2091776240e3baf84269899a88e1f6811d068ffd456e7db9d1fb3a5b8ddd0eee"
+  },
+  "uk": {
+    "bytes": 183054,
+    "path": "/usr/share/locale/uk/LC_MESSAGES/glib20.mo",
+    "sha256": "38ec25d0efdf09b4e822db8bf3b1fd6065aed78b3511cb0875b68ff0dcf18a5e"
+  }
+}
