@@ -1094,10 +1094,20 @@
     {
       "id": "CL-EVIDENCE-FRONTIER-AUDIT",
       "priority": 1,
-      "status": "bounded-review-pending",
-      "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5.",
+      "status": "retrospective-recount-complete-no-new-experiment",
+      "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope.",
       "deps": [
         "NATIVE-SCOPED-BUILD-ATTESTATION"
+      ],
+      "result": "cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY",
+      "priority": 1,
+      "status": "preflight-pending",
+      "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope.",
+      "deps": [
+        "CL-EVIDENCE-FRONTIER-AUDIT"
       ]
     }
   ]

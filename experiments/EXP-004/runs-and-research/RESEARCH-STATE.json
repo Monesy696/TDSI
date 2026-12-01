@@ -217,7 +217,7 @@
     }
   },
   "delayed_evidence": {
-    "phase": "precheck-passed-main-not-run",
+    "phase": "D1-R1-and-D2-completed-development",
     "main": "42a7717dc8f18a3ee9dc82605b317c7cbe73fd93",
     "registration": "cycles/CL-DELAYED-EVIDENCE/PREREG-PRECHECK.md",
     "next": "Use actual M02 callable state. Freeze and run 3-phase metered main comparison (candidate, comparable ordinary multi-step, no persistent index, no reserve); independently seal distinct semantic replication family first.",
@@ -259,7 +259,9 @@
         "replay.json": "46753bef28e4b929505da36408b03308e677780ec03283b49c08b9aa418866d1",
         "audit.json": "73af8780c2750c038c6a1228608427cc172b132534a3a282b1396932e851b0d7"
       }
-    }
+    },
+    "precheck_phase": "precheck-passed-main-not-run",
+    "current_resolution": "Corrected D1 and independent semantic D2 both verified; historical nested precheck and D1-era next pointers are not current pending jobs. See cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md"
   },
   "lau_wake": {
     "phase": "gate-executed-E1-no-external-contract-yet",
@@ -1269,5 +1271,14 @@
     "scoped_exact": 6,
     "full_review_exact": 0,
     "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5."
+  },
+  "cl_evidence_frontier": {
+    "run": "CL-EVIDENCE-FRONTIER-AUDIT",
+    "freeze": "4d5e8c03afbf34cecdf83b270218763e66405d7f",
+    "report": "cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md",
+    "raw_sha256": "fe6be110a64ddd9d54abbf49ed66ae58a012115acf79cec53310477e3c0669cf",
+    "status": "retrospective-recount-complete-no-new-experiment",
+    "reproduced_auditors": 4,
+    "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope."
   }
 }
