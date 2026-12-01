@@ -812,5 +812,15 @@
     "guarded_exact": 22,
     "unsafe_wrong_outputs": 3,
     "next": "Use admitted order questions as starting points to detect a representation boundary; try a capped legal observation of context/chunk semantics with new held-out joining cases and mature ordinary segmentation, no blind expansion of atom alphabet. Score actual output strings and order-difference separately; retain unknown/refusal."
+  },
+  "induced_context_chunk_boundary": {
+    "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+    "raw_sha256": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18",
+    "status": "reviewed-native-canonical-pair-boundary-closed",
+    "report": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+    "new_chunks": 2,
+    "new_exact": 6,
+    "old_retained": 22,
+    "next": "Test higher-order re-abstraction: can previously admitted chunks support discovery of a verified relative order or blocking relation on three+ observed positions, rather than more independent from-scratch pairs? Compare exact ordinary under the same evidence, blind reorder and unknown context."
   }
 }

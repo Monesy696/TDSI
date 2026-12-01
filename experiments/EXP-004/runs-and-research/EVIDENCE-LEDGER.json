@@ -1206,6 +1206,14 @@
       "freeze": "858571573477dc8796d756cf9e0103014b7659b5",
       "report": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
       "raw_sha256": "5c11d29195c0bc11cb9a700bf8e3e95f7a242b74ec59ec7c26a59448d8d28ce3"
+    },
+    {
+      "run": "CHUNK-P01",
+      "status": "reviewed-paid-native-chunk-rewrite-both-order-outputs",
+      "judgment": "Two scoped chunk nodes via generated questions, 6/6 new, 22/22 old retained, ordinary exact ties. Blind inversion permits invalid excluded composition; wrong-epoch receipt loses one scope only.",
+      "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+      "report": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "raw_sha256": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18"
     }
   ]
 }

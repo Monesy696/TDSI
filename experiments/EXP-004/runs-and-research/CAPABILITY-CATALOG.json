@@ -1067,6 +1067,21 @@
       ],
       "cost": "5 batches, 3375 actual scalar observations, 117559 broker bytes on candidate, 55577 bytes state",
       "confirmed": false
+    },
+    {
+      "id": "CHUNK-P01-CANONICAL-TWO-SYMBOL-BRIDGE",
+      "level": "E2",
+      "status": "persistent-narrow-chunk-rewrite-exact-ordinary-equivalence",
+      "origin": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+      "applicability": "Known Unicode 15 atom tables, stable bar-delimited fields, two acquired canonical Greek pair rewrites, no arbitrary spanning composition.",
+      "trace": [
+        "Actual UNI-P01 snapshot and generated fold/NFKC witness proposal lineage",
+        "Three observed canonical decomposition receipts plus licensed control, two scope-admitted pair edges",
+        "Reopened into 6 independently checked native order contrasts plus 22 old retained; stale and exclusion handled"
+      ],
+      "cost": "Four fresh reads, 14 UTF-8 value B, 274 acquisition IPC B, 6690 total additional broker B; ordinary same acquisition and 6692 additional",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

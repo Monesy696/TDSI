@@ -291,3 +291,5 @@
 - **XSL-P01**: [native selective transitive renewal](cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md). Changed nested XSLT module, root unchanged, blind root-cache wrong 3; both matched whole-scope policies preserve unaffected and renew affected with one bought overlap. No independent incremental advantage.
 
 - **UNI-P01**: [finite generated Unicode order questions](cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md). Three pairs generated from admitted opaque operators, 22 guarded endpoints exact in two engines, same-budget ordinary ties. Unseparated ablation wrong on three output pairs and all guards retained.
+
+- **CHUNK-P01**: [generated witnesses select real chunk evidence](cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md). Same trajectory reuses prior operator question and learns two multi-symbol units from actual receipts; both orders exact 6/6; old 22/22, ordinary ties. Blind inversion wrong on composition exclusion.

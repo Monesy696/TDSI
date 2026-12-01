@@ -867,6 +867,13 @@
       "status": "supported-finite-grammar-exact-ordinary-ties",
       "evidence": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
       "negative": "One admitted table or stale epoch produces no proposals, alias collapses, raw concatenation of code-point outputs is unsound, unknown intermediate results not reachable."
+    },
+    {
+      "id": "CHUNK-P01-QUESTION-AS-PROBE-PRIOR",
+      "hypothesis": "A previously generated contrast can select legal canonical decomposition evidence; old scoped facts then admit persistent multi-symbol units rather than retraining old primitives.",
+      "status": "supported-finite-chunk-with-exact-ordinary-equivalence",
+      "evidence": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "negative": "U+0344 proves NFD inversion alone invalid; unobserved chunk refuses; authentic stale read pays but cannot authorize."
     }
   ]
 }
