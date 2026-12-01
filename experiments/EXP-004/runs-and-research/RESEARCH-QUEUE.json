@@ -952,21 +952,32 @@
     },
     {
       "id": "NATIVE-COORDINATE-RELATION-GROUNDING",
-      "status": "reviewed-native-rotated-coordinate-capability-ordinary-equivalent",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
       "priority": 1,
-      "next": "Preflight legitimate independent GDAL georeference precedence (worldfile/PAM) for single-witness alias and native held error under the same profile inference; freeze guard and ordinary source-aware comparator. If no strong contrast, retire this local question and change task family.",
+      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
       "deps": [
         "NATIVE-DURABLE-RESTORE-COST-BOUNDARY"
       ],
-      "result": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md"
+      "result": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
     },
     {
       "id": "NATIVE-COORDINATE-PROFILE-ALIAS",
-      "status": "preflight-pending",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
       "priority": 1,
-      "next": "Preflight legitimate independent GDAL georeference precedence (worldfile/PAM) for single-witness alias and native held error under the same profile inference; freeze guard and ordinary source-aware comparator. If no strong contrast, retire this local question and change task family.",
+      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
       "deps": [
         "NATIVE-COORDINATE-RELATION-GROUNDING"
+      ],
+      "result": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-TYPED-FORK-COMPOSITION",
+      "status": "candidate-native-representation-boundary",
+      "priority": 1,
+      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
+      "deps": [
+        "NATIVE-COORDINATE-PROFILE-ALIAS",
+        "COMPLEMENTARY-FORK-EVIDENCE"
       ]
     }
   ]

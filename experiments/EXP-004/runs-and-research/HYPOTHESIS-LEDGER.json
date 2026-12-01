@@ -1028,6 +1028,13 @@
       "status": "supported-bounded-controlled-native-ordinary-equivalent",
       "negative": "Area stale copies numerically exact, not new behavior; Point stale eight wrong; ordinary same; native direct also works with fewer local reads when offered.",
       "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md"
+    },
+    {
+      "id": "GEO-P02-SINGLE-WITNESS-CERTIFIES-CURRENT-NATIVE-SOURCE",
+      "hypothesis": "First matching sample plus TIFF fingerprint suffices under known native path.",
+      "status": "refuted-when-effective-source-can-change",
+      "negative": "Both frozen changed native worlds alias the first witness and fail 9/12 held. Different source or independent second probe rejects safely; ordinary direct succeeds.",
+      "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
     }
   ]
 }

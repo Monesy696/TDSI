@@ -1,0 +1,506 @@
+{
+  "00": {
+    "arms": {
+      "native-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 16,
+        "receipt_bytes": 281
+      },
+      "native-source-guard": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 19,
+        "receipt_bytes": 319
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 3,
+        "pixel_calls": 4,
+        "receipt_bytes": 186
+      },
+      "single-witness": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 19,
+        "receipt_bytes": 253
+      },
+      "two-witness": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 22,
+        "receipt_bytes": 323
+      }
+    },
+    "different_held": 0,
+    "native_probes": {
+      "0": [
+        13402,
+        13402
+      ],
+      "1": [
+        13096,
+        13096
+      ]
+    },
+    "values": {
+      "native_internal": [
+        12128,
+        11152,
+        11575,
+        10976,
+        11671,
+        13050,
+        13387,
+        11525,
+        11827,
+        11590,
+        13358,
+        11714
+      ],
+      "new": [
+        12128,
+        11152,
+        11575,
+        10976,
+        11671,
+        13050,
+        13387,
+        11525,
+        11827,
+        11590,
+        13358,
+        11714
+      ],
+      "old": [
+        13379,
+        13402,
+        12002,
+        11237
+      ]
+    }
+  },
+  "01": {
+    "arms": {
+      "native-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 16,
+        "receipt_bytes": 281
+      },
+      "native-source-guard": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 4,
+        "receipt_bytes": 259
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 3,
+        "pixel_calls": 4,
+        "receipt_bytes": 186
+      },
+      "single-witness": {
+        "new": {
+          "correct": 3,
+          "refused": 0,
+          "wrong": 9
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 19,
+        "receipt_bytes": 253
+      },
+      "two-witness": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 10,
+        "receipt_bytes": 323
+      }
+    },
+    "different_held": 9,
+    "native_probes": {
+      "0": [
+        13402,
+        13402
+      ],
+      "1": [
+        13096,
+        13196
+      ]
+    },
+    "values": {
+      "native_internal": [
+        12128,
+        11152,
+        11575,
+        10976,
+        11671,
+        13050,
+        13387,
+        11525,
+        11827,
+        11590,
+        13358,
+        11714
+      ],
+      "new": [
+        10507,
+        11462,
+        11733,
+        10976,
+        13901,
+        13050,
+        13525,
+        10570,
+        11827,
+        10225,
+        11347,
+        13598
+      ],
+      "old": [
+        13379,
+        13402,
+        12002,
+        11237
+      ]
+    }
+  },
+  "10": {
+    "arms": {
+      "native-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 16,
+        "receipt_bytes": 285
+      },
+      "native-source-guard": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 19,
+        "receipt_bytes": 330
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 3,
+        "pixel_calls": 4,
+        "receipt_bytes": 185
+      },
+      "single-witness": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 19,
+        "receipt_bytes": 264
+      },
+      "two-witness": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 22,
+        "receipt_bytes": 335
+      }
+    },
+    "different_held": 0,
+    "native_probes": {
+      "0": [
+        11797,
+        11797
+      ],
+      "1": [
+        13571,
+        13571
+      ]
+    },
+    "values": {
+      "native_internal": [
+        10863,
+        10980,
+        12479,
+        11307,
+        10772,
+        12711,
+        12623,
+        12407,
+        13646,
+        10984,
+        14002,
+        12356
+      ],
+      "new": [
+        10863,
+        10980,
+        12479,
+        11307,
+        10772,
+        12711,
+        12623,
+        12407,
+        13646,
+        10984,
+        14002,
+        12356
+      ],
+      "old": [
+        11407,
+        11797,
+        13834,
+        12593
+      ]
+    }
+  },
+  "11": {
+    "arms": {
+      "native-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 16,
+        "receipt_bytes": 285
+      },
+      "native-source-guard": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 4,
+        "receipt_bytes": 258
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 3,
+        "pixel_calls": 4,
+        "receipt_bytes": 185
+      },
+      "single-witness": {
+        "new": {
+          "correct": 3,
+          "refused": 0,
+          "wrong": 9
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 4,
+        "pixel_calls": 19,
+        "receipt_bytes": 264
+      },
+      "two-witness": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "operations": 5,
+        "pixel_calls": 10,
+        "receipt_bytes": 335
+      }
+    },
+    "different_held": 9,
+    "native_probes": {
+      "0": [
+        11797,
+        11797
+      ],
+      "1": [
+        13571,
+        13187
+      ]
+    },
+    "values": {
+      "native_internal": [
+        10863,
+        10980,
+        12479,
+        11307,
+        10772,
+        12711,
+        12623,
+        12407,
+        13646,
+        10984,
+        14002,
+        12356
+      ],
+      "new": [
+        12752,
+        13367,
+        10939,
+        11307,
+        12623,
+        12711,
+        11205,
+        13596,
+        13646,
+        11654,
+        10610,
+        13354
+      ],
+      "old": [
+        11407,
+        11797,
+        13834,
+        12593
+      ]
+    }
+  }
+}

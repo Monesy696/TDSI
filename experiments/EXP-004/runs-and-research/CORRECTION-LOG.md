@@ -66,3 +66,6 @@ Preserved online bootstrap DNS and first offline host Java-property errors. Fixe
 - EQ-P01: [independent audit path correction only](cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md); initial verifier could not locate prior raw corpus. Preserve failed traceback and byte-identical frozen experimental outcomes.
 
 - LINEAGE-P01: [frozen interval rerun](cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md); initial ledger selector fails on older row schema. Filter to original frozen ID set only, save failed log, no earlier observations modified.
+
+## GEO-P02 | 2026-12-01
+[初次审查失败记录](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md)。Python OpenEx 单独使用选项未按 CLI 实际路径加载 worldfile。持久保留第一次原始轨迹、审计错误及摘要；两路明确统一文档化选项，先重新冻结，原预算、数据、判定不改。

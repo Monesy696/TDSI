@@ -1398,6 +1398,14 @@
       "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
       "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
       "raw_sha256": "acd4bdb05c5ec9aea6fbb95d11fcd3ddfc5cd8b55acc0e798026bab454ce1928"
+    },
+    {
+      "run": "GEO-P02",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
+      "judgment": "Two real compensated sidecar aliases, same immutable TIFF. Single answer wrong 9/12 per changed geometry. Separate source or further sample refuses; current GDAL metadata exact 12/12, and all old 4/4. First non-equivalent run rejected and preserved.",
+      "freeze": "2f13ac52d4f14d93c076e56457be3814c359fe23",
+      "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md",
+      "raw_sha256": "31591152ec084752ba6a3146a39e926e71b4478cfdd8dd00b7a23fed2cf2aea5"
     }
   ]
 }

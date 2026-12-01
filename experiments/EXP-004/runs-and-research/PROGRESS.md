@@ -341,3 +341,6 @@
 
 ## GEO-P01
 [原生旋转栅格坐标能力](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md)。用前三个原生地标拟合旧坐标关系，再买一个实际取值，两个 Point 文件上保留旧 4/4、新 12/12；盲复用各错 8 个。普通确切筛选同分，原生元数据只需一笔且本地少读取两次。Area 数字一致不算新增。
+
+## GEO-P02
+[来源变化下的见证碰撞](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md)。两个世界 TIFF 未改、首个观测仍吻合，但各错 9/12；多一条空间证据或先检查来源能够拒答，授权读取当前 GDAL 变换则 12/12。首次审计不一致保留，修正后使用原端点重跑。
