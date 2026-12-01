@@ -1,0 +1,162 @@
+{
+  "hua": {
+    "cap": 30000,
+    "cost": {
+      "E": 1336,
+      "G": 26423,
+      "M": 27670,
+      "P": 3145
+    },
+    "result": {
+      "1/masked/False": {
+        "bytes": 118272,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 109072
+      },
+      "1/ordinary/False": {
+        "bytes": 118272,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 109072
+      },
+      "1/typed/False": {
+        "bytes": 118272,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 109072
+      },
+      "3/masked/False": {
+        "bytes": 116024,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EM": 1
+        },
+        "total": 17,
+        "wire": 106832
+      },
+      "3/ordinary/False": {
+        "bytes": 114777,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EG": 1
+        },
+        "total": 20,
+        "wire": 105674
+      },
+      "3/typed/False": {
+        "bytes": 114777,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EG": 1
+        },
+        "total": 20,
+        "wire": 105674
+      },
+      "3/typed/True": {
+        "bytes": 29006,
+        "n": 1,
+        "plans": {
+          "A:EM": 1
+        },
+        "total": 1,
+        "wire": 26716
+      }
+    }
+  },
+  "ridge": {
+    "cap": 90000,
+    "cost": {
+      "E": 1283,
+      "G": 53655,
+      "M": 86469,
+      "P": 2498
+    },
+    "result": {
+      "1/masked/False": {
+        "bytes": 224612,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 207536
+      },
+      "1/ordinary/False": {
+        "bytes": 224612,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 207536
+      },
+      "1/typed/False": {
+        "bytes": 224612,
+        "n": 4,
+        "plans": {
+          "A:GP": 1,
+          "B:GP": 3
+        },
+        "total": 21,
+        "wire": 207536
+      },
+      "3/masked/False": {
+        "bytes": 351008,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EM": 1
+        },
+        "total": 17,
+        "wire": 324012
+      },
+      "3/ordinary/False": {
+        "bytes": 318194,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EG": 1
+        },
+        "total": 20,
+        "wire": 293737
+      },
+      "3/typed/False": {
+        "bytes": 318194,
+        "n": 4,
+        "plans": {
+          "A:EM": 3,
+          "B:EG": 1
+        },
+        "total": 20,
+        "wire": 293737
+      },
+      "3/typed/True": {
+        "bytes": 87752,
+        "n": 1,
+        "plans": {
+          "A:EM": 1
+        },
+        "total": 1,
+        "wire": 81009
+      }
+    }
+  }
+}

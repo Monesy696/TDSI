@@ -1166,6 +1166,14 @@
       "freeze": "e638e7af1ecc0d5cb9c26553fef78e4d541d9827",
       "report": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
       "raw_sha256": "99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311"
+    },
+    {
+      "run": "USGS-P02",
+      "status": "reviewed-real-combinatorial-receipts-and-conditioned-call",
+      "judgment": "50 trajectories, adaptive 20 vs masked17 high, low21 tie, ordinary exact ties both; scope-failed paid M only E remains.",
+      "freeze": "34a1ae092c77387e61868e72d636529d1e9d128e",
+      "report": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+      "raw_sha256": "09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420"
     }
   ]
 }

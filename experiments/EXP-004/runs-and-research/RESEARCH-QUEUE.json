@@ -712,9 +712,16 @@
     },
     {
       "id": "POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE",
+      "status": "reviewed-combinatorial-known-value-closed",
+      "priority": 1,
+      "next": "Stop fitting same task weights; consider only new independent source or true discovery of dependencies.",
+      "result": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md"
+    },
+    {
+      "id": "MECHANISM-DISCRIMINATION-CROSS-NATIVE-REVIEW",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Use a genuinely actionable mid-stage signal, fixed feasible multiple combinations, partial evidence alternative and exact standard conditional planner. Show positive and negative controls plus old retention without treating timestamps as receipt availability."
+      "next": "Recompute cross-native units, do not merge denominators. Identify which growth mechanism remains viable against mature baselines and which next genuinely independent causal prediction matters."
     }
   ]
 }

@@ -762,5 +762,16 @@
       86469
     ],
     "next": "Investigate a context with an actionable mid-phase evidence observation and nontrivial multi-item feasible purchase subsets; protect ordinary exact comparisons and human-independent tasks."
+  },
+  "post_signal_combinatorial_evidence_choice": {
+    "freeze": "34a1ae092c77387e61868e72d636529d1e9d128e",
+    "report": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+    "phase": "reviewed-real-post-signal-choice-known-reward-line-closed",
+    "raw_sha256": "09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420",
+    "adaptive_high_utility": 20,
+    "masked_high": 17,
+    "low_equal": 21,
+    "observed_trajectories": 50,
+    "next": "Audit mechanism distinctions or adopt a real newly learned dependency/utility structure; do not reparameterize the same weighted agenda."
   }
 }

@@ -832,6 +832,13 @@
       "status": "supported-fixed-utility-window-ordinary-exact-ties",
       "evidence": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
       "negative": "Density loses high branch, always wait loses low, stale paid denied, no claim of real source order."
+    },
+    {
+      "id": "USGS-P02-CONDITIONAL-COMPLEMENT",
+      "hypothesis": "A true late signal can shift actual subset acquisition and executable output under common budget.",
+      "status": "supported-in-authored-demand-exact-ordinary-ties",
+      "evidence": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+      "negative": "Low regime no gain vs masking; stale complement denied, no independent mechanism superiority."
     }
   ]
 }
