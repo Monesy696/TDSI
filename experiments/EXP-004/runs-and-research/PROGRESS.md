@@ -289,3 +289,5 @@
 - **ATTR-P01**: [native Git old projection guides a legal pilot](cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md). 12 independently configured scopes, same-budget ordinary equals indexed, no-map gets none and fixed row half. A real local drift leaves the old scope intact; newly formed callable is safely withdrawn, not renewed.
 
 - **XSL-P01**: [native selective transitive renewal](cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md). Changed nested XSLT module, root unchanged, blind root-cache wrong 3; both matched whole-scope policies preserve unaffected and renew affected with one bought overlap. No independent incremental advantage.
+
+- **UNI-P01**: [finite generated Unicode order questions](cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md). Three pairs generated from admitted opaque operators, 22 guarded endpoints exact in two engines, same-budget ordinary ties. Unseparated ablation wrong on three output pairs and all guards retained.

@@ -860,6 +860,13 @@
       "status": "supported-authored-variants-exact-equivalent",
       "evidence": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
       "negative": "Root unchanged alone produces three wrong, invalid proof refuses, no comparison with unknown relationship outside revision grammar."
+    },
+    {
+      "id": "UNI-P01-QUESTION-FROM-ADMITTED-OPERATORS",
+      "hypothesis": "Independent admitted operators plus a fixed comparison grammar can generate new order-sensitive contracts with independently executable witnesses.",
+      "status": "supported-finite-grammar-exact-ordinary-ties",
+      "evidence": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+      "negative": "One admitted table or stale epoch produces no proposals, alias collapses, raw concatenation of code-point outputs is unsound, unknown intermediate results not reachable."
     }
   ]
 }

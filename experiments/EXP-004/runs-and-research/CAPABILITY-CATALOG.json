@@ -1052,6 +1052,21 @@
       ],
       "cost": "6 old + 2 initial + 1 renewal, 74 native observation output bytes; 6200 IPC B indexed",
       "confirmed": false
+    },
+    {
+      "id": "UNI-P01-ORDER-CONTRAST-GENERATOR",
+      "level": "E2",
+      "status": "bounded-native-executable-questions-exact-ordinary-ties",
+      "origin": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+      "freeze": "858571573477dc8796d756cf9e0103014b7659b5",
+      "applicability": "Frozen finite UTF-8 training alphabet; isolated scalar fields, known atomic intermediates, fixed commutation question grammar and provided delimiter.",
+      "trace": [
+        "Observed five opaque atomic operators from native oracle and independently confirmed old maps",
+        "Autonomously selected and named three distinguishable operator pairs and actual witnesses within supplied grammar",
+        "Produced both order outputs on 22 new guarded strings with ICU parity; unsafe composition 3 exact-output errors off scope"
+      ],
+      "cost": "5 batches, 3375 actual scalar observations, 117559 broker bytes on candidate, 55577 bytes state",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
