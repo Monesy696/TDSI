@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<checkout>/experiments/EXP-004/runs-and-research/cycles/NATIVE-COORDINATE-RELATION-GROUNDING/p02/audit.py", line 40, in <module>
+    print(json.dumps(check(json.loads(Path(sys.argv[1]).read_text()),Path(t)),indent=2,sort_keys=True))
+                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<checkout>/experiments/EXP-004/runs-and-research/cycles/NATIVE-COORDINATE-RELATION-GROUNDING/p02/audit.py", line 31, in check
+    i=int(c[-1])-1;assert e["value"]==probe[str(i)][1]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+real 3.56
+user 2.74
+sys 0.82

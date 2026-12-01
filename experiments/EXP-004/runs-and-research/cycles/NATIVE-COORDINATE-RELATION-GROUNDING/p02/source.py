@@ -12,6 +12,7 @@ def digest(raw):
 def opened(path,when):
  gdal.SetConfigOption("GTIFF_POINT_GEO_IGNORE","FALSE" if when=="old" else "TRUE")
  order="INTERNAL" if when=="old" else "WORLDFILE,INTERNAL"
+ gdal.SetConfigOption("GDAL_GEOREF_SOURCES",order)
  return gdal.OpenEx(str(path),gdal.OF_RASTER,open_options=["GEOREF_SOURCES="+order])
 def sidecar(path,installed):
  # Surveyed half-pixel origin plus one-dimensional skew around row 16.
