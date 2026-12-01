@@ -1049,6 +1049,13 @@
       "status": "supported-under-engineered-byte-cap-ordinary-exact-ties",
       "negative": "Bijection preserves partitions; strongest ordinary does not need to rotate to select. Cheap-first times out by budget, stale prediction wrong on both changed scopes.",
       "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "DYADIC-P01-OLD-ROUNDED-DOES-NOT-QUALIFY-EXACT-ORIENTATION",
+      "hypothesis": "Exact dyadic representation provides operative input that is irrecoverably lost in the correct rounded normalization for some valid vectors.",
+      "status": "supported-limited-native-ordinary-parity",
+      "negative": "15 wrong following valid old rounded direction; ordinary exact Fraction ties full exact; selected exponents do not establish worst cost.",
+      "evidence": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md"
     }
   ]
 }

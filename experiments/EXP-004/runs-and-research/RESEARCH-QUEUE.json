@@ -993,11 +993,21 @@
     },
     {
       "id": "NATIVE-REPRESENTATION-EXTREME-DIRECTION",
-      "status": "preflight-pending",
+      "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
       "priority": 1,
-      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
+      "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction.",
       "deps": [
         "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE"
+      ],
+      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-EXACT-RAY-RETENTION",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction.",
+      "deps": [
+        "NATIVE-REPRESENTATION-EXTREME-DIRECTION"
       ]
     }
   ]

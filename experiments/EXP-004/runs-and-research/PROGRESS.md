@@ -350,3 +350,6 @@
 
 ## FUSION-P02
 [实际数据语义改变及累计字节约束](cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md)。同一 408 B 上限，先买可区分证据时两种格式都保住旧操作各 4/4、新各 4/4；先买便宜但无区分力的回执，后续在真正执行前被预算拦住。盲用旧分量在变化例各错四个；普通精确策略与候选等效。
+
+## DYADIC-P01
+[方向与精确方位的表示边界](cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md)。旧单位方向 97/97 不变，丢掉原始分量后新方位错 15/46；保留精确表示与普通精确算法均 46/46，无效 5/5 拒绝，未证明独有优势。

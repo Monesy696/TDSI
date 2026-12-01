@@ -1422,6 +1422,14 @@
       "freeze": "88de75a15a0e1f1646f002d431a9a579f90845fe",
       "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md",
       "raw_sha256": "ae2e440c8b8c369aaa4bf0922d8a2b8e5ce673182778b56ce6de31a152d01382"
+    },
+    {
+      "run": "DYADIC-P01",
+      "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
+      "judgment": "Same old 97/97; exact lifted and mature ordinary both orientation 46/46; rounded-only wrong 15, including genuine lost components, both refuse invalid five. Three native training receipts; independent Decimal and raw-bit exact audit.",
+      "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+      "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+      "raw_sha256": "1a42fbf63e14c9b998049d7236422fcff0424df3d9c6e021ea0d7fdb03bcf9d7"
     }
   ]
 }

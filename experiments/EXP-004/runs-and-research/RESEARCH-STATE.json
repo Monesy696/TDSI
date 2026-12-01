@@ -1121,5 +1121,16 @@
     "new_exact": 4,
     "wrong_stale_drift": 4,
     "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet."
+  },
+  "native_representation_extreme_direction": {
+    "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+    "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+    "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
+    "raw_sha256": "1a42fbf63e14c9b998049d7236422fcff0424df3d9c6e021ea0d7fdb03bcf9d7",
+    "old_valid_exact": 97,
+    "new_valid_exact": 46,
+    "new_ablation_wrong": 15,
+    "invalid_refused": 5,
+    "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction."
   }
 }

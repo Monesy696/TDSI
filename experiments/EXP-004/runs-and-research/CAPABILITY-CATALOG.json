@@ -1297,6 +1297,22 @@
       ],
       "cost": "3 native observations, actual raster 408/372 B and subprocess learner pipes 1263/1192 B; central exact ties with zero worker pipe bytes",
       "confirmed": false
+    },
+    {
+      "id": "DYADIC-P01-SCOPED-EXACT-BINARY64-ORIENTATION",
+      "level": "E2",
+      "status": "native-convention-composition-ordinary-parity",
+      "origin": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+      "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+      "applicability": "Orientation sign of finite, nonzero 2D binary64 input pairs; not determinant magnitude or pre-rounded real geometry.",
+      "trace": [
+        "Choose old L2 convention from one native response",
+        "Choose mantissa/exponent convention from two real native receipts",
+        "Compose exact integer-scaled products; do not use rounded unit outputs to infer sign",
+        "Validate both old and new with separate Decimal and IEEE bit paths"
+      ],
+      "cost": "Three native receipt acquisitions, 326 serialized B, 79–98 B exact tuple encoding for compared pair; ordinary exact ties",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
