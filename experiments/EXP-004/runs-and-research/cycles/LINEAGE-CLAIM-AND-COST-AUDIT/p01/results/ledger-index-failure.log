@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<checkout>/experiments/EXP-004/runs-and-research/cycles/LINEAGE-CLAIM-AND-COST-AUDIT/p01/check.py", line 73, in <module>
+    if __name__=='__main__':print(json.dumps(main(),sort_keys=True,indent=2))
+                                             ^^^^^^
+  File "<checkout>/experiments/EXP-004/runs-and-research/cycles/LINEAGE-CLAIM-AND-COST-AUDIT/p01/check.py", line 41, in main
+    ledger={z['run']:z for z in json.loads((R/'EVIDENCE-LEDGER.json').read_text())['executionEvidence']}
+            ~^^^^^^^
+KeyError: 'run'
+real 0.06
+user 0.04
+sys 0.02

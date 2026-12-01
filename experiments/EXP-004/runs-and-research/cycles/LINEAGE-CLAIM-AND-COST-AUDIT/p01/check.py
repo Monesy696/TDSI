@@ -38,7 +38,7 @@ def score(run,x):
     if run=='RUST-P01':return dict(cohorts=x['cohorts'],proceed=x['progress'],source_bytes=x['observed_bytes'])
     raise ValueError(run)
 def main():
-    ledger={z['run']:z for z in json.loads((R/'EVIDENCE-LEDGER.json').read_text())['executionEvidence']}
+    ledger={z['run']:z for z in json.loads((R/'EVIDENCE-LEDGER.json').read_text())['executionEvidence'] if z.get('run') in ids}
     runs=[]
     with tempfile.TemporaryDirectory() as t:
         tmp=Path(t)
