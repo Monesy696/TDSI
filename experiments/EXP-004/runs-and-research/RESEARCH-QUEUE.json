@@ -656,9 +656,16 @@
     },
     {
       "id": "CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES",
+      "status": "reviewed-real-unambiguous-route-gate",
+      "priority": 1,
+      "next": "No larger unique-route cases without new prediction.",
+      "result": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md"
+    },
+    {
+      "id": "TYPED-PATH-SEMANTIC-DISAMBIGUATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Find an external repeatable process where earlier capabilities plus paid observations generate candidate relations, not just select declared modes. Freeze independent failure cases and conventional constructive equal-information control."
+      "next": "Extend actual graph with two legitimate compound paths to same endpoint, but differing relation semantics; match ordinary and quarantine sparse evidence equivalence. Use a separately specified external contract with positive/negative controls."
     }
   ]
 }

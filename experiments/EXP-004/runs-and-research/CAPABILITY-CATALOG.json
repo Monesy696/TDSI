@@ -931,6 +931,21 @@
       ],
       "cost": "889 raw / 1315 wire historical; zero new source, 577 B serialized typed state",
       "confirmed": false
+    },
+    {
+      "id": "PATH-P01-PLAYLIST-ARTIST-SET",
+      "level": "E1",
+      "status": "development-pass-data-and-relation-limited",
+      "origin": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+      "applicability": "Pinned numeric Chinook catalog via four-edge partial relation route; not a generic semantic discovery pipeline.",
+      "trace": [
+        "Two source metadata receipts compile old program and exact native qualification",
+        "Real current Album metadata connects new endpoint",
+        "18 matching sets, prior 18 retained, unsupported refuses, exact SQL ties"
+      ],
+      "cost": "146 extension bytes; 491 cumulative metadata B, shared 124783 B data, 318 B final plan",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

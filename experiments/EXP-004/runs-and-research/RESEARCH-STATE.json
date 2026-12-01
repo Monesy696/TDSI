@@ -629,5 +629,17 @@
     "old_source_raw": 889,
     "added_source_raw": 0,
     "next": "Select an experiment where an algorithm constructs a novel candidate representation and validates it against a comparable mature search, rather than gets the representation declaration."
+  },
+  "constructed_relation_over_external_traces": {
+    "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+    "report": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+    "phase": "reviewed-single-route-constructive-gate",
+    "raw_sha256": "704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93",
+    "new_exact": 18,
+    "old_exact": 18,
+    "novel_route_steps": 4,
+    "extra_receipt_bytes": 146,
+    "total_receipt_bytes": 491,
+    "next": "Add a genuine alternative route with identical endpoint types and different semantics; test learned authorization of equality or robust abstention."
   }
 }

@@ -1086,6 +1086,14 @@
       "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
       "report": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
       "raw_sha256": "9793c3c7c7841a3b0cc35c6bb42328e1b038972b48b13dc764285d8fdbddd88e"
+    },
+    {
+      "run": "PATH-P01",
+      "status": "reviewed-external-path-construction-under-scope",
+      "judgment": "Qualified old 18/18 before extension, new 18/18 incl 14 nonempty, ordinary matches, no reinvest/stale all new refusal.",
+      "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+      "report": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "raw_sha256": "704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93"
     }
   ]
 }

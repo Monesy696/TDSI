@@ -762,6 +762,13 @@
       "status": "supported-as-declared-activation-no-ordinary-advantage",
       "evidence": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
       "negative": "Wrong identity and no data refuse. Blanket/default fixture diagnostic two wrong. No autonomous grammar discovery."
+    },
+    {
+      "id": "PATH-P01-CONSTRUCTED-EXECUTABLE-ROUTE",
+      "hypothesis": "A previously checked callable graph can use a new real relation receipt to construct a distinct route without an end-to-end template.",
+      "status": "supported-in-declared-unique-scope-no-ordinary-advantage",
+      "evidence": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "negative": "No new evidence or stale scope yields all new refusals, ordinary SQL ties."
     }
   ]
 }
