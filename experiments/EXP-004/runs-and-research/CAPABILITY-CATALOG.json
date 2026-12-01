@@ -1128,6 +1128,21 @@
       ],
       "cost": "3+6 native reads each world, 1597/1599 cumulative application IPC B indexed, exact ordinary +2",
       "confirmed": false
+    },
+    {
+      "id": "RESID-P01-DERIVED-CONTINUATION-MACHINE",
+      "level": "E2",
+      "status": "native-finite-continuation-state-learning-ordinary-equivalence",
+      "origin": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+      "applicability": "Known scoped CSV glyph roles, learned array automata on opaque symbolic prefixes for append-delimiter status through measured depths.",
+      "trace": [
+        "Actual earlier old parser state and authenticated alphabet roles",
+        "Observed real paired native prefix/extension outputs; counterexamples split observational equivalence without supplied topology",
+        "Reopened 6/4 state machines all 2916 heldout per dialect; exact ordinary agrees and clamp safely refuses"
+      ],
+      "cost": "728 fresh actual native parse calls per successful arm including bounded conformance; several fewer logical membership requests but no physical savings",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

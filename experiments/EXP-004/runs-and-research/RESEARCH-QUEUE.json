@@ -775,9 +775,16 @@
     },
     {
       "id": "OBSERVABLE-RESIDUAL-STATE-INDUCTION",
+      "status": "reviewed-native-state-inference-closed",
+      "priority": 1,
+      "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states.",
+      "result": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md"
+    },
+    {
+      "id": "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states."
+      "next": "Test total physical observation savings in active conformance, not membership-only savings. Compare mature state/suffix-cover exact method under explicit proof bound, include version/context where hidden extra state violates bound and evaluate legal sparse verification vs independent blind outcomes."
     }
   ]
 }

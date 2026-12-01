@@ -895,6 +895,13 @@
       "status": "supported-in-supplied-local-grammar-exact-ordinary-tie",
       "evidence": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
       "negative": "State topology supplied, stale witness loses affected cases, authoritative dialect options bypass acquisition."
+    },
+    {
+      "id": "RESID-P01-PREVIOUS-PLAIN-ACTIVE-STATE-SPLIT",
+      "hypothesis": "Residual counterexamples induce contextual continuation states without an authored state layout; retaining old slice reduces explicit learner requests.",
+      "status": "supported-bounded-topology-physical-cost-null",
+      "evidence": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "negative": "Teacher exhaustive pass equalizes actual end-to-end native parse observations. Not full CSV parsing or generalized equivalence."
     }
   ]
 }

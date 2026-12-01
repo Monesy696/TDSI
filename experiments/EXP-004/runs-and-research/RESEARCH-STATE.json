@@ -853,5 +853,18 @@
     "new_exact": 16,
     "old_retained": 6,
     "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states."
+  },
+  "observable_residual_state_induction": {
+    "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+    "raw_sha256": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105",
+    "status": "reviewed-native-state-topology-and-physical-cost-tie",
+    "report": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+    "learned_states": [
+      6,
+      4
+    ],
+    "heldout_per_scope": 2916,
+    "physical_native_parses_per_completed_trajectory": 728,
+    "next": "Test total physical observation savings in active conformance, not membership-only savings. Compare mature state/suffix-cover exact method under explicit proof bound, include version/context where hidden extra state violates bound and evaluate legal sparse verification vs independent blind outcomes."
   }
 }

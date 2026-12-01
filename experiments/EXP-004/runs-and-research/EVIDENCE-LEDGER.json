@@ -1238,6 +1238,14 @@
       "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
       "report": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
       "raw_sha256": "1a9693b6b59a18db0d996e090353ca34c7f9f626252d1b4e3704bf42a9abf09b"
+    },
+    {
+      "run": "RESID-P01",
+      "status": "reviewed-native-state-topology-and-physical-ledger",
+      "judgment": "Actual purchased CPython replies identify 6/4 states, all 2916 each holdout exact. Fewer membership calls but each successful policy spends fully charged 728 native parse calls. Low budget refuses contextual cases.",
+      "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+      "report": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "raw_sha256": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105"
     }
   ]
 }

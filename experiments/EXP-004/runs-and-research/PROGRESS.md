@@ -299,3 +299,5 @@
 - **MRO-P01**: [independent native Python inheritance graph](cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md). Admitted branch facts choose 2 diagnostic calls; 11 fresh exact and conflict refusal, exact ordinary ties. Fully informed standard uses zero joint reads, and standalone cached answers fail real shifted receivers.
 
 - **CSV-P01**: [flat counterexample induces scoped contextual edits](cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md). 16 new exact vs old-flat 14 wrong, all old kept, exact ordinary same. Fixed layout disclosed, stale branch denies only dependent calls.
+
+- **RESID-P01**: [state topology from native residual behavior](cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md). 6/4 states learned without topology, exact 2916 per scope in both matched policies. Membership request savings do not lower full 728 native calls when teacher verification is charged.
