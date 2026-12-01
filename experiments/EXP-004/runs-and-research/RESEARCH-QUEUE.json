@@ -1163,9 +1163,19 @@
     {
       "id": "CORE-NEXT-VERTICAL-SLICE",
       "priority": 0,
-      "status": "architecture-design-recorded-prototype-pending",
-      "next": "CORE-NEXT-VERTICAL-SLICE: implement one minimal evidence-to-residual-to-proposal-to-scoped-call-to-independent-admission path under the candidate architecture. No target-name/program menu or external grader leakage. Validate actual dependency, revocation, shared cumulative cap and deterministic replay; then freeze one held comparison only if both methods genuinely have the same legal freedom.",
-      "design": "architecture/CORE-NEXT/ARCHITECTURE.md"
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+      "design": "architecture/CORE-NEXT/ARCHITECTURE.md",
+      "result": "architecture/CORE-NEXT/vertical/REPORT.md"
+    },
+    {
+      "id": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE",
+      "priority": 0,
+      "status": "prospective-design-gate",
+      "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+      "deps": [
+        "CORE-NEXT-VERTICAL-SLICE"
+      ]
     }
   ]
 }

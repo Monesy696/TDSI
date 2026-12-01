@@ -1560,6 +1560,15 @@
       "raw_sha256": "163cfe8c022a5c8bd3df5d1fd122263917c2606d39c32aec6e315611db94bfeb",
       "audit_sha256": "89ca1c483100f1fd5c446950009b4ae0c25fd15ea67185856b48edb6886a4c96",
       "judgment": "Append-only native streaming: 25 exact, 3 refusals each safe; boundaries emit 215 B before EOF, full buffer zero. Enforced 48 B carry cap; unsafe 26 wrong. Ordinary ICU ties."
+    },
+    {
+      "run": "CN-V0",
+      "freeze": "a03fa880c900adb40f8d83be4437eaa11d1cad85",
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "report": "architecture/CORE-NEXT/vertical/REPORT.md",
+      "raw_sha256": "a0c6624b2ebc581d7649d9e7bbc65b831673bc15b25dfe1296f723aa941b8679",
+      "audit_sha256": "234c2c73cbc5c269e9f4f780ad468767bbbe7a46f3dc1370890b978e018379bd",
+      "judgment": "Actual first architecture path: residue leads to sealed set-valued reverse contract; authentic reused old role via 512 held calls, exact581; typed scope, stale/revoke, forced wrong33, low cap and vacuous-support controls. Only one novel orientation; not open discovery or superiority."
     }
   ]
 }

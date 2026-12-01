@@ -1356,12 +1356,21 @@
     "next": "UCD-STREAM-MATCH-COMPOSITION: test the already certified output release capability on a downstream exact streaming-event contract with independently fixed normalized-position semantics and genuinely restarted earlier state. Preserve ordinary ICU incremental plus exact matcher, raw/normalized mismatch, absent late mark and unsupported carry negatives. At most one bounded path before pivot."
   },
   "core_next_architecture": {
-    "status": "candidate-design-registered-not-implemented",
+    "status": "runnable-vertical-slice-reviewed-engineering-only",
     "document": "architecture/CORE-NEXT/ARCHITECTURE.md",
     "source_core": "20a41b186436624f15dd3efcd7ca1306b70567e3",
     "user_basis": "2026-12-01 explicit request to redesign from the underlying architecture",
     "theory_change": false,
     "comparative_experiment": false,
-    "next": "CORE-NEXT-VERTICAL-SLICE: implement one minimal evidence-to-residual-to-proposal-to-scoped-call-to-independent-admission path under the candidate architecture. No target-name/program menu or external grader leakage. Validate actual dependency, revocation, shared cumulative cap and deterministic replay; then freeze one held comparison only if both methods genuinely have the same legal freedom."
+    "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+    "vertical": {
+      "run": "CN-V0",
+      "freeze": "a03fa880c900adb40f8d83be4437eaa11d1cad85",
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "report": "architecture/CORE-NEXT/vertical/REPORT.md",
+      "raw_sha256": "a0c6624b2ebc581d7649d9e7bbc65b831673bc15b25dfe1296f723aa941b8679",
+      "audit_sha256": "234c2c73cbc5c269e9f4f780ad468767bbbe7a46f3dc1370890b978e018379bd"
+    },
+    "prototype_executed": true
   }
 }
