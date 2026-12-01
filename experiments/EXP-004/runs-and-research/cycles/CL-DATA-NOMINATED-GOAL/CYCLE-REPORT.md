@@ -1,0 +1,23 @@
+# UCD-GOAL-P0: measured chunk failures nominate a new operator
+
+**Development gate, 2026-12-01 UTC.** PR #7 research only; source freeze f2a593dee84aa723e3626f014c7969a3a34450b8, main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93. Debian 13 x86_64, system CPython 3.13.5 / Unicode 15.1, native ICU 76.1 / Unicode 16.0. No user strings, paid resources, held policy run, or formal review. Node startup reserved too much address space during environment probe, so used the already-installed native ICU library before the published freeze without raising limits.
+
+A real independently published Unicode 15.1.0 normalization conformance file (Debian unicode-data) supplies 18,877 unique NFC equivalence groups. The whole public file is parsed to partition candidate rows. Only 96 deterministically selected multi-scalar groups expose outcomes in this run; no complete historical coverage or external blind sealing. Use distinct equivalence groups rather than different encodings of the same group when designing later scope.
+
+The actual primitive NFC-normalizes each of the two pieces. Its immediate reuse by simple append is falsified: **194/259** boundary splits differed from whole-source normalization. The observed disagreement rule emitted 172 cross-boundary composition nominations and 22 reorder nominations; 65 correct simple concatenations. Nominations span 88 composition and 9 reorder groups, overlapping groups allowed; these split rows are not independent samples or random Unicode. One literal development reorder redistributes a mark across the previous chunk's suffix without reducing length, unlike a real Jamo composition case. The candidate goal is an exact boundary repair/carry operator, not merely a better sort order or blindly redoing all past input. Goal choice came from these measured failures within an authored diagnostic space, not autonomous invention of Unicode normalization.
+
+All 259 full outputs match the original published rows (NFC column for both tested source/decomposition roles) and the independent native ICU 76 normalization process. The latter uses a different Unicode database version: it matches the scoped legacy rows tested here, but is not a license to transfer new assigned codepoints or cross-release certificates. Independent analysis reclassifies output differences without calling either normalizer.
+
+**Strong baseline constraint.** Native whole outputs for these 259 calls encode to 3,004 raw B/497 B compressed with a codec tag. The two-part outputs use 4,255 raw B/1,331 B compressed. At the frozen descriptive 768 B limit, merely sending the ordinary whole outputs already fits the entire sample; consuming more raw atomic outputs is not an advantage. At 192 B direct fits a prefix of 86 (prefix diagnostic, not coverage optimum); neither complete encoding fits. Native ICU JSON diagnostic traffic was 3,822 B. These are observed encodings and chosen cap illustrations, not a prospective matched policy result, and compressed batch access must stay available if the contract permits it.
+
+**Next falsifier.** Build an online source-order contract where a prefix is irreversibly emitted before the next chunk is revealed, and count actual live carry and emitted bytes, rather than compare against a deliberately weak concatenate method. Evaluate pre-registered allowed exact boundaries from a separate official family, forward claims behind an independent whole native normalizer, and include a genuinely late lower-combining-class witness and Hangul/non-Hangul contexts. Mature ordinary ICU incremental normalization and compact direct retained data are legal for both. If arbitrary nonstarter length overflows a fixed carry, safe explicit refusal must count; do not silently alter the stream to make it fit. Calibrate a binding constraint separately without reusing these examples, and stop if the ordinary strategy fully explains the proposed effect.
+
+Primary 84,414 raw bytes SHA-256 a9fb9d1e3530e6936c2228f5d73b4f1c539873e279129790a767e906fff41404; independent audit SHA-256 e570f3cb00f0b0536fd8b9b0ae669de21c07c649a2845e3489807660ff94c065. Detached outputs match byte-for-byte. Primary wall 0.28/0.02 trial/audit; detached 0.27/0.02. Source compressed file SHA d63045b8ece9bb9fda6cfefa03abd591692bc2ba7f6dc646ec9af25534f51cc2, unpacked 871238e37e3be0696ec2bd0891119a041b052da1a84485eda05a5438724b223e. Command from source freeze:
+```sh
+P=experiments/EXP-004/runs-and-research/cycles/CL-DATA-NOMINATED-GOAL
+export LC_ALL=C PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1
+ulimit -v 524288
+timeout 90s /usr/bin/python3 "$P/trial.py" > /tmp/ucd-goal.raw.json
+timeout 90s /usr/bin/python3 "$P/audit.py" /tmp/ucd-goal.raw.json > /tmp/ucd-goal.audit.json
+sha256sum /tmp/ucd-goal.raw.json /tmp/ucd-goal.audit.json
+```

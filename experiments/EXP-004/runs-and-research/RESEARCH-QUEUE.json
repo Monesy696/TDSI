@@ -1134,10 +1134,20 @@
     {
       "id": "CL-DATA-NOMINATED-GOAL",
       "priority": 1,
-      "status": "new-source-legality-preflight",
-      "next": "CL-DATA-NOMINATED-GOAL: choose next independent public native relational/measured corpus, not a repeated TZ quota. Use development-only mechanism calibrations to show that observations can generate a genuinely different executable target and an enforced common scarce option. Do not claim benefit from preset output groups or tighten a revealed budget. Preserve equal best exact/compressed ordinary route. Advance only if independently meaningful callable conditions and prospective fixed stop exist.",
+      "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+      "next": "UCD-ONLINE-IRREVERSIBLE-PREFIX: prospective proof/measurement of stateful normalization with actual prefix emission before late chunks. Use disjoint official equivalence groups, compile boundary carry using authorized observations, allow ordinary native ICU incremental/streaming. Freeze observable output fidelity, latency/retention and hard carry caps independently. Unknown/overflow refuses; late composition/reorder and normal healthy cases separately. Measure executed old/new capability and costs; no rerun for advantage and no file or role alteration just to help candidate.",
       "deps": [
         "TZ-COUPLED-HELD-ACQUISITION"
+      ],
+      "result": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md"
+    },
+    {
+      "id": "UCD-ONLINE-IRREVERSIBLE-PREFIX",
+      "priority": 1,
+      "status": "prospective-capability-pending",
+      "next": "UCD-ONLINE-IRREVERSIBLE-PREFIX: prospective proof/measurement of stateful normalization with actual prefix emission before late chunks. Use disjoint official equivalence groups, compile boundary carry using authorized observations, allow ordinary native ICU incremental/streaming. Freeze observable output fidelity, latency/retention and hard carry caps independently. Unknown/overflow refuses; late composition/reorder and normal healthy cases separately. Measure executed old/new capability and costs; no rerun for advantage and no file or role alteration just to help candidate.",
+      "deps": [
+        "CL-DATA-NOMINATED-GOAL"
       ]
     }
   ]

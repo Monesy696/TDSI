@@ -1126,6 +1126,13 @@
       "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
       "negative": "Compressed bulk fits all valid cases; no budget-limited extra completions. Ordinary exact ties costs and semantics; bypassed coverage injures 4 actual outputs.",
       "evidence": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md"
+    },
+    {
+      "id": "UCD-GOAL-P0-FALSIFIED-NFC-CHUNK-CLOSURE-NOMINATES-REPAIR",
+      "hypothesis": "Applying independently accepted atomic normalizations and seeing actual composed-output mismatches can nominate the next missing boundary operator.",
+      "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+      "negative": "Simple concatenation wrong in 194 splits; conventional exact bulk is cheaper to ship. Online bounded exactness or caller advantage untested.",
+      "evidence": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md"
     }
   ]
 }
