@@ -779,5 +779,16 @@
     "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
     "phase": "reviewed-fixed-nine-input-audit-closed",
     "next": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable."
+  },
+  "admitted_projection_selects_legal_witness": {
+    "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+    "report": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+    "phase": "reviewed-native-one-pilot-with-learned-projection-closed",
+    "scoped_contracts": 12,
+    "ordinary_scoped_contracts": 12,
+    "fixed_scoped_contracts": 6,
+    "nomap_scoped_contracts": 0,
+    "raw_sha256": "9a9292b85deb909614870166736a9cccfb8cf98c13180effdf4e18c66793ab96",
+    "next": "Find a genuinely new boundary: rival relation families with observationally identical marginals, where a legally available conditional witness can identify the family. Explicitly consider cost-matched ordinary modelling and selective renewal without relying on unverified guessed scope."
   }
 }

@@ -1021,6 +1021,22 @@
       ],
       "cost": "6610 application wire B including old and new; new TZif 2126 B; state 6230 B",
       "confirmed": false
+    },
+    {
+      "id": "ATTR-P01-VERSIONED-PATH-XOR",
+      "level": "E2",
+      "status": "scoped-development-ordinary-ties",
+      "origin": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+      "applicability": "Authored Git custom path-attribute scopes within supplied group-projection XOR family; actual runtime outputs pinned to version.",
+      "trace": [
+        "Old projection learned from four legal native receipts, then passed four separate calls before use",
+        "Projection selected a gate-eligible pilot; true receipt disambiguated polarity",
+        "Second reopened callable 96/96 scoped calls (12 instances); old retained, new revoked on actual row drift",
+        "Exact ordinary same evidence and same 96/96"
+      ],
+      "cost": "4 old + 1 pilot per admitted trajectory; 1,788 native stdout B / 17,160 broker IPC B summed across 12 indexed trajectories, separate counters",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

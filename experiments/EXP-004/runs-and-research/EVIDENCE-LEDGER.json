@@ -1182,6 +1182,14 @@
       "freeze": "8d659691351d57fe24e28c70b58cf0ff562ce940",
       "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
       "raw_sha256": "db103f0b1fbc1167a2d884ce7b7f3bb9291764ef9e721d0bbbe8ae5af98157b7"
+    },
+    {
+      "run": "ATTR-P01",
+      "status": "reviewed-native-scoped-legal-evidence-development",
+      "judgment": "12/12 indexed and exact ordinary, 6/12 fixed, 0/12 without old map or with obsolete receipt. Actual one-group drift, conservative refusal, no new grammar claim.",
+      "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+      "report": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "raw_sha256": "9a9292b85deb909614870166736a9cccfb8cf98c13180effdf4e18c66793ab96"
     }
   ]
 }

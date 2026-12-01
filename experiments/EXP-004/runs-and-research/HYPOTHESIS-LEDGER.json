@@ -846,6 +846,13 @@
       "status": "candidate-not-yet-run",
       "evidence": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
       "negative": "Audited results assume rule/utility structures or fail when structure is not identifiable. No new transfer claim from this audit."
+    },
+    {
+      "id": "ATTR-P01-PRIOR-PROJECTION-GATES-PILOT",
+      "hypothesis": "An admitted old projection can change choice of legitimate diagnostic and yield a callable new scoped dependency under a one-observation cap.",
+      "status": "supported-fixed-xor-family-ordinary-ties",
+      "evidence": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "negative": "One read cannot identify without admitted map; unknown epoch refuses even unchanged coordinates. Expected marginal cost cannot be inferred from check counts."
     }
   ]
 }
