@@ -979,6 +979,13 @@
       "status": "freeze-gate-failed-all-complete",
       "negative": "14 complete official schedules, zero transitions, no model or new learning contract. Do not widen until a separate non-cherry-picked scientific design requires it.",
       "evidence": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md"
+    },
+    {
+      "id": "GATE-P01-PREREAD-VERIFICATION-PRESERVES-USABLE-BUDGET",
+      "hypothesis": "Independent scope check before downstream paid release prevents actual wrong-scope spend, preserving qualified new contract in a limited budget.",
+      "status": "supported-controlled-real-receipts-ordinary-equivalent",
+      "negative": "After-spend detects mismatch but no fallback; identical payload checksum passes numbers with incorrect scope; early need higher actual bytes and exact ordinary ties.",
+      "evidence": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md"
     }
   ]
 }

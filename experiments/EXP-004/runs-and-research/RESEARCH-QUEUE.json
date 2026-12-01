@@ -900,11 +900,21 @@
     },
     {
       "id": "CAUSAL-INDEPENDENT-PREUSE-GATE",
-      "status": "candidate-causal-discriminator",
+      "status": "reviewed-controlled-real-preuse-gate",
       "priority": 1,
-      "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability.",
+      "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim.",
       "deps": [
         "LINEAGE-CLAIM-AND-COST-AUDIT"
+      ],
+      "result": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-VERSION-BOUND-PROOF-RESERVATION",
+      "status": "candidate-causal-mechanism",
+      "priority": 1,
+      "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim.",
+      "deps": [
+        "CAUSAL-INDEPENDENT-PREUSE-GATE"
       ]
     }
   ]

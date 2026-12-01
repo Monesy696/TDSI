@@ -1005,5 +1005,16 @@
     "status": "12-byte-identical-independent-scorer-replays-not-external-confirmation",
     "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2",
     "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability."
+  },
+  "causal_preuse_gate": {
+    "freeze": "fd57e05d0524511d8e779686f0d7417d057c0fd2",
+    "report": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md",
+    "status": "reviewed-native-preuse-causal-fallback-ordinary-equivalent",
+    "raw_sha256": "e600865e5ca6ffdb52bfe46e013874e9a80b530904fc5ed4b978a2442744347d",
+    "remedied_scopes": 6,
+    "early_exact": 24,
+    "late_refused": 24,
+    "hash_scope_wrong": 8,
+    "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim."
   }
 }

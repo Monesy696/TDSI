@@ -1342,6 +1342,14 @@
       "freeze": "2ff09015e0d8f9face756942697c61b683d7538d",
       "report": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md",
       "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2"
+    },
+    {
+      "run": "GATE-P01",
+      "status": "reviewed-causal-verification-timing-under-engineered-credit",
+      "judgment": "Six controlled remedies verified 24 exact vs after-spend refuses, all 8 fallback-less refused correctly, hash-only eight wrong scope, ordinary early ties with lower subprocess cost.",
+      "freeze": "fd57e05d0524511d8e779686f0d7417d057c0fd2",
+      "report": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md",
+      "raw_sha256": "e600865e5ca6ffdb52bfe46e013874e9a80b530904fc5ed4b978a2442744347d"
     }
   ]
 }

@@ -325,3 +325,5 @@
 - **RUST-P01**: [independent actual dated manifest check](cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md). 14 checksummed complete daily snapshots, no transition and no fitting. Stops source hunt and pivots to evidence audit.
 
 - **LINEAGE-P01**: [12 exact isolated scorer replays and scope audit](cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md). Same frozen trial sources and raw outputs, one earlier documented audit-only fix. Distinguish verified growth from renewal, blocked cohorts and absence of ordinary-method advantage.
+
+- **GATE-P01**: [independent gate before paid native ZIP](cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md). Six mixed-scope fallbacks yield 24 exact vs after-spend refuses under fixed cap. Exact ordinary ties; byte counts higher in successful early path.
