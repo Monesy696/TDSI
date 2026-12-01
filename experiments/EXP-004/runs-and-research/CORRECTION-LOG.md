@@ -60,3 +60,5 @@ Preserved online bootstrap DNS and first offline host Java-property errors. Fixe
 - **UNI-P01**: first audit failed before composition because combinations arity was missing. Preserved the stderr; corrected parser only, same frozen native inputs and raw outcomes, then independently recomputed.
 
 - STREAM-P01: [frozen negative run](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md). Reused length-5 internal membership cap blocks both mature opaque learners even with 438/440 native credits left. No result overwritten and not a measurement error. One new preregistered configuration correction with frozen new cohort is queued.
+
+- STREAM-P02: [single corrective test](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md) makes the hard depth configurable, exposes otherwise invisible blocked words, retains all P01 failures and the physically common budget. Both methods pass only with corrected limit. No continued tuning.

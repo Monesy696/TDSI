@@ -305,3 +305,5 @@
 - **PROOF-P01**: [conditional native conformance](cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md). Standard W used 90 actual native verification calls vs 728 exhaustive, both 2187/2187. Blind stale bound one wrong, version-guarded refuses. Source and build proof costs separate; no new capability yet.
 
 - **STREAM-P01**: [real recheck savings funded a separate native family](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md). Suffix and ordinary prefix spent 200/198 actual decoder calls, but hit the same distinct input horizon before qualification. All retained old 2187 and zero misanswers; stateful sourced standard passes 243 without acquisition.
+
+- **STREAM-P02**: [registered horizon correction](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md). Both opaque ordinary learners retain 2,187 old and qualify one new callable on 729 sealed cases at same cap, real new counts 254/272. Old depth refuses and standards prior solves without acquisitions. This correction closes the local line.

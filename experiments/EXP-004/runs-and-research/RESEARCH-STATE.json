@@ -889,5 +889,17 @@
     "learned_new": 0,
     "reason": "derived-horizon",
     "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign."
+  },
+  "stream_horizon_correction": {
+    "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+    "raw_sha256": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903",
+    "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
+    "status": "reviewed-corrective-contract-ordinary-parity-closed",
+    "old_exact": 2187,
+    "new_exact": 729,
+    "native_sfx": 344,
+    "native_ordinary": 362,
+    "new_learned_contract": 1,
+    "next": "Do not retune the streaming horizon. Test a native cross-operator emission bridge under a real layer policy change, e.g. UTF-8 vs UTF-8-SIG BOM semantics feeding strict CSV. Reuse old callable(s) only on valid domain, distinguish opaque evidence from source-informed program, require hard stale/refusal and separately frozen end-to-end native outcome."
   }
 }

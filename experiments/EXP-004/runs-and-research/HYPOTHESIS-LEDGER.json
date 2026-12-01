@@ -916,6 +916,13 @@
       "status": "purchase-supported-growth-not-supported",
       "negative": "Both opaque learners exhaust a separate derived horizon rather than their credits, so all new cases refuse. Standards-informed arm solves without observations.",
       "evidence": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md"
+    },
+    {
+      "id": "STREAM-P02-SAME-CAP-HORIZON-RECOVERY",
+      "hypothesis": "Removing the separate, undersized observation-table depth limit can let real reinvestment fund one additional callable without old loss under identical actual native-read cap.",
+      "status": "supported-within-small-family-ordinary-matches-outcome",
+      "negative": "Both unchanged depth-5 arms refuse; standard with given spec needs zero new reads; no unique algorithm, cumulative speed, or out-of-family claim.",
+      "evidence": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md"
     }
   ]
 }

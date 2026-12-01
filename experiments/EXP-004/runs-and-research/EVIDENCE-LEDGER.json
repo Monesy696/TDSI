@@ -1262,6 +1262,14 @@
       "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
       "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md",
       "raw_sha256": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1"
+    },
+    {
+      "run": "STREAM-P02",
+      "status": "reviewed-controlled-same-budget-native-contract-addition",
+      "judgment": "Actual suffix 90+254, ordinary prefix 90+272; both learn five states, preserve 2187 and independently pass 729. Same-family depth-5 controls refuse with cash left, full stalls by actual budget. Standards prior solves with zero new observations.",
+      "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+      "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
+      "raw_sha256": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903"
     }
   ]
 }
