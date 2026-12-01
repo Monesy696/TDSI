@@ -1,0 +1,21 @@
+fatal: path 'experiments/EXP-004/runs-and-research/cycles/CL-DELAYED-EVIDENCE/d2_audit.py' exists on disk, but not in 'b22f8ff2f38f811c15e0abfb41c0d04bf1081cfb'
+Traceback (most recent call last):
+  File "experiments/EXP-004/runs-and-research/cycles/CL-EVIDENCE-FRONTIER-AUDIT/frontier.py", line 124, in <module>
+    print(json.dumps(audit_main(),sort_keys=True,separators=(",",":")))
+                     ~~~~~~~~~~^^
+  File "experiments/EXP-004/runs-and-research/cycles/CL-EVIDENCE-FRONTIER-AUDIT/frontier.py", line 60, in audit_main
+    ids=source_match(p,freeze,files)
+  File "experiments/EXP-004/runs-and-research/cycles/CL-EVIDENCE-FRONTIER-AUDIT/frontier.py", line 48, in source_match
+    ref=subprocess.check_output(["git","show",sha+":"+p.relative_to(top).as_posix()],cwd=root)
+  File "/usr/lib/python3.13/subprocess.py", line 472, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['git', 'show', 'b22f8ff2f38f811c15e0abfb41c0d04bf1081cfb:experiments/EXP-004/runs-and-research/cycles/CL-DELAYED-EVIDENCE/d2_audit.py']' returned non-zero exit status 128.
+real 0.55
+user 0.48
+sys 0.06

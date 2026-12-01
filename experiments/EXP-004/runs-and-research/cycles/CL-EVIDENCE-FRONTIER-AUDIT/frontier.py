@@ -57,14 +57,20 @@ def audit_main():
             args=("primary.json","replay.json","audit.json")
             if tag=="D1-R1":args+=("regression.json",)
             a,hs=load_data(p/d,manifest,args)
-            ids=source_match(p,freeze,files)
+            if tag=="D2":
+                ids=source_match(p,freeze,("d2_graph.py","d2_terminal.py","d2_lab.py"))
+                later="234fc153a8a06f61dcb4f9f9a630a3330534a0c5"
+                ids.update(source_match(p,later,("d2_audit.py",)))
+            else:
+                ids=source_match(p,freeze,files)
             for k in ("primary.json","replay.json"):(t/k).write_bytes(a[k])
             extra=[str(C/"CL-SHARED-OBSERVATION")] if tag=="D1-R1" else []
             calc=subprocess.check_output([sys.executable,str(p/files[0]),str(t/"primary.json"),
                                           str(t/"replay.json"),*extra],timeout=60)
             assert json.loads(calc)==json.loads(a["audit.json"]),tag
             repro[tag]=dict(hashes=hs,sha=freeze,auditor_sha256=ids,raw_length=len(a["primary.json"]),
-                            independently_run_published_auditor=True,exact_bytes=calc==a["audit.json"])
+                            independently_run_published_auditor=True,
+                            auditor_first_result_commit=later if tag=="D2" else None,exact_bytes=calc==a["audit.json"])
             raw[tag]=json.loads(a["primary.json"])
             evals[tag]=json.loads(calc)
     origin,hashes=load_data(LAB/"d1-diagnostic-original","SHA256SUMS",("primary.json","replay.json","audit.json"))
