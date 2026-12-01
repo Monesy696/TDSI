@@ -933,10 +933,20 @@
     {
       "id": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER",
       "priority": 1,
-      "status": "candidate-physical-budget-mechanism",
-      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
+      "status": "reviewed-native-byte-cap-resident-contract",
+      "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence.",
       "deps": [
         "RELATION-DISAGREEMENT-VS-CONSENSUS"
+      ],
+      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DURABLE-RESTORE-COST-BOUNDARY",
+      "status": "candidate-causal-restore",
+      "priority": 1,
+      "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence.",
+      "deps": [
+        "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER"
       ]
     }
   ]

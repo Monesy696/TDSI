@@ -1249,6 +1249,22 @@
       ],
       "cost": "144 native per complete arm, 1993/2188 serialized receipts, scoped exact; prior donor not free",
       "confirmed": false
+    },
+    {
+      "id": "BYTE-P01-NATIVE-TYPED-ARRAY-VALIDATION",
+      "level": "E2",
+      "status": "new-controlled-native-learned-contract-ordinary-equivalent",
+      "origin": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
+      "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
+      "applicability": "Native Draft2020-12 uniqueness and min-items within supplied finite typed grammar and two authored versions; old still resident; not arbitrary schema induction.",
+      "trace": [
+        "Cumulative producer and publication paid native reads",
+        "Same exact approved old JSON object validator stays; saved second representation delivery",
+        "Four native observations select typed recursive equality and a minimum; native terminal checks eight in each scope",
+        "Ordinary ties, direct schema cheaper, full rerun stalls"
+      ],
+      "cost": "1756/1757 physical boundary B incl. 1665 common; 91/92 evidence; 48 B direct",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

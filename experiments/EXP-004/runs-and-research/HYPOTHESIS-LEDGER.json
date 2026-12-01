@@ -1007,6 +1007,13 @@
       "status": "not-supported-choices-differ-yield-equal",
       "negative": "11 exclusive candidates per policy did not yield any admitted goal. Same shared stem and two API roles succeed in both and ordinary.",
       "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md"
+    },
+    {
+      "id": "BYTE-P01-VALIDATED-REUSE-ENABLES-PHYSICAL-BYTE-REINVESTMENT",
+      "hypothesis": "Accounting for producer and publication bytes still allows actual old validator reuse to fund a distinct callable acquisition under a shared capped trajectory.",
+      "status": "supported-resident-controlled-ordinary-equivalent",
+      "negative": "Full re-read denies final observation; unusually small native direct source cheaper than either learner; no disk restore measured.",
+      "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md"
     }
   ]
 }

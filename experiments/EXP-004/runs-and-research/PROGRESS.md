@@ -333,3 +333,5 @@
 - **QID-P01**: [actual question-nomination null](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md). 280 candidate relations from prior learned scalar tables, actual paid 144 per arm, no two-valid-profile reversal. Invalid vs unequal deliberately kept separate.
 
 - **QID-P02**: [disjoint next-cohort rank comparison](cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md). 11 of 12 choices differ; only the shared stem yields 2 verified profile contrasts/8 exact frames. Both ranks and ordinary exact tie; no further tuning.
+
+- **BYTE-P01**: [actual native capacity growth under byte ledger](cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md). 2,181 cap incl. producer/revalidation; 91/92 bytes of native evidence buy each new learned validator, 8/8 and old kept. Withheld or late re-read blocks; ordinary ties, direct 48 B cheaper.

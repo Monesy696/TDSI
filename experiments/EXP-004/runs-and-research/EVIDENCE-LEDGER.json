@@ -1374,6 +1374,14 @@
       "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
       "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
       "raw_sha256": "c924ac1d0426593581611e60903857fab86c87e1af30adc021fb5dfb259bf1c9"
+    },
+    {
+      "run": "BYTE-P01",
+      "status": "reviewed-native-separate-learned-validator-on-physical-boundary",
+      "judgment": "2181 cumulative cap incl. 1665 common, actual 91/92 new vs full reaches 63/64 and refuses. Both keep six old and retained/new eight each. Ordinary ties; direct native 48 best.",
+      "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
+      "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
+      "raw_sha256": "2975ad0478de3ce373bcc1ae62c44088a50a5950873ec82cffd010880a99dd21"
     }
   ]
 }
