@@ -395,3 +395,6 @@
 
 ## UCD-GOAL-P0
 [公有 Unicode 规范数据自动提出边界目标](cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md)。259 个拆分实测中 194 个两段分别正确但直接拼接错误，自动提名 172 个跨边界合成、22 个重排，独立 ICU 对整体全同意。普通整批回执反而更小。下一轮检验受限、有晚到内容的实际流式输出，不夸大为已获得能力。
+
+## UCD-ONLINE-P1
+[提前、不可改写的流输出实测](cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md)。保存边界和普通 ICU 均 25 正确、3 拒答；两臂在 EOF 前实际提交 215 B，纯缓存等到末尾，逐块直接输出错 26 次。48 B 确实卡住长尾，安全臂尝试 53 B 后拒绝。

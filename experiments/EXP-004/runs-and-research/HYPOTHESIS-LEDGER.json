@@ -1133,6 +1133,13 @@
       "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
       "negative": "Simple concatenation wrong in 194 splits; conventional exact bulk is cheaper to ship. Online bounded exactness or caller advantage untested.",
       "evidence": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md"
+    },
+    {
+      "id": "UCD-ONLINE-P1-VERIFIED-PREFIX-REDUCES-CARRY",
+      "hypothesis": "Scope-bound boundary facts can produce useful exact early output and refuse a too-large uncertain suffix.",
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "negative": "Native ICU boundary plus append matches; greedy chunk output wrong 26; attempted 53 B does not fit modeled 48 B.",
+      "evidence": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md"
     }
   ]
 }

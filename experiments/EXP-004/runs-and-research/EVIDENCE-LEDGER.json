@@ -1551,6 +1551,15 @@
       "raw_sha256": "a9fb9d1e3530e6936c2228f5d73b4f1c539873e279129790a767e906fff41404",
       "audit_sha256": "e570f3cb00f0b0536fd8b9b0ae669de21c07c649a2845e3489807660ff94c065",
       "judgment": "259 official NFC split diagnostics; 194 nominations from measured actual append failures (172 composition/22 permutation), all vs independent ICU exact. Complete ordinary batch much smaller. No held policy run or autonomous capability claim."
+    },
+    {
+      "run": "UCD-ONLINE-P1",
+      "freeze": "fc1b2136519359fdf1a9a4fe3f502b4d34438c02",
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "report": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md",
+      "raw_sha256": "163cfe8c022a5c8bd3df5d1fd122263917c2606d39c32aec6e315611db94bfeb",
+      "audit_sha256": "89ca1c483100f1fd5c446950009b4ae0c25fd15ea67185856b48edb6886a4c96",
+      "judgment": "Append-only native streaming: 25 exact, 3 refusals each safe; boundaries emit 215 B before EOF, full buffer zero. Enforced 48 B carry cap; unsafe 26 wrong. Ordinary ICU ties."
     }
   ]
 }
