@@ -665,6 +665,16 @@
       "replay_native_calls": 16,
       "cli_parity": "not_run",
       "next": "One distinct exact CLI project-compile point test using a local authored metadata-only report mojo and pinned JARs, otherwise keep reported scope at embedded Resolver. No resampling."
+    },
+    "p03": {
+      "freeze": "60a0ef50ec13752170e4aef9c47e6ee958d875a0",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "phase": "reviewed-official-offline-cli-compile-parity-line-closed",
+      "raw_sha256": "83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455",
+      "parity": 12,
+      "primary_cli_calls": 12,
+      "replay_cli_calls": 12,
+      "next": "Move to cross-context proof benefit or different negotiated license signal. Do not seek positives by re-running Maven diagnosis."
     }
   }
 }

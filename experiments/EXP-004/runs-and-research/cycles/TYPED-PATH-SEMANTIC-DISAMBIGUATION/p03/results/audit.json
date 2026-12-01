@@ -1,0 +1,66 @@
+{
+  "found": [
+    [
+      0,
+      "forward",
+      true
+    ],
+    [
+      0,
+      "reverse",
+      true
+    ],
+    [
+      1,
+      "forward",
+      true
+    ],
+    [
+      1,
+      "reverse",
+      false
+    ],
+    [
+      2,
+      "forward",
+      false
+    ],
+    [
+      2,
+      "reverse",
+      true
+    ],
+    [
+      3,
+      "forward",
+      false
+    ],
+    [
+      3,
+      "reverse",
+      false
+    ],
+    [
+      4,
+      "forward",
+      true
+    ],
+    [
+      5,
+      "forward",
+      false
+    ],
+    [
+      6,
+      "forward",
+      true
+    ],
+    [
+      7,
+      "forward",
+      false
+    ]
+  ],
+  "manifest_bytes": 2133812,
+  "parity": 12
+}

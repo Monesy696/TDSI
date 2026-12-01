@@ -663,10 +663,16 @@
     },
     {
       "id": "TYPED-PATH-SEMANTIC-DISAMBIGUATION",
-      "status": "reviewed-embedded-order-effect-cli-parity-open",
+      "status": "reviewed-native-cli-parity-closed",
       "priority": 1,
-      "next": "CLI context check only if reproducible without further external authorization; standalone route cannot certify joint presence.",
-      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md"
+      "next": "Original P01 failed remains; no more same mechanism repetitions.",
+      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md"
+    },
+    {
+      "id": "CONTEXT-INDEXED-PROOF-REINVESTMENT",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Test indirect evidence renewal where context-aware contracts steer a real new probe or block unsafe transfer; equal policy-aware ordinary, context changes only, independent external tasks held out."
     }
   ]
 }

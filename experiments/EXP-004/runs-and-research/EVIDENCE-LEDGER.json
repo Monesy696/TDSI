@@ -1110,6 +1110,14 @@
       "freeze": "735210a1f51219ccb13682388663dd3c135b3f4d",
       "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
       "raw_sha256": "77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f"
+    },
+    {
+      "run": "MAVEN-P03",
+      "status": "reviewed-stock-cli-compile-artifacts-12-parity-cases",
+      "judgment": "12/12 contexts match native collect on actual checksum-pinned artifacts; full detached CLI replay; no ability promotion.",
+      "freeze": "60a0ef50ec13752170e4aef9c47e6ee958d875a0",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "raw_sha256": "83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455"
     }
   ]
 }

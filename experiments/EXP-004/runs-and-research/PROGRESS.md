@@ -259,3 +259,6 @@
 
 ## MAVEN-P02：声明顺序的因果干预
 [成对实跑与复算](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md)。同样两个真实包路径，仅交换声明顺序，两个单边排除条件的结果都翻转；无排除、双排除及四个单路控制不变。官方嵌入式 Resolver 精确版本范围内成立，标准命令行与运行时尚未验；不改之前失败判定。
+
+## MAVEN-P03：真实 Maven CLI 编译依赖复验
+[实跑与复算](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md)。实际离线 Maven 3.9.11，通过只读观测插件读取 Maven 已解析的 compile JAR，12/12对上原生收集；交换顺序同样使两个单边排除结果翻转，核对下载原始 JAR 哈希。P01 失败仍保留，不推演到其他版本或运行时。关闭同构复跑。

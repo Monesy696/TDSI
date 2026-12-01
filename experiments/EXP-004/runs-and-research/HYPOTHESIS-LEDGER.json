@@ -783,6 +783,13 @@
       "status": "supported-native-embedded-precise-scope",
       "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
       "negative": "Runtime or ordinary CLI plugin unverified; P01 rejected remains."
+    },
+    {
+      "id": "MAVEN-P03-NATIVE-TO-CLI-PARITY",
+      "hypothesis": "Same tested order/exclusion contexts select the same concrete compile artifact under actual offline Maven CLI and embedded native Resolver.",
+      "status": "supported-at-pinned-release-no-learning-effect",
+      "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "negative": "Does not establish other versions, runtime or artifact safety; P01 scope transfer still failed."
     }
   ]
 }
