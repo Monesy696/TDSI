@@ -742,5 +742,25 @@
     "old": 5,
     "wire": 6610,
     "next": "Seek a binding liquidity/observation menu change in delayed evidence with genuinely competing real choice, not another zone."
+  },
+  "unequal_value_delayed_external_observation": {
+    "freeze": "e638e7af1ecc0d5cb9c26553fef78e4d541d9827",
+    "report": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+    "phase": "reviewed-two-event-real-byte-timing-known-policy-closed",
+    "raw_sha256": "99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311",
+    "threshold": "1/3",
+    "policy_means": [
+      2,
+      3.25
+    ],
+    "density_means": [
+      2,
+      2
+    ],
+    "limits": [
+      27670,
+      86469
+    ],
+    "next": "Investigate a context with an actionable mid-phase evidence observation and nontrivial multi-item feasible purchase subsets; protect ordinary exact comparisons and human-independent tasks."
   }
 }

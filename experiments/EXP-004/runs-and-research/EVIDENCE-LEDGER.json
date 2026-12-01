@@ -1158,6 +1158,14 @@
       "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
       "report": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
       "raw_sha256": "95c7eb504c8a83aec27a9eac1a0134b9629ddf1c04292cbbc527f5f46c94a664"
+    },
+    {
+      "run": "USGS-P01",
+      "status": "reviewed-real-archive-cost-authored-declared-reveal",
+      "judgment": "2 and 3.25 mean across paired regimes; exact ordinary same, cheap density stuck at 2, expired proof leaves zero, independent parsing.",
+      "freeze": "e638e7af1ecc0d5cb9c26553fef78e4d541d9827",
+      "report": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311"
     }
   ]
 }

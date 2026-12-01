@@ -705,9 +705,16 @@
     },
     {
       "id": "UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION",
+      "status": "reviewed-native-source-real-price-authored-timing-closed",
+      "priority": 1,
+      "next": "No more repeats of same two-strategy threshold.",
+      "result": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Find real versioned evidence with opportunity cost across several scopes and independently assessed downstream behaviors. Use exact ordinary under matched cost and genuine binding menu; no forced positives."
+      "next": "Use a genuinely actionable mid-stage signal, fixed feasible multiple combinations, partial evidence alternative and exact standard conditional planner. Show positive and negative controls plus old retention without treating timestamps as receipt availability."
     }
   ]
 }

@@ -1,0 +1,184 @@
+{
+  "hua": {
+    "arms": {
+      "1/density": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 12580,
+        "runs": 4,
+        "value": 8,
+        "wire": 11828
+      },
+      "1/exact": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 12580,
+        "runs": 4,
+        "value": 8,
+        "wire": 11828
+      },
+      "1/typed": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 12580,
+        "runs": 4,
+        "value": 8,
+        "wire": 11828
+      },
+      "1/wait": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 110680,
+        "runs": 4,
+        "value": 7,
+        "wire": 101924
+      },
+      "3/density": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 12580,
+        "runs": 4,
+        "value": 8,
+        "wire": 11828
+      },
+      "3/exact": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 110680,
+        "runs": 4,
+        "value": 13,
+        "wire": 101924
+      },
+      "3/typed": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 110680,
+        "runs": 4,
+        "value": 13,
+        "wire": 101924
+      },
+      "3/typed-control": {
+        "paths": {
+          "contour": 1
+        },
+        "raw": 27670,
+        "runs": 1,
+        "value": 0,
+        "wire": 25486
+      },
+      "3/wait": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 110680,
+        "runs": 4,
+        "value": 13,
+        "wire": 101924
+      }
+    },
+    "limit": 27670,
+    "old_cost": {
+      "n": 1438,
+      "sha": "f4a6a5cffc3e2d54a2efcdde69db91e251188598ee6aad69b3a929874a84c4cb",
+      "wire": 1359
+    }
+  },
+  "ridge": {
+    "arms": {
+      "1/density": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 9992,
+        "runs": 4,
+        "value": 8,
+        "wire": 9428
+      },
+      "1/exact": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 9992,
+        "runs": 4,
+        "value": 8,
+        "wire": 9428
+      },
+      "1/typed": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 9992,
+        "runs": 4,
+        "value": 8,
+        "wire": 9428
+      },
+      "1/wait": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 345876,
+        "runs": 4,
+        "value": 7,
+        "wire": 319256
+      },
+      "3/density": {
+        "paths": {
+          "pager": 4
+        },
+        "raw": 9992,
+        "runs": 4,
+        "value": 8,
+        "wire": 9428
+      },
+      "3/exact": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 345876,
+        "runs": 4,
+        "value": 13,
+        "wire": 319256
+      },
+      "3/typed": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 345876,
+        "runs": 4,
+        "value": 13,
+        "wire": 319256
+      },
+      "3/typed-control": {
+        "paths": {
+          "contour": 1
+        },
+        "raw": 86469,
+        "runs": 1,
+        "value": 0,
+        "wire": 79817
+      },
+      "3/wait": {
+        "paths": {
+          "contour": 4
+        },
+        "raw": 345876,
+        "runs": 4,
+        "value": 13,
+        "wire": 319256
+      }
+    },
+    "limit": 86469,
+    "old_cost": {
+      "n": 1425,
+      "sha": "d2642b70060d917f75a582990ccf436fdfe1c08170a7aa34d004e70d3b66f181",
+      "wire": 1348
+    }
+  }
+}

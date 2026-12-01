@@ -825,6 +825,13 @@
       "status": "supported-in-authored-order-and-real-source-ordinary-ties",
       "evidence": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
       "negative": "Catalog alone, stale or no wake all deny; blind historical surrogate wrong 30 out of 72."
+    },
+    {
+      "id": "USGS-P01-UNIT-VALUE-VS-TOTAL-UNDER-EXPIRY",
+      "hypothesis": "An indivisible late contract can overturn cheap-first priority when early acquisition excludes it and expected total utility grows.",
+      "status": "supported-fixed-utility-window-ordinary-exact-ties",
+      "evidence": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+      "negative": "Density loses high branch, always wait loses low, stale paid denied, no claim of real source order."
     }
   ]
 }
