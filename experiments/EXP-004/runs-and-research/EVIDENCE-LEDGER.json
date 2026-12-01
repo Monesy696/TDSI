@@ -1326,6 +1326,14 @@
       "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
       "report": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md",
       "raw_sha256": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966"
+    },
+    {
+      "run": "RUST-P01",
+      "status": "reviewed-native-dated-snapshot-verification-not-fit",
+      "judgment": "28 metadata GETs, 14 official complete dates with matching exact sidecars and receipts, no availability switches and no predictive comparison.",
+      "freeze": "1af3ecf6dfcda423b029cdfca961eed50c777087",
+      "report": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md",
+      "raw_sha256": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce"
     }
   ]
 }

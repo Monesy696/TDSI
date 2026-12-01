@@ -972,6 +972,13 @@
       "status": "frozen-gate-failed-not-fit",
       "negative": "Train timely/late 6/17 and held 6/1; observed shift without causal claim. Heterogeneous current-yank/survivor bias; cannot infer historical availability.",
       "evidence": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md"
+    },
+    {
+      "id": "RUST-P01-ACTUAL-DATED-COMPONENT-COAVAILABILITY",
+      "hypothesis": "Two fixed native dated blocks may exhibit enough bidirectional complete/incomplete transitions to support a causal timing comparison.",
+      "status": "freeze-gate-failed-all-complete",
+      "negative": "14 complete official schedules, zero transitions, no model or new learning contract. Do not widen until a separate non-cherry-picked scientific design requires it.",
+      "evidence": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md"
     }
   ]
 }
