@@ -972,22 +972,32 @@
     },
     {
       "id": "NATIVE-TYPED-FORK-COMPOSITION",
-      "status": "reviewed-typed-local-fusion-natively-executed-ordinary-parity",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
       "priority": 1,
-      "next": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE: newly authorized port actually changes component identity, common orientation survives. Preflight neutral candidate making two different native mappings aliased; frozen equal information and real physical byte limits compare useful discriminating query from old typed representation, ordinary same-information exact and first-match; preserve old and measure wrong and refuse and actual receipts. Close if not truly substantive.",
+      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
       "deps": [
         "NATIVE-COORDINATE-PROFILE-ALIAS",
         "COMPLEMENTARY-FORK-EVIDENCE"
       ],
-      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md"
+      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
     },
     {
       "id": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE",
-      "status": "preflight-pending",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
       "priority": 1,
-      "next": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE: newly authorized port actually changes component identity, common orientation survives. Preflight neutral candidate making two different native mappings aliased; frozen equal information and real physical byte limits compare useful discriminating query from old typed representation, ordinary same-information exact and first-match; preserve old and measure wrong and refuse and actual receipts. Close if not truly substantive.",
+      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
       "deps": [
         "NATIVE-TYPED-FORK-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-REPRESENTATION-EXTREME-DIRECTION",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
+      "deps": [
+        "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE"
       ]
     }
   ]

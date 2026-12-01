@@ -1042,6 +1042,13 @@
       "status": "supported-bounded-native-ordinary-equivalent",
       "negative": "Native untyped 422 fails four, 420 exact. Exact central ties, no extra pipe overhead. Unauthorized stale outputs can still have identical hashes.",
       "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "FUSION-P02-BOUND-CHOOSES-DEMONSTRABLY-DISTINGUISHING-NATIVE-EVIDENCE",
+      "hypothesis": "A retained qualified contract can direct choice of a genuinely identifying observation after a native component changes, without losing the old callable.",
+      "status": "supported-under-engineered-byte-cap-ordinary-exact-ties",
+      "negative": "Bijection preserves partitions; strongest ordinary does not need to rotate to select. Cheap-first times out by budget, stale prediction wrong on both changed scopes.",
+      "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
     }
   ]
 }

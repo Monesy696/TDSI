@@ -1414,6 +1414,14 @@
       "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
       "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
       "raw_sha256": "472034d3a793246221262410a96ecf317fb46124c7cec8da0cf52377b8d0208f"
+    },
+    {
+      "run": "FUSION-P02",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
+      "judgment": "Four real authored FFmpeg worlds, active + ordinary exact each old 4+4 and new 4/4, costs 288+120/84, cheap-first pays nonidentifying frame then quote denies, blind old wrong 4/4 on each changed scope.",
+      "freeze": "88de75a15a0e1f1646f002d431a9a579f90845fe",
+      "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "ae2e440c8b8c369aaa4bf0922d8a2b8e5ce673182778b56ce6de31a152d01382"
     }
   ]
 }
