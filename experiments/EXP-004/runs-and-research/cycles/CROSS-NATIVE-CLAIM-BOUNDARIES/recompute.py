@@ -75,7 +75,10 @@ def mav1(x):
 def mav2(x):
     out={}
     for r in x['rows']:
-        out.setdefault(r['case'],{})[r['order']]=native_tree(r['tree'])
+        fields=[s.split("|") for s in r["tree"]]
+        present=any(f[2:]==["org.apache.httpcomponents","httpcore","jar","compile","4.4.16"] for f in fields)
+        assert present==r["present"]
+        out.setdefault(r["case"],{})[r["order"]]=present
     return out
 
 def mav3(x):
