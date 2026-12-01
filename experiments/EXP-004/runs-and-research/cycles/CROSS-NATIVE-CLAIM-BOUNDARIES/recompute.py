@@ -11,7 +11,7 @@ INPUT = {
     'mav1': ('TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01','0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca'),
     'mav2': ('TYPED-PATH-SEMANTIC-DISAMBIGUATION/p02','77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f'),
     'mav3': ('TYPED-PATH-SEMANTIC-DISAMBIGUATION/p03','83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455'),
-    'usgs1': ('UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/p01','99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4bb134311'),
+    'usgs1': ('UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/p01','99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311'),
     'usgs2': ('POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/p01','09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420'),
 }
 def tally(a,b):
@@ -118,7 +118,7 @@ def main():
     report={}
     for name,(path,digest) in INPUT.items():
         raw=lzma.decompress(base64.b64decode((ROOT/path/'results/primary.json.xz.b64').read_bytes()))
-        assert hashlib.sha256(raw).hexdigest()==digest
+        assert hashlib.sha256(raw).hexdigest()==digest, (name, "primary bytes do not match the frozen identity")
         report[name]={'digest':digest,'raw_bytes':len(raw),'result':globals()[name](json.loads(raw))}
     print(json.dumps(report,sort_keys=True,indent=2))
 if __name__=='__main__':
