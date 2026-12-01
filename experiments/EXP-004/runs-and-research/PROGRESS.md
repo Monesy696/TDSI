@@ -323,3 +323,5 @@
 - **PYPI-P01**: [measured upload-time survivor and failed gate](cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md). 30 real release units, actual split 6/17 timely/late train and 6/1 later. No fitting or deadline widening.
 
 - **RUST-P01**: [independent actual dated manifest check](cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md). 14 checksummed complete daily snapshots, no transition and no fitting. Stops source hunt and pivots to evidence audit.
+
+- **LINEAGE-P01**: [12 exact isolated scorer replays and scope audit](cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md). Same frozen trial sources and raw outputs, one earlier documented audit-only fix. Distinguish verified growth from renewal, blocked cohorts and absence of ordinary-method advantage.

@@ -998,5 +998,12 @@
     "verified_days": 14,
     "raw_sha256": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce",
     "next": "Two real temporal cohorts failed frozen gates for different reasons (PyPI later late-class sparsity; Rust no availability changes). No more source/calendar hunting in next batch. Do an independent reproducible cross-lineage evidence/measurement audit (post RESID to current), select the next causal discriminator, and keep terminal samples distinct from independent capability units."
+  },
+  "lineage_claim_cost_audit": {
+    "freeze": "2ff09015e0d8f9face756942697c61b683d7538d",
+    "report": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md",
+    "status": "12-byte-identical-independent-scorer-replays-not-external-confirmation",
+    "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2",
+    "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability."
   }
 }

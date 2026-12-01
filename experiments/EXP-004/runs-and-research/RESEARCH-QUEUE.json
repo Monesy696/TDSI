@@ -890,11 +890,21 @@
     },
     {
       "id": "LINEAGE-CLAIM-AND-COST-AUDIT",
-      "status": "candidate-milestone-audit",
+      "status": "reviewed-lineage-and-qualifier-matrix",
       "priority": 1,
-      "next": "Two real temporal cohorts failed frozen gates for different reasons (PyPI later late-class sparsity; Rust no availability changes). No more source/calendar hunting in next batch. Do an independent reproducible cross-lineage evidence/measurement audit (post RESID to current), select the next causal discriminator, and keep terminal samples distinct from independent capability units.",
+      "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability.",
       "deps": [
         "INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE"
+      ],
+      "result": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md"
+    },
+    {
+      "id": "CAUSAL-INDEPENDENT-PREUSE-GATE",
+      "status": "candidate-causal-discriminator",
+      "priority": 1,
+      "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability.",
+      "deps": [
+        "LINEAGE-CLAIM-AND-COST-AUDIT"
       ]
     }
   ]

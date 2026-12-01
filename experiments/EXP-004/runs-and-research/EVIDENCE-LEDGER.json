@@ -1334,6 +1334,14 @@
       "freeze": "1af3ecf6dfcda423b029cdfca961eed50c777087",
       "report": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md",
       "raw_sha256": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce"
+    },
+    {
+      "run": "LINEAGE-P01",
+      "status": "reviewed-cross-lineage-not-efficacy-experiment",
+      "judgment": "All 12 raw and freeze identities plus byte-identical scorer reruns; no pooling/app-specific metrics counted as independently confirmed unique advantage.",
+      "freeze": "2ff09015e0d8f9face756942697c61b683d7538d",
+      "report": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md",
+      "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2"
     }
   ]
 }
