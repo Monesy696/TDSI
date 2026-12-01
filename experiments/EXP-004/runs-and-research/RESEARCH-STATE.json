@@ -730,5 +730,17 @@
     ],
     "wire": 545,
     "next": "Seek partly observed heterogeneous context where earlier accepted behavior cannot identify needed renewal, but a legal trigger can wake a dormant reusable candidate."
+  },
+  "partial_change_log_dormant_relation": {
+    "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+    "report": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+    "phase": "reviewed-real-zone-activation-line-closed",
+    "raw_sha256": "95c7eb504c8a83aec27a9eac1a0134b9629ddf1c04292cbbc527f5f46c94a664",
+    "new_callable": 1,
+    "terminal": 72,
+    "unsafe_wrong": 30,
+    "old": 5,
+    "wire": 6610,
+    "next": "Seek a binding liquidity/observation menu change in delayed evidence with genuinely competing real choice, not another zone."
   }
 }

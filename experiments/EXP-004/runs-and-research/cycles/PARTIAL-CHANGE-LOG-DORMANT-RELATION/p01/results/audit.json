@@ -1,0 +1,126 @@
+{
+  "actual_mismatch": 30,
+  "arms": {
+    "blind": {
+      "bytes": 3683,
+      "difference": [
+        42,
+        30,
+        0
+      ],
+      "model_bytes": 6762,
+      "offset": [
+        42,
+        30,
+        0
+      ],
+      "receipts": 3,
+      "steps": [
+        "dormant",
+        "pending-rule",
+        "unlicensed-surrogate"
+      ]
+    },
+    "no_trigger": {
+      "bytes": 3632,
+      "difference": [
+        0,
+        0,
+        72
+      ],
+      "model_bytes": 3395,
+      "offset": [
+        0,
+        0,
+        72
+      ],
+      "receipts": 3,
+      "steps": [
+        "dormant",
+        "dormant",
+        "dormant"
+      ]
+    },
+    "no_wake": {
+      "bytes": 3683,
+      "difference": [
+        0,
+        0,
+        72
+      ],
+      "model_bytes": 3400,
+      "offset": [
+        0,
+        0,
+        72
+      ],
+      "receipts": 3,
+      "steps": [
+        "dormant",
+        "pending-rule",
+        "pending-rule"
+      ]
+    },
+    "ordinary": {
+      "bytes": 6610,
+      "difference": [
+        72,
+        0,
+        0
+      ],
+      "model_bytes": 6230,
+      "offset": [
+        72,
+        0,
+        0
+      ],
+      "receipts": 4,
+      "steps": [
+        "dormant",
+        "pending-rule",
+        "callable"
+      ]
+    },
+    "stale": {
+      "bytes": 7129,
+      "difference": [
+        0,
+        0,
+        72
+      ],
+      "model_bytes": 3400,
+      "offset": [
+        0,
+        0,
+        72
+      ],
+      "receipts": 4,
+      "steps": [
+        "dormant",
+        "pending-rule",
+        "pending-rule"
+      ]
+    },
+    "typed": {
+      "bytes": 6610,
+      "difference": [
+        72,
+        0,
+        0
+      ],
+      "model_bytes": 6230,
+      "offset": [
+        72,
+        0,
+        0
+      ],
+      "receipts": 4,
+      "steps": [
+        "dormant",
+        "pending-rule",
+        "callable"
+      ]
+    }
+  },
+  "case_count": 72
+}

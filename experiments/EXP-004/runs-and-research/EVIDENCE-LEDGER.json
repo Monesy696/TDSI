@@ -1150,6 +1150,14 @@
       "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
       "report": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
       "raw_sha256": "ab4695dcc7ddb052aec8a5d28478e6ee3e65a18eec4273c96b7fdd3d8984ceba"
+    },
+    {
+      "run": "COY-P01",
+      "status": "reviewed-real-timezone-new-namespace-activation",
+      "judgment": "72/72 after 2,126 true raw new rule B, all old, matched ordinary ties; blind 30 wrong; real archives and native scoring.",
+      "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+      "report": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "raw_sha256": "95c7eb504c8a83aec27a9eac1a0134b9629ddf1c04292cbbc527f5f46c94a664"
     }
   ]
 }

@@ -1006,6 +1006,21 @@
       ],
       "cost": "545 wire B, separate native reference; 26 actual candidate recipes",
       "confirmed": false
+    },
+    {
+      "id": "COY-P01-PINNED-NEW-CATALOG-OFFSET",
+      "level": "E1",
+      "status": "development-pass-scoped-version-class",
+      "origin": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+      "applicability": "IANA 2025b new identity comparison against pinned 2025a source with actual complete TZif.",
+      "trace": [
+        "Real absent 2025a then real 2025b tab entry awakens pending source request",
+        "Actual source bytes compiled and stored independent of native evaluation",
+        "72 new exact, old five retained, stale paid but refused, ordinary ties"
+      ],
+      "cost": "6610 application wire B including old and new; new TZif 2126 B; state 6230 B",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -818,6 +818,13 @@
       "status": "supported-known-manifest-ordinary-delta-tie",
       "evidence": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
       "negative": "All order-only-as-normal overbuild; stale blind misses 2; ordinary delta same."
+    },
+    {
+      "id": "COY-P01-CHANGED-SOURCE-REACTIVATES-NAMESPACE",
+      "hypothesis": "Live new catalog membership can trigger a valid new observation and executable rule without reusing empirically inaccurate old scope.",
+      "status": "supported-in-authored-order-and-real-source-ordinary-ties",
+      "evidence": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "negative": "Catalog alone, stale or no wake all deny; blind historical surrogate wrong 30 out of 72."
     }
   ]
 }
