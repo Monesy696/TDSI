@@ -951,6 +951,13 @@
       "status": "supported-bounded-native-exact-ordinary-parity",
       "negative": "Blind local stale misses two successes; structural-only needs three rechecks; known exact incremental control needs one, identical to candidate.",
       "evidence": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md"
+    },
+    {
+      "id": "NS-P01-LATE-LINK-AND-WARM-NATIVE-RESOLUTION",
+      "hypothesis": "Signed unchanged callable evidence can wait for genuine native namespace activation and combine without requalifying all old leaf behavior under a shared action cap.",
+      "status": "supported-bounded-retention-and-ordinary-tie",
+      "negative": "Physical cache invalidation prerequisite; sham/no change and payload drift safely refuse; known ordinary retained does same.",
+      "evidence": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md"
     }
   ]
 }

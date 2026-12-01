@@ -849,11 +849,21 @@
     },
     {
       "id": "NEW-NATIVE-LATE-COMPOSABILITY",
-      "status": "candidate-new-question",
+      "status": "reviewed-late-native-affordance",
       "priority": 1,
-      "next": "Close local SQLite line. Find a semantically distinct native setting with one real transition making a previously unimplemented composition newly possible. Reuse legal callable facts and a persistent ledger; compare ordinary incremental reuse, no-retain, and tied resource reinvestment. Reject new task if it merely relabels old family or requires synthetic reward logic.",
+      "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality.",
       "deps": [
         "SELECTIVE-NATIVE-CASCADE-REQUALIFICATION"
+      ],
+      "result": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality.",
+      "deps": [
+        "NEW-NATIVE-LATE-COMPOSABILITY"
       ]
     }
   ]

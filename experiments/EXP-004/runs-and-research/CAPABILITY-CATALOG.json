@@ -1218,6 +1218,21 @@
         "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
         "judgment": "Learned parent/equality survives real middle-table edit. Transitive semantic requalification 1 vs full 5, matched ordinary ties; not new grammar."
       }
+    },
+    {
+      "id": "NS-P01-PERSISTED-NATIVE-NAMESPACE-AFFINE-COMPOSITION",
+      "level": "E2",
+      "status": "native-composition-two-author-controlled-fixtures",
+      "origin": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
+      "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+      "applicability": "Actual CPython disk+ZIP namespace on user-owned harmless fixed affine leaves, exact unchanged payload, explicit marker and refreshed scope.",
+      "trace": [
+        "Independently observe actual disk function and authorized archive payload",
+        "Detect native marker arrival at unchanged payload digest",
+        "Refresh and verify real native route, persist composed leaf pair, independently score 8 exact"
+      ],
+      "cost": "7 acquired transactions per positive fixture vs lost replay cannot activate; 70/68 member B; ordinary same",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

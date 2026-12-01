@@ -1,0 +1,553 @@
+{
+  "audit_python": [
+    3,
+    13,
+    5
+  ],
+  "runs": {
+    "0-arrival": {
+      "blind-warm": {
+        "component_ops": 7,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "activate-native-leaf"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest",
+          "invalidate"
+        ],
+        "receipt_bytes": 105,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 9,
+        "externally_available": 4,
+        "new_correct": 4,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "invalidate",
+          "activate-native-leaf",
+          "persist-composition"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 0,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 35,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 9,
+        "externally_available": 4,
+        "new_correct": 4,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "invalidate",
+          "activate-native-leaf",
+          "persist-composition"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 0,
+        "warm_after": false,
+        "wrong": 0
+      }
+    },
+    "0-drift": {
+      "blind-warm": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 71,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest"
+        ],
+        "receipt_bytes": 107,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 71,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 35,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 71,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      }
+    },
+    "0-sham": {
+      "blind-warm": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest"
+        ],
+        "receipt_bytes": 105,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 35,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      }
+    },
+    "1-arrival": {
+      "blind-warm": {
+        "component_ops": 7,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "activate-native-leaf"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest",
+          "invalidate"
+        ],
+        "receipt_bytes": 102,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 9,
+        "externally_available": 4,
+        "new_correct": 4,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "invalidate",
+          "activate-native-leaf",
+          "persist-composition"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": true,
+        "refused": 0,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 4,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 34,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 9,
+        "externally_available": 4,
+        "new_correct": 4,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest",
+          "invalidate",
+          "activate-native-leaf",
+          "persist-composition"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": true,
+        "refused": 0,
+        "warm_after": false,
+        "wrong": 0
+      }
+    },
+    "1-drift": {
+      "blind-warm": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest"
+        ],
+        "receipt_bytes": 106,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 34,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 70,
+        "refreshed": true,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      }
+    },
+    "1-sham": {
+      "blind-warm": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "cold-lost": {
+        "component_ops": 10,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "repeat-disk",
+          "repeat-archive",
+          "new-manifest"
+        ],
+        "receipt_bytes": 102,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "indexed": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "only-save": {
+        "component_ops": 4,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution"
+        ],
+        "receipt_bytes": 34,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      },
+      "ordinary": {
+        "component_ops": 6,
+        "externally_available": 0,
+        "new_correct": 0,
+        "old": 4,
+        "paid": [
+          "disk-leaf",
+          "archive-leaf",
+          "warm-resolution",
+          "new-manifest"
+        ],
+        "receipt_bytes": 68,
+        "refreshed": false,
+        "refused": 4,
+        "warm_after": false,
+        "wrong": 0
+      }
+    }
+  }
+}

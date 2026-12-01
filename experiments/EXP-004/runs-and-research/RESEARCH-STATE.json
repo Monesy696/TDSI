@@ -948,5 +948,16 @@
     "native_full": 5,
     "blind_wrong": 2,
     "next": "Close local SQLite line. Find a semantically distinct native setting with one real transition making a previously unimplemented composition newly possible. Reuse legal callable facts and a persistent ledger; compare ordinary incremental reuse, no-retain, and tied resource reinvestment. Reject new task if it merely relabels old family or requires synthetic reward logic."
+  },
+  "late_native_namespace": {
+    "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+    "raw_sha256": "941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14",
+    "report": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
+    "status": "reviewed-native-late-composition-retained-ordinary-equivalent",
+    "native_fixture_worlds": 2,
+    "heldout_pairs": 8,
+    "ordinary_exact": 8,
+    "cold_refused": 8,
+    "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality."
   }
 }

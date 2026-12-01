@@ -315,3 +315,5 @@
 - **FK-P01**: [native learned owner and chained writes](cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md). Two generated opposite bindings discriminate real commit/rollback; 12 admission and 12 two-edge cascade outputs exact, ordinary ties. Raw propagation wrong three and OFF refuses.
 
 - **MIGR-P01**: [real SQLite middle-table rebuild](cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md). Retained old image, same grandchild DDL but two changed writes; 1 vs 5 rechecks, 10 exact, plain local reuse wrong 2 and ordinary exact ties.
+
+- **NS-P01**: [late native PEP420 composition](cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md). Real directory marker + authorized unchanged bytes and cache refresh admit both composition orders, 8/8. Warm stale/cold repeat/only save no new calls; ordinary same.
