@@ -684,9 +684,16 @@
     },
     {
       "id": "NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION",
+      "status": "reviewed-native-bundled-orders-closed",
+      "priority": 1,
+      "next": "No increasing insertion-only cycle sizes.",
+      "result": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md"
+    },
+    {
+      "id": "PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Contrast a true dependency-cycle component and acyclic fragments using scoped native deferral proof; synthesize and independently execute a repair schedule rather than choosing a hard-coded order. Strong SCC baseline, partial unavailable evidence, scope mismatch and actual commit."
+      "next": "Choose a stateful real-tool context whose cheap old proof is insufficient and lets a locally compiled composite nominate a new test before unsafe reuse. Include exact incremental ordinary, independent terminal and stale/unsupported controls."
     }
   ]
 }

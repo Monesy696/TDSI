@@ -976,6 +976,21 @@
       ],
       "cost": "90 B measured calibration; 149 B split-worker IPC on normal committed case; five successful actor SQL statements",
       "confirmed": false
+    },
+    {
+      "id": "SCC-P01-SCOPE-TYPED-COMPONENT-PLAN",
+      "level": "E1",
+      "status": "development-pass-executable-bundle-closed-world",
+      "origin": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+      "freeze": "8a38660e6012fbce014ecf95ca23c8fa78241c04",
+      "applicability": "Scoped SQLite insert-only graph tasks with native edge proof",
+      "trace": [
+        "Native receipt determines actual enforce-at-insert or commit",
+        "Component bundle serialized and reopened without oracle",
+        "Native 8 exact commits and impossible case refusal, ordinary ties"
+      ],
+      "cost": "928 B summed across five fitted worlds for candidate, not system-wide benchmark",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

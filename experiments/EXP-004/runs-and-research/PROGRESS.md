@@ -268,3 +268,6 @@
 
 ## RETURN-P01：必须等原生动作返回，不能提前钉死结果
 [实跑](cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md)。同样的早期状态70，第二连接插入使真实返回ID由71变72，写死ID导致原生外键拒绝和回滚；晚绑定方法与普通SQL均成功。重复调用不写附属记录，过期回执拒绝。PostgreSQL 并发预检环境阻塞，不拿 SQLite 结果冒充行锁测试。
+
+## SCC-P01：将真正的依赖环编成可调用组合
+[实跑与复算](cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md)。从原生逐边观察形成可延期范围，持久化组件和内部次序；4个可行图8次提交全部通过，不能调度的即时环拒绝。字母顺序只有完全延期图成功。普通穷举同结果，双 SQLite 版本各穷举144次核对。

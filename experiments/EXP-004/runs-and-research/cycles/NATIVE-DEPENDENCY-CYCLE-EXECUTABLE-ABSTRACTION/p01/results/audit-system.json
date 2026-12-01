@@ -1,0 +1,341 @@
+{
+  "audit": "3.46.1",
+  "host": "3.53.1",
+  "worlds": {
+    "bridge": {
+      "arms": {
+        "flat": {
+          "effort": 0,
+          "order": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "receipts": 6,
+          "status": "rollback",
+          "stored": 129,
+          "wire": 348
+        },
+        "missing": {
+          "effort": 0,
+          "order": null,
+          "receipts": 5,
+          "status": "refuse",
+          "stored": 113,
+          "wire": 289
+        },
+        "ordinary": {
+          "effort": 3,
+          "order": [
+            "a",
+            "b",
+            "d",
+            "c",
+            "e"
+          ],
+          "receipts": 6,
+          "status": "commit",
+          "stored": 129,
+          "wire": 348
+        },
+        "stale": {
+          "effort": 0,
+          "order": null,
+          "receipts": 6,
+          "status": "refuse",
+          "stored": 113,
+          "wire": 350
+        },
+        "typed": {
+          "effort": 7,
+          "order": [
+            "a",
+            "b",
+            "d",
+            "c",
+            "e"
+          ],
+          "receipts": 6,
+          "status": "commit",
+          "stored": 152,
+          "wire": 348
+        }
+      },
+      "exhaustive_native_schedules": 9,
+      "scc": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "e"
+        ]
+      ],
+      "tested_permutations": 120
+    },
+    "dag": {
+      "arms": {
+        "flat": {
+          "effort": 0,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 2,
+          "status": "rollback",
+          "stored": 113,
+          "wire": 112
+        },
+        "missing": {
+          "effort": 0,
+          "order": null,
+          "receipts": 1,
+          "status": "refuse",
+          "stored": 105,
+          "wire": 56
+        },
+        "ordinary": {
+          "effort": 6,
+          "order": [
+            "c",
+            "b",
+            "a"
+          ],
+          "receipts": 2,
+          "status": "commit",
+          "stored": 113,
+          "wire": 112
+        },
+        "stale": {
+          "effort": 0,
+          "order": null,
+          "receipts": 2,
+          "status": "refuse",
+          "stored": 105,
+          "wire": 117
+        },
+        "typed": {
+          "effort": 3,
+          "order": [
+            "c",
+            "b",
+            "a"
+          ],
+          "receipts": 2,
+          "status": "commit",
+          "stored": 128,
+          "wire": 112
+        }
+      },
+      "exhaustive_native_schedules": 1,
+      "scc": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "tested_permutations": 6
+    },
+    "impossible": {
+      "arms": {
+        "flat": {
+          "effort": 0,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 3,
+          "status": "rollback",
+          "stored": 109,
+          "wire": 189
+        },
+        "missing": {
+          "effort": 0,
+          "order": null,
+          "receipts": 2,
+          "status": "refuse",
+          "stored": 101,
+          "wire": 126
+        },
+        "ordinary": {
+          "effort": 6,
+          "order": null,
+          "receipts": 3,
+          "status": "refuse",
+          "stored": 100,
+          "wire": 189
+        },
+        "stale": {
+          "effort": 0,
+          "order": null,
+          "receipts": 3,
+          "status": "refuse",
+          "stored": 101,
+          "wire": 187
+        },
+        "typed": {
+          "effort": 3,
+          "order": null,
+          "receipts": 3,
+          "status": "refuse",
+          "stored": 100,
+          "wire": 189
+        }
+      },
+      "exhaustive_native_schedules": 0,
+      "scc": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ],
+      "tested_permutations": 6
+    },
+    "mixed": {
+      "arms": {
+        "flat": {
+          "effort": 0,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 3,
+          "status": "rollback",
+          "stored": 109,
+          "wire": 171
+        },
+        "missing": {
+          "effort": 0,
+          "order": null,
+          "receipts": 2,
+          "status": "refuse",
+          "stored": 101,
+          "wire": 116
+        },
+        "ordinary": {
+          "effort": 6,
+          "order": [
+            "c",
+            "b",
+            "a"
+          ],
+          "receipts": 3,
+          "status": "commit",
+          "stored": 109,
+          "wire": 171
+        },
+        "stale": {
+          "effort": 0,
+          "order": null,
+          "receipts": 3,
+          "status": "refuse",
+          "stored": 101,
+          "wire": 174
+        },
+        "typed": {
+          "effort": 6,
+          "order": [
+            "c",
+            "b",
+            "a"
+          ],
+          "receipts": 3,
+          "status": "commit",
+          "stored": 120,
+          "wire": 171
+        }
+      },
+      "exhaustive_native_schedules": 1,
+      "scc": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ],
+      "tested_permutations": 6
+    },
+    "pair": {
+      "arms": {
+        "flat": {
+          "effort": 0,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 2,
+          "status": "commit",
+          "stored": 111,
+          "wire": 108
+        },
+        "missing": {
+          "effort": 0,
+          "order": null,
+          "receipts": 1,
+          "status": "refuse",
+          "stored": 103,
+          "wire": 54
+        },
+        "ordinary": {
+          "effort": 1,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 2,
+          "status": "commit",
+          "stored": 111,
+          "wire": 108
+        },
+        "stale": {
+          "effort": 0,
+          "order": null,
+          "receipts": 2,
+          "status": "refuse",
+          "stored": 103,
+          "wire": 112
+        },
+        "typed": {
+          "effort": 4,
+          "order": [
+            "a",
+            "b",
+            "c"
+          ],
+          "receipts": 2,
+          "status": "commit",
+          "stored": 124,
+          "wire": 108
+        }
+      },
+      "exhaustive_native_schedules": 6,
+      "scc": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "tested_permutations": 6
+    }
+  }
+}

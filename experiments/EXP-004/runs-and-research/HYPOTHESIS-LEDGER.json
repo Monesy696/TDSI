@@ -804,6 +804,13 @@
       "status": "supported-scoped-native-sqlite-ordinary-equal-or-fewer-ipc",
       "evidence": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
       "negative": "Literal early allocation fails, standard in-engine guard needs no IPC. PostgreSQL unsupported in this environment."
+    },
+    {
+      "id": "SCC-P01-BUNDLE-COMPOSITION",
+      "hypothesis": "Whole dependency components can become reusable executable bundles while respecting independently evidenced immediate edges and verifying deferred obligations at commit.",
+      "status": "supported-in-insert-only-typed-graph-ordinary-tie",
+      "evidence": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+      "negative": "Flat atomic ordering fails 4 worlds, impossible immediate ring refuses, mundane scheduler ties."
     }
   ]
 }

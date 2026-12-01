@@ -703,5 +703,16 @@
     ],
     "fixed_shift": "integrity-rollback",
     "next": "Test whether composition needs a genuinely new representation or dependency transformation, not a different generated ID."
+  },
+  "native_dependency_cycle_executable_abstraction": {
+    "freeze": "8a38660e6012fbce014ecf95ca23c8fa78241c04",
+    "report": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+    "phase": "reviewed-native-five-world-bundle-line-closed",
+    "raw_sha256": "093b09e124d8d5e056c5ee1a7d2958285f37d72d74c74e8f4fc4f1b2deabfc0a",
+    "new_graphs": 4,
+    "correct_commit_cases": 8,
+    "impossible_graphs": 1,
+    "native_scoring_permutations": 144,
+    "next": "Pick a different question that tests how a learned bundle can enable allowed observations in a changed context, not one more same-instance graph."
   }
 }
