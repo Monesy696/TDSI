@@ -262,3 +262,6 @@
 
 ## MAVEN-P03：真实 Maven CLI 编译依赖复验
 [实跑与复算](cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md)。实际离线 Maven 3.9.11，通过只读观测插件读取 Maven 已解析的 compile JAR，12/12对上原生收集；交换顺序同样使两个单边排除结果翻转，核对下载原始 JAR 哈希。P01 失败仍保留，不推演到其他版本或运行时。关闭同构复跑。
+
+## TXN-P01：按上下文复用，节余换成真实事务模式测试
+[原始与双版本复算](cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md)。同四次上限内，复用后掌握三种新上下文并生成9条实际提交的正确时序计划；全复查仅有一种上下文、3条计划，普通等信息缓存同分。盲用旧规则6次预测错，但因一律先补父记录仍安全提交，不能混算为事务失败。两SQLite版本一致；关闭固定计划表复跑。

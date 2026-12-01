@@ -790,6 +790,13 @@
       "status": "supported-at-pinned-release-no-learning-effect",
       "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
       "negative": "Does not establish other versions, runtime or artifact safety; P01 scope transfer still failed."
+    },
+    {
+      "id": "TXN-P01-CONTEXT-AWARE-PROBE-REALLOCATION",
+      "hypothesis": "Scope-valid reuse can substitute actual new observations for schedule rechecks and change actionable transaction timing.",
+      "status": "supported-with-authored-budget-ordinary-tie",
+      "evidence": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "negative": "Blind model fails event class but conservatively commits all; no practical gain from timing proved yet."
     }
   ]
 }

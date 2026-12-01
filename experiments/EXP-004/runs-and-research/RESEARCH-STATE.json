@@ -676,5 +676,17 @@
       "replay_cli_calls": 12,
       "next": "Move to cross-context proof benefit or different negotiated license signal. Do not seek positives by re-running Maven diagnosis."
     }
+  },
+  "context_indexed_proof_reinvestment": {
+    "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+    "report": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+    "phase": "reviewed-scoped-finite-native-context-closed",
+    "raw_sha256": "8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790",
+    "new_contexts": 3,
+    "old_contexts": 1,
+    "correct_plans": 9,
+    "checkall_plans": 3,
+    "wire": 344,
+    "next": "A new task needs genuine order-dependent access or deadline that makes conservative always-early execution infeasible. Do not repeat same known flags."
   }
 }

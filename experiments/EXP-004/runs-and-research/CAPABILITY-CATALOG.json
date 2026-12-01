@@ -946,6 +946,21 @@
       ],
       "cost": "146 extension bytes; 491 cumulative metadata B, shared 124783 B data, 318 B final plan",
       "confirmed": false
+    },
+    {
+      "id": "TXN-P01-TRANSACTION-STAGE-PLAN",
+      "level": "E1",
+      "status": "development-pass-scoped-context-observation",
+      "origin": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+      "applicability": "Pinned authored transaction configurations, no production deployment.",
+      "trace": [
+        "Old capability passed independent native lookups before reallocation",
+        "Native precondition estimates stored by three new contexts",
+        "Independently executed nine safe latest repair plans; fixed exact ordinary ties"
+      ],
+      "cost": "4 receipts, 344 serialized bytes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

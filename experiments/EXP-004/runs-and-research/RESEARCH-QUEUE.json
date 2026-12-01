@@ -670,9 +670,16 @@
     },
     {
       "id": "CONTEXT-INDEXED-PROOF-REINVESTMENT",
+      "status": "reviewed-native-fixed-context-closed",
+      "priority": 1,
+      "next": "No added runs on the same fixed flags.",
+      "result": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md"
+    },
+    {
+      "id": "ORDER-FEASIBILITY-AND-CONTEXT-PROOF",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Test indirect evidence renewal where context-aware contracts steer a real new probe or block unsafe transfer; equal policy-aware ordinary, context changes only, independent external tasks held out."
+      "next": "Test an external stateful task where a late observation is truly only available downstream, and always-early conservative scheduling actually cannot implement the contract; compare matched strong active plans."
     }
   ]
 }

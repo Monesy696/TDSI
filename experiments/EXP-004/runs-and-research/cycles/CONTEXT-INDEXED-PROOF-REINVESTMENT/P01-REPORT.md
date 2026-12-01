@@ -1,0 +1,17 @@
+# TXN-P01: reusing validated scope pays for real transaction observations
+Executed 2026-12-01 UTC in Dot Linux cloud; freeze 9e060d3df5787e92937a561de44de4bc159f3677, main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93. [Preregistration](P01-REGISTRATION.md). SQLite 3.53.1 native in-memory, entirely authored data and small transaction schedules. [Foreign keys](https://sqlite.org/foreignkeys.html), [defer pragma](https://sqlite.org/pragma.html#pragma_defer_foreign_keys). Not production enforcement, permission bypass or a measurement of real provider costs.
+
+The old scoped response was learned from one actual observation, and six old checks matched native behavior before any new observations were available. The two matching keyed methods skip two old scheduled rechecks and instead observe current deferral and postcommit reset, in addition to late enable. Each receipt invokes actual native checks. Late enable after BEGIN leaves enforcement off for that transaction; deferred accepts the insert but rejects commit; after commit resets deferred behavior and the next invalid insert fails immediately. The fresh isolated inference process formed a persistent context→event mapping and from it emitted a time-ordered repair plan. Independent scoring ran those plans natively and checked exact final ownership and no foreign key violation.
+
+| Arm | New event exact/wrong/refuse (18 calls) | Committed plans / 9 | Unnecessarily early (of valid plans) | Actual total wire bytes |
+|---|---:|---:|---:|---:|
+| Scoped retain/reinvest | 18/0/0 | 9 | 0 | 344 |
+| Ordinary exact keyed reuse | 18/0/0 | 9 | 0 | 344 |
+| Check-all | 6/0/12 | 3 | 0 | 337 |
+| No reinvest | 0/0/18 | 0 | 0 | 86 |
+| Stale deferral proof | 12/0/6 | 6 | 0 | 345 |
+| Blind old context | 12/6/0 | 9 | 6 | 86 |
+
+All old checks preserved. Event denominators are invocations, not independent observations: in each context three orphan IDs are unique and the valid parent ID=1 is repeated three times. The three novel contexts, not 18 invocations, are the semantic units. Blind early ordering still safely commits in this task because inserting valid parent first is permitted; six wrong event predictions and six unnecessarily early plans are not six failed transactions or a runtime loss estimate. The conventional keyed method is intentionally the same exact cache policy and code path with a separate arm, not evidence of algorithmic advantage or of decision quality relative to a spec-aware observer that already knows the published behavior. Four tickets and event order are authored; 344 B is slightly more than check-all as it buys different actual results. No claim of reducing all raw bytes, production cost, or universality.
+
+[Raw](p01/results/primary.json.xz.b64), [independent main audit](p01/results/audit.json), [second SQLite 3.46.1 audit](p01/results/audit-system.json). Arms and outcomes match both engines; two SQLite versions are not independent implementations. Primary/detached exact 6,649 B SHA-256 8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790; wall 0.613/0.533s and primary audit 0.041s. Reproduce `timeout 90s python trial.py >primary.json; python audit.py primary.json; /usr/bin/python3 audit.py primary.json`, LC_ALL=C, PYTHONHASHSEED=0, wrapper 512 MiB AS. Close fixed known contexts; next useful test lets legality or a real downstream deadline make unnecessary early placement infeasible (not simply report another intermediate prediction).

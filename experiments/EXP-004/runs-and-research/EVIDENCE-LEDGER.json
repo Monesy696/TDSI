@@ -1118,6 +1118,14 @@
       "freeze": "60a0ef50ec13752170e4aef9c47e6ee958d875a0",
       "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
       "raw_sha256": "83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455"
+    },
+    {
+      "run": "TXN-P01",
+      "status": "reviewed-real-native-context-and-plan-execution",
+      "judgment": "3 vs 1 fresh contexts, nine against three correct in native execution; ordinary ties; blind predictions fail but valid early commits; two SQLite versions agree.",
+      "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+      "report": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "raw_sha256": "8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790"
     }
   ]
 }
