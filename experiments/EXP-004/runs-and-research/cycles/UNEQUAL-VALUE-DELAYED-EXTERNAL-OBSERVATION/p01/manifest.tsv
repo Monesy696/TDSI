@@ -1,0 +1,6 @@
+hua-pager	https://earthquake.usgs.gov/product/losspager/us7000m9g4/us/1728458995055/json/losses.json	3145	e336cc7483700c5b3d458f71ab6a88eb550e58d4e5f431bfc6a4286a5dccb54d
+hua-contour	https://earthquake.usgs.gov/product/shakemap/us7000m9g4/us/1751319184963/download/cont_mmi.json	27670	d1204810ebc219f9c1bd07c3cebc9b6b97b44eeba2f181d8ff798d5312b7bfce
+hua-alert	https://earthquake.usgs.gov/product/losspager/us7000m9g4/us/1728458995055/json/alerts.json	1438	f4a6a5cffc3e2d54a2efcdde69db91e251188598ee6aad69b3a929874a84c4cb
+ridge-pager	https://earthquake.usgs.gov/product/losspager/ci38457511/us/1562429005114/json/losses.json	2498	a63abab9322cb8f3bf4009aac7d88e97b45c72323eebb74edbfd6240b7f5a7cc
+ridge-contour	https://earthquake.usgs.gov/product/shakemap/ci38457511/us/1565900214365/download/cont_mmi.json	86469	b16b20b247e5ba1c5de7ffa28129b83e8f83d658416383542ef8e7887c382a7b
+ridge-alert	https://earthquake.usgs.gov/product/losspager/ci38457511/us/1562429005114/json/alerts.json	1425	d2642b70060d917f75a582990ccf436fdfe1c08170a7aa34d004e70d3b66f181
