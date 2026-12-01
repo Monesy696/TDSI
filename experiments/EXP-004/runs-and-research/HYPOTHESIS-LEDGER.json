@@ -839,6 +839,13 @@
       "status": "supported-in-authored-demand-exact-ordinary-ties",
       "evidence": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
       "negative": "Low regime no gain vs masking; stale complement denied, no independent mechanism superiority."
+    },
+    {
+      "id": "XN-LEGAL-SEPARATION-OF-LATENT-DEPENDENCY",
+      "hypothesis": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable.",
+      "status": "candidate-not-yet-run",
+      "evidence": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+      "negative": "Audited results assume rule/utility structures or fail when structure is not identifiable. No new transfer claim from this audit."
     }
   ]
 }

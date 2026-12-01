@@ -719,9 +719,16 @@
     },
     {
       "id": "MECHANISM-DISCRIMINATION-CROSS-NATIVE-REVIEW",
+      "status": "closed-recomputed-no-pooled-estimate",
+      "priority": 1,
+      "next": "Recompute cross-native units, do not merge denominators. Identify which growth mechanism remains viable against mature baselines and which next genuinely independent causal prediction matters.",
+      "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md"
+    },
+    {
+      "id": "LATENT-DEPENDENCY-LEGAL-SEPARATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Recompute cross-native units, do not merge denominators. Identify which growth mechanism remains viable against mature baselines and which next genuinely independent causal prediction matters."
+      "next": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable."
     }
   ]
 }

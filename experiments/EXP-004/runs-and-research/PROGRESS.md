@@ -283,3 +283,5 @@
 
 ## USGS-P02：中途信号改变真实后续取证，而非只选提前等不等
 [两实际档案、组合与复算](cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md)。同一已买暴露表，A 信号购买 MMI、B 信号购买 PGA，概率3/4组20分对遮蔽17分，概率1/4组同为21。联合查询从两个实档案构造，付费错误范围只保留原表1分；普通精确规划同结果。固定权重和时序仅限实验。
+
+- **XN-P01**: [nine input raw claim boundary audit](cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md). Exact source provenance, no cross-domain pooling. Strong ordinary comparisons explain the tested executable gains; targeted scope/observation controls and native diagnosis remain credible.

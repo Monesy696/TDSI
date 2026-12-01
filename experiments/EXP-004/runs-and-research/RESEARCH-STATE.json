@@ -773,5 +773,11 @@
     "low_equal": 21,
     "observed_trajectories": 50,
     "next": "Audit mechanism distinctions or adopt a real newly learned dependency/utility structure; do not reparameterize the same weighted agenda."
+  },
+  "cross_native_claim_boundary": {
+    "freeze": "8d659691351d57fe24e28c70b58cf0ff562ce940",
+    "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+    "phase": "reviewed-fixed-nine-input-audit-closed",
+    "next": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable."
   }
 }

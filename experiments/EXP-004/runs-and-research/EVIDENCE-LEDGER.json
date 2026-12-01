@@ -1174,6 +1174,14 @@
       "freeze": "34a1ae092c77387e61868e72d636529d1e9d128e",
       "report": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
       "raw_sha256": "09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420"
+    },
+    {
+      "run": "XN-P01",
+      "status": "reviewed-fixed-nine-input-retrospective",
+      "judgment": "Native scoped executable gains and distinct ablation effects preserved. No incremental superiority to strong exact baselines in these inputs; no pooled denominators or promotion.",
+      "freeze": "8d659691351d57fe24e28c70b58cf0ff562ce940",
+      "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+      "raw_sha256": "db103f0b1fbc1167a2d884ce7b7f3bb9291764ef9e721d0bbbe8ae5af98157b7"
     }
   ]
 }
