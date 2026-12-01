@@ -1235,5 +1235,18 @@
     "open_edge_wrong": 4,
     "open_edge_unauthorized": 20,
     "next": "NATIVE-BUILD-DEPENDENCY-COMPOSITION: preflight only, actual managed pkgconf 1.8.1 and cc confirmed. Seek at least three staged distinct real build/metadata contracts: public/shared closure vs hidden static transitive relationship, same-snapshot changed prefix/version, and a compiled non-network C task outside the training modules. Use native pkgconf as strong ordinary and link+execute as independent terminal authority. No extra install or synthetic attempt if native inputs are insufficient; reject if merely a renamed guard or no meaningful later autonomous choice."
+  },
+  "native_build_dependency_composition": {
+    "run": "BUILD-P01",
+    "status": "reviewed-native-static-closure-ordinary-parity",
+    "freeze": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+    "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+    "raw_sha256": "fa10e126410fccac75a0c8de5d8183ca82e820840809fe660596dbb5afc30922",
+    "audit_sha256": "7b8c4884f14cfa2bc97ea9b13ac1f470c3384d745696531d615b09c0cc3981c7",
+    "valid_exec": 6,
+    "ordinary_exec": 6,
+    "unauthorized_exact_stale": 3,
+    "first_seen_failed": 2,
+    "next": "NATIVE-SCOPED-BUILD-ATTESTATION: preflight a differentiated inventory of legitimate reusable archive/export proofs, actual late build diagnostics with largest-useful ambiguity, and held downstream compilation under common capped receipt interface. Ordinary dependency/version-aware incremental resolver must have same access and strongest native tool; focus authorized exact-build adoption, not fabricating unavailable libraries or pretending matched total cost. Pivot if same source contract offers direct cheap exact answer or no new coverage is possible."
   }
 }

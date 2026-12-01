@@ -1489,6 +1489,15 @@
       "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
       "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
       "judgment": "Two old actual artifact domains differ. With restricted square range, explicit reachability reallocates expenditure to calibrated new scope in one world versus always-buy; strongest ordinary exact method ties. Closed edge loses both answers when unsafe; missing and stale correctly refuse. Independent audit plus detached replay."
+    },
+    {
+      "run": "BUILD-P01",
+      "status": "reviewed-native-static-closure-ordinary-parity",
+      "freeze": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+      "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+      "raw_sha256": "fa10e126410fccac75a0c8de5d8183ca82e820840809fe660596dbb5afc30922",
+      "audit_sha256": "7b8c4884f14cfa2bc97ea9b13ac1f470c3384d745696531d615b09c0cc3981c7",
+      "judgment": "Actual archive static link and independent execution: scoped closure and ordinary 6/6. Wrong root-only closure fails changed child and admits 3 exact outdated. Naive first DFS fails due shared transitive GMP order. Old native leaves retained."
     }
   ]
 }

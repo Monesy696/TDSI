@@ -374,3 +374,6 @@
 
 ## DOMAIN-P02
 [可达性证明与选择性再投入](cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md)。每条路径新预算仍为 64 B，安全方法与普通精确法同为 3 个基础、2 个校准合同；总买源 3+1、只节省 3+0。开区间偷换在闭边界造成 4 条实错、20 条未获授权即作答。原先的两个可执行对象均保全。关闭当前符号线。
+
+## BUILD-P01
+[真实静态链接、传递依赖和错误授权](cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md)。两个后端各 3/3，普通 pkgconf 持平。只看根模块使后端切换时链接失败，且会放过版本不合格但 3/3 数值正确的子模块。首次出现即去重的 DFS 在两个有效构建均真实失败。旧叶子调用保留。

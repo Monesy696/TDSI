@@ -1381,6 +1381,23 @@
         "growth": "Extra calibrated outcome from genuinely different receipt at equal 64 B cap vs eager control in one world.",
         "advantage": "None relative to ordinary exact preimage."
       }
+    },
+    {
+      "id": "BUILD-P01-SCOPED-STATIC-COMPOSITION",
+      "version": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Scoped acyclic static archive dependency diamond; role-based curated metadata grammar and real installed static dependencies.",
+      "dependency": "Verified persisted GMP/zlib/Zstd leaf flags, current local private edges, minimum child version, payload ordering.",
+      "counterexample": "Root-only reuses stale codec or wrongly permits downgraded yet executable contract. First-seen DFS puts GMP early; actual undefined symbols.",
+      "independent_evaluation": "Native compile/link/run plus separate exact Python oracle and full detached byte replay.",
+      "reference": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two checked valid transitive build worlds each exact on three held queries.",
+        "growth": "Adds executable fixture composition with scoped inference; no iso-resource exploration claim.",
+        "advantage": "None over mature pkgconf."
+      }
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

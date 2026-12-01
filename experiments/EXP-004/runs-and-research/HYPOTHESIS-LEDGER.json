@@ -1105,6 +1105,13 @@
       "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
       "negative": "Closed edge disproves open-end shortcut (4 wrong, 20 unauthorized); always-buy works when absent irrelevant receipt has zero bytes; ordinary exact ties.",
       "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "BUILD-P01-ROOT-IDENTITY-DOES-NOT-CERTIFY-TRANSITIVE-CLOSURE",
+      "hypothesis": "Private dependency roles and their topological use can preserve real executable build after local child transition; root identity is insufficient.",
+      "status": "reviewed-native-static-closure-ordinary-parity",
+      "negative": "Stale fails codec switch and authorizes outdated numerically exact output; naive DFS fails actual GNU linker. Mature ordinary ties.",
+      "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md"
     }
   ]
 }
