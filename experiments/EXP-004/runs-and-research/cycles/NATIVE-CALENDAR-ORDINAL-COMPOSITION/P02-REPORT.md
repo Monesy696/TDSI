@@ -18,14 +18,14 @@ Actual cost: verified/decompressed 652,070 bytes from a 5,698-byte base64 archiv
 
 Integrity correction: first public freeze a4599c3ad72c2370a739bafcd93d98f469bf1c0d hit a fixture coverage IndexError before writing raw rows (a divisor view exceeded the summary padding). Kept the log and zero-byte raw checksum in [recovery](p02/RECOVERY.md), extended the producer/auditor range to cover the unchanged frozen views, then refroze. Corrected primary and detached run matched byte-for-byte at 1,535,898 bytes, SHA-256 ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17, audit SHA-256 0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873. Independent code audit, not independent external review.
 
-From the corrected freeze and execution-branch root, with locale C and fixed hash seed:
+Run from the corrected source freeze. Use the result commit to read the published payloads:
 ```sh
 P=experiments/EXP-004/runs-and-research/cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/p02
 LC_ALL=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 /usr/bin/python3 "$P/trial.py" > /tmp/cal-p02.raw.json
 /usr/bin/python3 "$P/audit.py" /tmp/cal-p02.raw.json > /tmp/cal-p02.audit.json
-base64 -d "$P/results/primary.json.xz.b64" | xz -d > /tmp/cal-p02.published.json
+git show "e0cc47a24d9174ad68311b49d8ba53c26b249315:$P/results/primary.json.xz.b64" | base64 -d | xz -d > /tmp/cal-p02.published.json
 cmp /tmp/cal-p02.published.json /tmp/cal-p02.raw.json
-cmp "$P/results/audit.json" /tmp/cal-p02.audit.json
+git show "e0cc47a24d9174ad68311b49d8ba53c26b249315:$P/results/audit.json" | cmp - /tmp/cal-p02.audit.json
 sha256sum /tmp/cal-p02{.raw,.audit}.json
 ```
 
