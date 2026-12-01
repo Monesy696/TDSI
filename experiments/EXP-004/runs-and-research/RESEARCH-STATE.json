@@ -969,5 +969,22 @@
     "new_exact": 8,
     "blind_wrong": 7,
     "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability."
+  },
+  "observed_arrival_prior_provenance": {
+    "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
+    "report": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md",
+    "status": "reviewed-native-time-gate-failed-no-model",
+    "train": [
+      6,
+      17,
+      0
+    ],
+    "test": [
+      6,
+      1,
+      0
+    ],
+    "raw_sha256": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966",
+    "next": "Fixed PyPI-300s cohort closed without fit. Find a different objective/source with historical observation timestamps and executable scope, or resume an independent new mechanism. Do not expand this cohort or select duration using outcomes."
   }
 }

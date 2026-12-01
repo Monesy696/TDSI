@@ -1318,6 +1318,14 @@
       "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
       "report": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md",
       "raw_sha256": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a"
+    },
+    {
+      "run": "PYPI-P01",
+      "status": "reviewed-authentic-provenance-and-pre-registered-stop",
+      "judgment": "1850+ actual timestamped receipt fields, 30 release units. Both modes match exact independent selection; only 1 late later, gate failed and no policy fit.",
+      "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
+      "report": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md",
+      "raw_sha256": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966"
     }
   ]
 }

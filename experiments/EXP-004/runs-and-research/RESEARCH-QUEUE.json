@@ -869,12 +869,22 @@
     },
     {
       "id": "OBSERVED-ARRIVAL-PRIOR-PROVENANCE",
-      "status": "candidate-new-question",
+      "status": "reviewed-provenance-and-frozen-gate-failure",
       "priority": 1,
-      "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability.",
+      "next": "Fixed PyPI-300s cohort closed without fit. Find a different objective/source with historical observation timestamps and executable scope, or resume an independent new mechanism. Do not expand this cohort or select duration using outcomes.",
       "deps": [
         "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
         "CL-DELAYED-EVIDENCE"
+      ],
+      "result": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md"
+    },
+    {
+      "id": "INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE",
+      "status": "candidate-needs-source-prerequisites",
+      "priority": 1,
+      "next": "Fixed PyPI-300s cohort closed without fit. Find a different objective/source with historical observation timestamps and executable scope, or resume an independent new mechanism. Do not expand this cohort or select duration using outcomes.",
+      "deps": [
+        "OBSERVED-ARRIVAL-PRIOR-PROVENANCE"
       ]
     }
   ]

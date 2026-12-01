@@ -319,3 +319,5 @@
 - **NS-P01**: [late native PEP420 composition](cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md). Real directory marker + authorized unchanged bytes and cache refresh admit both composition orders, 8/8. Warm stale/cold repeat/only save no new calls; ordinary same.
 
 - **OBJ-P01**: [distinguish finder and live object lifetime](cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md). Old retained; separately qualified fresh execution 8/8, blindly relabeling old object wrong seven; ordinary exact ties. Local line closed.
+
+- **PYPI-P01**: [measured upload-time survivor and failed gate](cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md). 30 real release units, actual split 6/17 timely/late train and 6/1 later. No fitting or deadline widening.
