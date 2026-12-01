@@ -1313,6 +1313,22 @@
       ],
       "cost": "Three native receipt acquisitions, 326 serialized B, 79–98 B exact tuple encoding for compared pair; ordinary exact ties",
       "confirmed": false
+    },
+    {
+      "id": "CAL-P01-TYPED-MONTHLY-ORDINAL",
+      "level": "E2",
+      "status": "scoped-full-gregorian-cycle-ordinary-parity",
+      "origin": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
+      "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
+      "applicability": "Four fixed MONTHLY INTERVAL=1 Gregorian signed ordinal rules, offline date only, 7 distinct bounded window/count cases; not full RFC.",
+      "trace": [
+        "Three actual separately observed native roles",
+        "Compose valid monthly set, filter intersection then signed rank",
+        "Apply anchor, visibility and occurrence COUNT separately",
+        "Independent exact 4800 months per rule; ordinary dateutil ties"
+      ],
+      "cost": "3 native calls and 224 serialized B; separate 19200 independent monthly evaluations, 7 boundaries",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

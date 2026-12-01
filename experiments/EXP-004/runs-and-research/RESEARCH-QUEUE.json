@@ -1033,11 +1033,21 @@
     },
     {
       "id": "NATIVE-CALENDAR-ORDINAL-COMPOSITION",
-      "status": "preflight-pending",
+      "status": "reviewed-native-typed-ordinal-full-cycle-ordinary-parity",
       "priority": 1,
-      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
+      "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar.",
       "deps": [
         "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE"
+      ],
+      "result": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-RECURRENCE-PHASE-PROOF",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar.",
+      "deps": [
+        "NATIVE-CALENDAR-ORDINAL-COMPOSITION"
       ]
     }
   ]

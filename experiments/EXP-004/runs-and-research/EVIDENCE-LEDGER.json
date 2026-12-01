@@ -1454,6 +1454,14 @@
       "freeze": "30d25e62cbeb018ddd742deec008d06ae96a4aaf",
       "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md",
       "raw_sha256": "0637bc3e806848ed490741b79b34e15249ac0708e9eb413173ab9955766adbdb"
+    },
+    {
+      "run": "CAL-P01",
+      "status": "reviewed-native-typed-ordinal-full-cycle-ordinary-parity",
+      "judgment": "19,200 exact inner + 7 exact boundary and old3 from three native receipts; ordinary direct ties, before-filter large wrong, clip/count two each though all inner pass.",
+      "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
+      "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "cb4cb74f7785b8e5da981c1186d5e39663435103f158ec8bc669c17bcafd6214"
     }
   ]
 }

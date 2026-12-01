@@ -1077,6 +1077,13 @@
       "status": "supported-in-five-disjoint-catalog-scopes-ordinary-equivalent",
       "negative": "One granted split produced four wrong unique matches; three masked by perfect small sample. Sole true family remained ambiguous. Ordinary minimax exactly matches.",
       "evidence": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "CAL-P01-LEARNED-NATIVE-ROLE-COMPOSITION-HAS-TYPED-ORDER",
+      "hypothesis": "Three separately witnessed calendar roles compose into typed monthly recurrences, preserving old behavior; rank and boundary/count do not commute.",
+      "status": "supported-ordinary-native-tied-full-inner-audit",
+      "negative": "Wrong rank order wrong 13385/19200; clipping/count controls pass full inner but fail two boundaries each; ordinary full dateutil ties.",
+      "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md"
     }
   ]
 }
