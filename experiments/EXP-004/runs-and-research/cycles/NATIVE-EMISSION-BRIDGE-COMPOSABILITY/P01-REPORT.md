@@ -1,0 +1,20 @@
+# BRIDGE-P01 | Composition required an observed emission contract
+2026-12-01 UTC, Linux x86_64. Native CPython 3.12.14, separately authored CPython 3.13.5 one-shot oracle, limited E2. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93; freeze 6155898a6bf839dc05d89b250c24d4d3f4dbb1bb. [Frozen method](p01/REGISTRATION.md) · [Raw](p01/results/primary.json.xz.b64) · [Audit](p01/results/audit.json).
+
+Combined two separately observed callable state models, strict UTF-8 validity/pending and strict CSV append-delimiter projection, via a newly scoped emission adapter. They expose complementary outputs but do not provide the adapter rule. On two actual incremental codec providers the same full BOM-plus-quote probe decodes without errors in both; preserving vs consuming the initial marker changes the downstream parse. Bridge selection chose BQ and DBQ in both epochs, distinguishing start/interior behavior from four supplied rational candidate mappings. The receipt contains native decoder output and two native CSV outcomes; learner only sees the allowed projected end-to-end answer. BRIDGE does not infer arbitrary glyph roles, discover the four mapping hypotheses or decode arbitrary Unicode.
+
+| Comparison | Old correct/wrong/refused | Changed correct/wrong/refused | Native calls old + changed |
+|---|---:|---:|---:|
+| Indexed distinguishing probes | 16/0/0 | 16/0/0 | 10 + 10 |
+| Ordinary exact partition | 16/0/0 | 16/0/0 | 10 + 10 |
+| Fixed legal probes BA / ABQ | 9/0/7 | 9/0/7 | 10 + 10 |
+| Guarded old adapter, no changed receipts | 16/0/0 | 9/0/7 | 10 + 0 |
+| Blind old adapter | 16/0/0 | 13/3/0 | 10 + 0 |
+| Without the learned byte-validity gate | 15/1/0 | 15/1/0 | 10 + 10 |
+| Source rule given explicitly | 16/0/0 | 16/0/0 | 0 + 0 |
+
+Old adapter is re-opened and unchanged after testing new. Fixed probes are indistinguishable despite spending the same amount. Blind old rule mispredicts BQA, BQDQ, BQT on changed scope; respecting no-witness compatibility refuses seven ambiguous queries rather than erroring. Byte-gate ablation falsely accepts the incomplete token in TBQDV each epoch. All unsupported roles, internal incomplete tokens, and out-of-horizon cases refuse. Known mature exact partition method ties because the pair-separation count is equivalent to minimizing the sum of squared outcome-bucket sizes for a fixed live set; no independent TDSI advantage. Both native defined scopes plus supplied adapter candidates were known to the researcher, not mapped by an unbounded autonomous learner.
+
+Physical training calls total 100 per primary/replay and fixed terminal 188 (up to 6 per case; two malformed feeds omit native parser). Independent alternate oracle adds 158 native calls including diagnostic receipts, and does not enter the learner. Indexed IPC 2,903 B incl. old reopen, ordinary 2,908, not an all-in cost or performance claim. Source-informed zero cost refers only to zero fresh native acquisition, not authoring/proof work. Old learned graph evidence and costs carried with their prior reports. Wall/user/sys seconds primary .87/.13/.07, replay .74/.10/.08, independent .04/.03/.00. Byte-identical detached repeat raw 9,464 bytes SHA256 0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16; audit 84aa58d1951e16a3699a1826b0faedf0761f13611ca0ffab138ace9835a532bc. Reproduce from checkout at freeze here with LC_ALL=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 timeout 20s python p01/trial.py > /tmp/bridge.json; then /usr/bin/python3 p01/audit.py /tmp/bridge.json.
+
+Next question: can the system propose a genuinely missing cross-layer witness family from disagreement in two already executable abstractions, not merely choose among preselected role mappings? Move to a semantically distinct native equality/join or comparable operator. Require a frozen finite generation grammar distinct from answers, an independent terminal contract, and exact ordinary search with the same information, while keeping stale-agreement, no-evidence, and source-informed alternatives.

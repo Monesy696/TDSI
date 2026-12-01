@@ -307,3 +307,5 @@
 - **STREAM-P01**: [real recheck savings funded a separate native family](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md). Suffix and ordinary prefix spent 200/198 actual decoder calls, but hit the same distinct input horizon before qualification. All retained old 2187 and zero misanswers; stateful sourced standard passes 243 without acquisition.
 
 - **STREAM-P02**: [registered horizon correction](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md). Both opaque ordinary learners retain 2,187 old and qualify one new callable on 729 sealed cases at same cap, real new counts 254/272. Old depth refuses and standards prior solves without acquisitions. This correction closes the local line.
+
+- **BRIDGE-P01**: [actual decoded-emission bridge](cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md). Reused two learned operators under real codec change; 16/16 both scopes with 2 acquired probes each. Blind stale wrong three, byte-gate ablation wrong one each, ordinary exact same.

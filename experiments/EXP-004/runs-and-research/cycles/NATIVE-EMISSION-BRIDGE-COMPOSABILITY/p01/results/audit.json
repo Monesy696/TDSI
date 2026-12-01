@@ -1,0 +1,305 @@
+{
+  "arms": {
+    "authored": {
+      "e0": {
+        "application_bytes": 1164,
+        "correct": 16,
+        "native": 0,
+        "refused": 0,
+        "snapshot_bytes": 57,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 584,
+        "correct": 16,
+        "native": 0,
+        "refused": 0,
+        "snapshot_bytes": 57,
+        "states": [
+          [
+            0,
+            1
+          ]
+        ],
+        "witnesses": [],
+        "wrong": 0
+      }
+    },
+    "blind-stale": {
+      "e0": {
+        "application_bytes": 1747,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 585,
+        "correct": 13,
+        "native": 0,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [],
+        "wrong": 3
+      }
+    },
+    "fixed": {
+      "e0": {
+        "application_bytes": 1815,
+        "correct": 9,
+        "native": 10,
+        "refused": 7,
+        "snapshot_bytes": 145,
+        "states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BA",
+          "ABQ"
+        ],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 1219,
+        "correct": 9,
+        "native": 10,
+        "refused": 7,
+        "snapshot_bytes": 145,
+        "states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BA",
+          "ABQ"
+        ],
+        "wrong": 0
+      }
+    },
+    "indexed": {
+      "e0": {
+        "application_bytes": 1739,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 1164,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 99,
+        "states": [
+          [
+            0,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      }
+    },
+    "no-validity": {
+      "e0": {
+        "application_bytes": 1737,
+        "correct": 15,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 1
+      },
+      "e1": {
+        "application_bytes": 1163,
+        "correct": 15,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 99,
+        "states": [
+          [
+            0,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 1
+      }
+    },
+    "old-guarded": {
+      "e0": {
+        "application_bytes": 1747,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 602,
+        "correct": 9,
+        "native": 0,
+        "refused": 7,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [],
+        "wrong": 0
+      }
+    },
+    "ordinary": {
+      "e0": {
+        "application_bytes": 1742,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 97,
+        "states": [
+          [
+            1,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      },
+      "e1": {
+        "application_bytes": 1166,
+        "correct": 16,
+        "native": 10,
+        "refused": 0,
+        "snapshot_bytes": 99,
+        "states": [
+          [
+            0,
+            1
+          ]
+        ],
+        "witnesses": [
+          "BQ",
+          "DBQ"
+        ],
+        "wrong": 0
+      }
+    }
+  },
+  "changed_legal_cases": [
+    "BQA",
+    "BQDQ",
+    "BQT"
+  ],
+  "independent_python": [
+    3,
+    13,
+    5
+  ],
+  "terminal_primary_native": 188
+}

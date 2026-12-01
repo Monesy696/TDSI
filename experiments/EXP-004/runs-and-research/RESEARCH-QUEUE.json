@@ -809,11 +809,21 @@
     },
     {
       "id": "NATIVE-EMISSION-BRIDGE-COMPOSABILITY",
-      "status": "candidate-new-question",
+      "status": "reviewed-native-bridge-closed",
       "priority": 1,
-      "next": "Do not retune the streaming horizon. Test a native cross-operator emission bridge under a real layer policy change, e.g. UTF-8 vs UTF-8-SIG BOM semantics feeding strict CSV. Reuse old callable(s) only on valid domain, distinguish opaque evidence from source-informed program, require hard stale/refusal and separately frozen end-to-end native outcome.",
+      "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls.",
       "deps": [
         "STREAM-BOUNDED-HORIZON-CORRECTION"
+      ],
+      "result": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "INDUCED-CROSS-LAYER-WITNESS-FAMILY",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls.",
+      "deps": [
+        "NATIVE-EMISSION-BRIDGE-COMPOSABILITY"
       ]
     }
   ]

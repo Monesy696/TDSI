@@ -1165,6 +1165,22 @@
       ],
       "cost": "90 old physical calls plus 254 decoder invocations, 11,569 app IPC bytes; match ordinary prefix at 90+272; proof/binary identity cost separate",
       "confirmed": false
+    },
+    {
+      "id": "BRIDGE-P01-VALIDITY-AND-CSV-PROJECTION",
+      "level": "E2",
+      "status": "new-scoped-composition-old-operators-reopened",
+      "origin": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+      "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+      "applicability": "Native incremental UTF-8 vs UTF-8-SIG staged codec with full BOM atom feeds strict CSV append-delimiter projection in finite alphabet and depth. No arbitrary decoding or parse.",
+      "trace": [
+        "Reuse two independently learned callable snapshots",
+        "Select two outcome-partition probes in two actual epochs",
+        "Authorize only epoch-bound mapping, reopen old scope, holdout 16 each zero wrong",
+        "Blind reuse and byte-gate ablation wrong; ordinary exact matches"
+      ],
+      "cost": "10 actual native calls per epoch and 2,903 application IPC B including reopen in indexed path; source-given zero fresh native",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

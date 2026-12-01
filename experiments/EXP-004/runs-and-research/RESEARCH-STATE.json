@@ -901,5 +901,16 @@
     "native_ordinary": 362,
     "new_learned_contract": 1,
     "next": "Do not retune the streaming horizon. Test a native cross-operator emission bridge under a real layer policy change, e.g. UTF-8 vs UTF-8-SIG BOM semantics feeding strict CSV. Reuse old callable(s) only on valid domain, distinguish opaque evidence from source-informed program, require hard stale/refusal and separately frozen end-to-end native outcome."
+  },
+  "native_emission_bridge": {
+    "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+    "raw_sha256": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16",
+    "report": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+    "status": "reviewed-native-composition-source/parity",
+    "old_exact": 16,
+    "changed_exact": 16,
+    "blind_wrong": 3,
+    "no_byte_gate_wrong_per_world": 1,
+    "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls."
   }
 }

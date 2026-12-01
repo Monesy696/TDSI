@@ -1270,6 +1270,14 @@
       "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
       "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
       "raw_sha256": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903"
+    },
+    {
+      "run": "BRIDGE-P01",
+      "status": "reviewed-actual-native-shift-and-new-executable-composition",
+      "judgment": "2 native paired probes per scope, old/new 16 exact each; ordinary exact ties; real change blind wrong 3, no-validity wrong 1 each, guarded seven refuse. No new hypotheses induced.",
+      "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+      "report": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+      "raw_sha256": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16"
     }
   ]
 }

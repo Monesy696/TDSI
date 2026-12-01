@@ -923,6 +923,13 @@
       "status": "supported-within-small-family-ordinary-matches-outcome",
       "negative": "Both unchanged depth-5 arms refuse; standard with given spec needs zero new reads; no unique algorithm, cumulative speed, or out-of-family claim.",
       "evidence": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md"
+    },
+    {
+      "id": "BRIDGE-P01-NEEDS-RELATIONAL-EMISSION-WITNESS",
+      "hypothesis": "Same upstream validity does not determine downstream projections; independently admitted native operators compose via tested message semantics with version/role guards.",
+      "status": "supported-within-supplied-four-rivals-exact-ordinary-ties",
+      "negative": "Fixed probes leave seven ambiguous; blind reuse wrong three; no byte gate wrong one per scope; source-known no acquisition.",
+      "evidence": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md"
     }
   ]
 }
