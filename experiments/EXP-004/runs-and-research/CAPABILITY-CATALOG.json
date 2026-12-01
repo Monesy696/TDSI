@@ -1082,6 +1082,22 @@
       ],
       "cost": "Four fresh reads, 14 UTF-8 value B, 274 acquisition IPC B, 6690 total additional broker B; ordinary same acquisition and 6692 additional",
       "confirmed": false
+    },
+    {
+      "id": "BLOCK-P01-BRIDGED-RELATIVE-CONTEXT",
+      "level": "E2",
+      "status": "narrow-native-executable-relative-context",
+      "origin": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
+      "applicability": "Known Unicode 15 starter and exactly one learned target plus one proven noncomposing observed blocker in admitted separated fields.",
+      "trace": [
+        "Used stored old actual pair table as hypothesis ingredient",
+        "Derived class order from legal directional NFD receipts, isolated NFC ensures blockers cannot compose",
+        "Two different legal pilot outputs identify blocking, transfer via learned class equality to other stored chunk",
+        "Native I/O 8/8 with six old exact, exact ordinary ties"
+      ],
+      "cost": "10 current scalar observations, 42 physical UTF-8 output bytes, 2505/2507 additional application IPC B",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

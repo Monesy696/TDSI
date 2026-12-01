@@ -874,6 +874,13 @@
       "status": "supported-finite-chunk-with-exact-ordinary-equivalence",
       "evidence": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
       "negative": "U+0344 proves NFD inversion alone invalid; unobserved chunk refuses; authentic stale read pays but cannot authorize."
+    },
+    {
+      "id": "BLOCK-P01-EXPERIENCED-CHUNK-RELATIVE-BLOCKING",
+      "hypothesis": "Reusing already admitted chunk edges and inferred relative mark order permits a scoped learned conditional relation on triples.",
+      "status": "supported-bounded-development-exact-ordinary-ties",
+      "evidence": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "negative": "Sequential controls wrong, no multi-competitor/contextual generalization. All pilot hypotheses supplied."
     }
   ]
 }

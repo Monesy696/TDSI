@@ -1,0 +1,137 @@
+{
+  "icu": "libicuuc.so.76",
+  "metrics": {
+    "always": {
+      "physical_bytes": 42,
+      "read_kinds": {
+        "nfc": 4,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "exact": 4,
+          "wrong": 4
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55777,
+      "wire": 2534
+    },
+    "indexed": {
+      "physical_bytes": 42,
+      "read_kinds": {
+        "nfc": 4,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "exact": 8
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55782,
+      "wire": 2505
+    },
+    "never": {
+      "physical_bytes": 42,
+      "read_kinds": {
+        "nfc": 4,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "exact": 6,
+          "wrong": 2
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55778,
+      "wire": 2479
+    },
+    "nopilot": {
+      "physical_bytes": 32,
+      "read_kinds": {
+        "nfc": 2,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "refuse": 8
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55789,
+      "wire": 2176
+    },
+    "ordinary": {
+      "physical_bytes": 42,
+      "read_kinds": {
+        "nfc": 4,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "exact": 8
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55782,
+      "wire": 2507
+    },
+    "stale": {
+      "physical_bytes": 42,
+      "read_kinds": {
+        "nfc": 4,
+        "nfd": 6
+      },
+      "scores": {
+        "new": {
+          "refuse": 8
+        },
+        "old": {
+          "exact": 6
+        },
+        "unknown": {
+          "refuse": 2
+        }
+      },
+      "state_bytes": 55785,
+      "wire": 2338
+    }
+  },
+  "native_relative_classes": {
+    "\u0300": 230,
+    "\u0301": 230,
+    "\u0308": 230,
+    "\u0323": 220
+  },
+  "prior_hashes": {
+    "chunk": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18",
+    "uni": "5c11d29195c0bc11cb9a700bf8e3e95f7a242b74ec59ec7c26a59448d8d28ce3"
+  }
+}

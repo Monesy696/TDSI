@@ -754,9 +754,16 @@
     },
     {
       "id": "REABSTRACT-RELATIVE-ORDER-AND-BLOCKING",
+      "status": "reviewed-native-scoped-blocking-closed",
+      "priority": 1,
+      "next": "Test higher-order re-abstraction: can previously admitted chunks support discovery of a verified relative order or blocking relation on three+ observed positions, rather than more independent from-scratch pairs? Compare exact ordinary under the same evidence, blind reorder and unknown context.",
+      "result": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md"
+    },
+    {
+      "id": "INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Test higher-order re-abstraction: can previously admitted chunks support discovery of a verified relative order or blocking relation on three+ observed positions, rather than more independent from-scratch pairs? Compare exact ordinary under the same evidence, blind reorder and unknown context."
+      "next": "Seek a native task family independent of Unicode settings that tests how acquired abstractions can select a new conditional question or evidence opportunity with comparable objective and mature ordinary competitor. Test out-of-family failure and nonidentifiability rather than reusing Unicode rules."
     }
   ]
 }

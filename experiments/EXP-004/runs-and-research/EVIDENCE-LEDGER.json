@@ -1214,6 +1214,14 @@
       "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
       "report": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
       "raw_sha256": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18"
+    },
+    {
+      "run": "BLOCK-P01",
+      "status": "reviewed-native-conditional-bridge-over-prior-chunks",
+      "judgment": "Two low/equal pilot contexts identify relative blocking; second chunk transferred 8/8; exact ordinary ties, always/never wrong, stale or no pilot refuse; old six exact",
+      "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
+      "report": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "raw_sha256": "797e9d96f36f97136960ad048eff58b4b546ab0b84c625826559d7e164222b23"
     }
   ]
 }
