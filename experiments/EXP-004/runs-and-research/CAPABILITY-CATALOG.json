@@ -1281,6 +1281,22 @@
       ],
       "cost": "Four capped authority reads; 257/268 serialized B; 18 local pixel read calls; ordinary exact ties; metadata direct fewer local reads",
       "confirmed": false
+    },
+    {
+      "id": "FUSION-P01-SCOPED-NATIVE-PLANE-ROTATION",
+      "level": "E2",
+      "status": "bounded-native-composition-ordinary-parity",
+      "origin": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
+      "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
+      "applicability": "Controlled 4:4:4, 4:2:2 and 4:2:0 raw input, two rotate directions and learned U/V plane in ordinary finite grammar, only on admitted native-plane coordinates.",
+      "trace": [
+        "Observe an actual gray rotation and actual selected plane in old scope",
+        "Receive new scoped format plane observation from actual native provider",
+        "Compose executed branch transforms, score original and current, revoke and replay",
+        "Actual FFmpeg exact receive independently scored"
+      ],
+      "cost": "3 native observations, actual raster 408/372 B and subprocess learner pipes 1263/1192 B; central exact ties with zero worker pipe bytes",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

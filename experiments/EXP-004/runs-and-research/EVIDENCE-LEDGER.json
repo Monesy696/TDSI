@@ -1406,6 +1406,14 @@
       "freeze": "2f13ac52d4f14d93c076e56457be3814c359fe23",
       "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md",
       "raw_sha256": "31591152ec084752ba6a3146a39e926e71b4478cfdd8dd00b7a23fed2cf2aea5"
+    },
+    {
+      "run": "FUSION-P01",
+      "status": "reviewed-typed-local-fusion-natively-executed-ordinary-parity",
+      "judgment": "Separate branch fits from native samples; scoped both four exact, original twenty; untyped 422 negotiation fails all four while 420 exact. Ordinary central ties; unsafe twelve unauthorized each despite numerical parity.",
+      "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
+      "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "472034d3a793246221262410a96ecf317fb46124c7cec8da0cf52377b8d0208f"
     }
   ]
 }

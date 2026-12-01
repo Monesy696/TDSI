@@ -1,0 +1,1096 @@
+{
+  "0": {
+    "central-native": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 408,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 0,
+      "workers": 0
+    },
+    "fork-typed": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 408,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1263,
+      "workers": 3
+    },
+    "native-untyped": {
+      "current": {
+        "admitted": {
+          "exact": 0,
+          "native_error": 4,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 408,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1263,
+      "workers": 3
+    },
+    "no-fusion": {
+      "current": {
+        "admitted": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 408,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1263,
+      "workers": 3
+    },
+    "unsafe-reuse": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 408,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1263,
+      "workers": 3
+    }
+  },
+  "1": {
+    "central-native": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 372,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 0,
+      "workers": 0
+    },
+    "fork-typed": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 372,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1192,
+      "workers": 3
+    },
+    "native-untyped": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 372,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1192,
+      "workers": 3
+    },
+    "no-fusion": {
+      "current": {
+        "admitted": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 372,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 4,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1192,
+      "workers": 3
+    },
+    "unsafe-reuse": {
+      "current": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 0,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 4,
+          "wrong": 0
+        }
+      },
+      "evidence_frames": 372,
+      "old": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "original": {
+        "admitted": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "initial": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "replay": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "revoked": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        },
+        "stale": {
+          "exact": 4,
+          "native_error": 0,
+          "refusal": 0,
+          "unauthorized": 0,
+          "wrong": 0
+        }
+      },
+      "pipe_envelopes": 1192,
+      "workers": 3
+    }
+  }
+}

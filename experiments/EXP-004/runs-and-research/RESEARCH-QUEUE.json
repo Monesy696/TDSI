@@ -972,12 +972,22 @@
     },
     {
       "id": "NATIVE-TYPED-FORK-COMPOSITION",
-      "status": "candidate-native-representation-boundary",
+      "status": "reviewed-typed-local-fusion-natively-executed-ordinary-parity",
       "priority": 1,
-      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
+      "next": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE: newly authorized port actually changes component identity, common orientation survives. Preflight neutral candidate making two different native mappings aliased; frozen equal information and real physical byte limits compare useful discriminating query from old typed representation, ordinary same-information exact and first-match; preserve old and measure wrong and refuse and actual receipts. Close if not truly substantive.",
       "deps": [
         "NATIVE-COORDINATE-PROFILE-ALIAS",
         "COMPLEMENTARY-FORK-EVIDENCE"
+      ],
+      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE: newly authorized port actually changes component identity, common orientation survives. Preflight neutral candidate making two different native mappings aliased; frozen equal information and real physical byte limits compare useful discriminating query from old typed representation, ordinary same-information exact and first-match; preserve old and measure wrong and refuse and actual receipts. Close if not truly substantive.",
+      "deps": [
+        "NATIVE-TYPED-FORK-COMPOSITION"
       ]
     }
   ]

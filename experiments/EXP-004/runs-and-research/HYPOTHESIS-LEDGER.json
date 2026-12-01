@@ -1035,6 +1035,13 @@
       "status": "refuted-when-effective-source-can-change",
       "negative": "Both frozen changed native worlds alias the first witness and fail 9/12 held. Different source or independent second probe rejects safely; ordinary direct succeeds.",
       "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
+    },
+    {
+      "id": "FUSION-P01-NATIVE-COMPONENT-LATTICE-QUALIFIES-FUSION",
+      "hypothesis": "Separately fitted geometry and raw plane operations can form a new typed callable; reverse operation is not generally equivalent.",
+      "status": "supported-bounded-native-ordinary-equivalent",
+      "negative": "Native untyped 422 fails four, 420 exact. Exact central ties, no extra pipe overhead. Unauthorized stale outputs can still have identical hashes.",
+      "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md"
     }
   ]
 }

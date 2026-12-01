@@ -344,3 +344,6 @@
 
 ## GEO-P02
 [来源变化下的见证碰撞](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md)。两个世界 TIFF 未改、首个观测仍吻合，但各错 9/12；多一条空间证据或先检查来源能够拒答，授权读取当前 GDAL 变换则 12/12。首次审计不一致保留，修正后使用原端点重跑。
+
+## FUSION-P01
+[真实学习角色与格式化合成](cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md)。两类格式各新 4/4、旧旋转 20/20，拒绝过期、撤销和重放。4:2:2 无类型的逆序合成四次原生失败；普通中央精确合成同分且不发拟合进程消息。
