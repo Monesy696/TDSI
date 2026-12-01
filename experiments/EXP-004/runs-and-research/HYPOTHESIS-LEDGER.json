@@ -1056,6 +1056,13 @@
       "status": "supported-limited-native-ordinary-parity",
       "negative": "15 wrong following valid old rounded direction; ordinary exact Fraction ties full exact; selected exponents do not establish worst cost.",
       "evidence": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md"
+    },
+    {
+      "id": "DYADIC-P02-CANONICAL-QUOTIENT-PRESERVES-BOTH-ENDPOINTS",
+      "hypothesis": "Removing only positive length can preserve both endpoints in a smaller reset-safe checkpoint when proportional orientations repeat.",
+      "status": "supported-duplicated-corpus-ordinary-zlib-better-elsewhere",
+      "negative": "Ordinary byte compression retained 23 and 19 vs 20 and 12. Primitive key costs up to 302 B and can lose entire extreme subgroup.",
+      "evidence": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
     }
   ]
 }

@@ -353,3 +353,6 @@
 
 ## DYADIC-P01
 [方向与精确方位的表示边界](cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md)。旧单位方向 97/97 不变，丢掉原始分量后新方位错 15/46；保留精确表示与普通精确算法均 46/46，无效 5/5 拒绝，未证明独有优势。
+
+## DYADIC-P02
+[只去掉尺度的冷重启实测](cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md)。192 B 上限，重复方向 24 条 82 B 全保留；不重复和极端混合组普通 zlib 分别保留 23、19，候选 20、12。只存舍入后的方向在极端组错四条新方位。封存此线。

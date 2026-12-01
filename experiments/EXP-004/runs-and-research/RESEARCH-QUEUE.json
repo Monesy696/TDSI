@@ -993,21 +993,31 @@
     },
     {
       "id": "NATIVE-REPRESENTATION-EXTREME-DIRECTION",
-      "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
       "priority": 1,
-      "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction.",
+      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
       "deps": [
         "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE"
       ],
-      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md"
+      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
     },
     {
       "id": "NATIVE-EXACT-RAY-RETENTION",
-      "status": "preflight-pending",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
       "priority": 1,
-      "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction.",
+      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
       "deps": [
         "NATIVE-REPRESENTATION-EXTREME-DIRECTION"
+      ],
+      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-GETTEXT-PLURAL-TRANSFER",
+      "status": "preflight-pending",
+      "priority": 1,
+      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
+      "deps": [
+        "NATIVE-EXACT-RAY-RETENTION"
       ]
     }
   ]

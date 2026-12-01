@@ -1430,6 +1430,14 @@
       "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
       "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
       "raw_sha256": "1a42fbf63e14c9b998049d7236422fcff0424df3d9c6e021ea0d7fdb03bcf9d7"
+    },
+    {
+      "run": "DYADIC-P02",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
+      "judgment": "192 B cold checkpoints, real write read. Repeated canonical 24 records in 82 B vs ordinary semantic 166 B. Ordinary zlib best coverage in two independent structural cohorts. Wrong-scope refusals; lossy direction four wrong signs.",
+      "freeze": "659b03309eb05f4930f4eb1b75cbef644a609b2b",
+      "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md",
+      "raw_sha256": "6563376503cf7f5b9c23bf46da5a6de28f7c08e865a396f97329beabe8551c5f"
     }
   ]
 }
