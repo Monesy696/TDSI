@@ -1265,6 +1265,22 @@
       ],
       "cost": "1756/1757 physical boundary B incl. 1665 common; 91/92 evidence; 48 B direct",
       "confirmed": false
+    },
+    {
+      "id": "GEO-P01-SCOPED-ROTATED-WORLD-VALUE-RELATION",
+      "level": "E2",
+      "status": "bounded-controlled-native-ordinary-parity",
+      "origin": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+      "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+      "applicability": "Two frozen rotated GDAL Point fixtures in fixed old vs official half-pixel compatibility family with scoped authorization; Area matching is not new behavior.",
+      "trace": [
+        "Buy three actual old landmarks and fit old affine",
+        "Use old inverse composition with GDAL pixel sampler to nominate discordant point",
+        "Actual compatibility pixel value selects unique admissible map",
+        "Execute old 4 exact and new 12 exact per Point scope; stale eight wrong; audit by CLI"
+      ],
+      "cost": "Four capped authority reads; 257/268 serialized B; 18 local pixel read calls; ordinary exact ties; metadata direct fewer local reads",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

@@ -1021,6 +1021,13 @@
       "status": "not-supported-at-fixed-cap-for-registered-probe-arms",
       "negative": "Compressed COTS snapshot saves 16 B, but still denies fourth probe. Authorized direct 48 B obtains both contracts at 2143 B with zlib.",
       "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "GEO-P01-RETAINED-WORLD-PIXEL-RELATION-CHANGES-EXECUTION",
+      "hypothesis": "An old learned two-dimensional relation supplies testable composition candidates and admits a callable after one native paid witness.",
+      "status": "supported-bounded-controlled-native-ordinary-equivalent",
+      "negative": "Area stale copies numerically exact, not new behavior; Point stale eight wrong; ordinary same; native direct also works with fewer local reads when offered.",
+      "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md"
     }
   ]
 }

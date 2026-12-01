@@ -338,3 +338,6 @@
 
 ## BYTE-P02
 [实际冷启及双份账本](cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md)。每次执行 40 个子进程；压缩存取共 430 B，比按源重读少 16 B，但同一上限仍只买到 3/4 条证据。可直接读 48 B 新规则时，普通压缩存档方案共 2,143 B，旧 6/6、新 8/8；只存摘要不能恢复旧能力。停止对这条预算线调参。
+
+## GEO-P01
+[原生旋转栅格坐标能力](cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md)。用前三个原生地标拟合旧坐标关系，再买一个实际取值，两个 Point 文件上保留旧 4/4、新 12/12；盲复用各错 8 个。普通确切筛选同分，原生元数据只需一笔且本地少读取两次。Area 数字一致不算新增。

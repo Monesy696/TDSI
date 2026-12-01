@@ -1070,5 +1070,17 @@
     "probe_dual_success": 0,
     "ordinary_direct_best": 2143,
     "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet."
+  },
+  "native_coordinate_relation_grounding": {
+    "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+    "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+    "status": "reviewed-native-rotated-coordinate-capability-ordinary-equivalent",
+    "raw_sha256": "acd4bdb05c5ec9aea6fbb95d11fcd3ddfc5cd8b55acc0e798026bab454ce1928",
+    "scope_count": 4,
+    "old_per_scope": 4,
+    "point_new_per_scope": 12,
+    "point_stale_wrong_per_scope": 8,
+    "cap": 4,
+    "next": "Preflight legitimate independent GDAL georeference precedence (worldfile/PAM) for single-witness alias and native held error under the same profile inference; freeze guard and ordinary source-aware comparator. If no strong contrast, retire this local question and change task family."
   }
 }

@@ -1390,6 +1390,14 @@
       "freeze": "c3e8aba32e7dd70ea725665f7296ac8a4562f063",
       "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md",
       "raw_sha256": "9c0c12bb6f04f74c22d5426bddd65782f49910aafd909c828221c9a46b61fdc1"
+    },
+    {
+      "run": "GEO-P01",
+      "status": "reviewed-native-rotated-coordinate-capability-ordinary-equivalent",
+      "judgment": "Actual rotated GTiff 2 Affines × two tag types, six arms. New nested call 12/12 on both changed Point scopes vs stale 4/12, old 4/4. Exact ordinary ties; native metadata one call and fewer pixel reads. CLI independent path and replay exact.",
+      "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+      "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+      "raw_sha256": "acd4bdb05c5ec9aea6fbb95d11fcd3ddfc5cd8b55acc0e798026bab454ce1928"
     }
   ]
 }

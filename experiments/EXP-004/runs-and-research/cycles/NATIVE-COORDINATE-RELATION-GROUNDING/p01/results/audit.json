@@ -1,0 +1,526 @@
+{
+  "00": {
+    "answers": [
+      [
+        11933,
+        13088,
+        13017,
+        13900
+      ],
+      [
+        10590,
+        12450,
+        12753,
+        12919,
+        10404,
+        11976,
+        12073,
+        14085,
+        12408,
+        12873,
+        14067,
+        12348
+      ],
+      [
+        10590,
+        12450,
+        12753,
+        12919,
+        10404,
+        11976,
+        12073,
+        14085,
+        12408,
+        12873,
+        14067,
+        12348
+      ]
+    ],
+    "arms": {
+      "bridge-active": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 257,
+        "units": 4
+      },
+      "metadata-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 283,
+        "units": 4
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 189,
+        "units": 3
+      },
+      "one-landmark-refit": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 252,
+        "units": 4
+      },
+      "ordinary-profile": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 257,
+        "units": 4
+      },
+      "stale-copy": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 189,
+        "units": 3
+      }
+    },
+    "held_native_profile_disagreements": 0
+  },
+  "01": {
+    "answers": [
+      [
+        13379,
+        13402,
+        12002,
+        11237
+      ],
+      [
+        12128,
+        11152,
+        11575,
+        10976,
+        11671,
+        13050,
+        13387,
+        11525,
+        11827,
+        11590,
+        13358,
+        11714
+      ],
+      [
+        11791,
+        12577,
+        13179,
+        10915,
+        12123,
+        13284,
+        11665,
+        11458,
+        11827,
+        11590,
+        13358,
+        11714
+      ]
+    ],
+    "arms": {
+      "bridge-active": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 257,
+        "units": 4
+      },
+      "metadata-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 284,
+        "units": 4
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 189,
+        "units": 3
+      },
+      "one-landmark-refit": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 253,
+        "units": 4
+      },
+      "ordinary-profile": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 257,
+        "units": 4
+      },
+      "stale-copy": {
+        "new": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 8
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 189,
+        "units": 3
+      }
+    },
+    "held_native_profile_disagreements": 8
+  },
+  "10": {
+    "answers": [
+      [
+        13467,
+        12321,
+        12204,
+        11814
+      ],
+      [
+        10242,
+        11448,
+        13090,
+        11718,
+        10805,
+        11987,
+        13783,
+        10440,
+        10353,
+        12138,
+        13609,
+        11318
+      ],
+      [
+        10242,
+        11448,
+        13090,
+        11718,
+        10805,
+        11987,
+        13783,
+        10440,
+        10353,
+        12138,
+        13609,
+        11318
+      ]
+    ],
+    "arms": {
+      "bridge-active": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 268,
+        "units": 4
+      },
+      "metadata-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 284,
+        "units": 4
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 188,
+        "units": 3
+      },
+      "one-landmark-refit": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 250,
+        "units": 4
+      },
+      "ordinary-profile": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 268,
+        "units": 4
+      },
+      "stale-copy": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 188,
+        "units": 3
+      }
+    },
+    "held_native_profile_disagreements": 0
+  },
+  "11": {
+    "answers": [
+      [
+        11407,
+        11797,
+        13834,
+        12593
+      ],
+      [
+        10863,
+        10980,
+        12479,
+        11307,
+        10772,
+        12711,
+        12623,
+        12407,
+        13646,
+        10984,
+        14002,
+        12356
+      ],
+      [
+        10414,
+        12960,
+        13580,
+        11344,
+        13191,
+        12610,
+        10333,
+        13792,
+        13646,
+        10984,
+        14002,
+        12356
+      ]
+    ],
+    "arms": {
+      "bridge-active": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 268,
+        "units": 4
+      },
+      "metadata-direct": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 288,
+        "units": 4
+      },
+      "no-purchase": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 188,
+        "units": 3
+      },
+      "one-landmark-refit": {
+        "new": {
+          "correct": 0,
+          "refused": 12,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 4,
+        "receipt_bytes": 254,
+        "units": 4
+      },
+      "ordinary-profile": {
+        "new": {
+          "correct": 12,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 18,
+        "receipt_bytes": 268,
+        "units": 4
+      },
+      "stale-copy": {
+        "new": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 8
+        },
+        "old": {
+          "correct": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "pixel_reads": 16,
+        "receipt_bytes": 188,
+        "units": 3
+      }
+    },
+    "held_native_profile_disagreements": 8
+  }
+}
