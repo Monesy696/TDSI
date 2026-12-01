@@ -1154,11 +1154,18 @@
     {
       "id": "UCD-STREAM-MATCH-COMPOSITION",
       "priority": 1,
-      "status": "falsifier-preflight-pending",
-      "next": "UCD-STREAM-MATCH-COMPOSITION: test the already certified output release capability on a downstream exact streaming-event contract with independently fixed normalized-position semantics and genuinely restarted earlier state. Preserve ordinary ICU incremental plus exact matcher, raw/normalized mismatch, absent late mark and unsupported carry negatives. At most one bounded path before pivot.",
+      "status": "deferred-by-core-next-direction",
+      "next": "Preserved; authored downstream target is not the priority mechanism now.",
       "deps": [
         "UCD-ONLINE-IRREVERSIBLE-PREFIX"
       ]
+    },
+    {
+      "id": "CORE-NEXT-VERTICAL-SLICE",
+      "priority": 0,
+      "status": "architecture-design-recorded-prototype-pending",
+      "next": "CORE-NEXT-VERTICAL-SLICE: implement one minimal evidence-to-residual-to-proposal-to-scoped-call-to-independent-admission path under the candidate architecture. No target-name/program menu or external grader leakage. Validate actual dependency, revocation, shared cumulative cap and deterministic replay; then freeze one held comparison only if both methods genuinely have the same legal freedom.",
+      "design": "architecture/CORE-NEXT/ARCHITECTURE.md"
     }
   ]
 }

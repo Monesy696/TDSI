@@ -398,3 +398,6 @@
 
 ## UCD-ONLINE-P1
 [提前、不可改写的流输出实测](cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md)。保存边界和普通 ICU 均 25 正确、3 拒答；两臂在 EOF 前实际提交 215 B，纯缓存等到末尾，逐块直接输出错 26 次。48 B 确实卡住长尾，安全臂尝试 53 B 后拒绝。
+
+## Core Next 底层重设计
+[候选架构](architecture/CORE-NEXT/ARCHITECTURE.md)。从给定任务的宏求解器，转为能从实际未解残差提名下一项能力的受限系统。事件、合同、可运行实现、表示、许可、目标和潜伏假说分开；原理论与历史实测不改，暂停已预设目标的 Unicode 旁线。设计已记录，纵切和比较均未运行。

@@ -1354,5 +1354,14 @@
     "ordinary_exact": 25,
     "unsafe_wrong": 26,
     "next": "UCD-STREAM-MATCH-COMPOSITION: test the already certified output release capability on a downstream exact streaming-event contract with independently fixed normalized-position semantics and genuinely restarted earlier state. Preserve ordinary ICU incremental plus exact matcher, raw/normalized mismatch, absent late mark and unsupported carry negatives. At most one bounded path before pivot."
+  },
+  "core_next_architecture": {
+    "status": "candidate-design-registered-not-implemented",
+    "document": "architecture/CORE-NEXT/ARCHITECTURE.md",
+    "source_core": "20a41b186436624f15dd3efcd7ca1306b70567e3",
+    "user_basis": "2026-12-01 explicit request to redesign from the underlying architecture",
+    "theory_change": false,
+    "comparative_experiment": false,
+    "next": "CORE-NEXT-VERTICAL-SLICE: implement one minimal evidence-to-residual-to-proposal-to-scoped-call-to-independent-admission path under the candidate architecture. No target-name/program menu or external grader leakage. Validate actual dependency, revocation, shared cumulative cap and deterministic replay; then freeze one held comparison only if both methods genuinely have the same legal freedom."
   }
 }
