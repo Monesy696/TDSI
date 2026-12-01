@@ -881,6 +881,13 @@
       "status": "supported-bounded-development-exact-ordinary-ties",
       "evidence": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
       "negative": "Sequential controls wrong, no multi-competitor/contextual generalization. All pilot hypotheses supplied."
+    },
+    {
+      "id": "MRO-P01-PRIOR-PROVIDER-ACTIVE-JOIN-HYPOTHESIS",
+      "hypothesis": "Qualified branch observations can induce discriminating joint questions even when local capabilities alone do not compose.",
+      "status": "supported-bounded-family-ordinary-ties-source-aware-less-acquisition",
+      "negative": "Public C3 rules directly solve; single diamond underidentifies; standalone super wrong in receiver context.",
+      "evidence": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md"
     }
   ]
 }

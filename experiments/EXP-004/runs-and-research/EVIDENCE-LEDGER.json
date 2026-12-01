@@ -1222,6 +1222,14 @@
       "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
       "report": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
       "raw_sha256": "797e9d96f36f97136960ad048eff58b4b546ab0b84c625826559d7e164222b23"
+    },
+    {
+      "run": "MRO-P01",
+      "status": "reviewed-native-independent-family-with-authoritative-reference",
+      "judgment": "Active 11/11 new plus correct construction denial, fixed refuses, BFS and local super wrong. Exact ordinary ties; public C3 no joint acquisition needed.",
+      "freeze": "db28f6b74ecc1f0b8a8bfae8e9c07e738246f866",
+      "report": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "e8d3cc6680ec3ead82629443ac045c692bc3202b5e9e3b57e790f12878cdb540"
     }
   ]
 }

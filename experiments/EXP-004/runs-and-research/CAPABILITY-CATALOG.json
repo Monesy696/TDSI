@@ -1098,6 +1098,21 @@
       ],
       "cost": "10 current scalar observations, 42 physical UTF-8 output bytes, 2505/2507 additional application IPC B",
       "confirmed": false
+    },
+    {
+      "id": "MRO-P01-SCOPED-RECEIVER-ANCHORED-PROVIDER",
+      "level": "E2",
+      "status": "native-scoped-capability-with-exact-ordinary-equivalence",
+      "origin": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md",
+      "freeze": "db28f6b74ecc1f0b8a8bfae8e9c07e738246f866",
+      "applicability": "Plain authored CPython graph, one learned method tag per provider, masked rule semantics with C3 candidate in supplied algorithms.",
+      "trace": [
+        "Six old native branch checks independently admitted",
+        "Two adaptive queries select one ordering hypothesis",
+        "Saved callable evaluates 11 scoped direct/super calls, correct crossed graph refusal, all six old still exact"
+      ],
+      "cost": "8 actual receipts 152 B native return values, 4047 B indexed cumulative IPC, baseline similar, authority uses six, 227 B state",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

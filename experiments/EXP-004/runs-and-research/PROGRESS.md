@@ -295,3 +295,5 @@
 - **CHUNK-P01**: [generated witnesses select real chunk evidence](cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md). Same trajectory reuses prior operator question and learns two multi-symbol units from actual receipts; both orders exact 6/6; old 22/22, ordinary ties. Blind inversion wrong on composition exclusion.
 
 - **BLOCK-P01**: [admitted units support conditional joint order](cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md). Inferred relative order and used real previews on one prior chunk to transfer group blocking to the other, 8/8 with six old retained; exact ordinary same. Always/never wrong, old/no preview refuse.
+
+- **MRO-P01**: [independent native Python inheritance graph](cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md). Admitted branch facts choose 2 diagnostic calls; 11 fresh exact and conflict refusal, exact ordinary ties. Fully informed standard uses zero joint reads, and standalone cached answers fail real shifted receivers.

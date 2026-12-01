@@ -1,0 +1,223 @@
+{
+  "metrics": {
+    "authority": {
+      "acq_observations": 0,
+      "phys": 114,
+      "probes": [],
+      "scores": {
+        "conflict": {
+          "exact": 1
+        },
+        "joint": {
+          "exact": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 227,
+      "wire": 3889
+    },
+    "bfs": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "wrong": 1
+        },
+        "joint": {
+          "exact": 3,
+          "wrong": 8
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 228,
+      "wire": 4049
+    },
+    "fixed": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "A",
+          "X"
+        ],
+        [
+          "A",
+          "Y"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "refuse": 1
+        },
+        "joint": {
+          "refuse": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 239,
+      "wire": 3860
+    },
+    "indexed": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "exact": 1
+        },
+        "joint": {
+          "exact": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 227,
+      "wire": 4047
+    },
+    "ordinary": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "exact": 1
+        },
+        "joint": {
+          "exact": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 227,
+      "wire": 4049
+    },
+    "overrun": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "exact": 1
+        },
+        "joint": {
+          "exact": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 227,
+      "wire": 4098
+    },
+    "stale": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "refuse": 1
+        },
+        "joint": {
+          "refuse": 11
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 233,
+      "wire": 3854
+    },
+    "standalone": {
+      "acq_observations": 2,
+      "phys": 152,
+      "probes": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "X"
+        ]
+      ],
+      "scores": {
+        "conflict": {
+          "exact": 1
+        },
+        "joint": {
+          "exact": 7,
+          "wrong": 4
+        },
+        "old": {
+          "exact": 6
+        }
+      },
+      "stored": 227,
+      "wire": 4017
+    }
+  },
+  "second_cpython": [
+    3,
+    13,
+    5
+  ],
+  "teacher_cpython": [
+    3,
+    12,
+    14
+  ]
+}

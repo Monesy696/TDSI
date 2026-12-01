@@ -761,9 +761,16 @@
     },
     {
       "id": "INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION",
+      "status": "reviewed-independent-native-family-closed",
+      "priority": 1,
+      "next": "Seek a native task family independent of Unicode settings that tests how acquired abstractions can select a new conditional question or evidence opportunity with comparable objective and mature ordinary competitor. Test out-of-family failure and nonidentifiability rather than reusing Unicode rules.",
+      "result": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "CONTRAST-DRIVEN-REPRESENTATION-REPAIR",
       "status": "candidate-new-question",
       "priority": 1,
-      "next": "Seek a native task family independent of Unicode settings that tests how acquired abstractions can select a new conditional question or evidence opportunity with comparable objective and mature ordinary competitor. Test out-of-family failure and nonidentifiability rather than reusing Unicode rules."
+      "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives."
     }
   ]
 }
