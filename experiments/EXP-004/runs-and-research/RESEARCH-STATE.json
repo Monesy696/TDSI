@@ -912,5 +912,18 @@
     "blind_wrong": 3,
     "no_byte_gate_wrong_per_world": 1,
     "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls."
+  },
+  "induced_cross_layer_equality": {
+    "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+    "raw_sha256": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f",
+    "report": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+    "status": "reviewed-derived-native-equality-exact-ordinary-parity",
+    "old_exact": 24,
+    "changed_exact": 24,
+    "changed_native": 5,
+    "induced_legal_pool": 390,
+    "global_wrong": 10,
+    "blind_wrong": 8,
+    "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes."
   }
 }

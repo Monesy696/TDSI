@@ -819,11 +819,21 @@
     },
     {
       "id": "INDUCED-CROSS-LAYER-WITNESS-FAMILY",
-      "status": "candidate-new-question",
+      "status": "reviewed-generated-equality-family-closed",
       "priority": 1,
-      "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls.",
+      "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes.",
       "deps": [
         "NATIVE-EMISSION-BRIDGE-COMPOSABILITY"
+      ],
+      "result": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION",
+      "status": "candidate-new-question",
+      "priority": 1,
+      "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes.",
+      "deps": [
+        "INDUCED-CROSS-LAYER-WITNESS-FAMILY"
       ]
     }
   ]

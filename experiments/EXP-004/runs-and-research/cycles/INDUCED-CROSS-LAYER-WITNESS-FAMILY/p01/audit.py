@@ -1,6 +1,6 @@
 import base64,hashlib,itertools,json,lzma,sqlite3,sys
 from pathlib import Path
-r=Path(__file__).resolve().parents[2]
+r=Path(__file__).resolve().parents[3]
 prior=r/'cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/p01/results/primary.json.xz.b64'
 b=lzma.decompress(base64.b64decode(prior.read_bytes()))
 d=json.loads(Path(sys.argv[1]).read_text())

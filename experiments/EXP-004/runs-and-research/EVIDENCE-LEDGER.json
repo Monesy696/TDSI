@@ -1278,6 +1278,14 @@
       "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
       "report": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
       "raw_sha256": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16"
+    },
+    {
+      "run": "EQ-P01",
+      "status": "reviewed-generated-native-join-equality-witnesses-and-scope-control",
+      "judgment": "Generated 390 new collision probes from 35 retained hypotheses without SQL, spent 7/5/1 actual native calls and scored 24/24 in old/changed plus 24 correct scope refusals. Ordinary ties, global wrong ten, stale wrong eight changed.",
+      "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+      "report": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+      "raw_sha256": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f"
     }
   ]
 }

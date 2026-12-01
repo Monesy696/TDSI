@@ -930,6 +930,13 @@
       "status": "supported-within-supplied-four-rivals-exact-ordinary-ties",
       "negative": "Fixed probes leave seven ambiguous; blind reuse wrong three; no byte gate wrong one per scope; source-known no acquisition.",
       "evidence": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "EQ-P01-INDUCED-COLLISION-WITNESS-AND-WIDTH-BRIDGE",
+      "hypothesis": "Previously acquired transform views can generate witness proposals and ground a changed native key equality conditional by codepoint width.",
+      "status": "supported-native-limited-vocabulary-ordinary-exact-ties",
+      "negative": "Global misses 10 changed results; wrong grammar properly refuses after common sentinel; explicit source informed solves all three with no fresh native queries.",
+      "evidence": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md"
     }
   ]
 }

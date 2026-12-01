@@ -1181,6 +1181,22 @@
       ],
       "cost": "10 actual native calls per epoch and 2,903 application IPC B including reopen in indexed path; source-given zero fresh native",
       "confirmed": false
+    },
+    {
+      "id": "EQ-P01-DERIVED-CONDITIONAL-NATIVE-KEY-EQUALITY",
+      "level": "E2",
+      "status": "scoped-new-native-adapter-relative-growth-ordinary-equivalent",
+      "origin": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+      "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+      "applicability": "Actual SQLite BINARY and NOCASE TEXT equality in admitted finite scalar corpus and length up to 12; no NUL/unknown types or RTRIM.",
+      "trace": [
+        "Reopen paid and verified Unicode lookup source",
+        "Generate 35 distinct transform maps and 390 legal collision probes; ambiguity retained",
+        "Buy actual 7 and 5 source receipts respectively; carry identity or width-conditional comparison",
+        "Independent stored-join true 24 each; genuine mismatch scope refused"
+      ],
+      "cost": "7/5 native acquisitions; 1 further out-of-grammar receipt, 393852 IPC B across three scopes including re-open; carry prior 3375 options observations",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

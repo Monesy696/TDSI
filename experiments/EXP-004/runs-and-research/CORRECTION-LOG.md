@@ -62,3 +62,5 @@ Preserved online bootstrap DNS and first offline host Java-property errors. Fixe
 - STREAM-P01: [frozen negative run](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md). Reused length-5 internal membership cap blocks both mature opaque learners even with 438/440 native credits left. No result overwritten and not a measurement error. One new preregistered configuration correction with frozen new cohort is queued.
 
 - STREAM-P02: [single corrective test](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md) makes the hard depth configurable, exposes otherwise invisible blocked words, retains all P01 failures and the physically common budget. Both methods pass only with corrected limit. No continued tuning.
+
+- EQ-P01: [independent audit path correction only](cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md); initial verifier could not locate prior raw corpus. Preserve failed traceback and byte-identical frozen experimental outcomes.

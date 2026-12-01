@@ -309,3 +309,5 @@
 - **STREAM-P02**: [registered horizon correction](cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md). Both opaque ordinary learners retain 2,187 old and qualify one new callable on 729 sealed cases at same cap, real new counts 254/272. Old depth refuses and standards prior solves without acquisitions. This correction closes the local line.
 
 - **BRIDGE-P01**: [actual decoded-emission bridge](cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md). Reused two learned operators under real codec change; 16/16 both scopes with 2 acquired probes each. Blind stale wrong three, byte-gate ablation wrong one each, ordinary exact same.
+
+- **EQ-P01**: [derived native SQLite join-equality scope](cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md). Native 24/24 old and changed with 7 and 5 observations from 390 generated candidates. Global misses 10, blind misses 8, genuine outside grammar refuses. Exact ordinary ties, source-informed solves all.
