@@ -853,6 +853,13 @@
       "status": "supported-fixed-xor-family-ordinary-ties",
       "evidence": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
       "negative": "One read cannot identify without admitted map; unknown epoch refuses even unchanged coordinates. Expected marginal cost cannot be inferred from check counts."
+    },
+    {
+      "id": "XSL-P01-TRUSTED-TRANSITIVE-RENEWAL",
+      "hypothesis": "Scoped unchanged closure plus one legal diagnostic maintains parallel callable coverage through a real localized transition.",
+      "status": "supported-authored-variants-exact-equivalent",
+      "evidence": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "negative": "Root unchanged alone produces three wrong, invalid proof refuses, no comparison with unknown relationship outside revision grammar."
     }
   ]
 }

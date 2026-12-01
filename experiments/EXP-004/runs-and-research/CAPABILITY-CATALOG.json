@@ -1037,6 +1037,21 @@
       ],
       "cost": "4 old + 1 pilot per admitted trajectory; 1,788 native stdout B / 17,160 broker IPC B summed across 12 indexed trajectories, separate counters",
       "confirmed": false
+    },
+    {
+      "id": "XSL-P01-SCOPED-TEMPLATE-CHOICE",
+      "level": "E2",
+      "status": "native-scoped-renewal-with-ordinary-tie",
+      "origin": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "freeze": "d5d068397951bbf38eeba2168c653d7353d5c2c9",
+      "applicability": "Authored XSLT normal templates with bounded import/include and supplied op match tags, whole closure broker proof.",
+      "trace": [
+        "Native singleton token maps qualified on fresh payloads",
+        "Legal triple disambiguates one of three prediction rules",
+        "One independent scope kept, other safe refusal then renewed with one new reply; ordinary same"
+      ],
+      "cost": "6 old + 2 initial + 1 renewal, 74 native observation output bytes; 6200 IPC B indexed",
+      "confirmed": false
     }
   ],
   "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",

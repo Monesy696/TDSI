@@ -1190,6 +1190,14 @@
       "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
       "report": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
       "raw_sha256": "9a9292b85deb909614870166736a9cccfb8cf98c13180effdf4e18c66793ab96"
+    },
+    {
+      "run": "XSL-P01",
+      "status": "reviewed-native-selective-scope-renewal",
+      "judgment": "Both mature matched policies safely preserve 4 unaffected then renew 4 affected with one real reply; root-only wrong 3; all-scope invalidation loses unaffected despite one renewal.",
+      "freeze": "d5d068397951bbf38eeba2168c653d7353d5c2c9",
+      "report": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "raw_sha256": "0ac2c96f46c20ed96bc14a8e137b72653aa51e301881fb54802076f7c639900f"
     }
   ]
 }
