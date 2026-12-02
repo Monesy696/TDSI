@@ -8,7 +8,9 @@
 
 ## 当前总任务 · EXP-004 / TIRP
 
-**当前优先 · CL-DELAYED-EVIDENCE** [任务书](experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)已发布。冻结互补/延迟环境、TDSI 组合评分与 LAU 唤醒、普通多步信息价值对照和真实同预算。先运行精确规划校验和区分力测试，再开展主要比较，保留负效应。待小荔枝执行，沿用 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 开发分支。
+**当前优先 · EXP-005 依赖因果预检** [长任务](experiments/EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md)已发布，交小荔枝。P0 新任务族，P1 复查影响下游，P2 LAU 与强普通索引，P3 联合规划校验和开发复验。每 15 分钟核查实际作业并在批次验收后继续，向用户提交主实验冻结建议。 [PR #7](https://github.com/Monesy696/TDSI/pull/7)
+
+**此前任务 · CL-DELAYED-EVIDENCE** [任务书](experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)已发布。冻结互补/延迟环境、TDSI 组合评分与 LAU 唤醒、普通多步信息价值对照和真实同预算。先运行精确规划校验和区分力测试，再开展主要比较，保留负效应。待小荔枝执行，沿用 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 开发分支。
 
 **此前任务 · EXP-004-CL-DEV-001**：[任务书](experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)已发布，待小荔枝执行登记。P0 贯通 W00/W01 真实学习、外评与累计账本，再在同一轨迹验证持久能力、变更与再投入。P1 是一轮独立 Chinook 主动辨别诊断。执行交接以 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 实际 HEAD 为准，[本次阅读点](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md)到 C24。
 

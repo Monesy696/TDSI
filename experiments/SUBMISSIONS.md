@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新开发进展 · M02 与 CL-DELAYED-EVIDENCE
+## 最新开发进展 · EXP-005 依赖因果预检
+
+[PR #7](https://github.com/Monesy696/TDSI/pull/7) 固定提交 `1cf96429d75469f7f9adee86610dc6fb01bd54b6` 的 [开发预检](https://github.com/Monesy696/TDSI/blob/1cf96429d75469f7f9adee86610dc6fb01bd54b6/experiments/EXP-004/runs-and-research/stage-2-dev/PREFLIGHT-REPORT.md) 报告 A1 反转 12/24、净增长 24/24 平局，B1 注入负控 4/4 候选落后。复查结果尚未传递至后续取证；LAU 索引和普通扫描选相同菜单。[EXP-005 依赖因果预检长任务](EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md)已发布，等待新公开任务族实跑、复算与冻结建议。
+
+## 此前开发进展 · M02 与 CL-DELAYED-EVIDENCE
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 固定执行点 `dcfd6471924d2fbac7da358f401fe8233fbd8124`。[M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md) 同一实际扣款账本，候选和普通增量各 6 项新增，累计各 38 条记录。全量复查 4 项，累计 78 条。各组旧任务 216/216。证据限于有限 E2。[延迟与互补证据任务](EXP-004/DELAYED-EVIDENCE-TASK.md)已发布，待按同预算预登记、执行及复验。
 

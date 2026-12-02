@@ -1,6 +1,6 @@
 # 当前研究断点
 
-更新：2026-11-30（北京时间）。这是网页端、桌面端与协作者共同使用的**当前研究入口**。精确版本以实际 Git 提交为准；聊天记录、文件更新时间和同属一个 ChatGPT 项目都不能替代版本核对。
+更新：2026-12-03（北京时间）。这是网页端、桌面端与协作者共同使用的**当前研究入口**。精确版本以实际 Git 提交为准；聊天记录、文件更新时间和同属一个 ChatGPT 项目都不能替代版本核对。
 
 ## 先读什么
 
@@ -23,7 +23,9 @@
 
 ## 下一步研究
 
-**当前任务（2026-11-30）：** 已发布 [CL-DELAYED-EVIDENCE · 延迟与互补证据的同预算选择实验](experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)。固定 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 开发提交 `dcfd6471924d2fbac7da358f401fe8233fbd8124` 中的 [M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)，候选和普通 SQLite 增量再投入均得 6 项可执行能力，全量复查得 4 项，局部链为有限 E2。新任务在同预算下比较 TDSI 候选的潜伏、唤醒与组合选证和普通多步信息价值规划。先锁定可穷举的区分力控制，再作开发主比较和独立族复验。待专项登记与运行。
+**当前长任务（2026-12-03）：** 已发布 [EXP-005 依赖因果预检与连续执行](experiments/EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md)，交小荔枝按 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 执行分支续接。固定预检 `1cf96429d75469f7f9adee86610dc6fb01bd54b6`：A1 复查反转 12/24，正常批全部净增长平局；B1 4 个故障注入世界候选落后。先用一轮新公开任务族打通复查、授权和下游取证的因果链，再复验普通索引与联合规划。每 15 分钟核查实际作业，阶段验收后立即续跑。主实验仍待单独确认冻结。 [开发预检](https://github.com/Monesy696/TDSI/blob/1cf96429d75469f7f9adee86610dc6fb01bd54b6/experiments/EXP-004/runs-and-research/stage-2-dev/PREFLIGHT-REPORT.md)
+
+**此前任务（2026-11-30）：** 已发布 [CL-DELAYED-EVIDENCE · 延迟与互补证据的同预算选择实验](experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)。固定 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 开发提交 `dcfd6471924d2fbac7da358f401fe8233fbd8124` 中的 [M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)，候选和普通 SQLite 增量再投入均得 6 项可执行能力，全量复查得 4 项，局部链为有限 E2。新任务在同预算下比较 TDSI 候选的潜伏、唤醒与组合选证和普通多步信息价值规划。先锁定可穷举的区分力控制，再作开发主比较和独立族复验。待专项登记与运行。
 
 **此前发布（2026-11-30）：** [EXP-004-CL-DEV-001 · 持续能力学习与验证节余再投入](experiments/EXP-004/CONTINUOUS-LEARNING-TASK.md)，交小荔枝接续开发。依据 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 固定执行点 `bf301db5dea8bc3e172f73a40085f01240464a93`（[进度](https://github.com/Monesy696/TDSI/blob/bf301db5dea8bc3e172f73a40085f01240464a93/experiments/EXP-004/runs-and-research/PROGRESS.md)）。C19 有条件地实现复查节余再投入，C20 发现作用域漏报反例，C21–C22 实际复用前一轮学出的关系并形成下一层，普通强对照在 C19 和 C22 达到相同覆盖。C24 是外部样例的有限 E2，艺人合同尚未解。先在同一驱动贯通 W00/W01，再执行跨阶段持久学习主比较。Chinook 主动辨别占一轮诊断。本次为任务发布，待预登记及执行，正式 E5 仍待授权。
 
