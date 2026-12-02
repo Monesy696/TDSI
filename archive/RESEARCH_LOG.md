@@ -61,3 +61,7 @@
 ## 2026-11-30 · 延迟与互补证据任务发布
 
 用户要求在库内发布可执行设计，并自行交给小荔枝。根据 main `bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe` 和实验室 `dcfd6471924d2fbac7da358f401fe8233fbd8124` 的 [M02](https://github.com/Monesy696/TDSI/blob/dcfd6471924d2fbac7da358f401fe8233fbd8124/experiments/EXP-004/runs-and-research/cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md)，发布 [CL-DELAYED-EVIDENCE](../experiments/EXP-004/DELAYED-EVIDENCE-TASK.md)。任务固定候选组合评分、LAU 留存唤醒及有界预留，普通多步规划拥有同信息、同动作和同总预算。两期可手算控制、强对照、弃用索引消融、独立族复验及停止条件已写入。等待执行者运行，PR #7 为开发草稿。
+
+## 2026-12-03 · EXP-005 依赖因果预检长任务发布
+
+用户要求发布下一阶段长任务并让小荔枝每 15 分钟监视与续跑。基于 main `42a7717dc8f18a3ee9dc82605b317c7cbe73fd93` 及实验室 `1cf96429d75469f7f9adee86610dc6fb01bd54b6` 的 [A1/B1 预检](https://github.com/Monesy696/TDSI/blob/1cf96429d75469f7f9adee86610dc6fb01bd54b6/experiments/EXP-004/runs-and-research/stage-2-dev/PREFLIGHT-REPORT.md)，发布 [EXP-005 依赖因果预检与连续执行](../experiments/EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md)。开发批按任务预设前置条件续跑；统计与停止边界、恢复记录、独立终评和主实验冻结审定分列。本提交只发布任务书，开发作业及监视由执行者实际启动。
