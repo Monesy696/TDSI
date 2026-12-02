@@ -167,7 +167,7 @@ def world(high,length,mode):
     initial_hash = sha256(blob({"initial":initial,"offers":offers,"version":1})).hexdigest()
     return initial,initial_hash,offers,recipe,source_records
 
-def trial(high,length,mode,arm,w):
+def trial(high,length,mode,arm,w,adverse=False):
     initial,initial_hash,offers,reference_recipe,_=w
     ledger=Ledger()
     eps=copy.deepcopy(initial)
@@ -264,7 +264,7 @@ def trial(high,length,mode,arm,w):
         a,b=(store[key,ver,k] for k in ("a","b"))
         # Third dependency, if present, is a shared pre-existing public transform.
         path=(a,b)+reference_recipe[key][2:]
-        if mode=="bad_path":
+        if mode=="bad_path" or (adverse and key == "P"):
             # Deliberate executor mismatch despite legal receipts.
             path=(a,(b[0],b[1]+1))+reference_recipe[key][2:]
         bits=[]
@@ -299,7 +299,7 @@ def trial(high,length,mode,arm,w):
                 tx=ledger.txn,rejected=ledger.reject,bytes=ledger.peak_store,work=ledger.work,
                 answers=[blind_before,blind_after]),inputs,[reference_recipe[k] for k in KEYS]
 
-def main(dest):
+def main(dest, adverse=False):
     dest.mkdir(parents=True,exist_ok=True)
     started=time.perf_counter()
     cpu_started=time.process_time()
@@ -308,7 +308,7 @@ def main(dest):
     source=[]
     model=checks()
     for high,length in product((False,True),(2,3)):
-        for mode in MODES:
+        for mode in (("competition",) if adverse else MODES):
             wc=time.process_time_ns()
             w=world(high,length,mode)
             source.append(dict(cell=f"{'high' if high else 'low'}-{length}",mode=mode,
@@ -316,7 +316,7 @@ def main(dest):
             for arm in ARMS:
                 tracemalloc.start()
                 clk=time.perf_counter_ns(); c=time.process_time_ns()
-                row,inputs,refs=trial(high,length,mode,arm,w)
+                row,inputs,refs=trial(high,length,mode,arm,w,adverse)
                 row["perf"]=[time.perf_counter_ns()-clk,time.process_time_ns()-c,
                              tracemalloc.get_traced_memory()[1]]
                 tracemalloc.stop()
@@ -348,4 +348,6 @@ def main(dest):
 if __name__=="__main__":
     arg=argparse.ArgumentParser()
     arg.add_argument("--out",type=Path,required=True)
-    main(arg.parse_args().out)
+    arg.add_argument("--adverse",action="store_true")
+    config=arg.parse_args()
+    main(config.out,config.adverse)
