@@ -1,0 +1,18 @@
+# NS-P01 | A late archive directory opens actual namespace composition
+2026-12-01 UTC, managed Linux x86_64, CPython 3.12.14, independent real imports on CPython 3.13.5. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93; freeze eeeafedccccd30e158959e5aba9c9a4b5f5b2240. Limited E2. [Registration](p01/REGISTRATION.md) · [Raw ZIP/module bytes and receipts](p01/results/primary.json.xz.b64) · [Audit](p01/results/audit.json).
+
+Each world begins with an actual imported affine disk function and an independently read and shape-validated archive member, both individually recoverable. A warmed native namespace cannot route to the archived function until the path is qualified. Late arrival adds only a real explicit ZIP directory while leaving payload bytes unchanged. Same-path archive identity/content is inspected, CPython caches are invalidated, the archive leaf actually imports and its observed coefficients agree, and a composed state is persisted and reopened. Both orders of the newly executable composition agree with fresh native actual calls on four input pairs in each fixture world: 8/8 total pairs, no wrong. Four old calls per fixture remain exact. Forward and reverse are checked jointly, not called eight independent capabilities. Affine shape and allowable inputs were supplied, not discovered.
+
+| Arm, actual-arrival world (each) | Charged transactions | Old outputs exact | New correct / wrong / refused |
+|---|---:|---:|---:|
+| Scoped retained | 7 | 4 | 4 / 0 / 0 |
+| Ordinary retained, standard cache/manifest operations | 7 | 4 | 4 / 0 / 0 |
+| Only save | 3 | 4 | 0 / 0 / 4 |
+| Blind warm cache | 5 | 4 | 0 / 0 / 4 |
+| Repeat old leaf checks / lost certificate | 7 | 4 | 0 / 0 / 4 |
+
+Blind-warm actually attempts native import but misses without invalidation. Revalidation repeats a real disk invocation and archive member read in the same warmed environment (not a truly cold Python process), leaving no charge for activation under the cap. This comparison does not claim an optimal cold method must spend that much. An unrelated marker never makes the leaf resolvable even after refresh; opening the right path with byte-drifted payload produces a native spec, but not authorization. All arms refuse both controls, and no drifted function executes. Earlier ZIP indexing is conceptual context, not a claim that the old different archive's address map was reused.
+
+On positive scopes retained and ordinary routes are the same algorithm: archived member receipts total 70 B / 68 B in worlds 0/1, against 105 B / 102 B for repeated leaf checks. Additional receipt sub-operations (member/index reads and function/import operations as instrumented) 9 vs 10; resolution, invalidation, and persistence separately charged at the enclosing action level and not silently added to the sub-operation count. One shared cap is an experimental policy unit, not equal CPU, money or OS operations. Whole-process real/user/sys s .09/.06/.02 primary, .10/.06/.03 repeat, .11/.06/.04 audit. Raw 43,911 B SHA256 941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14 byte-identical in detached repeat; audit SHA256 71596b642bdd72f0736f04d54a9111fc953216688adb90809ae9127ead31a07f.
+
+Reproduce from freeze: LC_ALL=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 timeout 20s python p01/trial.py > /tmp/ns.json; /usr/bin/python3 p01/audit.py /tmp/ns.json. Next boundary: finder invalidation may correctly handle missing namespace portions but not replace a loaded module object when a late regular package takes ownership. Test true old-vs-new process object lifetime and a complete new qualification, then close this local branch; seek fresh complexity elsewhere.

@@ -1,0 +1,258 @@
+{
+  "sparse": {
+    "journal": {
+      "exact_memberships": 34860,
+      "ledger": [
+        {
+          "label": "cold",
+          "trace": 26150,
+          "vm": 470886,
+          "wire": 0
+        },
+        {
+          "label": "mutation:1",
+          "trace": 26171,
+          "vm": 471129,
+          "wire": 0
+        },
+        {
+          "label": "publish:1",
+          "trace": 26173,
+          "vm": 471169,
+          "wire": 0
+        },
+        {
+          "label": "consume:1:0",
+          "trace": 26179,
+          "vm": 471275,
+          "wire": 146
+        },
+        {
+          "label": "consume:1:1",
+          "trace": 26185,
+          "vm": 471381,
+          "wire": 292
+        },
+        {
+          "label": "mutation:2",
+          "trace": 26206,
+          "vm": 471624,
+          "wire": 292
+        },
+        {
+          "label": "publish:2",
+          "trace": 26208,
+          "vm": 471664,
+          "wire": 292
+        },
+        {
+          "label": "consume:2:0",
+          "trace": 26214,
+          "vm": 471770,
+          "wire": 438
+        },
+        {
+          "label": "consume:2:1",
+          "trace": 26220,
+          "vm": 471876,
+          "wire": 584
+        }
+      ],
+      "negative_rejections": 6,
+      "trace": 26220,
+      "vm": 471876,
+      "wire": 584
+    },
+    "snapshot": {
+      "exact_memberships": 34860,
+      "ledger": [
+        {
+          "label": "cold",
+          "trace": 26148,
+          "vm": 470790,
+          "wire": 0
+        },
+        {
+          "label": "mutation:1",
+          "trace": 26158,
+          "vm": 470933,
+          "wire": 0
+        },
+        {
+          "label": "publish:1",
+          "trace": 26159,
+          "vm": 514515,
+          "wire": 0
+        },
+        {
+          "label": "consume:1:0",
+          "trace": 34877,
+          "vm": 671396,
+          "wire": 93657
+        },
+        {
+          "label": "consume:1:1",
+          "trace": 43595,
+          "vm": 828277,
+          "wire": 187314
+        },
+        {
+          "label": "mutation:2",
+          "trace": 43605,
+          "vm": 828420,
+          "wire": 187314
+        },
+        {
+          "label": "publish:2",
+          "trace": 43606,
+          "vm": 872002,
+          "wire": 187314
+        },
+        {
+          "label": "consume:2:0",
+          "trace": 52324,
+          "vm": 1028883,
+          "wire": 280971
+        },
+        {
+          "label": "consume:2:1",
+          "trace": 61042,
+          "vm": 1185764,
+          "wire": 374628
+        }
+      ],
+      "negative_rejections": 0,
+      "trace": 61042,
+      "vm": 1185764,
+      "wire": 374628
+    }
+  },
+  "wide": {
+    "journal": {
+      "exact_memberships": 34860,
+      "ledger": [
+        {
+          "label": "cold",
+          "trace": 26150,
+          "vm": 470886,
+          "wire": 0
+        },
+        {
+          "label": "mutation:1",
+          "trace": 32303,
+          "vm": 561065,
+          "wire": 0
+        },
+        {
+          "label": "publish:1",
+          "trace": 32305,
+          "vm": 573369,
+          "wire": 0
+        },
+        {
+          "label": "consume:1:0",
+          "trace": 34355,
+          "vm": 624575,
+          "wire": 30663
+        },
+        {
+          "label": "consume:1:1",
+          "trace": 36405,
+          "vm": 675781,
+          "wire": 61326
+        },
+        {
+          "label": "mutation:2",
+          "trace": 42558,
+          "vm": 765960,
+          "wire": 61326
+        },
+        {
+          "label": "publish:2",
+          "trace": 42560,
+          "vm": 778264,
+          "wire": 61326
+        },
+        {
+          "label": "consume:2:0",
+          "trace": 44610,
+          "vm": 829470,
+          "wire": 92591
+        },
+        {
+          "label": "consume:2:1",
+          "trace": 46660,
+          "vm": 880676,
+          "wire": 123856
+        }
+      ],
+      "negative_rejections": 6,
+      "trace": 46660,
+      "vm": 880676,
+      "wire": 123856
+    },
+    "snapshot": {
+      "exact_memberships": 34860,
+      "ledger": [
+        {
+          "label": "cold",
+          "trace": 26148,
+          "vm": 470790,
+          "wire": 0
+        },
+        {
+          "label": "mutation:1",
+          "trace": 28202,
+          "vm": 522033,
+          "wire": 0
+        },
+        {
+          "label": "publish:1",
+          "trace": 28203,
+          "vm": 565615,
+          "wire": 0
+        },
+        {
+          "label": "consume:1:0",
+          "trace": 36921,
+          "vm": 722496,
+          "wire": 93657
+        },
+        {
+          "label": "consume:1:1",
+          "trace": 45639,
+          "vm": 879377,
+          "wire": 187314
+        },
+        {
+          "label": "mutation:2",
+          "trace": 47693,
+          "vm": 930620,
+          "wire": 187314
+        },
+        {
+          "label": "publish:2",
+          "trace": 47694,
+          "vm": 974202,
+          "wire": 187314
+        },
+        {
+          "label": "consume:2:0",
+          "trace": 56412,
+          "vm": 1131083,
+          "wire": 280971
+        },
+        {
+          "label": "consume:2:1",
+          "trace": 65130,
+          "vm": 1287964,
+          "wire": 374628
+        }
+      ],
+      "negative_rejections": 0,
+      "trace": 65130,
+      "vm": 1287964,
+      "wire": 374628
+    }
+  }
+}

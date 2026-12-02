@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T05:45:59+00:00
+Freeze SHA and tree: 51f59760f9f76007a67fc6e6e2d81dbac27f83c4 2011c43bbb36ef0027ed89b3f3c4cc33c6e536f2
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+e0ac5643d362f23ca1ea89f9ef3b6852ca0c6bc5ff4eafc64ead925a33fd19a1  experiments/EXP-004/runs-and-research/cycles/C19-budget-growth/audit.py
+4ed850a770776654aa60f77ad9117d5b0e341093362832f306863bd6bfcc8c67  experiments/EXP-004/runs-and-research/cycles/C19-budget-growth/controller.py
+574a1e0355b672a887b9106cda3fd777c899500ef6ffb6ad74689f931c7b6b99  experiments/EXP-004/runs-and-research/cycles/C19-budget-growth/learner.py

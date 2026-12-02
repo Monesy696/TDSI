@@ -1,0 +1,769 @@
+{
+  "independent_people_confirmation": false,
+  "ipc": {
+    "from_child": 36427,
+    "processes": 60,
+    "to_child": 44574
+  },
+  "metrics": {
+    "caught": {
+      "blind": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 12
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 24,
+              "refuse": 8
+            },
+            "lost": 0,
+            "newly": 12
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1014,
+          "snapshot_bytes_written": 1498,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 18,
+            "spent": 24,
+            "validation": 6
+          },
+          {
+            "caught": false,
+            "cumulative": 44,
+            "exploration": 14,
+            "spent": 20,
+            "validation": 6
+          }
+        ]
+      },
+      "fresh": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 2,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 8,
+              "refuse": 24
+            },
+            "lost": 0,
+            "newly": 8
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 4
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 884,
+          "snapshot_bytes_written": 1210,
+          "terminal_core_calls": 212
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          }
+        ]
+      },
+      "sampled": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 2,
+            "core": {
+              "exact": 56,
+              "refuse": 8
+            },
+            "goals": {
+              "exact": 7,
+              "refuse": 25
+            },
+            "lost": 0,
+            "newly": 7
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 56,
+              "refuse": 8
+            },
+            "goals": {
+              "exact": 10,
+              "refuse": 22
+            },
+            "lost": 0,
+            "newly": 3
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 888,
+          "snapshot_bytes_written": 1216,
+          "terminal_core_calls": 212
+        },
+        "ledger": [
+          {
+            "caught": true,
+            "cumulative": 24,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          },
+          {
+            "caught": true,
+            "cumulative": 48,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          }
+        ]
+      },
+      "verified": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 2,
+            "core": {
+              "exact": 56,
+              "refuse": 8
+            },
+            "goals": {
+              "exact": 7,
+              "refuse": 25
+            },
+            "lost": 0,
+            "newly": 7
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 56,
+              "refuse": 8
+            },
+            "goals": {
+              "exact": 10,
+              "refuse": 22
+            },
+            "lost": 0,
+            "newly": 3
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 890,
+          "snapshot_bytes_written": 1219,
+          "terminal_core_calls": 212
+        },
+        "ledger": [
+          {
+            "caught": true,
+            "cumulative": 24,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          },
+          {
+            "caught": true,
+            "cumulative": 48,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          }
+        ]
+      }
+    },
+    "clean": {
+      "blind": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 12
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 24,
+              "refuse": 8
+            },
+            "lost": 0,
+            "newly": 12
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1014,
+          "snapshot_bytes_written": 1498,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 18,
+            "spent": 24,
+            "validation": 6
+          },
+          {
+            "caught": false,
+            "cumulative": 44,
+            "exploration": 14,
+            "spent": 20,
+            "validation": 6
+          }
+        ]
+      },
+      "fresh": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 2,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 8,
+              "refuse": 24
+            },
+            "lost": 0,
+            "newly": 8
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 4
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 884,
+          "snapshot_bytes_written": 1210,
+          "terminal_core_calls": 212
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          }
+        ]
+      },
+      "sampled": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 12
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 24,
+              "refuse": 8
+            },
+            "lost": 0,
+            "newly": 12
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1002,
+          "snapshot_bytes_written": 1488,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          }
+        ]
+      },
+      "verified": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 24,
+              "refuse": 40
+            },
+            "goals": {
+              "exact": 4,
+              "refuse": 28
+            },
+            "lost": 0,
+            "newly": 4
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 24,
+              "refuse": 40
+            },
+            "goals": {
+              "exact": 8,
+              "refuse": 24
+            },
+            "lost": 3,
+            "newly": 7
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1004,
+          "snapshot_bytes_written": 1491,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          }
+        ]
+      }
+    },
+    "missed": {
+      "blind": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 11,
+              "refuse": 20,
+              "wrong": 1
+            },
+            "lost": 0,
+            "newly": 11
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 22,
+              "refuse": 8,
+              "wrong": 2
+            },
+            "lost": 0,
+            "newly": 11
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1014,
+          "snapshot_bytes_written": 1498,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 18,
+            "spent": 24,
+            "validation": 6
+          },
+          {
+            "caught": false,
+            "cumulative": 44,
+            "exploration": 14,
+            "spent": 20,
+            "validation": 6
+          }
+        ]
+      },
+      "fresh": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 2,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 8,
+              "refuse": 24
+            },
+            "lost": 0,
+            "newly": 8
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "exact": 12,
+              "refuse": 20
+            },
+            "lost": 0,
+            "newly": 4
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 884,
+          "snapshot_bytes_written": 1210,
+          "terminal_core_calls": 212
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 8,
+            "spent": 24,
+            "validation": 16
+          }
+        ]
+      },
+      "sampled": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 11,
+              "refuse": 20,
+              "wrong": 1
+            },
+            "lost": 0,
+            "newly": 11
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 60,
+              "wrong": 4
+            },
+            "goals": {
+              "exact": 22,
+              "refuse": 8,
+              "wrong": 2
+            },
+            "lost": 0,
+            "newly": 11
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1002,
+          "snapshot_bytes_written": 1488,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          }
+        ]
+      },
+      "verified": {
+        "epochs": [
+          {
+            "certified_charts": 0,
+            "core": {
+              "exact": 64
+            },
+            "goals": {
+              "refuse": 32
+            },
+            "lost": 0,
+            "newly": 0
+          },
+          {
+            "certified_charts": 3,
+            "core": {
+              "exact": 24,
+              "refuse": 40
+            },
+            "goals": {
+              "exact": 4,
+              "refuse": 28
+            },
+            "lost": 0,
+            "newly": 4
+          },
+          {
+            "certified_charts": 6,
+            "core": {
+              "exact": 24,
+              "refuse": 40
+            },
+            "goals": {
+              "exact": 8,
+              "refuse": 24
+            },
+            "lost": 3,
+            "newly": 7
+          }
+        ],
+        "io": {
+          "snapshot_bytes_read": 1004,
+          "snapshot_bytes_written": 1491,
+          "terminal_core_calls": 228
+        },
+        "ledger": [
+          {
+            "caught": false,
+            "cumulative": 24,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          },
+          {
+            "caught": false,
+            "cumulative": 48,
+            "exploration": 16,
+            "spent": 24,
+            "validation": 8
+          }
+        ]
+      }
+    }
+  },
+  "physical": [
+    {
+      "child_rss_kib": 9924,
+      "cpu_s": 0.29639000000000004,
+      "rss_kib": 13952,
+      "wall_s": 1.4556078470000102
+    },
+    {
+      "child_rss_kib": 9852,
+      "cpu_s": 0.250842,
+      "rss_kib": 13952,
+      "wall_s": 1.40704970500002
+    }
+  ],
+  "two_world_observational_equivalence": true
+}

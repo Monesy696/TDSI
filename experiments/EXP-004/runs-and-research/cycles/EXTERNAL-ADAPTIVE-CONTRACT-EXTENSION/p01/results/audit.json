@@ -1,0 +1,119 @@
+{
+  "official": 6,
+  "old_controls": 8,
+  "results": {
+    "conjoin": {
+      "active": {
+        "exact": 3,
+        "extension_bytes": 66,
+        "old": 8,
+        "refused": 0,
+        "request": -7,
+        "snapshot": 80,
+        "wrong": 0
+      },
+      "declared": {
+        "exact": 3,
+        "extension_bytes": 0,
+        "old": 8,
+        "refused": 0,
+        "request": null,
+        "snapshot": 80,
+        "wrong": 0
+      },
+      "fixed": {
+        "exact": 0,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 3,
+        "request": 10,
+        "snapshot": 75,
+        "wrong": 0
+      },
+      "ordinary": {
+        "exact": 3,
+        "extension_bytes": 66,
+        "old": 8,
+        "refused": 0,
+        "request": -7,
+        "snapshot": 80,
+        "wrong": 0
+      },
+      "stale": {
+        "exact": 0,
+        "extension_bytes": 57,
+        "old": 8,
+        "refused": 3,
+        "request": -7,
+        "snapshot": 75,
+        "wrong": 0
+      },
+      "unsafe": {
+        "exact": 2,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 0,
+        "request": 10,
+        "snapshot": 79,
+        "wrong": 1
+      }
+    },
+    "legacy": {
+      "active": {
+        "exact": 3,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 0,
+        "request": -7,
+        "snapshot": 79,
+        "wrong": 0
+      },
+      "declared": {
+        "exact": 3,
+        "extension_bytes": 0,
+        "old": 8,
+        "refused": 0,
+        "request": null,
+        "snapshot": 79,
+        "wrong": 0
+      },
+      "fixed": {
+        "exact": 0,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 3,
+        "request": 10,
+        "snapshot": 75,
+        "wrong": 0
+      },
+      "ordinary": {
+        "exact": 3,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 0,
+        "request": -7,
+        "snapshot": 79,
+        "wrong": 0
+      },
+      "stale": {
+        "exact": 0,
+        "extension_bytes": 56,
+        "old": 8,
+        "refused": 3,
+        "request": -7,
+        "snapshot": 75,
+        "wrong": 0
+      },
+      "unsafe": {
+        "exact": 3,
+        "extension_bytes": 65,
+        "old": 8,
+        "refused": 0,
+        "request": 10,
+        "snapshot": 79,
+        "wrong": 0
+      }
+    }
+  },
+  "shared_teach_bytes": 298
+}

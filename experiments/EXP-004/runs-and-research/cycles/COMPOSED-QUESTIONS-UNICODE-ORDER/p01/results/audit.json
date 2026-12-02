@@ -1,0 +1,108 @@
+{
+  "arms": {
+    "indexed": {
+      "ok": 22,
+      "refuse": 4,
+      "unguarded_wrong": 0,
+      "wire": 117559,
+      "wrong": 0
+    },
+    "old": {
+      "ok": 0,
+      "refuse": 0,
+      "unguarded_wrong": 0,
+      "wire": 91762,
+      "wrong": 0
+    },
+    "one": {
+      "ok": 0,
+      "refuse": 0,
+      "unguarded_wrong": 0,
+      "wire": 91794,
+      "wrong": 0
+    },
+    "ordinary": {
+      "ok": 22,
+      "refuse": 4,
+      "unguarded_wrong": 0,
+      "wire": 117561,
+      "wrong": 0
+    },
+    "unsafe": {
+      "ok": 1,
+      "refuse": 0,
+      "unguarded_wrong": 3,
+      "wire": 88274,
+      "wrong": 3
+    }
+  },
+  "goals": [
+    {
+      "examples": [
+        "\u03d2",
+        "\u03d3",
+        "\u03d4"
+      ],
+      "pair": [
+        "k2",
+        "k3"
+      ]
+    },
+    {
+      "examples": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pair": [
+        "k2",
+        "k4"
+      ]
+    },
+    {
+      "examples": [
+        "\u00aa",
+        "\u00ba"
+      ],
+      "pair": [
+        "k3",
+        "k4"
+      ]
+    }
+  ],
+  "icu": "libicuuc.so.76",
+  "primitive_parity": 3375,
+  "profiles": {
+    "k1/k2": {
+      "different": 0,
+      "equal": 661,
+      "unknown": 14
+    },
+    "k1/k3": {
+      "different": 0,
+      "equal": 633,
+      "unknown": 42
+    },
+    "k1/k4": {
+      "different": 0,
+      "equal": 662,
+      "unknown": 13
+    },
+    "k2/k3": {
+      "different": 5,
+      "equal": 624,
+      "unknown": 46
+    },
+    "k2/k4": {
+      "different": 448,
+      "equal": 215,
+      "unknown": 12
+    },
+    "k3/k4": {
+      "different": 2,
+      "equal": 628,
+      "unknown": 45
+    }
+  },
+  "stored": 55577
+}

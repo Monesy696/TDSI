@@ -1,0 +1,10 @@
+{
+  "dCost": 7,
+  "dSuccess": -1,
+  "dWrong": -1,
+  "passed_controls": 5,
+  "base_total": 37,
+  "macro_total": 77,
+  "development_cost_difference": -47,
+  "all_cost_difference": -40
+}

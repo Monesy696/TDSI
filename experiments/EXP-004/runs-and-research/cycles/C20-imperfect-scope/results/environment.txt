@@ -1,0 +1,13 @@
+UTC start: 2026-11-30T06:04:34+00:00
+Freeze SHA and tree: 851a17444d27f0f8b81e9a9e09828d9196f3bf5a dbb899edee2c0a72a6d19a3c2d0409d70b47aa5a
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+Linux x86_64
+Python 3.12.14
+Python 3.13.5
+bubblewrap 0.12.0
+86c608541b85310e0b68a341fed23b17512418b99116a2edbba1a4593835c72a  experiments/EXP-004/runs-and-research/cycles/C20-imperfect-scope/audit.py
+03f6a42856d60604d20a892ba146a9c202b64f349ac999be49ac7dbc906102c2  experiments/EXP-004/runs-and-research/cycles/C20-imperfect-scope/controller.py
+6fd0d56e77860c9afb2f2254fcdaf7f17632aa6cf0910c918499cdd7c84b3252  experiments/EXP-004/runs-and-research/cycles/C20-imperfect-scope/learner.py

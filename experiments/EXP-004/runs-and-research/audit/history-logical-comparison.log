@@ -1,0 +1,4 @@
+ra1-pilot-v4 502 502 {'physical': 502} physical fields {'wallMs': 485, 'sysCpuMs': 417, 'peakRssKB': 502, 'userCpuMs': 497}
+ra2-dev 1868 1868 {'physical': 1260} physical fields {'wallMs': 1225, 'sysCpuMs': 713, 'peakRssKB': 1260, 'userCpuMs': 1257}
+ra3-dev 192 192 {} physical fields {}
+ra1-dev 3012 3012 {'physical': 3012} physical fields {'wallMs': 2914, 'sysCpuMs': 2385, 'peakRssKB': 3012, 'userCpuMs': 2996}

@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "expected-certainty": {
+      "refuse": 30
+    },
+    "fixed": {
+      "refuse": 30
+    },
+    "none": {
+      "refuse": 30
+    },
+    "pair-disagreement": {
+      "refuse": 30
+    }
+  },
+  "real_cases": 30,
+  "spent": {
+    "expected-certainty": 0,
+    "fixed": 2,
+    "none": 0,
+    "pair-disagreement": 0
+  }
+}

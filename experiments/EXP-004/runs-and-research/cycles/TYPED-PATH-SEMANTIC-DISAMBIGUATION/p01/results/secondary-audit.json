@@ -1,0 +1,72 @@
+{
+  "contradicted": [
+    2
+  ],
+  "findings": {
+    "active": {
+      "exact": 7,
+      "refuse": 0,
+      "wire": 169,
+      "wrong": 1
+    },
+    "declared": {
+      "exact": 7,
+      "refuse": 0,
+      "wire": 0,
+      "wrong": 1
+    },
+    "fixed": {
+      "exact": 0,
+      "refuse": 8,
+      "wire": 168,
+      "wrong": 0
+    },
+    "ordinary": {
+      "exact": 7,
+      "refuse": 0,
+      "wire": 169,
+      "wrong": 1
+    },
+    "plain": {
+      "exact": 4,
+      "refuse": 0,
+      "wire": 0,
+      "wrong": 4
+    },
+    "stale": {
+      "exact": 0,
+      "refuse": 8,
+      "wire": 128,
+      "wrong": 0
+    },
+    "veto": {
+      "exact": 7,
+      "refuse": 0,
+      "wire": 0,
+      "wrong": 1
+    }
+  },
+  "observed_graph_truth": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+  ],
+  "partial_coverage_rules": "not-authorized-under-observed-mediation",
+  "preregistered_expectation": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+  ],
+  "recorded_native": 12,
+  "scientific_gate": "held-original-prereg-assertion-failed"
+}

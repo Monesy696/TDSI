@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<detached-checkout>/experiments/EXP-004/runs-and-research/cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/p01/audit.py", line 5, in <module>
+    b=lzma.decompress(base64.b64decode(prior.read_bytes()))
+                                       ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<detached-checkout>/experiments/EXP-004/runs-and-research/cycles/cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/p01/results/primary.json.xz.b64'
+real 0.05
+user 0.04
+sys 0.01

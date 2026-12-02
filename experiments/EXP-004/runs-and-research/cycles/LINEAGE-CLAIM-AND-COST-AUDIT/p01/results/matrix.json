@@ -1,0 +1,1207 @@
+{
+  "all_sources_frozen_except_documented_auditor": true,
+  "external_gets": 0,
+  "matched": 12,
+  "runs": [
+    {
+      "byte_identical": true,
+      "existing_audit": "8ccf67042c642944d1efcbcb3dc9c6f748f7ba39f3ff1c8f103cb9a877e86ecf",
+      "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+      "metrics": {
+        "physical": [
+          [
+            728,
+            728,
+            728,
+            728
+          ],
+          [
+            728,
+            728,
+            728,
+            728
+          ]
+        ],
+        "states": [
+          6,
+          4
+        ],
+        "terminal": [
+          {
+            "exact": 2916
+          },
+          {
+            "exact": 2916
+          }
+        ]
+      },
+      "raw": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105",
+      "rerun_audit": "8ccf67042c642944d1efcbcb3dc9c6f748f7ba39f3ff1c8f103cb9a877e86ecf",
+      "run": "RESID-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "bbe05bacb532bf2bf04aa769aa7ba45157a1a1b6be893b757242dd49130bb7a4",
+      "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+      "metrics": {
+        "full-h5": [
+          728,
+          2187,
+          0,
+          0
+        ],
+        "ordinary-W": [
+          90,
+          2187,
+          0,
+          0
+        ],
+        "stale-blind-W": [
+          90,
+          2186,
+          1,
+          0
+        ],
+        "stale-guarded-W": [
+          0,
+          0,
+          0,
+          2187
+        ]
+      },
+      "raw": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b",
+      "rerun_audit": "bbe05bacb532bf2bf04aa769aa7ba45157a1a1b6be893b757242dd49130bb7a4",
+      "run": "PROOF-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "ca0314e13e5cba31d8c5d1d1f5d51e0682122d52be677fa7387c0b1b4de85da1",
+      "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
+      "metrics": {
+        "W-known-standard": [
+          90,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            243,
+            0,
+            0
+          ],
+          "authored-standard"
+        ],
+        "W-only-save": [
+          90,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            243
+          ],
+          "only-save"
+        ],
+        "W-prefix-reinvest": [
+          288,
+          198,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            243
+          ],
+          "derived-horizon"
+        ],
+        "W-suffix-reinvest": [
+          290,
+          200,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            243
+          ],
+          "derived-horizon"
+        ],
+        "full-then-attempt": [
+          728,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            243
+          ],
+          "native-budget"
+        ]
+      },
+      "raw": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1",
+      "rerun_audit": "ca0314e13e5cba31d8c5d1d1f5d51e0682122d52be677fa7387c0b1b4de85da1",
+      "run": "STREAM-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "07b25aa801b845fd0a0b83ac8c16ac592a1db15744c6ec62617246152527b8cd",
+      "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+      "metrics": {
+        "W-known-standard": [
+          90,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            729,
+            0,
+            0
+          ],
+          "authored-standard"
+        ],
+        "W-only-save": [
+          90,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            729
+          ],
+          "only-save"
+        ],
+        "W-prefix-h13": [
+          362,
+          272,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            729,
+            0,
+            0
+          ],
+          null
+        ],
+        "W-prefix-h5": [
+          288,
+          198,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            729
+          ],
+          "derived-horizon"
+        ],
+        "W-suffix-h13": [
+          344,
+          254,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            729,
+            0,
+            0
+          ],
+          null
+        ],
+        "W-suffix-h5": [
+          290,
+          200,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            729
+          ],
+          "derived-horizon"
+        ],
+        "full-then-attempt": [
+          728,
+          0,
+          [
+            2187,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            729
+          ],
+          "native-budget"
+        ]
+      },
+      "raw": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903",
+      "rerun_audit": "07b25aa801b845fd0a0b83ac8c16ac592a1db15744c6ec62617246152527b8cd",
+      "run": "STREAM-P02",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "84aa58d1951e16a3699a1826b0faedf0761f13611ca0ffab138ace9835a532bc",
+      "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+      "metrics": {
+        "authored": {
+          "e0": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "e1": [
+            16,
+            0,
+            0,
+            0
+          ]
+        },
+        "blind-stale": {
+          "e0": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "e1": [
+            13,
+            3,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "e0": [
+            9,
+            0,
+            7,
+            10
+          ],
+          "e1": [
+            9,
+            0,
+            7,
+            10
+          ]
+        },
+        "indexed": {
+          "e0": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "e1": [
+            16,
+            0,
+            0,
+            10
+          ]
+        },
+        "no-validity": {
+          "e0": [
+            15,
+            1,
+            0,
+            10
+          ],
+          "e1": [
+            15,
+            1,
+            0,
+            10
+          ]
+        },
+        "old-guarded": {
+          "e0": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "e1": [
+            9,
+            0,
+            7,
+            0
+          ]
+        },
+        "ordinary": {
+          "e0": [
+            16,
+            0,
+            0,
+            10
+          ],
+          "e1": [
+            16,
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "raw": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16",
+      "rerun_audit": "84aa58d1951e16a3699a1826b0faedf0761f13611ca0ffab138ace9835a532bc",
+      "run": "BRIDGE-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "2ab9720fd62e2813e59523d0dd6d51a224ffd1a31e67471d99c3edf76dfe9708",
+      "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+      "metrics": {
+        "blind": {
+          "w0": [
+            24,
+            0,
+            0,
+            7
+          ],
+          "w1": [
+            16,
+            8,
+            0,
+            0
+          ],
+          "w2": [
+            22,
+            2,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "w0": [
+            5,
+            0,
+            19,
+            8
+          ],
+          "w1": [
+            5,
+            0,
+            19,
+            8
+          ],
+          "w2": [
+            0,
+            0,
+            24,
+            1
+          ]
+        },
+        "global": {
+          "w0": [
+            24,
+            0,
+            0,
+            3
+          ],
+          "w1": [
+            14,
+            10,
+            0,
+            4
+          ],
+          "w2": [
+            0,
+            0,
+            24,
+            1
+          ]
+        },
+        "indexed": {
+          "w0": [
+            24,
+            0,
+            0,
+            7
+          ],
+          "w1": [
+            24,
+            0,
+            0,
+            5
+          ],
+          "w2": [
+            0,
+            0,
+            24,
+            1
+          ]
+        },
+        "ordinary": {
+          "w0": [
+            24,
+            0,
+            0,
+            7
+          ],
+          "w1": [
+            24,
+            0,
+            0,
+            5
+          ],
+          "w2": [
+            0,
+            0,
+            24,
+            1
+          ]
+        },
+        "safe": {
+          "w0": [
+            24,
+            0,
+            0,
+            7
+          ],
+          "w1": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "w2": [
+            0,
+            0,
+            24,
+            0
+          ]
+        },
+        "source": {
+          "w0": [
+            24,
+            0,
+            0,
+            0
+          ],
+          "w1": [
+            24,
+            0,
+            0,
+            0
+          ],
+          "w2": [
+            24,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "raw": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f",
+      "rerun_audit": "2ab9720fd62e2813e59523d0dd6d51a224ffd1a31e67471d99c3edf76dfe9708",
+      "run": "EQ-P01",
+      "source_diff": [
+        "audit.py"
+      ]
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "fee097ebea08bf95c96831071e82ebc7e88e3778090657dff9c2f1a0284cd2cb",
+      "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+      "metrics": {
+        "bytes": [
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          {
+            "correct": 9,
+            "refused": 0,
+            "wrong": 3
+          },
+          2,
+          23
+        ],
+        "child": [
+          {
+            "correct": 8,
+            "refused": 0,
+            "wrong": 4
+          },
+          {
+            "correct": 10,
+            "refused": 0,
+            "wrong": 2
+          },
+          0,
+          0
+        ],
+        "fixed": [
+          {
+            "correct": 8,
+            "refused": 4,
+            "wrong": 0
+          },
+          {
+            "correct": 10,
+            "refused": 2,
+            "wrong": 0
+          },
+          2,
+          23
+        ],
+        "indexed": [
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          2,
+          23
+        ],
+        "noproof": [
+          {
+            "correct": 8,
+            "refused": 4,
+            "wrong": 0
+          },
+          {
+            "correct": 10,
+            "refused": 2,
+            "wrong": 0
+          },
+          0,
+          0
+        ],
+        "ordinary": [
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          2,
+          23
+        ],
+        "source": [
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          {
+            "correct": 12,
+            "refused": 0,
+            "wrong": 0
+          },
+          0,
+          0
+        ]
+      },
+      "raw": "6fa750b5d44a76b4d92b4ed5b91657bf8737a0352822bc21b9950312a3bf935f",
+      "rerun_audit": "fee097ebea08bf95c96831071e82ebc7e88e3778090657dff9c2f1a0284cd2cb",
+      "run": "FK-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "c105f8bbf206e1d7ff9d303cb5f028cc8769bcd52668b1524b0b944ca8343716",
+      "freeze": "b343b15193cbea8d8c177e6788ed9c60a1551efe",
+      "metrics": {
+        "arms": {
+          "full": {
+            "correct": 10,
+            "mask": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "native": 5,
+            "refused": 0,
+            "sql": 43,
+            "wrong": 0
+          },
+          "local-only": {
+            "correct": 8,
+            "mask": [],
+            "native": 0,
+            "refused": 0,
+            "sql": 0,
+            "wrong": 2
+          },
+          "no-proof": {
+            "correct": 0,
+            "mask": [],
+            "native": 0,
+            "refused": 10,
+            "sql": 0,
+            "wrong": 0
+          },
+          "ordinary-coarse": {
+            "correct": 10,
+            "mask": [
+              2,
+              3,
+              4
+            ],
+            "native": 3,
+            "refused": 0,
+            "sql": 27,
+            "wrong": 0
+          },
+          "ordinary-exact": {
+            "correct": 10,
+            "mask": [
+              2
+            ],
+            "native": 1,
+            "refused": 0,
+            "sql": 9,
+            "wrong": 0
+          },
+          "selective": {
+            "correct": 10,
+            "mask": [
+              2
+            ],
+            "native": 1,
+            "refused": 0,
+            "sql": 9,
+            "wrong": 0
+          }
+        },
+        "changes": 2,
+        "common_sql": 77
+      },
+      "raw": "36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468",
+      "rerun_audit": "c105f8bbf206e1d7ff9d303cb5f028cc8769bcd52668b1524b0b944ca8343716",
+      "run": "MIGR-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "71596b642bdd72f0736f04d54a9111fc953216688adb90809ae9127ead31a07f",
+      "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+      "metrics": {
+        "0-arrival": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            5
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            7
+          ],
+          "indexed": [
+            4,
+            4,
+            0,
+            0,
+            7
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            4,
+            0,
+            0,
+            7
+          ]
+        },
+        "0-drift": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            6
+          ],
+          "indexed": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ]
+        },
+        "0-sham": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            6
+          ],
+          "indexed": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ]
+        },
+        "1-arrival": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            5
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            7
+          ],
+          "indexed": [
+            4,
+            4,
+            0,
+            0,
+            7
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            4,
+            0,
+            0,
+            7
+          ]
+        },
+        "1-drift": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            6
+          ],
+          "indexed": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ]
+        },
+        "1-sham": {
+          "blind-warm": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "cold-lost": [
+            4,
+            0,
+            0,
+            4,
+            6
+          ],
+          "indexed": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ],
+          "only-save": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            4
+          ]
+        }
+      },
+      "raw": "941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14",
+      "rerun_audit": "71596b642bdd72f0736f04d54a9111fc953216688adb90809ae9127ead31a07f",
+      "run": "NS-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "137d830f827bf3e929bc8d0e24f7c9fbfec352cf1a8252936dcd3fdb9ddd83f1",
+      "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
+      "metrics": {
+        "0-arrival": {
+          "blind-refresh": [
+            4,
+            1,
+            3,
+            0,
+            3
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            4,
+            0,
+            0,
+            4
+          ],
+          "typed": [
+            4,
+            4,
+            0,
+            0,
+            4
+          ]
+        },
+        "0-drift": {
+          "blind-refresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "typed": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        "0-sham": {
+          "blind-refresh": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "typed": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "1-arrival": {
+          "blind-refresh": [
+            4,
+            0,
+            4,
+            0,
+            3
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            4,
+            0,
+            0,
+            4
+          ],
+          "typed": [
+            4,
+            4,
+            0,
+            0,
+            4
+          ]
+        },
+        "1-drift": {
+          "blind-refresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ],
+          "typed": [
+            4,
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        "1-sham": {
+          "blind-refresh": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "no-fresh": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "ordinary": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ],
+          "typed": [
+            4,
+            0,
+            0,
+            4,
+            2
+          ]
+        }
+      },
+      "raw": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a",
+      "rerun_audit": "137d830f827bf3e929bc8d0e24f7c9fbfec352cf1a8252936dcd3fdb9ddd83f1",
+      "run": "OBJ-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "a10bda286478c1d1d8acddc7103c17d34e0f615b179605442855cc6f7f967423",
+      "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
+      "metrics": {
+        "gate": {
+          "test": {
+            "absent": 0,
+            "late": 1,
+            "on": 6
+          },
+          "train": {
+            "absent": 0,
+            "late": 17,
+            "on": 6
+          }
+        },
+        "proceed": false,
+        "source_bytes": 5295728
+      },
+      "raw": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966",
+      "rerun_audit": "a10bda286478c1d1d8acddc7103c17d34e0f615b179605442855cc6f7f967423",
+      "run": "PYPI-P01",
+      "source_diff": []
+    },
+    {
+      "byte_identical": true,
+      "existing_audit": "337f6b420e099691d8a85a4e3af68a4866703f6a792274da928baf8539dc50da",
+      "freeze": "1af3ecf6dfcda423b029cdfca961eed50c777087",
+      "metrics": {
+        "cohorts": [
+          {
+            "confirmed": 7,
+            "gate": false,
+            "status": "CCCCCCC",
+            "transitions": [],
+            "unknown": 0
+          },
+          {
+            "confirmed": 7,
+            "gate": false,
+            "status": "CCCCCCC",
+            "transitions": [],
+            "unknown": 0
+          }
+        ],
+        "proceed": false,
+        "source_bytes": 13819767
+      },
+      "raw": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce",
+      "rerun_audit": "337f6b420e099691d8a85a4e3af68a4866703f6a792274da928baf8539dc50da",
+      "run": "RUST-P01",
+      "source_diff": []
+    }
+  ]
+}

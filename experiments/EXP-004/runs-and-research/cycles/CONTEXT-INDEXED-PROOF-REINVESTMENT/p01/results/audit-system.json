@@ -1,0 +1,288 @@
+{
+  "arms": {
+    "check_all": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "late": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "reset": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base",
+        "base",
+        "late",
+        "base"
+      ],
+      "saved_bytes": 32,
+      "wire": 337
+    },
+    "flat": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 3,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 3,
+          "wrong": 3
+        },
+        "late": {
+          "exact": 3,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 3,
+          "wrong": 3
+        },
+        "reset": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base"
+      ],
+      "saved_bytes": 20,
+      "wire": 86
+    },
+    "no_reinvest": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "late": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "reset": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base"
+      ],
+      "saved_bytes": 20,
+      "wire": 86
+    },
+    "ordinary": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "late": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "reset": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base",
+        "late",
+        "deferred",
+        "reset"
+      ],
+      "saved_bytes": 72,
+      "wire": 344
+    },
+    "stale": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 0,
+          "plan_ok": 0,
+          "plan_refuse": 3,
+          "plan_wrong": 0,
+          "refuse": 6,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "late": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "reset": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base",
+        "late",
+        "deferred",
+        "reset"
+      ],
+      "saved_bytes": 52,
+      "wire": 345
+    },
+    "typed": {
+      "contexts": {
+        "base": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "deferred": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "late": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        },
+        "reset": {
+          "exact": 6,
+          "plan_ok": 3,
+          "plan_refuse": 0,
+          "plan_wrong": 0,
+          "refuse": 0,
+          "unnecessarily_early": 0,
+          "wrong": 0
+        }
+      },
+      "probes": [
+        "base",
+        "late",
+        "deferred",
+        "reset"
+      ],
+      "saved_bytes": 72,
+      "wire": 344
+    }
+  },
+  "audit": "3.46.1",
+  "host": "3.53.1"
+}

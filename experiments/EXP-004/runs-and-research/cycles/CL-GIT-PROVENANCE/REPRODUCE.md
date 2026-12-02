@@ -1,0 +1,3 @@
+# Reproduce G01
+
+Use two worktrees of the frozen `786bfdd463c7e0255d12e0d6fdd985d04ec64c65`, with complete Git ancestry for the pinned source commits (no shallow fetch). From each, set `p=experiments/EXP-004/runs-and-research/cycles/CL-GIT-PROVENANCE`, then run `(ulimit -v 524288; ulimit -f 4096; LC_ALL=C PYTHONHASHSEED=0 timeout 45s python "$p/controller.py") > NAME.json`. Requires Git, Python, W00 bubblewrap and libseccomp setup, plus standard-library SQLite in the isolated interpreter. Then `python "$p/audit.py" primary.json replay.json`. To recover each archived source record repeat `cat "$p"/results/NAME.b64.* | base64 -d | gzip -dc > NAME.json`; compare checksums with `results/run-status.txt`. CPU and wall times will vary.

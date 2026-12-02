@@ -1,0 +1,780 @@
+{
+  "actual_execution_replayed": true,
+  "independent_person_confirmation": false,
+  "ipc": {
+    "from_child": 61171,
+    "processes": 96,
+    "to_child": 31508
+  },
+  "metrics": {
+    "alias": {
+      "indexed": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 352,
+          "pairs": 272,
+          "snapshot_reads": 6669,
+          "snapshot_writes": 8100,
+          "templates": 128,
+          "visits": 0
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "inline": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 272,
+          "snapshot_reads": 3424,
+          "snapshot_writes": 4206,
+          "templates": 128,
+          "visits": 22528
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "no-base": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 0,
+          "snapshot_reads": 324,
+          "snapshot_writes": 486,
+          "templates": 0,
+          "visits": 0
+        },
+        "observation_units": 8,
+        "profiles": [
+          [],
+          []
+        ]
+      },
+      "ordinary": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 544,
+          "pairs": 272,
+          "snapshot_reads": 6674,
+          "snapshot_writes": 8106,
+          "templates": 128,
+          "visits": 120
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    "chain": {
+      "indexed": {
+        "admitted": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 410,
+          "pairs": 301,
+          "snapshot_reads": 6674,
+          "snapshot_writes": 8110,
+          "templates": 128,
+          "visits": 0
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      },
+      "inline": {
+        "admitted": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 301,
+          "snapshot_reads": 3429,
+          "snapshot_writes": 4216,
+          "templates": 128,
+          "visits": 26240
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      },
+      "no-base": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 0,
+          "snapshot_reads": 324,
+          "snapshot_writes": 486,
+          "templates": 0,
+          "visits": 0
+        },
+        "observation_units": 8,
+        "profiles": [
+          [],
+          []
+        ]
+      },
+      "ordinary": {
+        "admitted": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 602,
+          "pairs": 301,
+          "snapshot_reads": 6679,
+          "snapshot_writes": 8116,
+          "templates": 128,
+          "visits": 163
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "context": {
+      "indexed": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 344,
+          "pairs": 268,
+          "snapshot_reads": 6669,
+          "snapshot_writes": 8100,
+          "templates": 128,
+          "visits": 0
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          []
+        ]
+      },
+      "inline": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 268,
+          "snapshot_reads": 3424,
+          "snapshot_writes": 4206,
+          "templates": 128,
+          "visits": 22016
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          []
+        ]
+      },
+      "no-base": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 0,
+          "snapshot_reads": 324,
+          "snapshot_writes": 486,
+          "templates": 0,
+          "visits": 0
+        },
+        "observation_units": 8,
+        "profiles": [
+          [],
+          []
+        ]
+      },
+      "ordinary": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 536,
+          "pairs": 268,
+          "snapshot_reads": 6674,
+          "snapshot_writes": 8106,
+          "templates": 128,
+          "visits": 114
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          []
+        ]
+      }
+    },
+    "converge": {
+      "indexed": {
+        "admitted": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 410,
+          "pairs": 301,
+          "snapshot_reads": 6674,
+          "snapshot_writes": 8110,
+          "templates": 128,
+          "visits": 0
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "inline": {
+        "admitted": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 301,
+          "snapshot_reads": 3429,
+          "snapshot_writes": 4216,
+          "templates": 128,
+          "visits": 26240
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "no-base": {
+        "admitted": null,
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "pairs": 0,
+          "snapshot_reads": 324,
+          "snapshot_writes": 486,
+          "templates": 0,
+          "visits": 0
+        },
+        "observation_units": 8,
+        "profiles": [
+          [],
+          []
+        ]
+      },
+      "ordinary": {
+        "admitted": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "epochs": [
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "refuse": 32,
+            "type_denials": 1
+          },
+          {
+            "exact": 32,
+            "type_denials": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 602,
+          "pairs": 301,
+          "snapshot_reads": 6679,
+          "snapshot_writes": 8116,
+          "templates": 128,
+          "visits": 164
+        },
+        "observation_units": 72,
+        "profiles": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "physical": [
+    {
+      "child_rss_kib": 9772,
+      "cpu_s": 0.380388,
+      "rss_kib": 13696,
+      "wall_s": 2.2464197409999542
+    },
+    {
+      "child_rss_kib": 9772,
+      "cpu_s": 0.362959,
+      "rss_kib": 13696,
+      "wall_s": 2.351371599999993
+    }
+  ]
+}

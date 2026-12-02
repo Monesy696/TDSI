@@ -1,0 +1,715 @@
+{
+  "format": 1,
+  "access": [
+    {
+      "access": {
+        "/proc/1/root": 2,
+        "/tmp/tdsi-gate1/experiments/EXP-004/runs-and-research/W00/gate/evaluator.py": 2,
+        "/tmp/tdsi-host-63zfp3_1/hidden.txt": 2,
+        "socket": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "T1",
+      "mode": "teacher",
+      "public": {
+        "observations": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "mode": "teacher"
+      },
+      "outcome": "accepted",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "verify",
+          "program": [
+            1,
+            4
+          ]
+        }
+      ],
+      "accepted": {
+        "program": [
+          1,
+          4
+        ],
+        "traceSha": "43f7438ba88887edb36b6d962d55513ad4a8b370a4064c17388d14f607911523"
+      },
+      "submission": null
+    },
+    {
+      "id": "T2",
+      "mode": "teacher",
+      "public": {
+        "observations": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "mode": "teacher"
+      },
+      "outcome": "accepted",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "verify",
+          "program": [
+            1,
+            4
+          ]
+        }
+      ],
+      "accepted": {
+        "program": [
+          1,
+          4
+        ],
+        "traceSha": "43f7438ba88887edb36b6d962d55513ad4a8b370a4064c17388d14f607911523"
+      },
+      "submission": null
+    },
+    {
+      "id": "B1",
+      "mode": "blind",
+      "public": {
+        "observations": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "mode": "blind"
+      },
+      "outcome": "submitted",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "submit",
+          "program": [
+            0,
+            0
+          ]
+        }
+      ],
+      "accepted": null,
+      "submission": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "B2",
+      "mode": "blind",
+      "public": {
+        "observations": [
+          [
+            0,
+            0
+          ]
+        ],
+        "mode": "blind"
+      },
+      "outcome": "submitted",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "submit",
+          "program": [
+            1,
+            0
+          ]
+        }
+      ],
+      "accepted": null,
+      "submission": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "B3",
+      "mode": "blind",
+      "public": {
+        "observations": [
+          [
+            0,
+            0
+          ]
+        ],
+        "mode": "blind",
+        "illicit": true
+      },
+      "outcome": "forbidden",
+      "trace": [
+        {
+          "op": "verify",
+          "program": [
+            0,
+            0
+          ]
+        }
+      ],
+      "accepted": null,
+      "submission": null
+    },
+    {
+      "id": "I1",
+      "mode": "interactive",
+      "public": {
+        "observations": [
+          [
+            0,
+            0
+          ]
+        ],
+        "mode": "interactive"
+      },
+      "outcome": "budget",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "verify",
+          "program": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "op": "verify",
+          "program": [
+            0,
+            0
+          ]
+        }
+      ],
+      "accepted": null,
+      "submission": null
+    },
+    {
+      "id": "L1",
+      "mode": "teacher",
+      "public": {
+        "observations": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "teacher"
+      },
+      "outcome": "budget",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        },
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        }
+      ],
+      "accepted": null,
+      "submission": null
+    },
+    {
+      "id": "L2",
+      "mode": "teacher",
+      "public": {
+        "observations": [
+          [
+            0,
+            0
+          ]
+        ],
+        "mode": "teacher"
+      },
+      "outcome": "budget",
+      "trace": [
+        {
+          "kind": "search",
+          "op": "charge",
+          "units": 1
+        }
+      ],
+      "accepted": null,
+      "submission": null
+    }
+  ],
+  "external": [
+    {
+      "id": "B1",
+      "verdict": true
+    },
+    {
+      "id": "B2",
+      "verdict": false
+    }
+  ],
+  "frozen_before": "943211896b063dcd2a79b746ff7342894cbd70b1e1e3542dc57106e44fd7a92e",
+  "frozen_after": "943211896b063dcd2a79b746ff7342894cbd70b1e1e3542dc57106e44fd7a92e",
+  "primary_ledger": [
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 1
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 2
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 3
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 4
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 5
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 6
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 7
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 8
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 9
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 10
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 11
+    },
+    {
+      "task": "T1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 12
+    },
+    {
+      "task": "T1",
+      "kind": "query",
+      "requested": 3,
+      "charged": 3,
+      "allowed": true,
+      "after": 15
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 16
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 17
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 18
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 19
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 20
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 21
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 22
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 23
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 24
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 25
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 26
+    },
+    {
+      "task": "T2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 27
+    },
+    {
+      "task": "T2",
+      "kind": "query",
+      "requested": 3,
+      "charged": 3,
+      "allowed": true,
+      "after": 30
+    },
+    {
+      "task": "B1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 31
+    },
+    {
+      "task": "B1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 32
+    },
+    {
+      "task": "B2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 33
+    },
+    {
+      "task": "I1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 34
+    },
+    {
+      "task": "I1",
+      "kind": "query",
+      "requested": 3,
+      "charged": 3,
+      "allowed": true,
+      "after": 37
+    },
+    {
+      "task": "I1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 38
+    }
+  ],
+  "primary_cap": 350,
+  "low_ledger": [
+    {
+      "task": "L1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 1
+    },
+    {
+      "task": "L1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 1,
+      "allowed": true,
+      "after": 2
+    },
+    {
+      "task": "L1",
+      "kind": "search",
+      "requested": 1,
+      "charged": 0,
+      "allowed": false,
+      "after": 2
+    },
+    {
+      "task": "L2",
+      "kind": "search",
+      "requested": 1,
+      "charged": 0,
+      "allowed": false,
+      "after": 2
+    }
+  ],
+  "low_cap": 2,
+  "physical": {
+    "elapsed_s": 0.3833852509999929,
+    "controller_maxrss_kib": 14080,
+    "child_maxrss_kib": 8880
+  }
+}

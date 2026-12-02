@@ -1,0 +1,43 @@
++ timeout 30 node lib/test.mjs
+✔ domain 1 reproduces frozen oracle semantics for every legal word up to length 3 (43.55748ms)
+✔ generalised search with adopted frozen R1 library reproduces archived final probes (356.125369ms)
+✖ string world is finite, typed and non-injective (2.170943ms)
+✔ induction on positive mechanism control forms a level-2 abstraction with contract object (4.592209ms)
+✔ contract predictors: P0 exact on table, P2 three-valued, type filter rejects illegal length (1.749695ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 429.579073
+
+✖ failing tests:
+
+test at lib/test.mjs:33:1
+✖ string world is finite, typed and non-injective (2.170943ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  121 !== 40
+
+      at TestContext.<anonymous> (file:///tmp/tdsi-history.BODYAi/pr5-check/experiments/EXP-003/acg-dev003/lib/test.mjs:34:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 121,
+    expected: 40,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
++ echo test_status=1
+test_status=1
++ node --input-type=module -e 'import {strings, table} from '\''./lib/worlds.mjs'\''; console.log(JSON.stringify({size:strings.domain.length, del:strings.step('\''ab'\'',['\''X'\'',0]), push:strings.step('\''abc'\'',['\''P'\'',0]), rot:strings.step('\''abc'\'',['\''T'\'',0]), distinctRemoval:new Set(table(strings,[['\''X'\'',0]])).size, nonCommutative:JSON.stringify(table(strings,[['\''T'\'',0],['\''X'\'',0]]))!==JSON.stringify(table(strings,[['\''X'\'',0],['\''T'\'',0]]))}));'
+{"size":121,"del":"b","push":"abca","rot":"bca","distinctRemoval":40,"nonCommutative":true}
+
+[归档说明：仅去掉 stdout 展示的行尾空格。]

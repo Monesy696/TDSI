@@ -1,0 +1,14 @@
+# OQ0: planned joint assay fails support gate
+Executed 2026-11-30 13:48 UTC, managed cloud, Python 3.12.14 and SQLite 3.53.1. Freeze: `cb4198a6aa0766a96c9b0c353ec94a8d9b8f5ec4` (before any outcomes), data checksum in accession. No strategy was trained, no observations were charged, and no capability was scored.
+
+| Proposed dataset contract | Development positives / roots | Terminal positives / roots | Terminal direct foil FP / FN | Meets gate |
+|---|---:|---:|---:|---|
+| River via another river to sea | 71 / 219 | 57 / 222 | 84 / 57 | Yes |
+| Lake via river to sea | 12 / 63 | 30 / 83 | 1 / 30 | Yes |
+| Island in river that drains to sea | 3 / 139 | 2 / 109 | 146 / 1 | **No: only 2 positive roots** |
+
+Do not proceed with the registered joint panel or count island evidence as a failure of learning. Keep original salt, tests, and result; do not resample islands, relax the cutoff, or present a post-hoc two-contract subset as confirmation. Register a distinct family before testing. One prospective direction is reverse relations and a new dataset where forward/backward contracts have independent source support; the two qualified contracts may serve as openly inspected engineering smoke cases only, not researcher-blind confirmation.
+
+SQL distinct join and a separate exhaustive row product agree on each full relation. All fold-2 outgoing rows are absent from developmental data; 63 fold-2 entity tokens occur as destinations in fold 0 and 65 in fold 1. This is source-held-out, not disjoint over every graph vertex. These are published counts and masks, not secrecy against a learner with access to the repository or original XML. The learner must be actually isolated. Of 183 XML sea-bordering rows, five have no reverse row; preserve raw direction and separately specify any symmetric view.
+
+Reproduce at the freeze: decode the three-fold source with `cat input/waterways.json.xz.b64.part* | base64 -d | xz -dc > /tmp/waterways.json` from this cycle directory. Export `PYTHONHASHSEED=0 LC_ALL=C PYTHONDONTWRITEBYTECODE=1`. Run `(ulimit -v 524288; ulimit -f 4096; time timeout 15s python oq_gate.py /tmp/waterways.json)` at the freeze and in a separate detached checkout. Both exit 0 and produce byte-identical [primary](oq0/primary.json) and [replay](oq0/replay.json), SHA-256 `35c9a6b0e6f0dab96db19250e75ed244a11ec5dc144b1a075a2d66541eb47108`. Wall 0.063/0.071 s, user CPU 0.048/0.045 s, system 0.015/0.027 s; peak RSS not measured. The first two wrapper invocations exited 127 because external /usr/bin/time was unavailable and did not start Python ([original failure](oq0-wrapper127/exit.txt)); only the wrapper was changed to Bash time. Frozen code, data and caps were unchanged. No terminal blind feedback, old/new ability, causal contribution, or structural generalization measured.

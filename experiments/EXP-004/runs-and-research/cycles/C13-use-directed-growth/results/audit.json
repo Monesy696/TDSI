@@ -1,0 +1,1025 @@
+{
+  "by_world": {
+    "cross-0": {
+      "flat": {
+        "cost": {
+          "null": 1,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 0,
+          "terminal_lower_calls": 108,
+          "terminal_read_bytes": 9174,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6101,
+          "update_write_bytes": 6131,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 10,
+            "lost": 0,
+            "newly": 6,
+            "off_weight": 26,
+            "own_weight": 26,
+            "refused": 6,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      },
+      "full_map_possible": 14,
+      "ordinary": {
+        "cost": {
+          "null": 1,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 648,
+          "terminal_lower_calls": 108,
+          "terminal_read_bytes": 9174,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6101,
+          "update_write_bytes": 6131,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 10,
+            "lost": 0,
+            "newly": 6,
+            "off_weight": 26,
+            "own_weight": 26,
+            "refused": 6,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      },
+      "use": {
+        "cost": {
+          "null": 1,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 0,
+          "terminal_lower_calls": 108,
+          "terminal_read_bytes": 9174,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6101,
+          "update_write_bytes": 6131,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 10,
+            "lost": 0,
+            "newly": 6,
+            "off_weight": 26,
+            "own_weight": 26,
+            "refused": 6,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      }
+    },
+    "cross-1": {
+      "flat": {
+        "cost": {
+          "null": 1,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 0,
+          "terminal_lower_calls": 108,
+          "terminal_read_bytes": 9174,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6101,
+          "update_write_bytes": 6131,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 20,
+            "own_weight": 4,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 10,
+            "lost": 0,
+            "newly": 6,
+            "off_weight": 26,
+            "own_weight": 26,
+            "refused": 6,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      },
+      "full_map_possible": 14,
+      "ordinary": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 648,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9179,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6103,
+          "update_write_bytes": 6136,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              17,
+              20
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              7,
+              null
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 6,
+            "lost": 0,
+            "newly": 2,
+            "off_weight": 6,
+            "own_weight": 22,
+            "refused": 10,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      },
+      "use": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 648,
+          "table_cells": 0,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9179,
+          "update_lower_calls": 1416,
+          "update_read_bytes": 6103,
+          "update_write_bytes": 6136,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              null
+            ],
+            [
+              17,
+              20
+            ]
+          ],
+          [
+            [
+              16,
+              8
+            ],
+            [
+              7,
+              null
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 6,
+            "lost": 0,
+            "newly": 2,
+            "off_weight": 6,
+            "own_weight": 22,
+            "refused": 10,
+            "reserve_only_supported": 2,
+            "wrong": 0
+          }
+        ]
+      }
+    },
+    "local-0": {
+      "flat": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 0,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 20,
+            "own_weight": 4,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      },
+      "full_map_possible": 8,
+      "ordinary": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 576,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 20,
+            "own_weight": 4,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      },
+      "use": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 0,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 20,
+            "own_weight": 4,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      }
+    },
+    "local-1": {
+      "flat": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 0,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      },
+      "full_map_possible": 8,
+      "ordinary": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 576,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      },
+      "use": {
+        "cost": {
+          "null": 2,
+          "paid": 4,
+          "potential_tests": 576,
+          "table_cells": 0,
+          "terminal_lower_calls": 88,
+          "terminal_read_bytes": 9177,
+          "update_lower_calls": 1280,
+          "update_read_bytes": 6102,
+          "update_write_bytes": 6134,
+          "work_base_calls": 64
+        },
+        "queries": [
+          [
+            [
+              19,
+              20
+            ],
+            [
+              5,
+              null
+            ]
+          ],
+          [
+            [
+              17,
+              null
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "stages": [
+          {
+            "denied": 2,
+            "exact": 0,
+            "lost": 0,
+            "newly": 0,
+            "off_weight": 0,
+            "own_weight": 0,
+            "refused": 16,
+            "reserve_only_supported": 0,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 4,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 4,
+            "own_weight": 20,
+            "refused": 12,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          },
+          {
+            "denied": 2,
+            "exact": 8,
+            "lost": 0,
+            "newly": 4,
+            "off_weight": 24,
+            "own_weight": 24,
+            "refused": 8,
+            "reserve_only_supported": 4,
+            "wrong": 0
+          }
+        ]
+      }
+    }
+  },
+  "counts": {
+    "flat": {
+      "null": 6,
+      "paid": 16,
+      "potential_tests": 2448,
+      "table_cells": 0,
+      "terminal_lower_calls": 392,
+      "terminal_read_bytes": 36702,
+      "update_lower_calls": 5392,
+      "update_read_bytes": 24406,
+      "update_write_bytes": 24530,
+      "work_base_calls": 256
+    },
+    "ordinary": {
+      "null": 7,
+      "paid": 16,
+      "potential_tests": 2448,
+      "table_cells": 2448,
+      "terminal_lower_calls": 372,
+      "terminal_read_bytes": 36707,
+      "update_lower_calls": 5392,
+      "update_read_bytes": 24408,
+      "update_write_bytes": 24535,
+      "work_base_calls": 256
+    },
+    "use": {
+      "null": 7,
+      "paid": 16,
+      "potential_tests": 2448,
+      "table_cells": 0,
+      "terminal_lower_calls": 372,
+      "terminal_read_bytes": 36707,
+      "update_lower_calls": 5392,
+      "update_read_bytes": 24408,
+      "update_write_bytes": 24535,
+      "work_base_calls": 256
+    }
+  },
+  "demand_reversal_changes_target": {
+    "cross": [
+      true,
+      true
+    ],
+    "local": [
+      false,
+      false
+    ]
+  },
+  "external_confirmation": false,
+  "replay_exact_logical": true,
+  "stages": {
+    "flat": {
+      "0": {
+        "denied": 8,
+        "exact": 0,
+        "lost": 0,
+        "newly": 0,
+        "off_weight": 0,
+        "own_weight": 0,
+        "refused": 64,
+        "reserve_only_supported": 0,
+        "wrong": 0
+      },
+      "1": {
+        "denied": 8,
+        "exact": 16,
+        "lost": 0,
+        "newly": 16,
+        "off_weight": 48,
+        "own_weight": 48,
+        "refused": 48,
+        "reserve_only_supported": 8,
+        "wrong": 0
+      },
+      "2": {
+        "denied": 8,
+        "exact": 36,
+        "lost": 0,
+        "newly": 20,
+        "off_weight": 100,
+        "own_weight": 100,
+        "refused": 28,
+        "reserve_only_supported": 12,
+        "wrong": 0
+      }
+    },
+    "ordinary": {
+      "0": {
+        "denied": 8,
+        "exact": 0,
+        "lost": 0,
+        "newly": 0,
+        "off_weight": 0,
+        "own_weight": 0,
+        "refused": 64,
+        "reserve_only_supported": 0,
+        "wrong": 0
+      },
+      "1": {
+        "denied": 8,
+        "exact": 16,
+        "lost": 0,
+        "newly": 16,
+        "off_weight": 32,
+        "own_weight": 64,
+        "refused": 48,
+        "reserve_only_supported": 8,
+        "wrong": 0
+      },
+      "2": {
+        "denied": 8,
+        "exact": 32,
+        "lost": 0,
+        "newly": 16,
+        "off_weight": 80,
+        "own_weight": 96,
+        "refused": 32,
+        "reserve_only_supported": 12,
+        "wrong": 0
+      }
+    },
+    "use": {
+      "0": {
+        "denied": 8,
+        "exact": 0,
+        "lost": 0,
+        "newly": 0,
+        "off_weight": 0,
+        "own_weight": 0,
+        "refused": 64,
+        "reserve_only_supported": 0,
+        "wrong": 0
+      },
+      "1": {
+        "denied": 8,
+        "exact": 16,
+        "lost": 0,
+        "newly": 16,
+        "off_weight": 32,
+        "own_weight": 64,
+        "refused": 48,
+        "reserve_only_supported": 8,
+        "wrong": 0
+      },
+      "2": {
+        "denied": 8,
+        "exact": 32,
+        "lost": 0,
+        "newly": 16,
+        "off_weight": 80,
+        "own_weight": 96,
+        "refused": 32,
+        "reserve_only_supported": 12,
+        "wrong": 0
+      }
+    }
+  }
+}

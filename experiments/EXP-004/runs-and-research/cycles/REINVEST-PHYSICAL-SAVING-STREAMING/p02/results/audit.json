@@ -1,0 +1,225 @@
+{
+  "arms": {
+    "W-known-standard": {
+      "blocked_depth": [],
+      "denied_budget": 0,
+      "dev_new_native": 0,
+      "dev_old_native": 90,
+      "fit_reason": "authored-standard",
+      "horizon": 13,
+      "ipc_bytes": 0,
+      "max_paid_word": 0,
+      "native_spent": 90,
+      "net_growth": 1,
+      "new": [
+        729,
+        0,
+        0
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 638,
+      "state_count": null,
+      "unseen_new_shapes": [
+        729,
+        0,
+        0
+      ]
+    },
+    "W-only-save": {
+      "blocked_depth": [],
+      "denied_budget": 0,
+      "dev_new_native": 0,
+      "dev_old_native": 90,
+      "fit_reason": "only-save",
+      "horizon": 13,
+      "ipc_bytes": 10575,
+      "max_paid_word": 0,
+      "native_spent": 90,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        729
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 638,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        729
+      ]
+    },
+    "W-prefix-h13": {
+      "blocked_depth": [],
+      "denied_budget": 0,
+      "dev_new_native": 272,
+      "dev_old_native": 90,
+      "fit_reason": null,
+      "horizon": 13,
+      "ipc_bytes": 12310,
+      "max_paid_word": 7,
+      "native_spent": 362,
+      "net_growth": 1,
+      "new": [
+        729,
+        0,
+        0
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 5,
+      "remaining": 366,
+      "state_count": 5,
+      "unseen_new_shapes": [
+        724,
+        0,
+        0
+      ]
+    },
+    "W-prefix-h5": {
+      "blocked_depth": [
+        "DQQQAQ"
+      ],
+      "denied_budget": 0,
+      "dev_new_native": 198,
+      "dev_old_native": 90,
+      "fit_reason": "derived-horizon",
+      "horizon": 5,
+      "ipc_bytes": 12071,
+      "max_paid_word": 5,
+      "native_spent": 288,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        729
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 440,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        729
+      ]
+    },
+    "W-suffix-h13": {
+      "blocked_depth": [],
+      "denied_budget": 0,
+      "dev_new_native": 254,
+      "dev_old_native": 90,
+      "fit_reason": null,
+      "horizon": 13,
+      "ipc_bytes": 11569,
+      "max_paid_word": 6,
+      "native_spent": 344,
+      "net_growth": 1,
+      "new": [
+        729,
+        0,
+        0
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 3,
+      "remaining": 384,
+      "state_count": 5,
+      "unseen_new_shapes": [
+        726,
+        0,
+        0
+      ]
+    },
+    "W-suffix-h5": {
+      "blocked_depth": [
+        "DQQAQQ"
+      ],
+      "denied_budget": 0,
+      "dev_new_native": 200,
+      "dev_old_native": 90,
+      "fit_reason": "derived-horizon",
+      "horizon": 5,
+      "ipc_bytes": 11877,
+      "max_paid_word": 5,
+      "native_spent": 290,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        729
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 438,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        729
+      ]
+    },
+    "full-then-attempt": {
+      "blocked_depth": [],
+      "denied_budget": 1,
+      "dev_new_native": 0,
+      "dev_old_native": 728,
+      "fit_reason": "native-budget",
+      "horizon": 13,
+      "ipc_bytes": 10583,
+      "max_paid_word": 0,
+      "native_spent": 728,
+      "net_growth": 0,
+      "new": [
+        0,
+        0,
+        729
+      ],
+      "old": [
+        2187,
+        0,
+        0
+      ],
+      "overlap_shapes": 0,
+      "remaining": 0,
+      "state_count": null,
+      "unseen_new_shapes": [
+        0,
+        0,
+        729
+      ]
+    }
+  },
+  "audit_terminal_native_calls": 8019,
+  "independent": [
+    3,
+    13,
+    5
+  ],
+  "main_terminal_native_calls": 7290
+}

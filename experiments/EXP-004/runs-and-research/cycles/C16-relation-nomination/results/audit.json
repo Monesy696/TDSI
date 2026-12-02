@@ -1,0 +1,318 @@
+{
+  "external_confirmation": false,
+  "logical_replay_equal": true,
+  "totals": {
+    "ordinary": {
+      "apply_map_calls": 960,
+      "bundle_bytes": 523,
+      "candidates": 5,
+      "decode_calls": 960,
+      "denials": 10,
+      "exact": 96,
+      "fit_residual_ops": 3840,
+      "prior_bytes": 430,
+      "refuse": 48,
+      "seen_distinct_pairs": 0,
+      "templates": 80,
+      "unseen_distinct_pairs": 42
+    },
+    "removed": {
+      "apply_map_calls": 480,
+      "bundle_bytes": 477,
+      "candidates": 2,
+      "decode_calls": 720,
+      "denials": 10,
+      "exact": 48,
+      "fit_residual_ops": 141,
+      "prior_bytes": 395,
+      "refuse": 96,
+      "seen_distinct_pairs": 0,
+      "templates": 20,
+      "unseen_distinct_pairs": 30
+    },
+    "stream": {
+      "apply_map_calls": 960,
+      "bundle_bytes": 523,
+      "candidates": 5,
+      "decode_calls": 960,
+      "denials": 10,
+      "exact": 96,
+      "fit_residual_ops": 411,
+      "prior_bytes": 430,
+      "refuse": 48,
+      "seen_distinct_pairs": 0,
+      "templates": 80,
+      "unseen_distinct_pairs": 42
+    }
+  },
+  "worlds": {
+    "ambiguous": {
+      "ordinary": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 98,
+        "candidates": 2,
+        "decode_calls": 192,
+        "denials": 2,
+        "fit_residual_ops": 768,
+        "prior_bytes": 86,
+        "refuse": 16,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 0
+      },
+      "removed": {
+        "apply_map_calls": 160,
+        "bundle_bytes": 102,
+        "candidates": 1,
+        "decode_calls": 144,
+        "denials": 2,
+        "exact": 16,
+        "fit_residual_ops": 55,
+        "prior_bytes": 79,
+        "rule": [
+          "sum",
+          0,
+          1,
+          3,
+          3
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 4,
+        "unseen_distinct_pairs": 16
+      },
+      "stream": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 98,
+        "candidates": 2,
+        "decode_calls": 192,
+        "denials": 2,
+        "fit_residual_ops": 128,
+        "prior_bytes": 86,
+        "refuse": 16,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 0
+      }
+    },
+    "noise": {
+      "ordinary": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 98,
+        "candidates": 0,
+        "decode_calls": 192,
+        "denials": 2,
+        "fit_residual_ops": 768,
+        "prior_bytes": 86,
+        "refuse": 32,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 0
+      },
+      "removed": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 91,
+        "candidates": 0,
+        "decode_calls": 144,
+        "denials": 2,
+        "fit_residual_ops": 9,
+        "prior_bytes": 79,
+        "refuse": 32,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 4,
+        "unseen_distinct_pairs": 0
+      },
+      "stream": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 98,
+        "candidates": 0,
+        "decode_calls": 192,
+        "denials": 2,
+        "fit_residual_ops": 33,
+        "prior_bytes": 86,
+        "refuse": 32,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 0
+      }
+    },
+    "other": {
+      "ordinary": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 768,
+        "prior_bytes": 86,
+        "rule": [
+          "sum",
+          0,
+          1,
+          3,
+          3
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 14
+      },
+      "removed": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 102,
+        "candidates": 1,
+        "decode_calls": 144,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 58,
+        "prior_bytes": 79,
+        "rule": [
+          "sum",
+          0,
+          1,
+          3,
+          3
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 4,
+        "unseen_distinct_pairs": 14
+      },
+      "stream": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 83,
+        "prior_bytes": 86,
+        "rule": [
+          "sum",
+          0,
+          1,
+          3,
+          3
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 14
+      }
+    },
+    "sum": {
+      "ordinary": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 768,
+        "prior_bytes": 86,
+        "rule": [
+          "sum",
+          0,
+          3,
+          2,
+          2
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 13
+      },
+      "removed": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 91,
+        "candidates": 0,
+        "decode_calls": 144,
+        "denials": 2,
+        "fit_residual_ops": 8,
+        "prior_bytes": 79,
+        "refuse": 32,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 4,
+        "unseen_distinct_pairs": 0
+      },
+      "stream": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 84,
+        "prior_bytes": 86,
+        "rule": [
+          "sum",
+          0,
+          3,
+          2,
+          2
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 13
+      }
+    },
+    "xor": {
+      "ordinary": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 768,
+        "prior_bytes": 86,
+        "rule": [
+          "xor",
+          0,
+          1,
+          2,
+          5
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 15
+      },
+      "removed": {
+        "apply_map_calls": 0,
+        "bundle_bytes": 91,
+        "candidates": 0,
+        "decode_calls": 144,
+        "denials": 2,
+        "fit_residual_ops": 11,
+        "prior_bytes": 79,
+        "refuse": 32,
+        "rule": null,
+        "seen_distinct_pairs": 0,
+        "templates": 4,
+        "unseen_distinct_pairs": 0
+      },
+      "stream": {
+        "apply_map_calls": 320,
+        "bundle_bytes": 109,
+        "candidates": 1,
+        "decode_calls": 192,
+        "denials": 2,
+        "exact": 32,
+        "fit_residual_ops": 83,
+        "prior_bytes": 86,
+        "rule": [
+          "xor",
+          0,
+          1,
+          2,
+          5
+        ],
+        "seen_distinct_pairs": 0,
+        "templates": 16,
+        "unseen_distinct_pairs": 15
+      }
+    }
+  }
+}

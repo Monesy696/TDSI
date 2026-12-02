@@ -1,0 +1,18 @@
+{
+  "commit": "399030444e0ab0cc8b4e199870fb20b863846f34",
+  "eligible_ids_sha256": "07d3e56d1f55001dcb6341187fe3de327f409ab575e671b3b7885244ae18c9e4",
+  "exact_canonical_input_groups": 397,
+  "model_runs": 0,
+  "nonunique_groups": [
+    [
+      "a3df8b1e",
+      "e179c5f4"
+    ]
+  ],
+  "official_evaluation_accessed": false,
+  "quarantine": [
+    "00d62c1b",
+    "5521c0d9"
+  ],
+  "train_files": 400
+}

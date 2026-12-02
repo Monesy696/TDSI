@@ -1,0 +1,6 @@
+Linux x86_64
+13.7
+Python 3.12.14
+Python 3.13.5
+git version 2.56.1
+bubblewrap 0.12.0

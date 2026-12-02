@@ -1,0 +1,3 @@
+# Reproduction
+
+Checkout `09b548b0452bd67f7b125290541daaf65f69f471` in each of two worktrees or read the archived bytes. No online data or pip dependencies. From each checkout, with `p=experiments/EXP-004/runs-and-research/cycles/CL-CERTIFICATE-ECONOMICS`, run `(ulimit -v 524288; ulimit -f 4096; LC_ALL=C PYTHONHASHSEED=0 timeout 15s python "$p/controller.py") > NAME.json`. Run `python "$p/audit.py" primary.json replay.json`. Use SQLite 3.53.1 for exact VM callback comparison; physical metrics need not match. To reconstruct each committed original from the result checkout, use `cat "$p"/results/NAME.b64.* | base64 -d | gzip -dc > NAME.json` with NAME set to primary or replay, and compare the SHA-256 with `results/run-status.txt`.

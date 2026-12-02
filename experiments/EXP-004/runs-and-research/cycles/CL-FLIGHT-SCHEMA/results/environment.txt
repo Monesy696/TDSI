@@ -1,0 +1,8 @@
+frozen=58d7df470a1d90a3250baa1e1d9219e9acae846d
+tree=838a1683b445d56a890d147e0bb111ef53320f76
+main=bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe
+utc=2026-11-30T10:01:51Z
+os=Linux x86_64
+python=Python 3.12.14
+git=git version 2.56.1
+bwrap=bubblewrap 0.12.0

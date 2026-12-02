@@ -1,0 +1,173 @@
+{
+  "arms": {
+    "no_reinvest": {
+      "bytes": 345,
+      "exact": 0,
+      "new_path": null,
+      "old": 18,
+      "old_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          2,
+          "genre",
+          0
+        ]
+      ],
+      "refused": 18,
+      "state_bytes": 206,
+      "wrong": 0
+    },
+    "ordinary": {
+      "bytes": 491,
+      "exact": 18,
+      "new_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          1,
+          "album",
+          0
+        ],
+        [
+          "album",
+          1,
+          "artist",
+          0
+        ]
+      ],
+      "old": 18,
+      "old_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          2,
+          "genre",
+          0
+        ]
+      ],
+      "refused": 0,
+      "state_bytes": 318,
+      "wrong": 0
+    },
+    "stale": {
+      "bytes": 435,
+      "exact": 0,
+      "new_path": null,
+      "old": 18,
+      "old_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          2,
+          "genre",
+          0
+        ]
+      ],
+      "refused": 18,
+      "state_bytes": 206,
+      "wrong": 0
+    },
+    "typed": {
+      "bytes": 491,
+      "exact": 18,
+      "new_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          1,
+          "album",
+          0
+        ],
+        [
+          "album",
+          1,
+          "artist",
+          0
+        ]
+      ],
+      "old": 18,
+      "old_path": [
+        [
+          "playlist",
+          0,
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          1,
+          "track",
+          0
+        ],
+        [
+          "track",
+          2,
+          "genre",
+          0
+        ]
+      ],
+      "refused": 0,
+      "state_bytes": 318,
+      "wrong": 0
+    }
+  },
+  "artist_ids": 686,
+  "nonempty_new": 14,
+  "playlists": 18
+}

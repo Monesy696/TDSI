@@ -1,0 +1,266 @@
+{
+  "externally_confirmed": false,
+  "full_historical_RA_revalidation": false,
+  "ipc": {
+    "from_child": 12098,
+    "processes": 12,
+    "to_child": 4639
+  },
+  "physical": [
+    {
+      "arms": {
+        "budget": {
+          "child_rss_kib": 9564,
+          "cpu_s": 0.010231999999999977,
+          "rss_kib": 14080,
+          "wall_s": 0.05782497699988198
+        },
+        "positive": {
+          "child_rss_kib": 9404,
+          "cpu_s": 0.012547000000000003,
+          "rss_kib": 13952,
+          "wall_s": 0.05911175899996124
+        },
+        "wrong-candidate": {
+          "child_rss_kib": 9436,
+          "cpu_s": 0.011854000000000003,
+          "rss_kib": 13952,
+          "wall_s": 0.05992184100000486
+        },
+        "wrong-dependency": {
+          "child_rss_kib": 9488,
+          "cpu_s": 0.009868000000000016,
+          "rss_kib": 13952,
+          "wall_s": 0.07133139600000504
+        },
+        "wrong-origin": {
+          "child_rss_kib": 9532,
+          "cpu_s": 0.012345999999999996,
+          "rss_kib": 14080,
+          "wall_s": 0.05900702100007038
+        },
+        "wrong-version": {
+          "child_rss_kib": 9504,
+          "cpu_s": 0.009558000000000011,
+          "rss_kib": 13952,
+          "wall_s": 0.08605052200005048
+        }
+      },
+      "total": {
+        "child_rss_kib": 9564,
+        "cpu_s": 0.06992699999999999,
+        "rss_kib": 14080,
+        "wall_s": 0.39674278600000434
+      }
+    },
+    {
+      "arms": {
+        "budget": {
+          "child_rss_kib": 9420,
+          "cpu_s": 0.007954000000000003,
+          "rss_kib": 13952,
+          "wall_s": 0.05235142299989093
+        },
+        "positive": {
+          "child_rss_kib": 9416,
+          "cpu_s": 0.009516999999999998,
+          "rss_kib": 13952,
+          "wall_s": 0.057006861999980174
+        },
+        "wrong-candidate": {
+          "child_rss_kib": 9416,
+          "cpu_s": 0.011693000000000009,
+          "rss_kib": 13952,
+          "wall_s": 0.0550504830000591
+        },
+        "wrong-dependency": {
+          "child_rss_kib": 9416,
+          "cpu_s": 0.009092000000000003,
+          "rss_kib": 13952,
+          "wall_s": 0.055424650000077236
+        },
+        "wrong-origin": {
+          "child_rss_kib": 9416,
+          "cpu_s": 0.008555999999999994,
+          "rss_kib": 13952,
+          "wall_s": 0.0541589730000851
+        },
+        "wrong-version": {
+          "child_rss_kib": 9416,
+          "cpu_s": 0.009323000000000012,
+          "rss_kib": 13952,
+          "wall_s": 0.056811203000052046
+        }
+      },
+      "total": {
+        "child_rss_kib": 9420,
+        "cpu_s": 0.057394000000000014,
+        "rss_kib": 13952,
+        "wall_s": 0.3320367870001064
+      }
+    }
+  ],
+  "same_source_snapshot": {
+    "sha": "efd387eb27246912f95f777c91c2dda24fb473e5fa1c06db3ad834b50d8014b4",
+    "size": 255
+  },
+  "worlds": {
+    "budget": {
+      "denied": {
+        "execute": 1,
+        "fail": 1
+      },
+      "evaluation": {
+        "refuse": 8
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 1,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 2,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "validate": 9
+      },
+      "guard": null,
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 1707,
+      "units": 47
+    },
+    "positive": {
+      "denied": {},
+      "evaluation": {
+        "exact": 8
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 8,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 2,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "terminal": 8,
+        "validate": 9
+      },
+      "guard": null,
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 1707,
+      "units": 62
+    },
+    "wrong-candidate": {
+      "denied": {},
+      "evaluation": {
+        "exact": 4,
+        "wrong": 4
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 8,
+        "fail": 1,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 2,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "terminal": 8,
+        "validate": 9
+      },
+      "guard": null,
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 1707,
+      "units": 63
+    },
+    "wrong-dependency": {
+      "denied": {},
+      "evaluation": {
+        "exact": 8
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 8,
+        "fail": 1,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 3,
+        "revoke": 1,
+        "rollback": 1,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "terminal": 8,
+        "validate": 10
+      },
+      "guard": "dependency",
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 3159,
+      "units": 67
+    },
+    "wrong-origin": {
+      "denied": {},
+      "evaluation": {
+        "exact": 8
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 8,
+        "fail": 1,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 3,
+        "revoke": 1,
+        "rollback": 1,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "terminal": 8,
+        "validate": 10
+      },
+      "guard": "source",
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 3159,
+      "units": 67
+    },
+    "wrong-version": {
+      "denied": {},
+      "evaluation": {
+        "exact": 8
+      },
+      "granted": {
+        "estimate": 8,
+        "execute": 8,
+        "fail": 1,
+        "feedback-denial": 1,
+        "form": 1,
+        "maintenance": 1,
+        "observe": 16,
+        "restore": 3,
+        "revoke": 1,
+        "rollback": 1,
+        "save": 2,
+        "search": 4,
+        "teacher": 2,
+        "terminal": 8,
+        "validate": 10
+      },
+      "guard": "version",
+      "isolated_read_bytes": 981,
+      "snapshot_write_bytes_with_shared": 3159,
+      "units": 67
+    }
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "clip-before-position": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "wrong"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "exact"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "exact"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "exact"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "exact"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "wrong"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "exact"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      }
+    },
+    "old": 3
+  },
+  "count-empty": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "exact"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "exact"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "wrong"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "exact"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "exact"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "exact"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "wrong"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      }
+    },
+    "old": 3
+  },
+  "learned-typed": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "exact"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "exact"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "exact"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "exact"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "exact"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "exact"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "exact"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      }
+    },
+    "old": 3
+  },
+  "no-composition": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "refused"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "refused"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "refused"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "refused"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "refused"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "refused"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "refused"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 0,
+        "refused": 4800,
+        "wrong": 0
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 0,
+        "refused": 4800,
+        "wrong": 0
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 0,
+        "refused": 4800,
+        "wrong": 0
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 0,
+        "refused": 4800,
+        "wrong": 0
+      }
+    },
+    "old": 3
+  },
+  "ordinary-native": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "exact"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "exact"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "exact"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "exact"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "exact"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "exact"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "exact"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 4800,
+        "refused": 0,
+        "wrong": 0
+      }
+    },
+    "old": 3
+  },
+  "position-before-filters": {
+    "boundaries": {
+      "cross-century": {
+        "expected": [
+          "2199-11-05",
+          "2199-12-06",
+          "2200-01-03",
+          "2200-02-04",
+          "2200-03-04"
+        ],
+        "state": "wrong"
+      },
+      "leap-century-count": {
+        "expected": [
+          "2092-02-29",
+          "2092-03-29",
+          "2092-04-29"
+        ],
+        "state": "wrong"
+      },
+      "leap-month-only-count": {
+        "expected": [
+          "2092-02-29",
+          "2096-02-29",
+          "2104-02-29"
+        ],
+        "state": "wrong"
+      },
+      "leap-window": {
+        "expected": [
+          "2098-01-31",
+          "2098-03-31",
+          "2098-04-30",
+          "2098-05-30",
+          "2098-07-30",
+          "2098-10-31",
+          "2098-12-31",
+          "2099-01-30"
+        ],
+        "state": "wrong"
+      },
+      "middle-view": {
+        "expected": [
+          "2051-03-31",
+          "2051-04-28"
+        ],
+        "state": "wrong"
+      },
+      "short-visibility": {
+        "expected": [
+          "2073-05-31"
+        ],
+        "state": "exact"
+      },
+      "skip-invalid-count": {
+        "expected": [
+          "2030-01-31",
+          "2030-05-31",
+          "2030-07-31",
+          "2030-10-31",
+          "2030-12-31",
+          "2031-01-31"
+        ],
+        "state": "exact"
+      }
+    },
+    "cycle": {
+      "last-workday-late": {
+        "empty": 43,
+        "matches": 3471,
+        "refused": 0,
+        "wrong": 1329
+      },
+      "penultimate-in-band": {
+        "empty": 0,
+        "matches": 0,
+        "refused": 0,
+        "wrong": 4800
+      },
+      "second-rare": {
+        "empty": 2344,
+        "matches": 2344,
+        "refused": 0,
+        "wrong": 2456
+      },
+      "signed-days": {
+        "empty": 0,
+        "matches": 0,
+        "refused": 0,
+        "wrong": 4800
+      }
+    },
+    "old": 3
+  }
+}

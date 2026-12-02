@@ -1,0 +1,237 @@
+{
+  "dev_edges": 165,
+  "events": [
+    {
+      "ask": [
+        "3fdb183bc7efc0afc21f9ce6",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 0,
+      "claim": "wrong-scope",
+      "cumulative": 0,
+      "reason": "invalid",
+      "receipt_sha": null,
+      "stage": 0
+    },
+    {
+      "ask": [
+        "3fdb183bc7efc0afc21f9ce6",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 1,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 1,
+      "reason": "complete-in-scope",
+      "receipt_sha": "822baaa2de7a128c6220aeec4bfbd940cbcc32e9988c521ac569e388961dc6a4",
+      "stage": 0
+    },
+    {
+      "ask": [
+        "3fdb183bc7efc0afc21f9ce6",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 0,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 1,
+      "reason": "replay",
+      "receipt_sha": "822baaa2de7a128c6220aeec4bfbd940cbcc32e9988c521ac569e388961dc6a4",
+      "stage": 0
+    },
+    {
+      "ask": [
+        "b83db779c3a2c19d45e61085",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 1,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 2,
+      "reason": "complete-in-scope",
+      "receipt_sha": "5cdb43bc3b89e88d4e98aceeb9b19abc4730eaafd039a414bda848eeb34ac7db",
+      "stage": 0
+    },
+    {
+      "ask": [
+        "c194651615be5a4d6b3011c8",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 0,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 2,
+      "reason": "budget",
+      "receipt_sha": null,
+      "stage": 0
+    },
+    {
+      "ask": [
+        "c194651615be5a4d6b3011c8",
+        0,
+        "0094b39779774f88efd80218"
+      ],
+      "charge": 1,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 3,
+      "reason": "complete-in-scope",
+      "receipt_sha": "85764385636aa2fbdf15456ff86bf956d2cd43e80231d81c48fbe9dde47357c8",
+      "stage": 1
+    },
+    {
+      "ask": [
+        "4e16f25848beec1cdf6eb1b5",
+        0,
+        "02025541740c24a858f1a3d0"
+      ],
+      "charge": 0,
+      "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+      "cumulative": 3,
+      "reason": "budget",
+      "receipt_sha": null,
+      "stage": 1
+    }
+  ],
+  "learned_contracts": 0,
+  "probe_roots": 437,
+  "stages": [
+    2,
+    1
+  ],
+  "terminal_calls": 0,
+  "trace": [
+    [
+      {
+        "ask": [
+          "3fdb183bc7efc0afc21f9ce6",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "charge": 1,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 1,
+        "reason": "complete-in-scope",
+        "receipt_sha": "822baaa2de7a128c6220aeec4bfbd940cbcc32e9988c521ac569e388961dc6a4",
+        "stage": 0
+      },
+      {
+        "ask": [
+          "3fdb183bc7efc0afc21f9ce6",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "complete_within_scope": true,
+        "neighbors": [],
+        "scope": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48"
+      }
+    ],
+    [
+      {
+        "ask": [
+          "3fdb183bc7efc0afc21f9ce6",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "charge": 0,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 1,
+        "reason": "replay",
+        "receipt_sha": "822baaa2de7a128c6220aeec4bfbd940cbcc32e9988c521ac569e388961dc6a4",
+        "stage": 0
+      },
+      {
+        "ask": [
+          "3fdb183bc7efc0afc21f9ce6",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "complete_within_scope": true,
+        "neighbors": [],
+        "scope": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48"
+      }
+    ],
+    [
+      {
+        "ask": [
+          "b83db779c3a2c19d45e61085",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "charge": 1,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 2,
+        "reason": "complete-in-scope",
+        "receipt_sha": "5cdb43bc3b89e88d4e98aceeb9b19abc4730eaafd039a414bda848eeb34ac7db",
+        "stage": 0
+      },
+      {
+        "ask": [
+          "b83db779c3a2c19d45e61085",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "complete_within_scope": true,
+        "neighbors": [],
+        "scope": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48"
+      }
+    ],
+    [
+      {
+        "ask": [
+          "c194651615be5a4d6b3011c8",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "charge": 0,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 2,
+        "reason": "budget",
+        "receipt_sha": null,
+        "stage": 0
+      },
+      null
+    ],
+    [
+      {
+        "ask": [
+          "c194651615be5a4d6b3011c8",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "charge": 1,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 3,
+        "reason": "complete-in-scope",
+        "receipt_sha": "85764385636aa2fbdf15456ff86bf956d2cd43e80231d81c48fbe9dde47357c8",
+        "stage": 1
+      },
+      {
+        "ask": [
+          "c194651615be5a4d6b3011c8",
+          0,
+          "0094b39779774f88efd80218"
+        ],
+        "complete_within_scope": true,
+        "neighbors": [],
+        "scope": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48"
+      }
+    ],
+    [
+      {
+        "ask": [
+          "4e16f25848beec1cdf6eb1b5",
+          0,
+          "02025541740c24a858f1a3d0"
+        ],
+        "charge": 0,
+        "claim": "a3e8b6effc542a141149e9b814e16000bf509ad4f849aab67c57d742f1442a48",
+        "cumulative": 3,
+        "reason": "budget",
+        "receipt_sha": null,
+        "stage": 1
+      },
+      null
+    ]
+  ]
+}

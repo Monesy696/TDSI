@@ -1,0 +1,1938 @@
+{
+  "by_group": {
+    "exact-zero": {
+      "learned-lift": {
+        "direction": {
+          "correct": 12
+        },
+        "orientation": {
+          "exact-zero": 6
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 12
+        },
+        "orientation": {
+          "exact-zero": 6
+        }
+      },
+      "raw": {
+        "direction": {
+          "correct": 8,
+          "refusal": 2,
+          "wrong": 2
+        },
+        "orientation": {
+          "exact-zero": 5,
+          "refusal": 1
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 12
+        },
+        "orientation": {
+          "exact-zero": 6
+        }
+      }
+    },
+    "huge-products": {
+      "learned-lift": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "raw": {
+        "direction": {
+          "wrong": 16
+        },
+        "orientation": {
+          "refusal": 8
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      }
+    },
+    "invalid": {
+      "learned-lift": {
+        "direction": {
+          "correct": 5,
+          "correct-refusal": 5
+        },
+        "orientation": {
+          "correct-refusal": 5
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 5,
+          "correct-refusal": 5
+        },
+        "orientation": {
+          "correct-refusal": 5
+        }
+      },
+      "raw": {
+        "direction": {
+          "correct": 5,
+          "correct-refusal": 5
+        },
+        "orientation": {
+          "correct-refusal": 5
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 5,
+          "correct-refusal": 5
+        },
+        "orientation": {
+          "correct-refusal": 5
+        }
+      }
+    },
+    "lost-component": {
+      "learned-lift": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "raw": {
+        "direction": {
+          "wrong": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "wrong": 8
+        }
+      }
+    },
+    "moderate": {
+      "learned-lift": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "raw": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      }
+    },
+    "rounded-cancellation": {
+      "learned-lift": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 7,
+          "exact-zero": 1
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 7,
+          "exact-zero": 1
+        }
+      },
+      "raw": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "exact-zero": 1,
+          "wrong": 7
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "exact-zero": 1,
+          "wrong": 7
+        }
+      }
+    },
+    "tiny-products": {
+      "learned-lift": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "ordinary-fraction": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      },
+      "raw": {
+        "direction": {
+          "refusal": 16
+        },
+        "orientation": {
+          "wrong": 8
+        }
+      },
+      "rounded-only": {
+        "direction": {
+          "correct": 16
+        },
+        "orientation": {
+          "correct": 8
+        }
+      }
+    }
+  },
+  "per_item": {
+    "exact-zero-40": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "exact-zero-41": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "exact-zero-42": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "exact-zero-43": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "exact-zero-44": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "exact-zero-45": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "huge-products-16": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-17": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-18": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-19": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-20": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-21": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-22": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "huge-products-23": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "invalid-46": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "raw": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ]
+      },
+      "truth": null
+    },
+    "invalid-47": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct-refusal"
+          ],
+          "correct-refusal"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct-refusal"
+          ],
+          "correct-refusal"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct-refusal"
+          ],
+          "correct-refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct-refusal"
+          ],
+          "correct-refusal"
+        ]
+      },
+      "truth": null
+    },
+    "invalid-48": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "raw": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ]
+      },
+      "truth": null
+    },
+    "invalid-49": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "raw": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ]
+      },
+      "truth": null
+    },
+    "invalid-50": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "raw": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ],
+        "rounded-only": [
+          [
+            "correct-refusal",
+            "correct"
+          ],
+          "correct-refusal"
+        ]
+      },
+      "truth": null
+    },
+    "lost-component-24": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-25": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-26": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-27": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-28": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-29": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-30": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "lost-component-31": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "wrong",
+            "wrong"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": -1
+    },
+    "moderate-0": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "moderate-1": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "moderate-2": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "moderate-3": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "moderate-4": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "moderate-5": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "moderate-6": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "moderate-7": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": -1
+    },
+    "rounded-cancellation-32": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "exact-zero"
+        ]
+      },
+      "truth": 0
+    },
+    "rounded-cancellation-33": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-34": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-35": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-36": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-37": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-38": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "rounded-cancellation-39": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "wrong"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-10": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-11": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-12": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-13": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-14": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-15": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-8": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    },
+    "tiny-products-9": {
+      "result": {
+        "learned-lift": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "ordinary-fraction": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ],
+        "raw": [
+          [
+            "refusal",
+            "refusal"
+          ],
+          "wrong"
+        ],
+        "rounded-only": [
+          [
+            "correct",
+            "correct"
+          ],
+          "correct"
+        ]
+      },
+      "truth": 1
+    }
+  }
+}

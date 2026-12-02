@@ -1,0 +1,88 @@
+{
+  "authority_version": "26.2.2",
+  "extract_rows": 1861,
+  "gate": {
+    "test": {
+      "absent": 0,
+      "late": 1,
+      "on": 6
+    },
+    "train": {
+      "absent": 0,
+      "late": 17,
+      "on": 6
+    }
+  },
+  "proceed": false,
+  "projects": {
+    "numpy": {
+      "pair_delay_seconds": [
+        43.54495,
+        46.789305,
+        52.327936,
+        53.475347,
+        389.004261,
+        559.715283,
+        567.65779,
+        571.497248,
+        571.966836,
+        583.386568,
+        587.263972,
+        594.160157,
+        611.27893,
+        621.974266,
+        635.169659,
+        636.044696,
+        653.846685,
+        707.500246,
+        1065.524503,
+        1075.805518,
+        1830.031273,
+        7584.98373
+      ],
+      "paired_within_3600": 21,
+      "releases": 22,
+      "split": {
+        "test": {
+          "absent": 0,
+          "late": 1,
+          "on": 4
+        },
+        "train": {
+          "absent": 0,
+          "late": 17,
+          "on": 0
+        }
+      },
+      "without_current_yanks_changes": 1
+    },
+    "pillow": {
+      "pair_delay_seconds": [
+        52.557143,
+        53.853845,
+        54.142314,
+        68.254603,
+        68.988271,
+        74.527102,
+        76.706686,
+        96.01177
+      ],
+      "paired_within_3600": 8,
+      "releases": 8,
+      "split": {
+        "test": {
+          "absent": 0,
+          "late": 0,
+          "on": 2
+        },
+        "train": {
+          "absent": 0,
+          "late": 0,
+          "on": 6
+        }
+      },
+      "without_current_yanks_changes": 0
+    }
+  },
+  "source_bytes": 5295728
+}

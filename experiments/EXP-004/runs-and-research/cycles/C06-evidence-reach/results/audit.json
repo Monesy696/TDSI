@@ -1,0 +1,332 @@
+{
+  "pairs": [
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48874,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2959,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 2,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 2,
+          "mix_fit_rebuild_refused": 1,
+          "mix_fit_retain_refused": 1,
+          "mix_rank": 3,
+          "probes": 10,
+          "proxy_with_retained_fit": 2806,
+          "query": 18
+        }
+      },
+      "seed": 60631
+    },
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48865,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2949,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 2843,
+          "query": 26
+        }
+      },
+      "seed": 60632
+    },
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48850,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2935,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 2833,
+          "query": 26
+        }
+      },
+      "seed": 60633
+    },
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48861,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2946,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 2,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_refused": 1,
+          "mix_fit_retain_refused": 1,
+          "mix_rank": 3,
+          "probes": 11,
+          "proxy_with_retained_fit": 2820,
+          "query": 22
+        }
+      },
+      "seed": 60634
+    },
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48884,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2969,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 2,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_refused": 1,
+          "mix_fit_retain_refused": 1,
+          "mix_rank": 3,
+          "probes": 11,
+          "proxy_with_retained_fit": 2843,
+          "query": 22
+        }
+      },
+      "seed": 60635
+    },
+    {
+      "metrics": {
+        "exact": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_valid": 1,
+          "entry_fit_retain_valid": 1,
+          "entry_rank": 4,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 11,
+          "proxy_with_retained_fit": 48885,
+          "query": 24
+        },
+        "greedy": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 3,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_valid": 1,
+          "mix_fit_retain_valid": 1,
+          "mix_rank": 4,
+          "probes": 10,
+          "proxy_with_retained_fit": 2970,
+          "query": 25
+        },
+        "raw": {
+          "ceiling_fit_rebuild_refused": 1,
+          "ceiling_fit_retain_refused": 1,
+          "ceiling_rank": 2,
+          "entry_fit_rebuild_refused": 1,
+          "entry_fit_retain_refused": 1,
+          "entry_rank": 3,
+          "mix_fit_rebuild_refused": 1,
+          "mix_fit_retain_refused": 1,
+          "mix_rank": 3,
+          "probes": 11,
+          "proxy_with_retained_fit": 2843,
+          "query": 22
+        }
+      },
+      "seed": 60636
+    }
+  ],
+  "totals": {
+    "exact": {
+      "ceiling_fit_rebuild_refused": 6,
+      "ceiling_fit_retain_refused": 6,
+      "ceiling_rank": 18,
+      "entry_fit_rebuild_valid": 6,
+      "entry_fit_retain_valid": 6,
+      "entry_rank": 24,
+      "mix_fit_rebuild_valid": 6,
+      "mix_fit_retain_valid": 6,
+      "mix_rank": 24,
+      "probes": 66,
+      "proxy_with_retained_fit": 293219,
+      "query": 144
+    },
+    "greedy": {
+      "ceiling_fit_rebuild_refused": 6,
+      "ceiling_fit_retain_refused": 6,
+      "ceiling_rank": 18,
+      "entry_fit_rebuild_refused": 6,
+      "entry_fit_retain_refused": 6,
+      "entry_rank": 18,
+      "mix_fit_rebuild_valid": 6,
+      "mix_fit_retain_valid": 6,
+      "mix_rank": 24,
+      "probes": 60,
+      "proxy_with_retained_fit": 17728,
+      "query": 150
+    },
+    "raw": {
+      "ceiling_fit_rebuild_refused": 6,
+      "ceiling_fit_retain_refused": 6,
+      "ceiling_rank": 14,
+      "entry_fit_rebuild_refused": 6,
+      "entry_fit_retain_refused": 6,
+      "entry_rank": 17,
+      "mix_fit_rebuild_refused": 4,
+      "mix_fit_rebuild_valid": 2,
+      "mix_fit_retain_refused": 4,
+      "mix_fit_retain_valid": 2,
+      "mix_rank": 20,
+      "probes": 65,
+      "proxy_with_retained_fit": 16988,
+      "query": 136
+    }
+  }
+}

@@ -1,0 +1,416 @@
++ timeout 120 node --max-old-space-size=800 routing.mjs ../acg-1/frozen-data/r1-720k-frozen.json ../acg-1/frozen-data/other-arms-frozen.json /tmp/tdsi-history.BODYAi/pr5-check/acg3-rerun
+{
+ "indexCost": [
+  {
+   "seed": 5200,
+   "arm": "R1",
+   "cap": 720000,
+   "entries": 8,
+   "tokens": 48,
+   "buildUnits": 78,
+   "buildBytes": 1657,
+   "relations": 8
+  },
+  {
+   "seed": 5201,
+   "arm": "R1",
+   "cap": 720000,
+   "entries": 7,
+   "tokens": 39,
+   "buildUnits": 54,
+   "buildBytes": 1381,
+   "relations": 7
+  },
+  {
+   "seed": 5202,
+   "arm": "R1",
+   "cap": 720000,
+   "entries": 5,
+   "tokens": 21,
+   "buildUnits": 24,
+   "buildBytes": 821,
+   "relations": 5
+  },
+  {
+   "seed": 5203,
+   "arm": "R1",
+   "cap": 720000,
+   "entries": 8,
+   "tokens": 42,
+   "buildUnits": 66,
+   "buildBytes": 1513,
+   "relations": 8
+  }
+ ],
+ "view": {
+  "all-arms|development|flat": {
+   "n": 192,
+   "coverage": 0.0417,
+   "units": 54524,
+   "routing": 0,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 192,
+   "budget": 148,
+   "searchTokens": 0
+  },
+  "all-arms|held|flat": {
+   "n": 912,
+   "coverage": 0.1053,
+   "units": 55377,
+   "routing": 0,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 912,
+   "budget": 712,
+   "searchTokens": 0
+  },
+  "all-arms|retained|flat": {
+   "n": 192,
+   "coverage": 0.9375,
+   "units": 5032,
+   "routing": 0,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 192,
+   "budget": 0,
+   "searchTokens": 0
+  },
+  "all-arms|development|all": {
+   "n": 192,
+   "coverage": 0.1563,
+   "units": 56560,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 140,
+   "searchTokens": 28.1
+  },
+  "all-arms|held|all": {
+   "n": 912,
+   "coverage": 0.2654,
+   "units": 52734,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 634,
+   "searchTokens": 28.1
+  },
+  "all-arms|retained|all": {
+   "n": 192,
+   "coverage": 1,
+   "units": 736,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 0,
+   "searchTokens": 28.1
+  },
+  "all-arms|development|randomK": {
+   "n": 192,
+   "coverage": 0.1042,
+   "units": 56124,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 147,
+   "searchTokens": 11
+  },
+  "all-arms|held|randomK": {
+   "n": 912,
+   "coverage": 0.1875,
+   "units": 53554,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 706,
+   "searchTokens": 11
+  },
+  "all-arms|retained|randomK": {
+   "n": 192,
+   "coverage": 0.8698,
+   "units": 11568,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 22,
+   "searchTokens": 11
+  },
+  "all-arms|development|typeK": {
+   "n": 192,
+   "coverage": 0.151,
+   "units": 55441,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 142,
+   "searchTokens": 7.3
+  },
+  "all-arms|held|typeK": {
+   "n": 912,
+   "coverage": 0.1678,
+   "units": 55599,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 709,
+   "searchTokens": 7.3
+  },
+  "all-arms|retained|typeK": {
+   "n": 192,
+   "coverage": 0.9479,
+   "units": 6389,
+   "routing": 59.9,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 9,
+   "searchTokens": 7.3
+  },
+  "all-arms|development|relevance-scan": {
+   "n": 192,
+   "coverage": 0.1615,
+   "units": 54536,
+   "routing": 200.3,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 140,
+   "searchTokens": 11
+  },
+  "all-arms|held|relevance-scan": {
+   "n": 912,
+   "coverage": 0.1941,
+   "units": 52694,
+   "routing": 198.6,
+   "direct": 7,
+   "directPass": 4,
+   "directWrong": 3,
+   "fallback": 0,
+   "budget": 694,
+   "searchTokens": 10.9
+  },
+  "all-arms|retained|relevance-scan": {
+   "n": 192,
+   "coverage": 1,
+   "units": 266,
+   "routing": 0,
+   "direct": 192,
+   "directPass": 192,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 0,
+   "searchTokens": 0
+  },
+  "all-arms|development|relevance-index": {
+   "n": 192,
+   "coverage": 0.1406,
+   "units": 54665,
+   "routing": 15.5,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 148,
+   "searchTokens": 8.2
+  },
+  "all-arms|held|relevance-index": {
+   "n": 912,
+   "coverage": 0.2072,
+   "units": 52549,
+   "routing": 16.6,
+   "direct": 7,
+   "directPass": 4,
+   "directWrong": 3,
+   "fallback": 0,
+   "budget": 673,
+   "searchTokens": 8.6
+  },
+  "all-arms|retained|relevance-index": {
+   "n": 192,
+   "coverage": 1,
+   "units": 85,
+   "routing": 0,
+   "direct": 192,
+   "directPass": 192,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 0,
+   "searchTokens": 0
+  },
+  "all-arms|development|relevance-index+fallback": {
+   "n": 192,
+   "coverage": 0.1406,
+   "units": 54665,
+   "routing": 15.5,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 2,
+   "budget": 148,
+   "searchTokens": 8.2
+  },
+  "all-arms|held|relevance-index+fallback": {
+   "n": 912,
+   "coverage": 0.2072,
+   "units": 52549,
+   "routing": 16.6,
+   "direct": 7,
+   "directPass": 4,
+   "directWrong": 3,
+   "fallback": 6,
+   "budget": 673,
+   "searchTokens": 8.6
+  },
+  "all-arms|retained|relevance-index+fallback": {
+   "n": 192,
+   "coverage": 1,
+   "units": 85,
+   "routing": 0,
+   "direct": 192,
+   "directPass": 192,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 0,
+   "searchTokens": 0
+  },
+  "all-arms|development|relevance-index+explore": {
+   "n": 192,
+   "coverage": 0.1927,
+   "units": 53235,
+   "routing": 15.5,
+   "direct": 0,
+   "directPass": 0,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 137,
+   "searchTokens": 9.3
+  },
+  "all-arms|held|relevance-index+explore": {
+   "n": 912,
+   "coverage": 0.1974,
+   "units": 51937,
+   "routing": 16.6,
+   "direct": 7,
+   "directPass": 4,
+   "directWrong": 3,
+   "fallback": 0,
+   "budget": 679,
+   "searchTokens": 9.6
+  },
+  "all-arms|retained|relevance-index+explore": {
+   "n": 192,
+   "coverage": 1,
+   "units": 85,
+   "routing": 0,
+   "direct": 192,
+   "directPass": 192,
+   "directWrong": 0,
+   "fallback": 0,
+   "budget": 0,
+   "searchTokens": 0
+  }
+ },
+ "junk": {
+  "all-arms|held|junk:all": {
+   "n": 912,
+   "coverage": 0.2368,
+   "units": 53995,
+   "direct": 0,
+   "directWrong": 0
+  },
+  "all-arms|held|junk4:all": {
+   "n": 912,
+   "coverage": 0.1458,
+   "units": 58395,
+   "direct": 0,
+   "directWrong": 0
+  },
+  "all-arms|held|junk:relevance-index": {
+   "n": 912,
+   "coverage": 0.1765,
+   "units": 52888,
+   "direct": 11,
+   "directWrong": 3
+  },
+  "all-arms|held|junk4:relevance-index": {
+   "n": 912,
+   "coverage": 0.1765,
+   "units": 53431,
+   "direct": 11,
+   "directWrong": 3
+  },
+  "all-arms|held|junk:relevance-index+fallback": {
+   "n": 912,
+   "coverage": 0.1765,
+   "units": 52888,
+   "direct": 11,
+   "directWrong": 3
+  },
+  "all-arms|held|junk4:relevance-index+fallback": {
+   "n": 912,
+   "coverage": 0.1765,
+   "units": 53431,
+   "direct": 11,
+   "directWrong": 3
+  },
+  "all-arms|held|junk:relevance-index+explore": {
+   "n": 912,
+   "coverage": 0.1886,
+   "units": 51866,
+   "direct": 11,
+   "directWrong": 3
+  },
+  "all-arms|held|junk4:relevance-index+explore": {
+   "n": 912,
+   "coverage": 0.1897,
+   "units": 52918,
+   "direct": 11,
+   "directWrong": 3
+  }
+ }
+}
+
+real	1m46.541s
+user	1m50.624s
+sys	0m1.006s
++ s=0
++ echo run_status=0
+run_status=0
++ '[' 0 = 0 ']'
++ gzip -t runs/acg3-routing/routing-raw.json.gz /tmp/tdsi-history.BODYAi/pr5-check/acg3-rerun/routing-raw.json.gz
++ gzip -dc runs/acg3-routing/routing-raw.json.gz
++ sha256sum
+e8b61c5f48663469900a1c705a6e85ec6379bba55d21eca473a62897e49542b3  -
++ gzip -dc /tmp/tdsi-history.BODYAi/pr5-check/acg3-rerun/routing-raw.json.gz
++ sha256sum
+e8b61c5f48663469900a1c705a6e85ec6379bba55d21eca473a62897e49542b3  -
++ cmp /dev/fd/63 /dev/fd/62
+++ gzip -dc runs/acg3-routing/routing-raw.json.gz
+++ gzip -dc /tmp/tdsi-history.BODYAi/pr5-check/acg3-rerun/routing-raw.json.gz
++ echo raw_cmp_status=0
+raw_cmp_status=0
+source_original fe3d90dd6904172225a3ecec3df7e8a2168ddf05 source_rerun 660410f4058653f8a385721524a5c64497a79559
+summary_non_source_equal True
+rows 19200

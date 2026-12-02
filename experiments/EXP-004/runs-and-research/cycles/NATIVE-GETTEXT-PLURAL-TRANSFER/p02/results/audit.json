@@ -1,0 +1,503 @@
+{
+  "initial": [
+    5,
+    5,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "scopes": {
+    "es": {
+      "actual_library_coverage": [],
+      "arms": {
+        "authorized-header": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 61
+        },
+        "fixed-prefix": {
+          "extra": [
+            [
+              0,
+              1
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "no-extension": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 2,
+          "receipt_bytes": 34
+        },
+        "ordinary-minimax": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "targeted-pairs": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        }
+      },
+      "cert": {
+        "base": [
+          5
+        ],
+        "extended": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "separating_prefix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "libc_messages_matching": 60
+    },
+    "is": {
+      "actual_library_coverage": [],
+      "arms": {
+        "authorized-header": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 60
+        },
+        "fixed-prefix": {
+          "extra": [
+            [
+              0,
+              1
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "no-extension": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 2,
+          "receipt_bytes": 34
+        },
+        "ordinary-minimax": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "targeted-pairs": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        }
+      },
+      "cert": {
+        "base": [
+          5
+        ],
+        "extended": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "separating_prefix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "libc_messages_matching": 60
+    },
+    "ja": {
+      "actual_library_coverage": [],
+      "arms": {
+        "authorized-header": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 55
+        },
+        "fixed-prefix": {
+          "extra": [
+            [
+              0,
+              0
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "no-extension": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 2,
+          "receipt_bytes": 34
+        },
+        "ordinary-minimax": {
+          "extra": [
+            [
+              2,
+              0
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "targeted-pairs": {
+          "extra": [
+            [
+              2,
+              0
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        }
+      },
+      "cert": {
+        "base": [
+          5
+        ],
+        "extended": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "separating_prefix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "libc_messages_matching": 60
+    },
+    "lv": {
+      "actual_library_coverage": [],
+      "arms": {
+        "authorized-header": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 97
+        },
+        "fixed-prefix": {
+          "extra": [
+            [
+              0,
+              2
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "no-extension": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 2,
+          "receipt_bytes": 34
+        },
+        "ordinary-minimax": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 52,
+            "refused": 0,
+            "wrong": 8
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "targeted-pairs": {
+          "extra": [
+            [
+              2,
+              1
+            ]
+          ],
+          "full_domain_ok": false,
+          "outcome": {
+            "correct": 52,
+            "refused": 0,
+            "wrong": 8
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        }
+      },
+      "cert": {
+        "base": [
+          5
+        ],
+        "extended": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "separating_prefix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "libc_messages_matching": 60
+    },
+    "sk": {
+      "actual_library_coverage": [
+        9
+      ],
+      "arms": {
+        "authorized-header": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 60,
+            "refused": 0,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 89
+        },
+        "fixed-prefix": {
+          "extra": [
+            [
+              0,
+              0
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "no-extension": {
+          "extra": [],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 2,
+          "receipt_bytes": 34
+        },
+        "ordinary-minimax": {
+          "extra": [
+            [
+              2,
+              2
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        },
+        "targeted-pairs": {
+          "extra": [
+            [
+              2,
+              2
+            ]
+          ],
+          "full_domain_ok": null,
+          "outcome": {
+            "correct": 0,
+            "refused": 60,
+            "wrong": 0
+          },
+          "queries": 3,
+          "receipt_bytes": 50
+        }
+      },
+      "cert": {
+        "base": [
+          5
+        ],
+        "extended": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "separating_prefix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "libc_messages_matching": 60
+    }
+  }
+}

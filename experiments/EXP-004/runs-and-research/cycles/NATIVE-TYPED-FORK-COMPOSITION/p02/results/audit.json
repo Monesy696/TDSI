@@ -1,0 +1,590 @@
+{
+  "00": {
+    "arms": {
+      "active-transfer": {
+        "current_bytes": 120,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 408
+      },
+      "cheap-first": {
+        "current_bytes": 60,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 348
+      },
+      "cheap-first-assume-old": {
+        "current_bytes": 60,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 348
+      },
+      "ordinary-exact": {
+        "current_bytes": 120,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 408
+      },
+      "save-only": {
+        "current_bytes": 0,
+        "decisions": [],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 0,
+        "total": 288
+      }
+    },
+    "native_inputs": {
+      "neutral": {
+        "equal": true,
+        "price": 60
+      },
+      "split": {
+        "equal": false,
+        "price": 120
+      }
+    }
+  },
+  "01": {
+    "arms": {
+      "active-transfer": {
+        "current_bytes": 120,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 408
+      },
+      "cheap-first": {
+        "current_bytes": 60,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 348
+      },
+      "cheap-first-assume-old": {
+        "current_bytes": 60,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 0,
+          "wrong": 4
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 348
+      },
+      "ordinary-exact": {
+        "current_bytes": 120,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 408
+      },
+      "save-only": {
+        "current_bytes": 0,
+        "decisions": [],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 0,
+        "total": 288
+      }
+    },
+    "native_inputs": {
+      "neutral": {
+        "equal": true,
+        "price": 60
+      },
+      "split": {
+        "equal": false,
+        "price": 120
+      }
+    }
+  },
+  "10": {
+    "arms": {
+      "active-transfer": {
+        "current_bytes": 84,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 372
+      },
+      "cheap-first": {
+        "current_bytes": 42,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 330
+      },
+      "cheap-first-assume-old": {
+        "current_bytes": 42,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 330
+      },
+      "ordinary-exact": {
+        "current_bytes": 84,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 372
+      },
+      "save-only": {
+        "current_bytes": 0,
+        "decisions": [],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 0,
+        "total": 288
+      }
+    },
+    "native_inputs": {
+      "neutral": {
+        "equal": true,
+        "price": 42
+      },
+      "split": {
+        "equal": false,
+        "price": 84
+      }
+    }
+  },
+  "11": {
+    "arms": {
+      "active-transfer": {
+        "current_bytes": 84,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 372
+      },
+      "cheap-first": {
+        "current_bytes": 42,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 330
+      },
+      "cheap-first-assume-old": {
+        "current_bytes": 42,
+        "decisions": [
+          [
+            "neutral",
+            false
+          ],
+          [
+            "split",
+            true
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 0,
+          "wrong": 4
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 330
+      },
+      "ordinary-exact": {
+        "current_bytes": 84,
+        "decisions": [
+          [
+            "split",
+            false
+          ]
+        ],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 1,
+        "total": 372
+      },
+      "save-only": {
+        "current_bytes": 0,
+        "decisions": [],
+        "gray": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "new": {
+          "exact": 0,
+          "refused": 4,
+          "wrong": 0
+        },
+        "old": {
+          "exact": 4,
+          "refused": 0,
+          "wrong": 0
+        },
+        "paid": 0,
+        "total": 288
+      }
+    },
+    "native_inputs": {
+      "neutral": {
+        "equal": true,
+        "price": 42
+      },
+      "split": {
+        "equal": false,
+        "price": 84
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "cold": {
+      "fit_old_calls": 0,
+      "paid_labels": 15,
+      "refuse": 3,
+      "terminal_old_calls": 0,
+      "wrong_board_cells": 0,
+      "wrong_local_masks": 0
+    },
+    "exact": {
+      "fit_old_calls": 0,
+      "paid_labels": 15,
+      "pass": 2,
+      "terminal_old_calls": 3492,
+      "wrong": 1,
+      "wrong_board_cells": 13,
+      "wrong_local_masks": 2
+    },
+    "orbit": {
+      "fit_old_calls": 0,
+      "paid_labels": 15,
+      "refuse": 3,
+      "terminal_old_calls": 0,
+      "wrong_board_cells": 0,
+      "wrong_local_masks": 0
+    },
+    "residual": {
+      "fit_old_calls": 15,
+      "paid_labels": 15,
+      "pass": 2,
+      "terminal_old_calls": 3873,
+      "wrong": 1,
+      "wrong_board_cells": 13,
+      "wrong_local_masks": 2
+    }
+  },
+  "rows": 12
+}

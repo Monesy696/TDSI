@@ -1,0 +1,177 @@
+{
+  "groups": {
+    "normal/0/factorized": {
+      "exact": 128,
+      "exact_norm": 128,
+      "query_bytes": 96,
+      "receipt_bytes": 388,
+      "refuse": 512,
+      "refuse_norm": 512,
+      "snapshot_bytes": 420,
+      "wrong": 0,
+      "wrong_norm": 0
+    },
+    "normal/0/global": {
+      "exact": 128,
+      "exact_norm": 128,
+      "query_bytes": 96,
+      "receipt_bytes": 388,
+      "refuse": 512,
+      "refuse_norm": 512,
+      "snapshot_bytes": 404,
+      "wrong": 0,
+      "wrong_norm": 0
+    },
+    "normal/0/ordinary": {
+      "exact": 128,
+      "exact_norm": 128,
+      "query_bytes": 96,
+      "receipt_bytes": 388,
+      "refuse": 512,
+      "refuse_norm": 512,
+      "snapshot_bytes": 412,
+      "wrong": 0,
+      "wrong_norm": 0
+    },
+    "normal/1/factorized": {
+      "exact": 384,
+      "exact_norm": 256,
+      "query_bytes": 144,
+      "receipt_bytes": 586,
+      "refuse": 256,
+      "refuse_norm": 256,
+      "snapshot_bytes": 360,
+      "wrong": 0,
+      "wrong_norm": 128
+    },
+    "normal/1/global": {
+      "exact": 512,
+      "exact_norm": 384,
+      "query_bytes": 144,
+      "receipt_bytes": 586,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 332,
+      "wrong": 128,
+      "wrong_norm": 256
+    },
+    "normal/1/ordinary": {
+      "exact": 384,
+      "exact_norm": 256,
+      "query_bytes": 144,
+      "receipt_bytes": 586,
+      "refuse": 256,
+      "refuse_norm": 256,
+      "snapshot_bytes": 352,
+      "wrong": 0,
+      "wrong_norm": 128
+    },
+    "normal/2/factorized": {
+      "exact": 640,
+      "exact_norm": 384,
+      "query_bytes": 192,
+      "receipt_bytes": 794,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 324,
+      "wrong": 0,
+      "wrong_norm": 256
+    },
+    "normal/2/global": {
+      "exact": 640,
+      "exact_norm": 384,
+      "query_bytes": 192,
+      "receipt_bytes": 794,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 308,
+      "wrong": 0,
+      "wrong_norm": 256
+    },
+    "normal/2/ordinary": {
+      "exact": 640,
+      "exact_norm": 384,
+      "query_bytes": 192,
+      "receipt_bytes": 794,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 316,
+      "wrong": 0,
+      "wrong_norm": 256
+    },
+    "out_of_model/2/factorized": {
+      "exact": 32,
+      "exact_norm": 160,
+      "query_bytes": 48,
+      "receipt_bytes": 195,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 81,
+      "wrong": 128,
+      "wrong_norm": 0
+    },
+    "out_of_model/2/global": {
+      "exact": 32,
+      "exact_norm": 160,
+      "query_bytes": 48,
+      "receipt_bytes": 195,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 77,
+      "wrong": 128,
+      "wrong_norm": 0
+    },
+    "out_of_model/2/ordinary": {
+      "exact": 32,
+      "exact_norm": 160,
+      "query_bytes": 48,
+      "receipt_bytes": 195,
+      "refuse": 0,
+      "refuse_norm": 0,
+      "snapshot_bytes": 79,
+      "wrong": 128,
+      "wrong_norm": 0
+    },
+    "stale/2/factorized": {
+      "exact": 32,
+      "exact_norm": 32,
+      "query_bytes": 48,
+      "receipt_bytes": 177,
+      "refuse": 128,
+      "refuse_norm": 128,
+      "snapshot_bytes": 105,
+      "wrong": 0,
+      "wrong_norm": 0
+    },
+    "stale/2/global": {
+      "exact": 32,
+      "exact_norm": 32,
+      "query_bytes": 48,
+      "receipt_bytes": 177,
+      "refuse": 128,
+      "refuse_norm": 128,
+      "snapshot_bytes": 101,
+      "wrong": 0,
+      "wrong_norm": 0
+    },
+    "stale/2/ordinary": {
+      "exact": 32,
+      "exact_norm": 32,
+      "query_bytes": 48,
+      "receipt_bytes": 177,
+      "refuse": 128,
+      "refuse_norm": 128,
+      "snapshot_bytes": 103,
+      "wrong": 0,
+      "wrong_norm": 0
+    }
+  },
+  "independent_rescore": "PASS",
+  "paired_exact_ties": 14,
+  "primary_sha256": "06a2027403abb3dfc687b11e1f63d6bba9854b40d048d882a4bbae70ad07f412",
+  "row_counts": [
+    8313,
+    22043,
+    11621
+  ]
+}

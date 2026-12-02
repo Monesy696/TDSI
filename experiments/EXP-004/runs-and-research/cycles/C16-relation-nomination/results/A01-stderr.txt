@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-c16/repo/experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/controller.py", line 128, in <module>
+    main()
+  File "/tmp/tdsi-c16/repo/experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/controller.py", line 81, in main
+    assert len(train)==48 and len(test)==32
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

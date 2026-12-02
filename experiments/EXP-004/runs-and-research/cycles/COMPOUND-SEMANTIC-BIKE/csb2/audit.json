@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "rotated:cold": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "rotated:gap": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "rotated:gap-cut": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "rotated:ordinary-exact": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "stale-rider:cold": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "stale-rider:gap": {
+      "credits": 2,
+      "gained": 1,
+      "lost": 0,
+      "second": "window"
+    },
+    "stale-rider:gap-cut": {
+      "credits": 2,
+      "gained": 1,
+      "lost": 0,
+      "second": "window"
+    },
+    "stale-rider:ordinary-exact": {
+      "credits": 2,
+      "gained": 1,
+      "lost": 0,
+      "second": "window"
+    },
+    "valid-late:cold": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "valid-late:gap": {
+      "credits": 2,
+      "gained": 2,
+      "lost": 0,
+      "second": "rider"
+    },
+    "valid-late:gap-cut": {
+      "credits": 2,
+      "gained": 1,
+      "lost": 0,
+      "second": "window"
+    },
+    "valid-late:ordinary-exact": {
+      "credits": 2,
+      "gained": 2,
+      "lost": 0,
+      "second": "rider"
+    },
+    "withheld-rider:cold": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "calendar"
+    },
+    "withheld-rider:gap": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "rider"
+    },
+    "withheld-rider:gap-cut": {
+      "credits": 2,
+      "gained": 1,
+      "lost": 0,
+      "second": "window"
+    },
+    "withheld-rider:ordinary-exact": {
+      "credits": 2,
+      "gained": 0,
+      "lost": 0,
+      "second": "rider"
+    }
+  },
+  "months_unknown": [
+    "03",
+    "10"
+  ],
+  "verified": 802
+}

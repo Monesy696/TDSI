@@ -1,0 +1,443 @@
+{
+  "contrasts": {
+    "albums": 130,
+    "artists": 130,
+    "styles": 130
+  },
+  "independent": {
+    "expired": {
+      "candidate": {
+        "callback_sum": 539,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 599,
+        "wrong": 0
+      },
+      "cut": {
+        "callback_sum": 458,
+        "calls": 378,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ]
+        },
+        "new": [
+          "albums"
+        ],
+        "old_correct": 14,
+        "paid": 8,
+        "refused_tasks": 364,
+        "wire": 539,
+        "wrong": 0
+      },
+      "ordinary": {
+        "callback_sum": 496,
+        "calls": 742,
+        "db_bytes": 40960,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 599,
+        "wrong": 0
+      },
+      "rebuild": {
+        "callback_sum": 456,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 599,
+        "wrong": 0
+      }
+    },
+    "intact": {
+      "candidate": {
+        "callback_sum": 619,
+        "calls": 1106,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      },
+      "cut": {
+        "callback_sum": 538,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      },
+      "ordinary": {
+        "callback_sum": 542,
+        "calls": 1106,
+        "db_bytes": 40960,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      },
+      "rebuild": {
+        "callback_sum": 483,
+        "calls": 1106,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      }
+    },
+    "replay-duplicate": {
+      "candidate": {
+        "callback_sum": 871,
+        "calls": 1106,
+        "db_bytes": 36864,
+        "duplicates": 3,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      },
+      "cut": {
+        "callback_sum": 790,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 3,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      },
+      "ordinary": {
+        "callback_sum": 815,
+        "calls": 1106,
+        "db_bytes": 40960,
+        "duplicates": 3,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      },
+      "rebuild": {
+        "callback_sum": 735,
+        "calls": 1106,
+        "db_bytes": 36864,
+        "duplicates": 3,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            10
+          ],
+          "styles": [
+            3,
+            8
+          ]
+        },
+        "new": [
+          "albums",
+          "artists",
+          "styles"
+        ],
+        "old_correct": 14,
+        "paid": 10,
+        "refused_tasks": 0,
+        "wire": 658,
+        "wrong": 0
+      }
+    },
+    "stale": {
+      "candidate": {
+        "callback_sum": 538,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      },
+      "cut": {
+        "callback_sum": 538,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      },
+      "ordinary": {
+        "callback_sum": 496,
+        "calls": 742,
+        "db_bytes": 40960,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      },
+      "rebuild": {
+        "callback_sum": 456,
+        "calls": 742,
+        "db_bytes": 36864,
+        "duplicates": 0,
+        "linked": {
+          "albums": [
+            2,
+            6
+          ],
+          "artists": [
+            4,
+            9
+          ]
+        },
+        "new": [
+          "albums",
+          "artists"
+        ],
+        "old_correct": 14,
+        "paid": 9,
+        "refused_tasks": 182,
+        "wire": 598,
+        "wrong": 0
+      }
+    }
+  },
+  "wrong_parent_refused": 560
+}

@@ -1,0 +1,15 @@
+ra1-dev source 2157891c1e15803ee3fd76987673b75e1a64dcf5 head_match 12 historical_match 0 problems [] rows 3012 raw_sha256 fa2a6edb57f63302729e0302a3449528576c964c249a12358ad083fc8ec1ff06
+ra1-dev-b40000 source 2157891c1e15803ee3fd76987673b75e1a64dcf5 head_match 12 historical_match 0 problems [] rows 3012 raw_sha256 f186dea7c8d5c4ed995079082f25a662038080898d54010be8a920181e64450f
+ra1-dev-b8000 source 2157891c1e15803ee3fd76987673b75e1a64dcf5 head_match 12 historical_match 0 problems [] rows 3012 raw_sha256 a58ae1dc4a88c8c425a6d5f1745adc550162d2a35364731cf875b7026a861319
+ra1-pilot-v4 source 2157891c1e15803ee3fd76987673b75e1a64dcf5 head_match 12 historical_match 0 problems [] rows 502 raw_sha256 233f3baa5471a6215c3e52462e7764cfb043d13ae14f4cd46c8863d810dca237
+ra2-dev source 77a5502ada486f30bc6320f1a244c4133d879cc1 head_match 11 historical_match 0 problems [] rows 1868 raw_sha256 a8a3f0385caaf416249ad894fac76f26d4814cd743bc3ab3eac9a8af6abe4af7
+ra2-pilot source 77a5502ada486f30bc6320f1a244c4133d879cc1 head_match 10 historical_match 0 problems ['run.mjs'] rows 153 raw_sha256 4ee16755588a5bf2d9bb30fb90f354d86c7c4beae34add92f5d3838ce2b67fcc
+ra3-dev source bbe8c7bfdfc68ca8ae91fa9457f756d4e2612824 head_match 9 historical_match 0 problems [] rows 192 raw_sha256 17b84f6347aae1d2242194c19b955f02a7d1cf3b8b360fbb4afc4e583ee4a28c
+ra3-pilot source bbe8c7bfdfc68ca8ae91fa9457f756d4e2612824 head_match 9 historical_match 0 problems [] rows 32 raw_sha256 f77f4e073837bc9ecb10f6697e84e33b20e1f549b80f56afe77e76b139423fba
+PR4 original d392ee0580de467abb3e17f541c7d1af4a32e0a565f501126970c33b68a319ee 444
+RA1 C2 R-shared (72, 60, 394561)
+RA1 C2 R-local (72, 55, 543665)
+RA1 C2 F-e2e (72, 72, 1519890)
+RA2 future searchValue (96, 87, 326297)
+RA2 future mdl (96, 71, 564913)
+RA3 strategy comparison [48, 48] True

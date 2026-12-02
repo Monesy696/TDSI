@@ -1,0 +1,65 @@
++ /usr/bin/time -f '%e seconds; %M maxrss KiB' timeout 180 node --max-old-space-size=800 run.mjs pilot-v4-config.json ../../../..//audit-run-ra1-pilot-v4
+/bin/bash: line 1: /usr/bin/time: No such file or directory
++ s=127
++ echo run_status=127
+run_status=127
++ '[' 127 = 0 ']'
++ timeout 180 node --max-old-space-size=800 run.mjs pilot-v4-config.json ../../../../audit-run-ra1-pilot-v4
+seed 6000 done (10s)
+seed 6001 done (19s)
+{
+ "contrasts": [
+  {
+   "armA": "R-shared",
+   "armB": "R-local",
+   "cond": "C2",
+   "n": 2,
+   "meanDiff": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "sd": 0,
+   "costA": 6354,
+   "costB": 8334.833333333334,
+   "costRatio": 0.7623427782999059,
+   "diffs": [
+    0,
+    0
+   ]
+  }
+ ],
+ "physical": {
+  "wallMs": 19162,
+  "userCpuMs": 4781.953,
+  "sysCpuMs": 448.318,
+  "peakRssKB": 97128
+ }
+}
+
+real	0m19.404s
+user	0m17.592s
+sys	0m5.530s
++ s=0
++ echo run_status=0
+run_status=0
++ '[' 0 = 0 ']'
++ orig=runs/ra1-pilot-v4/ra1-raw.json.gz
++ rerun=../../../../audit-run-ra1-pilot-v4/ra1-raw.json.gz
++ gzip -t runs/ra1-pilot-v4/ra1-raw.json.gz ../../../../audit-run-ra1-pilot-v4/ra1-raw.json.gz
++ gzip -dc runs/ra1-pilot-v4/ra1-raw.json.gz
++ sha256sum
+233f3baa5471a6215c3e52462e7764cfb043d13ae14f4cd46c8863d810dca237  -
++ gzip -dc ../../../../audit-run-ra1-pilot-v4/ra1-raw.json.gz
++ sha256sum
+37ee200f288a39204c9cd75c65b41f92ed4c778e5113f23e84220854a4f7c090  -
++ cmp /dev/fd/63 /dev/fd/62
+++ gzip -dc runs/ra1-pilot-v4/ra1-raw.json.gz
+++ gzip -dc ../../../../audit-run-ra1-pilot-v4/ra1-raw.json.gz
+/dev/fd/63 /dev/fd/62 differ: byte 305, line 1
++ echo raw_cmp_status=1
+raw_cmp_status=1
+
+gzip: stdout: Broken pipe
+
+gzip: stdout: Broken pipe

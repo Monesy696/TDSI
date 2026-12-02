@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/p01/audit.py", line 34, in <module>
+    for i,j in itertools.combinations(k for k in sorted(K) if k!='k5'):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: combinations() missing required argument 'r' (pos 2)
+real 0.09
+user 0.05
+sys 0.03

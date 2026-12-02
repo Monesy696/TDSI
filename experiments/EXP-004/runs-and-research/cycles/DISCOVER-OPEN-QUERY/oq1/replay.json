@@ -1,0 +1,1140 @@
+{
+  "bought_observations": 0,
+  "dev_sha": "ba67206ddec43ef65d1faab4c30888183bb5bab4819281d6da3d05c64d588f77",
+  "established_capabilities": 0,
+  "input_rows": 533,
+  "potentials": 21,
+  "profiles_and_work_equal": true,
+  "selected_sets_differ": true,
+  "strategies": {
+    "inclusion": {
+      "audit": [
+        {
+          "already_direct": 30,
+          "cycles": 0,
+          "distinct_pairs": 148,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 34,
+          "novel_pairs": 118,
+          "overlap": 13,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 47,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 27,
+          "novel_pairs": 47,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ],
+            [
+              "b83db779c3a2c19d45e61085",
+              0
+            ]
+          ],
+          "incoming_distinct": 133,
+          "nontrivial_roots": 1,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 0,
+          "distinct_pairs": 8,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 8,
+          "novel_pairs": 7,
+          "overlap": 8,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 12,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 7,
+          "novel_pairs": 12,
+          "overlap": 5,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 11,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 11,
+          "novel_pairs": 11,
+          "overlap": 9,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "0c47641325c06782fc955164"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 9,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 2,
+          "novel_pairs": 2,
+          "overlap": 9,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "86e6c2da32b3fa13d08a7751",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 4,
+          "novel_pairs": 4,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 0,
+          "distinct_pairs": 8,
+          "expr": [
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 109,
+          "nontrivial_roots": 8,
+          "novel_pairs": 7,
+          "overlap": 8,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 10,
+          "expr": [
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 109,
+          "nontrivial_roots": 9,
+          "novel_pairs": 10,
+          "overlap": 10,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 11,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 5,
+          "novel_pairs": 11,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 33,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 10,
+          "novel_pairs": 33,
+          "overlap": 16,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 4,
+          "novel_pairs": 4,
+          "overlap": 4,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "b83db779c3a2c19d45e61085",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 1,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 9,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 1,
+          "novel_pairs": 0,
+          "overlap": 10,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 5,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 5,
+          "novel_pairs": 5,
+          "overlap": 5,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "c194651615be5a4d6b3011c8",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 1,
+          "novel_pairs": 1,
+          "overlap": 1,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 3,
+          "novel_pairs": 4,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 1,
+          "novel_pairs": 1,
+          "overlap": 1,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 3,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 3,
+          "novel_pairs": 3,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "b83db779c3a2c19d45e61085",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              0
+            ]
+          ],
+          "incoming_distinct": 4,
+          "nontrivial_roots": 2,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "0c47641325c06782fc955164"
+          ]
+        }
+      ],
+      "op": "submit",
+      "selected": [
+        {
+          "already_direct": 30,
+          "cycles": 0,
+          "distinct_pairs": 148,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 34,
+          "novel_pairs": 118,
+          "overlap": 13,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 47,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 27,
+          "novel_pairs": 47,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 11,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 11,
+          "novel_pairs": 11,
+          "overlap": 9,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "0c47641325c06782fc955164"
+          ]
+        }
+      ],
+      "work": {
+        "eligible_programs": 49,
+        "materialized_matches": 346,
+        "scan_rows": 1066
+      }
+    },
+    "residual": {
+      "audit": [
+        {
+          "already_direct": 30,
+          "cycles": 0,
+          "distinct_pairs": 148,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 34,
+          "novel_pairs": 118,
+          "overlap": 13,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 47,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 27,
+          "novel_pairs": 47,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ],
+            [
+              "b83db779c3a2c19d45e61085",
+              0
+            ]
+          ],
+          "incoming_distinct": 133,
+          "nontrivial_roots": 1,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 0,
+          "distinct_pairs": 8,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 8,
+          "novel_pairs": 7,
+          "overlap": 8,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 12,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 7,
+          "novel_pairs": 12,
+          "overlap": 5,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 11,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 11,
+          "novel_pairs": 11,
+          "overlap": 9,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "0c47641325c06782fc955164"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 9,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 2,
+          "novel_pairs": 2,
+          "overlap": 9,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ],
+            [
+              "86e6c2da32b3fa13d08a7751",
+              0
+            ]
+          ],
+          "incoming_distinct": 20,
+          "nontrivial_roots": 4,
+          "novel_pairs": 4,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 0,
+          "distinct_pairs": 8,
+          "expr": [
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 109,
+          "nontrivial_roots": 8,
+          "novel_pairs": 7,
+          "overlap": 8,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 10,
+          "expr": [
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 109,
+          "nontrivial_roots": 9,
+          "novel_pairs": 10,
+          "overlap": 10,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 11,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 5,
+          "novel_pairs": 11,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 33,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 10,
+          "novel_pairs": 33,
+          "overlap": 16,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 4,
+          "novel_pairs": 4,
+          "overlap": 4,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "b83db779c3a2c19d45e61085",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 1,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 1,
+          "cycles": 9,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 1,
+          "novel_pairs": 0,
+          "overlap": 10,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 5,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 5,
+          "novel_pairs": 5,
+          "overlap": 5,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "614189655209235a3086dee0",
+              1
+            ],
+            [
+              "c194651615be5a4d6b3011c8",
+              1
+            ]
+          ],
+          "incoming_distinct": 41,
+          "nontrivial_roots": 1,
+          "novel_pairs": 1,
+          "overlap": 1,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 4,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "4e16f25848beec1cdf6eb1b5",
+              0
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 3,
+          "novel_pairs": 4,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 1,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 1,
+          "novel_pairs": 1,
+          "overlap": 1,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 3,
+          "expr": [
+            [
+              "86e6c2da32b3fa13d08a7751",
+              1
+            ],
+            [
+              "614189655209235a3086dee0",
+              1
+            ]
+          ],
+          "incoming_distinct": 24,
+          "nontrivial_roots": 3,
+          "novel_pairs": 3,
+          "overlap": 3,
+          "ports": [
+            "3809ee6e945665a5c7f75663",
+            "3809ee6e945665a5c7f75663"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 2,
+          "expr": [
+            [
+              "b83db779c3a2c19d45e61085",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              0
+            ]
+          ],
+          "incoming_distinct": 4,
+          "nontrivial_roots": 2,
+          "novel_pairs": 2,
+          "overlap": 1,
+          "ports": [
+            "eeae9d366a452d579bb753fa",
+            "0c47641325c06782fc955164"
+          ]
+        }
+      ],
+      "op": "submit",
+      "selected": [
+        {
+          "already_direct": 30,
+          "cycles": 0,
+          "distinct_pairs": 148,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "3fdb183bc7efc0afc21f9ce6",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 34,
+          "novel_pairs": 118,
+          "overlap": 13,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "ca1569a3db6dbd1cdd9ee325"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 47,
+          "expr": [
+            [
+              "0fe5bed52f21819235cf6b2d",
+              1
+            ],
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ]
+          ],
+          "incoming_distinct": 19,
+          "nontrivial_roots": 27,
+          "novel_pairs": 47,
+          "overlap": 9,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        },
+        {
+          "already_direct": 0,
+          "cycles": 0,
+          "distinct_pairs": 33,
+          "expr": [
+            [
+              "5e6601ed0d9fe1eb928c5e63",
+              1
+            ],
+            [
+              "5e4cb01f46768e07710428f5",
+              1
+            ]
+          ],
+          "incoming_distinct": 84,
+          "nontrivial_roots": 10,
+          "novel_pairs": 33,
+          "overlap": 16,
+          "ports": [
+            "0c47641325c06782fc955164",
+            "eeae9d366a452d579bb753fa"
+          ]
+        }
+      ],
+      "work": {
+        "eligible_programs": 49,
+        "materialized_matches": 346,
+        "scan_rows": 1066
+      }
+    }
+  },
+  "terminals_run": 0
+}

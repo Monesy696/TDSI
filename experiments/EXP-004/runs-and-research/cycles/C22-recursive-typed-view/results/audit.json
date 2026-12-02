@@ -1,0 +1,931 @@
+{
+  "external_confirmation": false,
+  "ipc": {
+    "from_child": 126245,
+    "processes": 96,
+    "to_child": 52540
+  },
+  "physical": [
+    {
+      "child_rss_kib": 11360,
+      "cpu_s": 0.393173,
+      "rss_kib": 15488,
+      "wall_s": 2.289859213999989
+    },
+    {
+      "child_rss_kib": 11368,
+      "cpu_s": 0.36241,
+      "rss_kib": 15488,
+      "wall_s": 2.299836330000005
+    }
+  ],
+  "prior_sha": "d2bf22555a87534e935899d19721be690bfe50fa1e9a720435043cd816a12262",
+  "replay_equal": true,
+  "results": {
+    "alias": {
+      "denied": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "prior_calls": 0,
+          "queries": 0,
+          "snapshot_read": 10806,
+          "snapshot_write": 13074,
+          "tests": 0,
+          "visits": 0
+        },
+        "new_credits": 72,
+        "surviving": [
+          [],
+          []
+        ]
+      },
+      "fused": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 121,
+          "prior_calls": 0,
+          "queries": 24,
+          "snapshot_read": 10811,
+          "snapshot_write": 13083,
+          "tests": 4,
+          "visits": 122
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "joint": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 1577,
+          "prior_calls": 0,
+          "queries": 290,
+          "snapshot_read": 10801,
+          "snapshot_write": 13068,
+          "tests": 256,
+          "visits": 1288
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "reuse": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 72,
+          "prior_calls": 24,
+          "queries": 24,
+          "snapshot_read": 10811,
+          "snapshot_write": 13083,
+          "tests": 4,
+          "visits": 72
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    "forward": {
+      "denied": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "prior_calls": 0,
+          "queries": 0,
+          "snapshot_read": 10806,
+          "snapshot_write": 13074,
+          "tests": 0,
+          "visits": 0
+        },
+        "new_credits": 72,
+        "surviving": [
+          [],
+          []
+        ]
+      },
+      "fused": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 248,
+          "prior_calls": 0,
+          "queries": 53,
+          "snapshot_read": 10820,
+          "snapshot_write": 13101,
+          "tests": 4,
+          "visits": 239
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      "joint": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 1701,
+          "prior_calls": 0,
+          "queries": 319,
+          "snapshot_read": 10810,
+          "snapshot_write": 13086,
+          "tests": 256,
+          "visits": 1402
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ]
+          ]
+        ]
+      },
+      "reuse": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 159,
+          "prior_calls": 53,
+          "queries": 53,
+          "snapshot_read": 10820,
+          "snapshot_write": 13101,
+          "tests": 4,
+          "visits": 159
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "mix": {
+      "denied": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "prior_calls": 0,
+          "queries": 0,
+          "snapshot_read": 10806,
+          "snapshot_write": 13074,
+          "tests": 0,
+          "visits": 0
+        },
+        "new_credits": 72,
+        "surviving": [
+          [],
+          []
+        ]
+      },
+      "fused": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 99,
+          "prior_calls": 0,
+          "queries": 20,
+          "snapshot_read": 10811,
+          "snapshot_write": 13083,
+          "tests": 4,
+          "visits": 98
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          []
+        ]
+      },
+      "joint": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 1552,
+          "prior_calls": 0,
+          "queries": 286,
+          "snapshot_read": 10801,
+          "snapshot_write": 13068,
+          "tests": 256,
+          "visits": 1261
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          []
+        ]
+      },
+      "reuse": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 60,
+          "prior_calls": 20,
+          "queries": 20,
+          "snapshot_read": 10811,
+          "snapshot_write": 13083,
+          "tests": 4,
+          "visits": 60
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          []
+        ]
+      }
+    },
+    "reverse": {
+      "denied": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 0,
+          "prior_calls": 0,
+          "queries": 0,
+          "snapshot_read": 10806,
+          "snapshot_write": 13074,
+          "tests": 0,
+          "visits": 0
+        },
+        "new_credits": 72,
+        "surviving": [
+          [],
+          []
+        ]
+      },
+      "fused": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 249,
+          "prior_calls": 0,
+          "queries": 53,
+          "snapshot_read": 10820,
+          "snapshot_write": 13101,
+          "tests": 4,
+          "visits": 241
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "joint": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 1712,
+          "prior_calls": 0,
+          "queries": 321,
+          "snapshot_read": 10810,
+          "snapshot_write": 13086,
+          "tests": 256,
+          "visits": 1414
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "reuse": {
+        "epochs": [
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "refuse": 32,
+            "typed_refusal": 1
+          },
+          {
+            "exact": 32,
+            "typed_refusal": 1
+          }
+        ],
+        "metrics": {
+          "lookups": 159,
+          "prior_calls": 53,
+          "queries": 53,
+          "snapshot_read": 10820,
+          "snapshot_write": 13101,
+          "tests": 4,
+          "visits": 159
+        },
+        "new_credits": 72,
+        "surviving": [
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ],
+          [
+            [
+              [
+                2,
+                0,
+                3,
+                1
+              ],
+              1
+            ]
+          ]
+        ]
+      }
+    }
+  }
+}

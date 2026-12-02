@@ -1,0 +1,67 @@
+{
+  "arms": {
+    "fixed": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 1492,
+      "scopes": 280,
+      "wrong": 0
+    },
+    "indexed": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 1727,
+      "scopes": 280,
+      "wrong": 0
+    },
+    "ordinary": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 144,
+      "proposal_work": 362100,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 1727,
+      "scopes": 280,
+      "wrong": 0
+    },
+    "ordinary-sort": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 1727,
+      "scopes": 280,
+      "wrong": 0
+    },
+    "withheld": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 0,
+      "proposal_work": 0,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 0,
+      "scopes": 0,
+      "wrong": 0
+    }
+  },
+  "full_matched_pool": 280,
+  "idna": "3.18",
+  "independent_version": [
+    3,
+    12,
+    14
+  ],
+  "terminal_pairs": 0
+}

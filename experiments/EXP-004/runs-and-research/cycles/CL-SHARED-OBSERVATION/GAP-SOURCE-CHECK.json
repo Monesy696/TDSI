@@ -1,0 +1,37 @@
+{
+  "source_sha256": "f74275b4a2f4a7c8e3a09a752f9d6e43d1759d78d5cbfdebaaa3e1a6efc68f78",
+  "rows": 1704,
+  "years": [
+    1952,
+    1957,
+    1962,
+    1967,
+    1972,
+    1977,
+    1982,
+    1987,
+    1992,
+    1997,
+    2002,
+    2007
+  ],
+  "split_names": [
+    "cold-schema-witness",
+    "paid-development",
+    "embargoed-terminal"
+  ],
+  "subjects_per_split": [
+    52,
+    50,
+    40
+  ],
+  "pair_counts_before_sampling": [
+    1326,
+    1225,
+    780
+  ],
+  "subject_manifest_sha256": "66df8434849f613014749f7344a50b9ca50173fa1f63265a0cd1c9e4ba7f4e4c",
+  "development_label_generation_calls": 0,
+  "terminal_oracle_calls": 0,
+  "learning_runs": 0
+}

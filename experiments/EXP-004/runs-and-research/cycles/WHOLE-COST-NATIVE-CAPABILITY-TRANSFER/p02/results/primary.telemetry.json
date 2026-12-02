@@ -1,0 +1,327 @@
+{
+  "child_peak_rss_KiB": 18808,
+  "child_sys_s": 0.317212,
+  "child_user_s": 2.93531,
+  "per_arm": {
+    "0:cold-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 39,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.09115631100007704
+      },
+      {
+        "artifact_bytes": 494,
+        "pid": 40,
+        "stdin_bytes": 1284,
+        "stdout_bytes": 131,
+        "wall_s": 0.0810873510000647
+      }
+    ],
+    "0:cold-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 37,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.07858364399999118
+      },
+      {
+        "artifact_bytes": 446,
+        "pid": 38,
+        "stdin_bytes": 1111,
+        "stdout_bytes": 90,
+        "wall_s": 0.0747160089999852
+      }
+    ],
+    "0:digest-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 35,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.09008083599997008
+      },
+      {
+        "artifact_bytes": 80,
+        "pid": 36,
+        "stdin_bytes": 872,
+        "stdout_bytes": 128,
+        "wall_s": 0.08329000699995959
+      }
+    ],
+    "0:digest-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 33,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.07972986400000082
+      },
+      {
+        "artifact_bytes": 32,
+        "pid": 34,
+        "stdin_bytes": 699,
+        "stdout_bytes": 87,
+        "wall_s": 0.08210078199999771
+      }
+    ],
+    "0:none-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 43,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.0767839019999883
+      },
+      {
+        "artifact_bytes": 48,
+        "pid": 44,
+        "stdin_bytes": 838,
+        "stdout_bytes": 128,
+        "wall_s": 0.07121649800001251
+      }
+    ],
+    "0:none-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 41,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08037415000001147
+      },
+      {
+        "artifact_bytes": 0,
+        "pid": 42,
+        "stdin_bytes": 665,
+        "stdout_bytes": 87,
+        "wall_s": 0.07521512899995741
+      }
+    ],
+    "0:plain-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 27,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08206521700003577
+      },
+      {
+        "artifact_bytes": 48,
+        "pid": 28,
+        "stdin_bytes": 839,
+        "stdout_bytes": 128,
+        "wall_s": 0.07551866000005703
+      }
+    ],
+    "0:plain-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 25,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08864971899993179
+      },
+      {
+        "artifact_bytes": 0,
+        "pid": 26,
+        "stdin_bytes": 666,
+        "stdout_bytes": 87,
+        "wall_s": 0.07805624200000238
+      }
+    ],
+    "0:zlib-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 31,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08270869399996172
+      },
+      {
+        "artifact_bytes": 263,
+        "pid": 32,
+        "stdin_bytes": 1053,
+        "stdout_bytes": 131,
+        "wall_s": 0.0841611030000422
+      }
+    ],
+    "0:zlib-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 29,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08648315300001741
+      },
+      {
+        "artifact_bytes": 215,
+        "pid": 30,
+        "stdin_bytes": 880,
+        "stdout_bytes": 90,
+        "wall_s": 0.08422338700006549
+      }
+    ],
+    "1:cold-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 59,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08362428800000998
+      },
+      {
+        "artifact_bytes": 494,
+        "pid": 60,
+        "stdin_bytes": 1284,
+        "stdout_bytes": 132,
+        "wall_s": 0.07816213499995683
+      }
+    ],
+    "1:cold-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 57,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.07376191200000903
+      },
+      {
+        "artifact_bytes": 446,
+        "pid": 58,
+        "stdin_bytes": 1111,
+        "stdout_bytes": 90,
+        "wall_s": 0.08409431400002632
+      }
+    ],
+    "1:digest-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 55,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.07856881000009253
+      },
+      {
+        "artifact_bytes": 80,
+        "pid": 56,
+        "stdin_bytes": 872,
+        "stdout_bytes": 129,
+        "wall_s": 0.09168930299995282
+      }
+    ],
+    "1:digest-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 53,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.07996022999998331
+      },
+      {
+        "artifact_bytes": 32,
+        "pid": 54,
+        "stdin_bytes": 699,
+        "stdout_bytes": 87,
+        "wall_s": 0.07391647500003273
+      }
+    ],
+    "1:none-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 63,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.09326903999999558
+      },
+      {
+        "artifact_bytes": 48,
+        "pid": 64,
+        "stdin_bytes": 838,
+        "stdout_bytes": 129,
+        "wall_s": 0.07629564800004118
+      }
+    ],
+    "1:none-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 61,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08382010200000423
+      },
+      {
+        "artifact_bytes": 0,
+        "pid": 62,
+        "stdin_bytes": 665,
+        "stdout_bytes": 87,
+        "wall_s": 0.07448462499996822
+      }
+    ],
+    "1:plain-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 47,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.08393081799999891
+      },
+      {
+        "artifact_bytes": 48,
+        "pid": 48,
+        "stdin_bytes": 839,
+        "stdout_bytes": 129,
+        "wall_s": 0.07524004599997625
+      }
+    ],
+    "1:plain-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 45,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.0864213260000497
+      },
+      {
+        "artifact_bytes": 0,
+        "pid": 46,
+        "stdin_bytes": 666,
+        "stdout_bytes": 87,
+        "wall_s": 0.07937519099994006
+      }
+    ],
+    "1:zlib-direct": [
+      {
+        "artifact_bytes": 446,
+        "pid": 51,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.09680653800000982
+      },
+      {
+        "artifact_bytes": 263,
+        "pid": 52,
+        "stdin_bytes": 1053,
+        "stdout_bytes": 132,
+        "wall_s": 0.08956208799997967
+      }
+    ],
+    "1:zlib-probe": [
+      {
+        "artifact_bytes": 446,
+        "pid": 49,
+        "stdin_bytes": 1039,
+        "stdout_bytes": 90,
+        "wall_s": 0.0781846749999886
+      },
+      {
+        "artifact_bytes": 215,
+        "pid": 50,
+        "stdin_bytes": 880,
+        "stdout_bytes": 90,
+        "wall_s": 0.07716115900007026
+      }
+    ]
+  }
+}

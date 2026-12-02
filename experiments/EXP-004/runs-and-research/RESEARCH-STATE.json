@@ -1,0 +1,1376 @@
+{
+  "version": 1,
+  "branch": "research/exp004-tirp",
+  "pr": 7,
+  "main": "42a7717dc8f18a3ee9dc82605b317c7cbe73fd93",
+  "run": "CL-IDENTITY-BOUNDARY",
+  "phase": "reviewed-limited-E2",
+  "frozen_code": "e2aed53736ed62f9157e3a445a7771d69e7786af",
+  "prior_result_checkpoint": "cbae12c76e47207a6e4dbc5678a12700dbea135a",
+  "result": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+  "data_sha256": {
+    "primary.json": "2e2e12f1ebf04ed374a1d42fee3afb42f3ebd43878ae11576ff8a31c434d60f8",
+    "replay.json": "4f2615692a9bf11fa0bdf63a4d68daa33744c5daf19059b351c50e0646008de7",
+    "audit.json": "0cfeac620a066be212615cc0182289c4b563a1f936386534e00ba0e269985d8a"
+  },
+  "resource": {
+    "executions": 2,
+    "worker_phases_per_execution": 33,
+    "worlds": 4,
+    "menus": 2,
+    "policy_count": 4,
+    "cap_per_path": 2
+  },
+  "next": "用真实可花费的同一条授权观测账本做新的因果闭环：发布核验与上层新证据都由事务服务扣款，普通强对照加入不再投入。CPU 按可测范围分报。",
+  "direction_epoch": "CAL-2026-11-30",
+  "direction_ref": "calibration/DIRECTION-CALIBRATION.md",
+  "artifact_preflight": "Same valid data bytes still permit two independent hidden identity flips. Two paid witnesses repair; unavailable witness yields correct abstention; ordinary matches.",
+  "freeze_main": "bd67a53b3eca75a4d50f5beb33e3b66115c4f3fe",
+  "side_diagnostic": {
+    "run": "C25",
+    "freeze": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+    "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+    "primary_sha": "881c4f5893d39fb4a528f5cc4fb48d15df2f9216898b93884b46b19577801ddf",
+    "audit_sha": "236ee95c60aea940b2eeeec538131688a7ec06ed53879ced142132c5fd736e2d",
+    "status": "completed-no-further-side-runs"
+  },
+  "prior_continuous": {
+    "run": "CL-DEV-001-CONTINUOUS",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+    "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "41f1f5bb98e48d1cf6bec5eba956d9d4104c2204933d5ed9c8f554eb36cfa4b1",
+      "replay.json": "1cf5b051badebeb9a06be49800d8b53f0aefc7675f16d1814afb9177494fb4af",
+      "audit.json": "3d2a58a0cef7b73b6b3d41fdb32c41da63c27693f68fbf59bcea83cbad3023c2"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "trajectories_per_run": 12,
+      "processes_per_run": 60,
+      "cumulative_credits": 40,
+      "logical_limit": 16384,
+      "physical": [
+        {
+          "child_rss_kib": 10140,
+          "cpu_s": 0.334902,
+          "rss_kib": 14208,
+          "wall_s": 1.6715132360000098
+        },
+        {
+          "child_rss_kib": 10236,
+          "cpu_s": 0.297133,
+          "rss_kib": 14336,
+          "wall_s": 1.6394257240003753
+        }
+      ],
+      "ipc": {
+        "from_child": 60294,
+        "processes": 60,
+        "to_child": 50740
+      },
+      "shared_authority_comparisons": 48
+    }
+  },
+  "prior_certificate_cost": {
+    "run": "CL-CERTIFICATE-ECONOMICS",
+    "phase": "reviewed-limited-engineering-E2",
+    "frozen_code": "09b548b0452bd67f7b125290541daaf65f69f471",
+    "result": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "6fb44ce8d776282b28e2c4d2255cf8fc37644c73628976ed527452bb34ae2ebe",
+      "replay.json": "e6672995ea5df97a613e4e1d1a25e1574bb12fad41853a8830fdc86d4db4feb7",
+      "audit.json": "2ff62692781fd42be333182f9d7160ab01464aa230683a22538a05488baa8b4f"
+    },
+    "resource": {
+      "run_count": 2,
+      "policies": 2,
+      "schedule_blocks": 2,
+      "keys": 8715,
+      "replicas": 2,
+      "releases": 2,
+      "shared_full_publish_per_release": 1,
+      "sqlite": "3.53.1"
+    }
+  },
+  "prior_git_provenance": {
+    "run": "CL-GIT-PROVENANCE",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+    "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "73c66aec0ec0e48bcdc25f13b6364520b2095f8098639f10401562afdac587e9",
+      "replay.json": "daff70140e1ada274decec45e04b9c9f02c3f5cb12493daa4ad9d9f0c51acd51",
+      "audit.json": "f7c7f1292e95ebd7417a675cbe7e481300d8303084d38fce955124e8a3b82e0b"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "isolated_phases_per_run": 17,
+      "trajectory_query_limit": 10,
+      "hypothesis_options_per_stage": 7,
+      "candidate_paid": 6,
+      "ordinary_paid": 6,
+      "masked_paid": 3,
+      "holdout_versions": [
+        267,
+        280,
+        312
+      ]
+    }
+  },
+  "prior_cyclic_transfer": {
+    "run": "CL-CYCLIC-TRANSFER",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+    "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "952a550f63f0e8298b79ec2cf0e3367046fd2f6b88b17bb68894db32ba49be88",
+      "replay.json": "99a6b13e3f14194748575db45218ad51610dc5d527ea1ddcdf888eb14741739e",
+      "audit.json": "6d5755712adab68f31e8b40bc5aed43198cae4ad7af2ab2a09fcb55fd01b1e68"
+    },
+    "resource": {
+      "successful_runs": 2,
+      "isolated_phases_per_run": 15,
+      "queries_per_fit": 2,
+      "limit_per_fit": 5,
+      "worlds_checked": 48,
+      "heldout_pairs": 1412
+    }
+  },
+  "source_preflight": {
+    "run": "CL-FLIGHT-SCHEMA",
+    "stage": "verified-acquisition-not-fit",
+    "report": "cycles/CL-FLIGHT-SCHEMA/ACCESSION-REPORT.md",
+    "source": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "projection_sha256": "a07f04ce560404332c7d35186a297a2ad0eda09f6398ce6a658a68ee38e37918"
+  },
+  "prior_action_study": {
+    "run": "CL-DISCOVER-ACTION",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
+    "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "f4d76271be43931f173b1963fb39a9e4615cdff4dec7dedd2198a74d42118b6d",
+      "replay.json": "ef140696caadbaf2c35b6135bab228aa1beab46651c937b47ccd5536766127fb",
+      "audit.json": "70976c1266a2c39cb48c5d466271d3fe49191d2d23268dddb5847c45e7427eac"
+    },
+    "resource": {
+      "runs": 2,
+      "workers_per_run": 12,
+      "package_blocks": 3,
+      "paired_completions_per_block": 16,
+      "arm_count": 4,
+      "credits": 3,
+      "compiled_counterfactuals_per_run": 15744
+    }
+  },
+  "prior_flight_schema": {
+    "run": "CL-FLIGHT-SCHEMA",
+    "phase": "reviewed-limited-E2",
+    "frozen_code": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+    "result": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+    "data_sha256": {
+      "primary.json": "ff411e3f0bf749e3823ed59853ed9939046e3eccef90b540cdae9a94d4bfbc0c",
+      "replay.json": "c31eb33f770be1ea1c2fa51a2fedc11a3c55ecf866d69a4158abc63619486e68",
+      "audit.json": "8b4c72fa97c38ddfeaf287e3eb559613b58f0ccdce93b03ed4e4e74539448079"
+    },
+    "resource": {
+      "executions": 2,
+      "worker_phases_run": 12,
+      "main_policies": 2,
+      "query_cap": 4,
+      "actual_per_policy": 4,
+      "natural_flight_subjects_per_stage": 64,
+      "actual_clock_collision_probes": 6
+    }
+  },
+  "measurement_review": {
+    "result": "review/CL-EVIDENCE-SYNTHESIS/REPORT.md",
+    "freeze": "04d9fa809ba6f24959dfd3b1e94d574d5213ec18",
+    "archival_cycle_count": 7,
+    "native_group_accounting": "not-available-in-exposed-environment",
+    "host_children_measure": "partial as proven by benign control"
+  },
+  "shared_observation": {
+    "phase": "passed-finite-gate-controls-E1",
+    "freeze": "fff20995595d6e8b8fb292ca658315c73e57d3f1",
+    "report": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+    "data_sha256": {
+      "audit.json": "9a84f563444468710a4829f598a5083c69cb8943fc9f433df6366ce104fa0c80",
+      "primary.json": "c443f56c791215c8c994697a3eb41355d0d286d1eb079a60a85696def1007c98",
+      "replay.json": "ea7cb47d9edab959dd905cac8e24a5c9439c9935177a940e745ca46f5c788ab2"
+    },
+    "next": "Freeze authentic source and independent held-out capability on this gate. No new capability measured in M01.",
+    "growth": {
+      "status": "reviewed-limited-E2",
+      "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md",
+      "source_check": "cycles/CL-SHARED-OBSERVATION/GAP-SOURCE-CHECK.json",
+      "next": "Test complementary/non-immediate receipts versus ordinary value-of-information under genuine common budget; retire present fixed-menu fixture.",
+      "runtime": "cycles/CL-SHARED-OBSERVATION/PREREG-RUNTIME.md",
+      "freeze": "bc2ca49ec1191c54a80546de51b507bd641a4eb6",
+      "report": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "data_sha256": {
+        "primary.json": "cc426e4fdd6b49709e1728e6f750720e67916a8683ab8fbdd8eb7db1e9ac12d7",
+        "replay.json": "b80802b6be6238c3cbd4a7d28e54f03dcf74ae8f3b1f6b48cfd76cef885f6651",
+        "audit.json": "d5085bcb98c5e484769e41702ca1acbebfecd8b4bf6a929068c2f923b0eafd7f"
+      }
+    }
+  },
+  "delayed_evidence": {
+    "phase": "D1-R1-and-D2-completed-development",
+    "main": "42a7717dc8f18a3ee9dc82605b317c7cbe73fd93",
+    "registration": "cycles/CL-DELAYED-EVIDENCE/PREREG-PRECHECK.md",
+    "next": "Use actual M02 callable state. Freeze and run 3-phase metered main comparison (candidate, comparable ordinary multi-step, no persistent index, no reserve); independently seal distinct semantic replication family first.",
+    "freeze": "3b23d09f99eb17597217ef85bc167bef69664961",
+    "report": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
+    "raw_sha256": {
+      "audit.json": "ada5524a291b59dadca4b609b54c42d70893b2fc3c111bf4f4d47a5243dd85b0",
+      "primary.json": "93d1978bf68c0588f8a8f56f01984c3bc63734491c3e787aff651bacb2edc391",
+      "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
+    },
+    "main_kernel": {
+      "phase": "reviewed-limited-E2-D1-D2-unopened",
+      "design": "cycles/CL-DELAYED-EVIDENCE/KERNEL-DESIGN.md",
+      "next": "Do not tune D1. Open independent Click ancestry/event family accession; preserve policy/caps, freeze native scoring and cohort before execution.",
+      "registration": "cycles/CL-DELAYED-EVIDENCE/D1-RUNTIME-REGISTRATION.md",
+      "replication_seal": "cycles/CL-DELAYED-EVIDENCE/REPLICATION-SEAL.md",
+      "freeze": "a4330470402e3ea9293c5dc17a06a937df90149b",
+      "defect": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md",
+      "correction": "cycles/CL-DELAYED-EVIDENCE/D1-CORRECTION-REGISTRATION.md",
+      "verified_freeze": "dab873dcd043d548d1a782a08f6fd728379a4cd6",
+      "report": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "data_sha256": {
+        "primary.json": "001d18407e95b93f61750a3380b96a87167a7967b3cc4685cc99ba9f2d567057",
+        "replay.json": "6f95551e0d3ed9d57a14b7d05c1c70f8b3ec4447dfd8f2ebde7738edb26857f1",
+        "audit.json": "6951543c31531dc24b800f854807db1e6543f38ccca7f7d2f27e9cf84d950316",
+        "regression.json": "58ec21bc8095e007149488424e1bfadf66ba81e4ddef0dba75b57762669ca8a7"
+      }
+    },
+    "replication": {
+      "phase": "completed-heldout-semantic-development",
+      "accession": "cycles/CL-DELAYED-EVIDENCE/D2-ACCESSION.md",
+      "source": "934813e4d421071a1b3db3973c02fe2721359a6e",
+      "next": "Design causal stored partial-state wake vs ordinary rebuild on new bounded fixture. Both prior delayed research runs complete.",
+      "runtime": "cycles/CL-DELAYED-EVIDENCE/D2-RUNTIME-REGISTRATION.md",
+      "report": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "freeze": "b22f8ff2f38f811c15e0abfb41c0d04bf1081cfb",
+      "raw_sha256": {
+        "primary.json": "20f70cad080c2bb0d283eef1f02d85b2b39bd4bded192cefdeb59863a317345a",
+        "replay.json": "46753bef28e4b929505da36408b03308e677780ec03283b49c08b9aa418866d1",
+        "audit.json": "73af8780c2750c038c6a1228608427cc172b132534a3a282b1396932e851b0d7"
+      }
+    },
+    "precheck_phase": "precheck-passed-main-not-run",
+    "current_resolution": "Corrected D1 and independent semantic D2 both verified; historical nested precheck and D1-era next pointers are not current pending jobs. See cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md"
+  },
+  "lau_wake": {
+    "phase": "gate-executed-E1-no-external-contract-yet",
+    "registration": "cycles/CL-LAU-WAKE/PREREG-GATE.md",
+    "next": "Attach this persisted lookup to a new independent external callable via complementary metered observations. Keep ordinary index and rebuild; no D1/D2 repeat.",
+    "freeze": "e26d30e6961f2c3b6b75a6ec5b524e6344a3acff",
+    "report": "cycles/CL-LAU-WAKE/GATE-REPORT.md",
+    "raw": {
+      "audit.json": "0a1850634a250063841ca9b53dd6a7af7296617a3b5cc99ee20a6c6d9d33a89a",
+      "primary.json": "b02aa6a09a60124f6c06113423d42c55def702d373e90e81118e71d1a8217610",
+      "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
+    },
+    "l02": {
+      "phase": "reviewed-limited-E2",
+      "registration": "cycles/CL-LAU-WAKE/L02-PREREG.md",
+      "report": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "freeze": "c607f57391daf391c1b3f4353315c95034127a83",
+      "raw": {
+        "primary.json": "ee8c97afc9e4eedfc3cfeff7a84aa0661eba4b012c632117e415a159d10cd6fc",
+        "replay.json": "d2fffbe1e96b7e6f603ceb1565bb620e63bb7e533496b4cad6a4b040c997c210",
+        "audit.json": "6f1a875083bb188166cd25fa4caf723133fa6cf17d8f4a9ba02e5105f24ec86d"
+      },
+      "next": "Retire this fixture; move to autonomous candidate question selection from unresolved relations under matched conventional search."
+    }
+  },
+  "discover_open_query": {
+    "phase": "OQ0-support-gate-failed-no-learning",
+    "accession": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md",
+    "next": "Keep failing three-contract panel; preregister a distinct family before measuring; no split or threshold tuning.",
+    "freeze": "cb4198a6aa0766a96c9b0c353ec94a8d9b8f5ec4",
+    "report": "cycles/DISCOVER-OPEN-QUERY/OQ0-REPORT.md",
+    "raw_sha256": "35c9a6b0e6f0dab96db19250e75ed244a11ec5dc144b1a075a2d66541eb47108",
+    "oq1": {
+      "phase": "reviewed-distinct-proposals-no-evidence-or-terminal",
+      "freeze": "5c9fa21cb7d4a1e055942b628ff0b3e4a2bbaa0e",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ1-REPORT.md",
+      "raw_sha256": "ccd8fadae08beb098e58e0ca703363d6fd718498052613c684118ad934710783",
+      "next": "Prespecify independently motivated relation family, finite metered probe menu, acquired lower capability, and terminal matching; keep OQ0 failure; no tuning based on nomination ranking."
+    },
+    "oq2_scope": {
+      "phase": "reviewed-ledger-complete-empty-only",
+      "freeze": "460a778ebf031e0849fdd6f881864e52c9fe7d8b",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ2-SCOPE-REPORT.md",
+      "raw_sha256": "0c4b301aafca60cbbc3d0df1226c35bdca2ec0fc9adb6e8efb07b52644e3cf1d",
+      "next": "Freeze joint strategy run without tuning opportunity; add separately declared positive meter control and complete-scoped forward/reverse terminal. Count behavior, not pairs or opened slots."
+    },
+    "oq3": {
+      "phase": "reviewed-zero-terminal-tie-despite-real-witnesses",
+      "freeze": "5e366ee3aebd8f428d8875027d680cf1e2fcda4a",
+      "report": "cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md",
+      "raw_sha256": "186a6f5aef34277156538503e7dfcfb5704ca7ad79bb1a0f3be21a63f17c1f32",
+      "next": "Stop OQ3 fixture. Test new family with metered independent semantic-role evidence and ordinary information-gain selection; no post hoc ranking tuning."
+    }
+  },
+  "semantic_role_git": {
+    "phase": "reviewed-limited-E2-tie",
+    "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
+    "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+    "raw_sha256": "cc69437ff806989a5fb9dda535cd2a36393a18d8e3c749a834490e7dcb7e3271",
+    "next": "Carry learned binding into a different callable under explicit stable and renamed adapter contracts; match version-aware ordinary and no-reuse.",
+    "srg02": {
+      "phase": "reviewed-limited-E2-causal-use-tie",
+      "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
+      "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "raw_sha256": "b80bebf5ad484f0bd3b99f2ed68316305ae0b22a1a0fff817949436ae687873b",
+      "next": "Retire binary header mapping fixture; pick compound unknown semantic role family and a meaningful probe-selection contrast."
+    }
+  },
+  "compound_semantic_bike": {
+    "phase": "source-verified-no-learner-or-terminal",
+    "freeze": "74c1a0956a9a95abbb6f4c6c93069e5329976cf4",
+    "report": "cycles/COMPOUND-SEMANTIC-BIKE/SOURCE-REPORT.md",
+    "raw_sha256": "8efc2db99bb266a9afcdc10f41940c850cc6cf2d64ec3a0b51abe279db882ffe",
+    "next": "Freeze actual multi-role / cross-grain experiment with conventional exact information-value baseline and missing hour negative. Avoid more source tooling.",
+    "csb1": {
+      "phase": "reviewed-limited-E2-exact-beats-myopic-but-withheld-tie",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "primary_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199",
+      "next": "Meaningful autonomous role choice/versioned evidence test against exact ordinary; no more purposive myopic vs oracle reruns."
+    },
+    "csb2": {
+      "phase": "reviewed-limited-E2-ordinary-tie-lower-measured-cost",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "primary_sha256": "727d1f12d252d2d21ca6286f71a613608eaebcc69f9ea55916f43dd67ea4409c",
+      "next": "Close bike fixture; choose independently scoped test of uncertain evidence value or separately bounded problem-space growth."
+    }
+  },
+  "arc_representation": {
+    "phase": "P01-support-failed-keep-negative",
+    "freeze": "e9c26c495ccaf9c9dd6c45ca721930b5e1f47ea2",
+    "report": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
+    "primary_sha256": "059c3152020d59d52fe45be129a198727e1e02d96ad2d4d4d49f6ba294f25291",
+    "next": "Register actual synthesized correspondence or object roles with strong direct same-expressivity comparator on a separately fixed public training cohort. Do not repeat P01 or inspect official eval.",
+    "p02": {
+      "phase": "reviewed-no-model-across-arms",
+      "freeze": "2f5727abdc565ae96a2547e497a58cfbfe2b697c",
+      "report": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
+      "primary_sha256": "8e79071f7cf6ea1fc7063631132169d04c76886cba9df00582e269bd445d1cde",
+      "next": "Prespecified nontrivial positive and negative with a much more expressive object DSL and no official eval; not another palette sweep."
+    },
+    "p03": {
+      "phase": "reviewed-constructive-controls-pass-external-zero-two-ambiguous",
+      "freeze": "6c9fb9c966e69133f5f556b9effb440e3b18c744",
+      "report": "cycles/ARC-REPRESENTATION/P03-REPORT.md",
+      "primary_sha256": "cd305d550f7be9296e1b76ebd6367335ee30c2cb500fad939126ad25898dd76a",
+      "next": "Freeze one legal extra label to disambiguate before independent final examples; all 30 as denom. No external capability yet."
+    },
+    "p04": {
+      "phase": "reviewed-identifiability-negative-close-corpus",
+      "freeze": "30fdc72fc61a9b42bbcb5e50fdbf8df5c082065d",
+      "report": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "primary_sha256": "6bfb2445a94340917b6550581d04f9c4c71d52d07f5b6d64a2bc122ac43e1492",
+      "next": "Distinct experiment: let the solver generate a lawful distinguishing input and query independent process; ordinary matched experimental-design baseline."
+    }
+  },
+  "generated_query_ca": {
+    "phase": "GQCA-01-reviewed-and-completed",
+    "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+    "report": "cycles/GENERATED-QUERY-CA/REPORT.md",
+    "primary_sha256": "5efc6c4036ea206e37f45c2fdf2ddda772200fd8de35fcadf4e1a2c2afd714a2",
+    "next": "Bounded version-change experiment: inherit prior fitted callable table and learn a newly necessary geometric feature; include ordinary version-space refinement and ablate inherited table.",
+    "p02": {
+      "phase": "reviewed-no-promotion-old-retained",
+      "freeze": "c4a418003ffb20fc61236277a2d1ce667032e508",
+      "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "primary_sha256": "f3a78c9d6654d5c7bd8642663a3e33288307ad99d64f3e0dbdaa64e8a557adb3",
+      "next": "One independently selected geometry benchmark: detect alias between compressed/split rival classes using generated probe reallocation under same cumulative budget; then stop this line or move independently."
+    },
+    "p03": {
+      "phase": "reviewed-synthetic-line-closed",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "report": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "primary_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0",
+      "next": "Real independently specified version-change source preflight, e.g. IANA timezone releases, with ordinary exact incremental verification."
+    }
+  },
+  "real_version_observability": {
+    "p00": {
+      "phase": "reviewed-engineering-source-gate",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md",
+      "freeze": "1eb39224b52b5d5fa0d4dea4a99960aa02567d04",
+      "raw_sha256": "e8899a942a2dda479c02c6e109e7df1c01eb6f18f4e586d46404da1f35dfd834"
+    },
+    "next": "A different real observational domain for learned component composition; potential official transit timetable calendar and topology, source preflight not run.",
+    "p01": {
+      "phase": "closed-development-no-unique-advantage",
+      "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "primary_sha256": "b6de6475039c074eeeb8e825eb08445651553642b532ecb9a3497ff968248ffc"
+    },
+    "p02": {
+      "phase": "reviewed-line-closed",
+      "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "primary_sha256": "48a2fe40ddee525b4f1ef88c64eb4b82fb4c150ae1ab65009f369ebe480d9bf8"
+    }
+  },
+  "real_composition_connection": {
+    "p00": {
+      "phase": "reviewed-source-gate",
+      "freeze": "2a3070299f99957cd029ea65f94fe3c802bc64d4",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md",
+      "primary_sha256": "6ee89cacd06c0da953a37a3fbf02d747c80ece90c2986a7f2730bcbde93517de"
+    },
+    "next": "Different real structural discovery domain with withheld evaluation and meaningful comparable information bytes/work budgets.",
+    "p01": {
+      "phase": "reviewed-transfer-risk-gate-failed",
+      "freeze": "b1ceddc31e2a65a3b50a0bfc59d419aac2ec3e54",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md",
+      "primary_sha256": "47054f77f5dda89b58d86379570da77432063349662a44f37288dabe9cdf232e"
+    },
+    "p02": {
+      "phase": "reviewed-scoped-correction-closed",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "primary_sha256": "c0ba6e2db2d712c63b12b2b78d4315bc76f3eef6fb4b4d623fdcfd83791a005d"
+    },
+    "p03": {
+      "phase": "reviewed-series-closed",
+      "freeze": "82c645e30460b294f88fdeef6963b774aefb7863",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "primary_sha256": "1829b92a7d5b93c6e3967165b97df622708b58501d40214ebfa619dfe7ff9331"
+    }
+  },
+  "external_typed_discovery": {
+    "p01": {
+      "phase": "reviewed-development",
+      "freeze": "17eabdef6436fbcdd3f0f41066cde7ad173ada35",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "primary_sha256": "ab2d9cc32c433f2f622a14a7328c130a8e827b0fe36fa671e6c4fba077e35789"
+    },
+    "next": "New identifiability/abstraction-selection problem rather than more SCAN positives.",
+    "p02": {
+      "phase": "reviewed-series-closed-audit-counter-corrected",
+      "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "primary_sha256": "28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782"
+    }
+  },
+  "safe_abstraction_identifiability": {
+    "p01": {
+      "phase": "reviewed-scope-limit-series-closed",
+      "original_freeze": "6d254168fd6bbb2d3fec21019bf4f4dc865f2676",
+      "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
+      "report": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "raw_sha256": "06a2027403abb3dfc687b11e1f63d6bba9854b40d048d882a4bbae70ad07f412"
+    },
+    "next": "Open only if a new lawful discriminator can falsify a supplied structural family, not more samples in same family."
+  },
+  "active_model_falsification": {
+    "p01": {
+      "phase": "reviewed-series-closed-matched-active-tie",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "report": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "raw_sha256": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9"
+    },
+    "next": "Do not enlarge decimal menu. Move to observable partial proof invalidation in a sustained pipeline."
+  },
+  "partial_proof_boundary_drift": {
+    "p01": {
+      "phase": "reviewed-source-ineligible-no-claims",
+      "report": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md",
+      "freeze": "6f45bf02281cc79fd88c3c4dc3d5e1d64f95750c",
+      "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
+    },
+    "next": "Do not tune English-CLDR pair. Qualify actual drift independently or perform cross-study evidence audit."
+  },
+  "cross_cycle_causal_evidence_audit": {
+    "p01": {
+      "phase": "reviewed-archive-audit-closed",
+      "freeze": "6f0787ae97edad05f7ae09eeb6a1947689b22e93",
+      "report": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md",
+      "raw_sha256": "a1a2b3d427f735294a91c374997523c390013b62ffba94c97e0e9180b7c42d3d"
+    },
+    "next": "New economic intervention, not another same-menu semantic replication."
+  },
+  "byte_economics": {
+    "p01": {
+      "phase": "reviewed-priorities-tie-stale-not-exposed",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
+      "freeze": "e4f7c1eecbe062ceaf1e86d6455f5b38a2098cbf",
+      "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7"
+    },
+    "next": "Seek externally anchored arrival/expiry, or bounded theoretical question not already equivalent to finite planning. No additional affine tests.",
+    "p02": {
+      "phase": "reviewed-affine-line-closed",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d"
+    }
+  },
+  "externally_anchored_arrival_bytes": {
+    "p00": {
+      "phase": "reviewed-nominal-source-pass-exact-issue-unqualified",
+      "freeze": "a32655c0f9dc63ac590588c27cdee5b5e20ac00c",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md",
+      "raw_sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07"
+    },
+    "next": "No further fixed NOAA exercises; consider a true no-backup capability deprivation/reconstruction gate.",
+    "p01": {
+      "phase": "reviewed-line-closed-corrected-audit",
+      "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "raw_sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16",
+      "audit_freeze": "f6ec71598656fa39001a41079d94c94ccc208449"
+    }
+  },
+  "cleared_callable_reconstruction": {
+    "p01": {
+      "phase": "reviewed-affine-gate-line-closed",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
+    },
+    "next": "Find an independent public capability archive where a real surviving relation leaves multiple hypotheses, or choose a distinct W10/W11 gate. No more affine rows.",
+    "p02": {
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "phase": "reviewed-external-scoped-recovery-line-closed",
+      "raw_sha256": "aa1a68895a79b0e1949a1b70bba797e29c1f8da851548da9e204aa30d3e02597",
+      "terminal": 4473,
+      "exact": 3753,
+      "refused": 720,
+      "wrong": 0,
+      "old": 7,
+      "next": "Design an isolated W10 fork merge with complementary legal witnesses and explicit scope/dependency conflict; compare exact central same information."
+    }
+  },
+  "complementary_fork_evidence": {
+    "freeze": "d98b912650055b576acb231206662c4335417aca",
+    "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+    "phase": "reviewed-local-scoped-fusion-no-central-advantage",
+    "raw_sha256": "bd8bee3d9e02f4e85acb7bb96680e8a141e1687cde091a3892af753869cd2cd5",
+    "terminal": 20,
+    "net_at_valid_window": 1,
+    "net_final": 0,
+    "unsafe_stale_wrong": 10,
+    "source_bytes": 516,
+    "extra_envelope_bytes": 1492,
+    "next": "Investigate a longer diamond-shaped common dependency with true duplicate attribution and selective revoke; require a marginal causal prediction not explained by the same set union.",
+    "p02": {
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "phase": "reviewed-typed-diamond-line-closed",
+      "raw_sha256": "22a2ca7aac16796886cbd95b6ec943da53e3617f7bc00ae0fd006beb9a2943a1",
+      "terminal": 20,
+      "retained_derived": 20,
+      "ancestor_refused": 20,
+      "unsafe_mixed_wrong": 10,
+      "source_bytes": 157,
+      "next": "Consider blind identification of what typed relation is reusable, using actual non-degenerate lawful evidence; no additional declared linear cancellation repetitions."
+    }
+  },
+  "learned_relation_robust_support": {
+    "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+    "report": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+    "phase": "reviewed-model-relative-identification-line-closed",
+    "raw_sha256": "429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167",
+    "correct_bag": 48,
+    "correct_distinct": 24,
+    "distinct_refused": 24,
+    "hybrid_wrong": 16,
+    "active_bytes": 74,
+    "ordinary_bytes": 72,
+    "next": "Find a genuinely new axis: a previously archived independent task family and safe adaptive contract extension, not fitting the disclosed count threshold."
+  },
+  "external_adaptive_contract_extension": {
+    "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
+    "report": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+    "phase": "reviewed-two-narrow-dialect-contracts-closed",
+    "raw_sha256": "0d78ea90c7b2f7275695b11b482fb31a9f6201292cce7e91f3f21985ebd476c0",
+    "official_pass": 6,
+    "official_total": 6,
+    "wrong_unsafe": 1,
+    "old_controls": 8,
+    "shared_teach_bytes": 298,
+    "extra_reply_request_bytes": [
+      65,
+      66
+    ],
+    "next": "Favor a real new phase where previous capabilities change which legal evidence or contract is available (not another masked binary dialect classification)."
+  },
+  "ability_conditioned_legal_observation": {
+    "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+    "report": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+    "phase": "reviewed-archive-address-reuse-line-closed",
+    "raw_sha256": "2e42bc6abdc52b516ccc50099ca35e50e58d9e63baf068d1b524f6ce936fd3b7",
+    "new_exact": 2,
+    "old_exact": 1,
+    "ordinary_exact": 2,
+    "new_raw": 2413,
+    "total_raw": 23999,
+    "cold_total": 21714,
+    "next": "Require post-reinvestment evidence to enable a different evaluated callable, not merely retrieval of two more resources."
+  },
+  "reinvested_observation_changes_representation": {
+    "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+    "report": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+    "phase": "reviewed-fixed-vocabulary-profile-line-closed",
+    "raw_sha256": "9793c3c7c7841a3b0cc35c6bb42328e1b038972b48b13dc764285d8fdbddd88e",
+    "official_exact": 10,
+    "retained": 6,
+    "known_vocabulary_unchecked_wrong": 2,
+    "represented_bytes": 577,
+    "old_source_raw": 889,
+    "added_source_raw": 0,
+    "next": "Select an experiment where an algorithm constructs a novel candidate representation and validates it against a comparable mature search, rather than gets the representation declaration."
+  },
+  "constructed_relation_over_external_traces": {
+    "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+    "report": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+    "phase": "reviewed-single-route-constructive-gate",
+    "raw_sha256": "704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93",
+    "new_exact": 18,
+    "old_exact": 18,
+    "novel_route_steps": 4,
+    "extra_receipt_bytes": 146,
+    "total_receipt_bytes": 491,
+    "next": "Add a genuine alternative route with identical endpoint types and different semantics; test learned authorization of equality or robust abstention."
+  },
+  "typed_path_semantic_disambiguation": {
+    "freeze": "ceac4172157634226f50a39270a3e9cfb7ab70fb",
+    "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+    "phase": "held-frozen-terminal-failure-real-offline-resolver",
+    "raw_sha256": "0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca",
+    "terminal_wrong_active": 1,
+    "terminal_wrong_ordinary": 1,
+    "native_graph_calls": 12,
+    "next": "Freeze root-order swap and separate actual CLI parity; no scope claims or promotion until then.",
+    "p02": {
+      "freeze": "735210a1f51219ccb13682388663dd3c135b3f4d",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
+      "phase": "reviewed-embedded-declaration-order-causal-effect",
+      "raw_sha256": "77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f",
+      "paired_cases": 8,
+      "exact_flips": [
+        1,
+        2
+      ],
+      "primary_native_calls": 16,
+      "replay_native_calls": 16,
+      "cli_parity": "not_run",
+      "next": "One distinct exact CLI project-compile point test using a local authored metadata-only report mojo and pinned JARs, otherwise keep reported scope at embedded Resolver. No resampling."
+    },
+    "p03": {
+      "freeze": "60a0ef50ec13752170e4aef9c47e6ee958d875a0",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "phase": "reviewed-official-offline-cli-compile-parity-line-closed",
+      "raw_sha256": "83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455",
+      "parity": 12,
+      "primary_cli_calls": 12,
+      "replay_cli_calls": 12,
+      "next": "Move to cross-context proof benefit or different negotiated license signal. Do not seek positives by re-running Maven diagnosis."
+    }
+  },
+  "context_indexed_proof_reinvestment": {
+    "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+    "report": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+    "phase": "reviewed-scoped-finite-native-context-closed",
+    "raw_sha256": "8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790",
+    "new_contexts": 3,
+    "old_contexts": 1,
+    "correct_plans": 9,
+    "checkall_plans": 3,
+    "wire": 344,
+    "next": "A new task needs genuine order-dependent access or deadline that makes conservative always-early execution infeasible. Do not repeat same known flags."
+  },
+  "order_feasibility_and_context_proof": {
+    "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+    "report": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+    "phase": "reviewed-late-native-binding-ordinary-tie-id-line-closed",
+    "raw_sha256": "56dd1da56325c1cb3644e354b31fa3341ccec75ef6f6050ad2a60c81d218201e",
+    "sqlite": "3.53.1",
+    "postgresql": "not-run-private-unix-socket-EPERM",
+    "calibration_wire": 90,
+    "planned_pair_outcomes": [
+      71,
+      72
+    ],
+    "fixed_shift": "integrity-rollback",
+    "next": "Test whether composition needs a genuinely new representation or dependency transformation, not a different generated ID."
+  },
+  "native_dependency_cycle_executable_abstraction": {
+    "freeze": "8a38660e6012fbce014ecf95ca23c8fa78241c04",
+    "report": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+    "phase": "reviewed-native-five-world-bundle-line-closed",
+    "raw_sha256": "093b09e124d8d5e056c5ee1a7d2958285f37d72d74c74e8f4fc4f1b2deabfc0a",
+    "new_graphs": 4,
+    "correct_commit_cases": 8,
+    "impossible_graphs": 1,
+    "native_scoring_permutations": 144,
+    "next": "Pick a different question that tests how a learned bundle can enable allowed observations in a changed context, not one more same-instance graph."
+  },
+  "proof_carrying_adaptive_repair_transfer": {
+    "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
+    "report": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+    "phase": "reviewed-make-five-phase-known-graph-closed",
+    "raw_sha256": "ab4695dcc7ddb052aec8a5d28478e6ee3e65a18eec4273c96b7fdd3d8984ceba",
+    "stages": 5,
+    "derived_nodes": 13,
+    "native_actions": 26,
+    "flat_extra": 29,
+    "blind_missed": [
+      "dash",
+      "viz"
+    ],
+    "wire": 545,
+    "next": "Seek partly observed heterogeneous context where earlier accepted behavior cannot identify needed renewal, but a legal trigger can wake a dormant reusable candidate."
+  },
+  "partial_change_log_dormant_relation": {
+    "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+    "report": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+    "phase": "reviewed-real-zone-activation-line-closed",
+    "raw_sha256": "95c7eb504c8a83aec27a9eac1a0134b9629ddf1c04292cbbc527f5f46c94a664",
+    "new_callable": 1,
+    "terminal": 72,
+    "unsafe_wrong": 30,
+    "old": 5,
+    "wire": 6610,
+    "next": "Seek a binding liquidity/observation menu change in delayed evidence with genuinely competing real choice, not another zone."
+  },
+  "unequal_value_delayed_external_observation": {
+    "freeze": "e638e7af1ecc0d5cb9c26553fef78e4d541d9827",
+    "report": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+    "phase": "reviewed-two-event-real-byte-timing-known-policy-closed",
+    "raw_sha256": "99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311",
+    "threshold": "1/3",
+    "policy_means": [
+      2,
+      3.25
+    ],
+    "density_means": [
+      2,
+      2
+    ],
+    "limits": [
+      27670,
+      86469
+    ],
+    "next": "Investigate a context with an actionable mid-phase evidence observation and nontrivial multi-item feasible purchase subsets; protect ordinary exact comparisons and human-independent tasks."
+  },
+  "post_signal_combinatorial_evidence_choice": {
+    "freeze": "34a1ae092c77387e61868e72d636529d1e9d128e",
+    "report": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+    "phase": "reviewed-real-post-signal-choice-known-reward-line-closed",
+    "raw_sha256": "09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420",
+    "adaptive_high_utility": 20,
+    "masked_high": 17,
+    "low_equal": 21,
+    "observed_trajectories": 50,
+    "next": "Audit mechanism distinctions or adopt a real newly learned dependency/utility structure; do not reparameterize the same weighted agenda."
+  },
+  "cross_native_claim_boundary": {
+    "freeze": "8d659691351d57fe24e28c70b58cf0ff562ce940",
+    "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+    "phase": "reviewed-fixed-nine-input-audit-closed",
+    "next": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable."
+  },
+  "admitted_projection_selects_legal_witness": {
+    "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+    "report": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+    "phase": "reviewed-native-one-pilot-with-learned-projection-closed",
+    "scoped_contracts": 12,
+    "ordinary_scoped_contracts": 12,
+    "fixed_scoped_contracts": 6,
+    "nomap_scoped_contracts": 0,
+    "raw_sha256": "9a9292b85deb909614870166736a9cccfb8cf98c13180effdf4e18c66793ab96",
+    "next": "Find a genuinely new boundary: rival relation families with observationally identical marginals, where a legally available conditional witness can identify the family. Explicitly consider cost-matched ordinary modelling and selective renewal without relying on unverified guessed scope."
+  },
+  "transitive_witness_selective_renewal": {
+    "freeze": "d5d068397951bbf38eeba2168c653d7353d5c2c9",
+    "raw_sha256": "0ac2c96f46c20ed96bc14a8e137b72653aa51e301881fb54802076f7c639900f",
+    "phase": "reviewed-native-scoped-transitive-change-closed",
+    "report": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+    "retained_unaffected_overlaps": 4,
+    "renewed_affected_overlaps": 4,
+    "renewal_observations": 1,
+    "root_only_wrong": 3,
+    "next": "Evaluate a new question or relation type generated by combining independently acquired callable competencies, not a provided menu of contract outcomes. Require legal observations, frozen novelty test, independent semantic validation, strong exact ordinary candidate generator, and negative equivalence/unsupported controls."
+  },
+  "composed_questions_unicode": {
+    "freeze": "858571573477dc8796d756cf9e0103014b7659b5",
+    "fixed_audit": "0ccd2725f7258b0f471308b9cc7045b1264fdcc6",
+    "raw_sha256": "5c11d29195c0bc11cb9a700bf8e3e95f7a242b74ec59ec7c26a59448d8d28ce3",
+    "status": "closed-finite-generated-order-question-native-parity",
+    "report": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+    "unique_questions": 3,
+    "guarded_exact": 22,
+    "unsafe_wrong_outputs": 3,
+    "next": "Use admitted order questions as starting points to detect a representation boundary; try a capped legal observation of context/chunk semantics with new held-out joining cases and mature ordinary segmentation, no blind expansion of atom alphabet. Score actual output strings and order-difference separately; retain unknown/refusal."
+  },
+  "induced_context_chunk_boundary": {
+    "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+    "raw_sha256": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18",
+    "status": "reviewed-native-canonical-pair-boundary-closed",
+    "report": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+    "new_chunks": 2,
+    "new_exact": 6,
+    "old_retained": 22,
+    "next": "Test higher-order re-abstraction: can previously admitted chunks support discovery of a verified relative order or blocking relation on three+ observed positions, rather than more independent from-scratch pairs? Compare exact ordinary under the same evidence, blind reorder and unknown context."
+  },
+  "reabstract_relative_order_and_blocking": {
+    "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
+    "report": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+    "status": "reviewed-native-bounded-conditional-bridge-closed",
+    "new_calls": 8,
+    "old_retained": 6,
+    "fresh_observations": 10,
+    "raw_sha256": "797e9d96f36f97136960ad048eff58b4b546ab0b84c625826559d7e164222b23",
+    "next": "Seek a native task family independent of Unicode settings that tests how acquired abstractions can select a new conditional question or evidence opportunity with comparable objective and mature ordinary competitor. Test out-of-family failure and nonidentifiability rather than reusing Unicode rules."
+  },
+  "independent_conditional_question_and_observation": {
+    "freeze": "db28f6b74ecc1f0b8a8bfae8e9c07e738246f866",
+    "report": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md",
+    "raw_sha256": "e8d3cc6680ec3ead82629443ac045c692bc3202b5e9e3b57e790f12878cdb540",
+    "status": "reviewed-native-graph-ordered-inheritance-closed",
+    "exact_callable_endpoints": 11,
+    "actual_conflict_refusal": 1,
+    "strong_matched_ordinary_equivalent": true,
+    "source_aware_reads": 0,
+    "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives."
+  },
+  "contrast_driven_representation_repair": {
+    "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
+    "raw_sha256": "1a9693b6b59a18db0d996e090353ca34c7f9f626252d1b4e3704bf42a9abf09b",
+    "status": "reviewed-bounded-native-state-repair-closed",
+    "report": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+    "native_scenarios": 2,
+    "new_exact": 16,
+    "old_retained": 6,
+    "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states."
+  },
+  "observable_residual_state_induction": {
+    "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+    "raw_sha256": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105",
+    "status": "reviewed-native-state-topology-and-physical-cost-tie",
+    "report": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+    "learned_states": [
+      6,
+      4
+    ],
+    "heldout_per_scope": 2916,
+    "physical_native_parses_per_completed_trajectory": 728,
+    "next": "Test total physical observation savings in active conformance, not membership-only savings. Compare mature state/suffix-cover exact method under explicit proof bound, include version/context where hidden extra state violates bound and evaluate legal sparse verification vs independent blind outcomes."
+  },
+  "physical_cost_proof_bounded_conformance": {
+    "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+    "raw_sha256": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b",
+    "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+    "status": "reviewed-conditional-native-observation-saving",
+    "native_w": 90,
+    "native_full": 728,
+    "stale_wrong": 1,
+    "changed_refused": 2187,
+    "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately."
+  },
+  "reinvest_physical_saving_streaming": {
+    "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
+    "raw_sha256": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1",
+    "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md",
+    "status": "reviewed-real-acquisition-no-qualified-growth",
+    "old_exact": 2187,
+    "suffix_new_native": 200,
+    "prefix_new_native": 198,
+    "learned_new": 0,
+    "reason": "derived-horizon",
+    "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign."
+  },
+  "stream_horizon_correction": {
+    "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+    "raw_sha256": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903",
+    "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
+    "status": "reviewed-corrective-contract-ordinary-parity-closed",
+    "old_exact": 2187,
+    "new_exact": 729,
+    "native_sfx": 344,
+    "native_ordinary": 362,
+    "new_learned_contract": 1,
+    "next": "Do not retune the streaming horizon. Test a native cross-operator emission bridge under a real layer policy change, e.g. UTF-8 vs UTF-8-SIG BOM semantics feeding strict CSV. Reuse old callable(s) only on valid domain, distinguish opaque evidence from source-informed program, require hard stale/refusal and separately frozen end-to-end native outcome."
+  },
+  "native_emission_bridge": {
+    "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+    "raw_sha256": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16",
+    "report": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+    "status": "reviewed-native-composition-source/parity",
+    "old_exact": 16,
+    "changed_exact": 16,
+    "blind_wrong": 3,
+    "no_byte_gate_wrong_per_world": 1,
+    "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls."
+  },
+  "induced_cross_layer_equality": {
+    "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+    "raw_sha256": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f",
+    "report": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+    "status": "reviewed-derived-native-equality-exact-ordinary-parity",
+    "old_exact": 24,
+    "changed_exact": 24,
+    "changed_native": 5,
+    "induced_legal_pool": 390,
+    "global_wrong": 10,
+    "blind_wrong": 8,
+    "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes."
+  },
+  "native_collation_constraint_role": {
+    "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+    "raw_sha256": "6fa750b5d44a76b4d92b4ed5b91657bf8737a0352822bc21b9950312a3bf935f",
+    "report": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
+    "status": "reviewed-native-role-cascade-transfer-parity",
+    "paid_transactions": 2,
+    "heldout_insert": 12,
+    "heldout_cascade": 12,
+    "bytes_control_wrong": 3,
+    "next": "Use the admitted FK role and staged/cascade contracts to test selective requalification across one genuine local SQLite schema collation migration. Diagnostic: unchanged third-level schema can exhibit changed write trace through transitive dependency. Keep true persistence, a full-recheck and strong ordinary change evaluator, compare qualified coverage, exact bytes, physical SQL work and authentic off/stale failures."
+  },
+  "selective_native_cascade_requalification": {
+    "freeze": "b343b15193cbea8d8c177e6788ed9c60a1551efe",
+    "raw_sha256": "36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468",
+    "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+    "status": "reviewed-native-persisted-migration-parity-closed",
+    "old_manifest_retained": true,
+    "exact": 10,
+    "native_selective": 1,
+    "native_full": 5,
+    "blind_wrong": 2,
+    "next": "Close local SQLite line. Find a semantically distinct native setting with one real transition making a previously unimplemented composition newly possible. Reuse legal callable facts and a persistent ledger; compare ordinary incremental reuse, no-retain, and tied resource reinvestment. Reject new task if it merely relabels old family or requires synthetic reward logic."
+  },
+  "late_native_namespace": {
+    "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+    "raw_sha256": "941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14",
+    "report": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
+    "status": "reviewed-native-late-composition-retained-ordinary-equivalent",
+    "native_fixture_worlds": 2,
+    "heldout_pairs": 8,
+    "ordinary_exact": 8,
+    "cold_refused": 8,
+    "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality."
+  },
+  "native_imported_object_lifetime": {
+    "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
+    "raw_sha256": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a",
+    "report": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md",
+    "status": "reviewed-native-distinct-lifetimes-ordinary-parity-closed",
+    "old_exact": 8,
+    "new_exact": 8,
+    "blind_wrong": 7,
+    "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability."
+  },
+  "observed_arrival_prior_provenance": {
+    "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
+    "report": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md",
+    "status": "reviewed-native-time-gate-failed-no-model",
+    "train": [
+      6,
+      17,
+      0
+    ],
+    "test": [
+      6,
+      1,
+      0
+    ],
+    "raw_sha256": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966",
+    "next": "Fixed PyPI-300s cohort closed without fit. Find a different objective/source with historical observation timestamps and executable scope, or resume an independent new mechanism. Do not expand this cohort or select duration using outcomes."
+  },
+  "independent_temporal_source": {
+    "freeze": "1af3ecf6dfcda423b029cdfca961eed50c777087",
+    "report": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md",
+    "status": "authentic-dated-data-no-variation-no-predictor",
+    "status_by_cohort": [
+      "CCCCCCC",
+      "CCCCCCC"
+    ],
+    "verified_days": 14,
+    "raw_sha256": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce",
+    "next": "Two real temporal cohorts failed frozen gates for different reasons (PyPI later late-class sparsity; Rust no availability changes). No more source/calendar hunting in next batch. Do an independent reproducible cross-lineage evidence/measurement audit (post RESID to current), select the next causal discriminator, and keep terminal samples distinct from independent capability units."
+  },
+  "lineage_claim_cost_audit": {
+    "freeze": "2ff09015e0d8f9face756942697c61b683d7538d",
+    "report": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md",
+    "status": "12-byte-identical-independent-scorer-replays-not-external-confirmation",
+    "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2",
+    "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability."
+  },
+  "causal_preuse_gate": {
+    "freeze": "fd57e05d0524511d8e779686f0d7417d057c0fd2",
+    "report": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md",
+    "status": "reviewed-native-preuse-causal-fallback-ordinary-equivalent",
+    "raw_sha256": "e600865e5ca6ffdb52bfe46e013874e9a80b530904fc5ed4b978a2442744347d",
+    "remedied_scopes": 6,
+    "early_exact": 24,
+    "late_refused": 24,
+    "hash_scope_wrong": 8,
+    "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim."
+  },
+  "native_version_bound_proof_reservation": {
+    "freeze": "95d223e60cdcb4208260e1f3a597d3c9e92318c3",
+    "report": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md",
+    "status": "reviewed-native-dual-contract-ordinary-equivalence-closed",
+    "raw_sha256": "688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4",
+    "historical_exact": 32,
+    "current_exact": 24,
+    "current_refused": 8,
+    "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff."
+  },
+  "relation_to_question_qid": {
+    "freeze": "f93c3c59bcac8b21e777ad736fa0bad914140738",
+    "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md",
+    "status": "reviewed-novelty-qualification-null",
+    "raw_sha256": "568783c78e397df5d74b0a826c48d6b351c9bc0a65846fb7e1c82d72c35923e4",
+    "generated_pairs": 280,
+    "actual_reads": 144,
+    "qualified_new_goals": 0,
+    "next": "One separately frozen diagnostic: compare retained-evidence disagreement selection against consensus ranking in a disjoint unpurchased cohort, identical oracle prices, same two-valid-native-profiles reversal main criterion, strong equally informed ordinary design. Do not relabel invalid outputs or refit P01. Close locally after follow-up regardless of sign."
+  },
+  "relation_disagreement_vs_consensus": {
+    "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
+    "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
+    "status": "reviewed-valid-decision-contrast-no-yield-effect-closed",
+    "raw_sha256": "c924ac1d0426593581611e60903857fab86c87e1af30adc021fb5dfb259bf1c9",
+    "exclusive": 11,
+    "shared_qualified_stems": 1,
+    "heldout_exact": 8,
+    "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier."
+  },
+  "whole_cost_native_capability_transfer": {
+    "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
+    "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
+    "status": "resident-real-byte-transfer-supported-ordinary-equivalence",
+    "raw_sha256": "2975ad0478de3ce373bcc1ae62c44088a50a5950873ec82cffd010880a99dd21",
+    "old_per_world": 6,
+    "new_per_world": 8,
+    "common_bytes": 1665,
+    "byte_cap": 2181,
+    "next": "One actual cold restart across the same native scope and byte cap, separately meter write and read of persistent old schema model, compressed ordinary alternative, proven accepted old and fresh. Test whether real restoration erases the resident savings; don't move cap or endpoint in response, and don't repeat when no differentiating evidence."
+  },
+  "native_durable_restore_cost_boundary": {
+    "freeze": "c3e8aba32e7dd70ea725665f7296ac8a4562f063",
+    "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md",
+    "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+    "raw_sha256": "9c0c12bb6f04f74c22d5426bddd65782f49910aafd909c828221c9a46b61fdc1",
+    "cap": 2181,
+    "child_processes_each": 40,
+    "zlib_roundtrip": 430,
+    "old_reread": 446,
+    "probe_dual_success": 0,
+    "ordinary_direct_best": 2143,
+    "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet."
+  },
+  "native_coordinate_relation_grounding": {
+    "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+    "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+    "status": "reviewed-native-rotated-coordinate-capability-ordinary-equivalent",
+    "raw_sha256": "acd4bdb05c5ec9aea6fbb95d11fcd3ddfc5cd8b55acc0e798026bab454ce1928",
+    "scope_count": 4,
+    "old_per_scope": 4,
+    "point_new_per_scope": 12,
+    "point_stale_wrong_per_scope": 8,
+    "cap": 4,
+    "next": "Preflight legitimate independent GDAL georeference precedence (worldfile/PAM) for single-witness alias and native held error under the same profile inference; freeze guard and ordinary source-aware comparator. If no strong contrast, retire this local question and change task family."
+  },
+  "native_coordinate_profile_alias": {
+    "freeze": "2f13ac52d4f14d93c076e56457be3814c359fe23",
+    "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md",
+    "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
+    "raw_sha256": "31591152ec084752ba6a3146a39e926e71b4478cfdd8dd00b7a23fed2cf2aea5",
+    "cap": 5,
+    "matched_first": 2,
+    "changed_wrong_single_per_scope": 9,
+    "guarded_refused_per_scope": 12,
+    "direct_exact_per_scope": 12,
+    "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line."
+  },
+  "native_typed_fork_composition": {
+    "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
+    "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
+    "status": "reviewed-typed-local-fusion-natively-executed-ordinary-parity",
+    "raw_sha256": "472034d3a793246221262410a96ecf317fb46124c7cec8da0cf52377b8d0208f",
+    "common_calls": 3,
+    "scope_current_exact_per_world": 4,
+    "gray_old_per_world": 20,
+    "unsafe_unauthorized_per_world": 12,
+    "untype_422_errors": 4,
+    "next": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE: newly authorized port actually changes component identity, common orientation survives. Preflight neutral candidate making two different native mappings aliased; frozen equal information and real physical byte limits compare useful discriminating query from old typed representation, ordinary same-information exact and first-match; preserve old and measure wrong and refuse and actual receipts. Close if not truly substantive."
+  },
+  "native_distinguishing_semantic_update": {
+    "freeze": "88de75a15a0e1f1646f002d431a9a579f90845fe",
+    "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md",
+    "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
+    "raw_sha256": "ae2e440c8b8c369aaa4bf0922d8a2b8e5ce673182778b56ce6de31a152d01382",
+    "cap": 408,
+    "common": 288,
+    "new_cost_active": [
+      120,
+      84
+    ],
+    "new_exact": 4,
+    "wrong_stale_drift": 4,
+    "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet."
+  },
+  "native_representation_extreme_direction": {
+    "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+    "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+    "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
+    "raw_sha256": "1a42fbf63e14c9b998049d7236422fcff0424df3d9c6e021ea0d7fdb03bcf9d7",
+    "old_valid_exact": 97,
+    "new_valid_exact": 46,
+    "new_ablation_wrong": 15,
+    "invalid_refused": 5,
+    "next": "NATIVE-EXACT-RAY-RETENTION: preflight projective quotient preserving oriented direction and sign while dropping positive scale; try bounded serialized state under scale duplicates and mixed extreme inflation, compare ordinary Fraction/rational canonicalization and packed original exact baselines, with genuine outside engineering ratio and frozen loss check. Do not assume benefit; pivot if no distinction."
+  },
+  "native_exact_ray_retention": {
+    "freeze": "659b03309eb05f4930f4eb1b75cbef644a609b2b",
+    "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md",
+    "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
+    "raw_sha256": "6563376503cf7f5b9c23bf46da5a6de28f7c08e865a396f97329beabe8551c5f",
+    "old_cap": 192,
+    "separate_children": 36,
+    "ray_n": [
+      24,
+      20,
+      12
+    ],
+    "ordinary_zlib_n": [
+      21,
+      23,
+      19
+    ],
+    "mixed_lossy_wrong": 4,
+    "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test."
+  },
+  "native_gettext_plural_transfer": {
+    "freeze": "d8419bfaa26c6777448f614554b07be6673b2798",
+    "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md",
+    "status": "reviewed-real-catalog-legal-menu-identifiability-null",
+    "raw_sha256": "bb5f1dee2b68bcadee6df8cec071d30e56be74b9bd02b5366cf5c5d7b1ecc5f1",
+    "prior_calls": 1200,
+    "old_check_per_scope": 60,
+    "cap": 24,
+    "expanded_spend": 3,
+    "expanded_refused_per_scope": 58,
+    "unavailable_distinguishing_count": 5,
+    "next": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE: distinguish exact model separability with a legal menu from mere unspent budget and from true hypothesis-class sufficiency, on disjoint actual sources. Certified incomplete scope may need new native metadata or targeted query authorization, not relabel/refit old held. Strong ordinary cover/partition and direct header roles. Only proceed with a definite fresh prospective comparison."
+  },
+  "native_plural_identifiability_certificate": {
+    "freeze": "30d25e62cbeb018ddd742deec008d06ae96a4aaf",
+    "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md",
+    "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
+    "raw_sha256": "0637bc3e806848ed490741b79b34e15249ac0708e9eb413173ab9955766adbdb",
+    "preflight_groups": 15,
+    "candidates": 38,
+    "wrong_unique": 4,
+    "perfect_held_wrong_full": 3,
+    "full_domain_evaluator_calls": 50000,
+    "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events."
+  },
+  "native_calendar_ordinal_composition": {
+    "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
+    "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
+    "status": "reviewed-native-typed-ordinal-full-cycle-ordinary-parity",
+    "raw_sha256": "cb4cb74f7785b8e5da981c1186d5e39663435103f158ec8bc669c17bcafd6214",
+    "learn_calls": 3,
+    "inner_exact": 19200,
+    "boundary_exact": 7,
+    "early_rank_wrong": 13385,
+    "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar."
+  },
+  "native_recurrence_phase_proof": {
+    "freeze": "88be0a57e7316eead863a6b59c9557b59170929f",
+    "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+    "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+    "raw_sha256": "ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17",
+    "audit_sha256": "0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873",
+    "failed_freeze": "a4599c3ad72c2370a739bafcd93d98f469bf1c0d",
+    "correct_month_scope_checks": 124830,
+    "view_exact": 8,
+    "wrong_wrapped": 25052,
+    "wrong_stale": 31802,
+    "new_exact": 3,
+    "comparison_new_exact": 3,
+    "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast."
+  },
+  "native_partial_domain_composition": {
+    "run": "DOMAIN-P01",
+    "freeze": "a0334caad169264746f0d054758d331839a9f811",
+    "raw_sha256": "07f67934288b4e8c7b3d4a7adfd35f5d6cd70ac27793434823d1b437ba4ed230",
+    "audit_sha256": "dba652bfb988f02e046ce06e278a474030abd5af95c27c5fb5b11142745c770a",
+    "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+    "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+    "cap_per_path": 160,
+    "new_reinvest": 2,
+    "new_ordinary": 2,
+    "old_retained": 4,
+    "erasure_wrong": 5,
+    "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot."
+  },
+  "native_reachability_witness": {
+    "run": "DOMAIN-P02",
+    "freeze": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+    "raw_sha256": "a2308aff56d60dff2e02fc7ac311a0121c68718951833525fcc0ce1916cd4fad",
+    "audit_sha256": "5e8098a716e3988797265ba75eacacd4170c5f43aafa2177564d44685110d36f",
+    "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+    "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+    "path_cap": 64,
+    "prior_common": 256,
+    "base_exact": 3,
+    "scaled_exact": 2,
+    "ordinary_scaled_exact": 2,
+    "always_scaled_exact": 1,
+    "no_reinvest_scaled_exact": 0,
+    "open_edge_wrong": 4,
+    "open_edge_unauthorized": 20,
+    "next": "NATIVE-BUILD-DEPENDENCY-COMPOSITION: preflight only, actual managed pkgconf 1.8.1 and cc confirmed. Seek at least three staged distinct real build/metadata contracts: public/shared closure vs hidden static transitive relationship, same-snapshot changed prefix/version, and a compiled non-network C task outside the training modules. Use native pkgconf as strong ordinary and link+execute as independent terminal authority. No extra install or synthetic attempt if native inputs are insufficient; reject if merely a renamed guard or no meaningful later autonomous choice."
+  },
+  "native_build_dependency_composition": {
+    "run": "BUILD-P01",
+    "status": "reviewed-native-static-closure-ordinary-parity",
+    "freeze": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+    "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+    "raw_sha256": "fa10e126410fccac75a0c8de5d8183ca82e820840809fe660596dbb5afc30922",
+    "audit_sha256": "7b8c4884f14cfa2bc97ea9b13ac1f470c3384d745696531d615b09c0cc3981c7",
+    "valid_exec": 6,
+    "ordinary_exec": 6,
+    "unauthorized_exact_stale": 3,
+    "first_seen_failed": 2,
+    "next": "NATIVE-SCOPED-BUILD-ATTESTATION: preflight a differentiated inventory of legitimate reusable archive/export proofs, actual late build diagnostics with largest-useful ambiguity, and held downstream compilation under common capped receipt interface. Ordinary dependency/version-aware incremental resolver must have same access and strongest native tool; focus authorized exact-build adoption, not fabricating unavailable libraries or pretending matched total cost. Pivot if same source contract offers direct cheap exact answer or no new coverage is possible."
+  },
+  "native_scoped_build_attestation": {
+    "run": "BUILD-P02",
+    "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+    "freeze": "8f9cdcf2b6e48957900e4791b399067000c35978",
+    "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+    "raw_sha256": "7b7e44f8316e27240114d4c5bad7d6815d01f77f4b9049f55d382dc6e92cdff9",
+    "audit_sha256": "9057dbaa76ab9aa06cbbd7a0464e46d65ab9e09786734c506bdcf03801b6a9f8",
+    "cap": 80,
+    "ordinary_valid_bytes": [
+      57,
+      75
+    ],
+    "scoped_valid_bytes": [
+      78,
+      78
+    ],
+    "ordinary_exact": 6,
+    "scoped_exact": 6,
+    "full_review_exact": 0,
+    "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5."
+  },
+  "cl_evidence_frontier": {
+    "run": "CL-EVIDENCE-FRONTIER-AUDIT",
+    "freeze": "4d5e8c03afbf34cecdf83b270218763e66405d7f",
+    "report": "cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md",
+    "raw_sha256": "fe6be110a64ddd9d54abbf49ed66ae58a012115acf79cec53310477e3c0669cf",
+    "status": "retrospective-recount-complete-no-new-experiment",
+    "reproduced_auditors": 4,
+    "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope."
+  },
+  "cl_independent_acquisition_topology": {
+    "run": "TZ-TOPO-P0",
+    "freeze": "1e3760b7a3feef4a1204e160cb5b0a12ad30b675",
+    "status": "native-development-gate-read-no-policy-comparison",
+    "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md",
+    "raw_sha256": "4def1ae98e542338d8218f753929da3404c300913dda60e15cb7a55af8d27548",
+    "audit_sha256": "afcc77ae175e477fac8fc6554b7c98ebf2aecf82416c23bf4fd73bd906492bef",
+    "dev_zones": 89,
+    "unopened_names": 223,
+    "z_years": 712,
+    "endpoint_alias_scopes": 258,
+    "policy_run": false,
+    "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot."
+  },
+  "tz_coupled_interval_routing": {
+    "run": "TZ-ROUTE-P0",
+    "freeze": "bb43a78b5d51fec5826f0c3bdfa102dc0056e397",
+    "status": "native-conditional-route-receipts-verified-no-held-comparison",
+    "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md",
+    "raw_sha256": "720b29ab9f0213e2a4a4d1fc157bf77292d234de4883035326e4d38ab7b421e2",
+    "audit_sha256": "a3bee446681071699d25d1a9699ea93e4e28db09932ef8ae457e664f356be648",
+    "cases": 16,
+    "bulk_better": 7,
+    "components_better": 9,
+    "request_overhead_sensitivity_gain": 8,
+    "remaining_unopened": 222,
+    "next": "TZ-COUPLED-HELD-ACQUISITION: register admissible fixed/auditable prices and new deterministic cohort from untouched names, excluding Chicago and all development. Test independently restarted verified A callable, UTC-component nomination, real B receipt use, complete held UTC overlap and refusal/false admission with equal-information ordinary exact/active search. Allow the same typed packet and direct/batched native sources; no free clairvoyant access to quote sizes. Include actual gap and empty, incomplete/version, disconnected cases. If all reasonable policies equivalent report exact ordinary mechanism, not advantage."
+  },
+  "tz_coupled_held_acquisition": {
+    "run": "TZ-HELD-P1",
+    "freeze": "ea4747e0ce8b0baa90c5a1930537e231e9695d0b",
+    "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+    "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md",
+    "raw_sha256": "40d7e52679324691f7fff74cb066b83a04e15ee3fdf35649d3717b6f17827871",
+    "audit_sha256": "63f6b00417505120e46ec28287d102126bf29c4bb7aea75a5c3463f842db5dd2",
+    "cases": 24,
+    "candidate_exact": 16,
+    "ordinary_exact": 16,
+    "bulk_exact": 16,
+    "charge_cap": 245,
+    "strict_cap_denial": 0,
+    "saved_vs_bulk_bytes": 103,
+    "unsafe_wrong": 4,
+    "unsafe_unauthorized": 8,
+    "next": "CL-DATA-NOMINATED-GOAL: choose next independent public native relational/measured corpus, not a repeated TZ quota. Use development-only mechanism calibrations to show that observations can generate a genuinely different executable target and an enforced common scarce option. Do not claim benefit from preset output groups or tighten a revealed budget. Preserve equal best exact/compressed ordinary route. Advance only if independently meaningful callable conditions and prospective fixed stop exist."
+  },
+  "cl_data_nominated_goal": {
+    "run": "UCD-GOAL-P0",
+    "freeze": "f2a593dee84aa723e3626f014c7969a3a34450b8",
+    "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+    "report": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md",
+    "raw_sha256": "a9fb9d1e3530e6936c2228f5d73b4f1c539873e279129790a767e906fff41404",
+    "audit_sha256": "e570f3cb00f0b0536fd8b9b0ae669de21c07c649a2845e3489807660ff94c065",
+    "rows": 259,
+    "nomination": 194,
+    "composition": 172,
+    "reorder": 22,
+    "official_groups": 18877,
+    "next": "UCD-ONLINE-IRREVERSIBLE-PREFIX: prospective proof/measurement of stateful normalization with actual prefix emission before late chunks. Use disjoint official equivalence groups, compile boundary carry using authorized observations, allow ordinary native ICU incremental/streaming. Freeze observable output fidelity, latency/retention and hard carry caps independently. Unknown/overflow refuses; late composition/reorder and normal healthy cases separately. Measure executed old/new capability and costs; no rerun for advantage and no file or role alteration just to help candidate."
+  },
+  "ucd_online_irreversible_prefix": {
+    "run": "UCD-ONLINE-P1",
+    "freeze": "fc1b2136519359fdf1a9a4fe3f502b4d34438c02",
+    "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+    "report": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md",
+    "raw_sha256": "163cfe8c022a5c8bd3df5d1fd122263917c2606d39c32aec6e315611db94bfeb",
+    "audit_sha256": "89ca1c483100f1fd5c446950009b4ae0c25fd15ea67185856b48edb6886a4c96",
+    "cap": 48,
+    "certified_properties": 895,
+    "new_exact": 25,
+    "ordinary_exact": 25,
+    "unsafe_wrong": 26,
+    "next": "UCD-STREAM-MATCH-COMPOSITION: test the already certified output release capability on a downstream exact streaming-event contract with independently fixed normalized-position semantics and genuinely restarted earlier state. Preserve ordinary ICU incremental plus exact matcher, raw/normalized mismatch, absent late mark and unsupported carry negatives. At most one bounded path before pivot."
+  },
+  "core_next_architecture": {
+    "status": "runnable-vertical-slice-reviewed-engineering-only",
+    "document": "architecture/CORE-NEXT/ARCHITECTURE.md",
+    "source_core": "20a41b186436624f15dd3efcd7ca1306b70567e3",
+    "user_basis": "2026-12-01 explicit request to redesign from the underlying architecture",
+    "theory_change": false,
+    "comparative_experiment": false,
+    "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+    "vertical": {
+      "run": "CN-V0",
+      "freeze": "a03fa880c900adb40f8d83be4437eaa11d1cad85",
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "report": "architecture/CORE-NEXT/vertical/REPORT.md",
+      "raw_sha256": "a0c6624b2ebc581d7649d9e7bbc65b831673bc15b25dfe1296f723aa941b8679",
+      "audit_sha256": "234c2c73cbc5c269e9f4f780ad468767bbbe7a46f3dc1370890b978e018379bd"
+    },
+    "prototype_executed": true
+  }
+}

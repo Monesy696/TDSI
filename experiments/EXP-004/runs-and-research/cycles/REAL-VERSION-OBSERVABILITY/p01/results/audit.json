@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "exact": {
+      "bootstrap_bytes": 825,
+      "old_points": 30,
+      "paid": 9,
+      "pass": 4,
+      "probe_scores": 35,
+      "receipt_bytes": 236,
+      "refuse": 1,
+      "utc_points": 32,
+      "wall_points": 52
+    },
+    "independent": {
+      "bootstrap_bytes": 825,
+      "old_points": 30,
+      "paid": 9,
+      "probe_scores": 105,
+      "receipt_bytes": 236,
+      "refuse": 5,
+      "utc_points": 0,
+      "wall_points": 0
+    },
+    "shift": {
+      "bootstrap_bytes": 825,
+      "old_points": 30,
+      "paid": 9,
+      "pass": 4,
+      "probe_scores": 35,
+      "receipt_bytes": 236,
+      "refuse": 1,
+      "utc_points": 32,
+      "wall_points": 52
+    }
+  },
+  "rows": 15
+}

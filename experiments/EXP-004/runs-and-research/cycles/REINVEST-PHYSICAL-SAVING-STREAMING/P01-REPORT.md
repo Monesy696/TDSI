@@ -1,0 +1,20 @@
+# STREAM-P01 | Real reinvestment bought evidence; neither opaque learner qualified
+2026-12-01 UTC, Dot cloud Linux x86_64; native CPython 3.12.14 and independently implemented score on 3.13.5. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93; public preregistration e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9. Limited development E2. [Registration](p01/REGISTRATION.md) · [Raw](p01/results/primary.json.xz.b64) · [Audit](p01/results/audit.json).
+
+All strategies start with the identical frozen strict CSV graph, each rechecking it on the real provider under a cumulative nonreplenishing 728-call cap. The phase change exposes a separate native streaming decoder. Both acquisition learners see only legal quotes from its broker and finite counterexample words. Independent scoring changes both the bytes and chunk boundaries and gets no say in acquisition. Old callable was preserved in all arms: exact 2,187/2,187 with zero wrong/no refusal. Below, new-family results are exact/wrong/refused.
+
+| Policy | Actual old + new calls | Remaining | New results | New learned contracts |
+|---|---:|---:|---:|---:|
+| Full then try to buy | 728 + 0 | 0 | 0/0/243 | 0 |
+| W only save | 90 + 0 | 638 | 0/0/243 | 0 |
+| W and suffix reinvest | 90 + 200 | 438 | 0/0/243 | 0 |
+| W and ordinary prefix reinvest | 90 + 198 | 440 | 0/0/243 | 0 |
+| W and supplied standards solution | 90 + 0 | 638 | 243/0/0 | 0 learned; 1 supplied |
+
+The W path made real funds available: the full path was denied on its first new request, only-save deliberately blocked it, and suffix/prefix actually bought 100/99 native paired receipts. **No growth from reinvestment:** both learners stopped on their inherited internal length-5 membership bound (derived-horizon), with hundreds of physical credits left. Five-symbol task overlap with paid dev observations is 3/5 for suffix/prefix respectively; exclude those and all 240/238 remaining also refuse. Both unknown-input guards pass in all arms. These zero gains and all raw receipts remain in the record. A trusted standards-aware comparator solves the deliberately small known contract with no new native acquisitions; it is authored prior information, not a learned result.
+
+Costs: primary and replay each 1,486 development invocations summed across arms, counting new calls alongside old (total of all development: 728+90+290+288+90=1,486), and 5,832 independent terminal calls. Independent audit redo uses the same 1,486 development calls plus 5,103 terminal calls because it uses two feed chunks rather than five. Generated-label traffic (suffix 4,752 bytes; prefix 4,946; only save 3,515; full 3,523) is counted separately. Runtime binary digest rereads 30,894,944 bytes per primary/repeat; PROOF-P01's 53,096 source bytes and manual reasoning reused, not re-fetched. Whole-process timings (real/user/sys s) .34/.08/.10, .29/.09/.04, .05/.04/.01. Native-call units do not imply total CPU, money or overhead equivalence.
+
+Raw 246,135 bytes, SHA256 1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1; detached repeat byte-identical; audit SHA256 ca0314e13e5cba31d8c5d1d1f5d51e0682122d52be677fa7387c0b1b4de85da1. Reproduce at the exact Git freeze from this directory with LC_ALL=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 timeout 30s python p01/trial.py > /tmp/stream.json; then /usr/bin/python3 p01/audit.py /tmp/stream.json. Exact replay requires the registered CPython runtime digest.
+
+**Next discriminating check:** Correct *one* documented bottleneck, not the scoring endpoint: make the non-budget membership horizon configurable for both learners and expand it to a bound derived from the finite observation-table construction, while holding the complete old test, 728-call cap, recipes, and native training alphabet constant. Preserve current results and do not count this change as supplied answers. Use a fresh sealed length-6 cohort with different bytes/chunks, plus exact old common outcome and a matched old-cap replay. If the isolated alteration still fails or just matches known algorithms, retain the result and close this local line.

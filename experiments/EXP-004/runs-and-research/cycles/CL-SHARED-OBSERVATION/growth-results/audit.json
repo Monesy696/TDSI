@@ -1,0 +1,704 @@
+{
+  "arms": {
+    "candidate": {
+      "epochs": [
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 1,
+          "holdout_disagreements": {},
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {},
+          "publication": 24,
+          "qualified": [],
+          "refused": 0,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p0": 5,
+            "p1": 6,
+            "p2": 7
+          },
+          "calls_terminal": 176,
+          "calls_train": 24,
+          "correct": 48,
+          "denials": [],
+          "epoch": 2,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9
+          },
+          "old_correct": 72,
+          "paid_teaching": 3,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "refused": 0,
+          "retained": [],
+          "spend": 6,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p3": 9,
+            "p4": 10,
+            "p5": 11
+          },
+          "calls_terminal": 272,
+          "calls_train": 20,
+          "correct": 96,
+          "denials": [],
+          "epoch": 3,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9,
+            "p3": 9,
+            "p4": 4,
+            "p5": 6
+          },
+          "old_correct": 72,
+          "paid_teaching": 3,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ],
+            "p3": [
+              16,
+              0,
+              0
+            ],
+            "p4": [
+              16,
+              0,
+              0
+            ],
+            "p5": [
+              16,
+              0,
+              0
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "refused": 0,
+          "retained": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "spend": 6,
+          "stale_refused": 8,
+          "wrong": 0
+        }
+      ],
+      "records": 38,
+      "wire_bytes": 1143
+    },
+    "full": {
+      "epochs": [
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 1,
+          "holdout_disagreements": {},
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {},
+          "publication": 24,
+          "qualified": [],
+          "refused": 0,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p0": 5,
+            "p1": 6
+          },
+          "calls_terminal": 144,
+          "calls_train": 24,
+          "correct": 32,
+          "denials": [
+            [
+              "p2:1",
+              "epoch-cap"
+            ]
+          ],
+          "epoch": 2,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9
+          },
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              0,
+              0,
+              16
+            ]
+          },
+          "publication": 24,
+          "qualified": [
+            "p0",
+            "p1"
+          ],
+          "refused": 16,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p3": 8,
+            "p4": 9
+          },
+          "calls_terminal": 208,
+          "calls_train": 20,
+          "correct": 64,
+          "denials": [
+            [
+              "p5:0",
+              "total-cap"
+            ]
+          ],
+          "epoch": 3,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9,
+            "p3": 9,
+            "p4": 4,
+            "p5": 6
+          },
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              0,
+              0,
+              16
+            ],
+            "p3": [
+              16,
+              0,
+              0
+            ],
+            "p4": [
+              16,
+              0,
+              0
+            ],
+            "p5": [
+              0,
+              0,
+              16
+            ]
+          },
+          "publication": 24,
+          "qualified": [
+            "p0",
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "refused": 32,
+          "retained": [
+            "p0",
+            "p1"
+          ],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        }
+      ],
+      "records": 78,
+      "wire_bytes": 1620
+    },
+    "masked": {
+      "epochs": [
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 1,
+          "holdout_disagreements": {},
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {},
+          "publication": 24,
+          "qualified": [],
+          "refused": 0,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p0": 5,
+            "p1": 6,
+            "p2": 7
+          },
+          "calls_terminal": 176,
+          "calls_train": 24,
+          "correct": 48,
+          "denials": [],
+          "epoch": 2,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9
+          },
+          "old_correct": 72,
+          "paid_teaching": 3,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "refused": 0,
+          "retained": [],
+          "spend": 6,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p3": 9,
+            "p4": 10
+          },
+          "calls_terminal": 240,
+          "calls_train": 16,
+          "correct": 80,
+          "denials": [],
+          "epoch": 3,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9,
+            "p3": 9,
+            "p4": 4,
+            "p5": 6
+          },
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ],
+            "p3": [
+              16,
+              0,
+              0
+            ],
+            "p4": [
+              16,
+              0,
+              0
+            ],
+            "p5": [
+              0,
+              0,
+              16
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "refused": 16,
+          "retained": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "spend": 5,
+          "stale_refused": 8,
+          "wrong": 0
+        }
+      ],
+      "records": 37,
+      "wire_bytes": 1075
+    },
+    "ordinary": {
+      "epochs": [
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 1,
+          "holdout_disagreements": {},
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {},
+          "publication": 24,
+          "qualified": [],
+          "refused": 0,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p0": 5,
+            "p1": 6,
+            "p2": 7
+          },
+          "calls_terminal": 176,
+          "calls_train": 24,
+          "correct": 48,
+          "denials": [],
+          "epoch": 2,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9
+          },
+          "old_correct": 72,
+          "paid_teaching": 3,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "refused": 0,
+          "retained": [],
+          "spend": 6,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {
+            "p3": 9,
+            "p4": 10,
+            "p5": 11
+          },
+          "calls_terminal": 272,
+          "calls_train": 20,
+          "correct": 96,
+          "denials": [],
+          "epoch": 3,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9,
+            "p3": 9,
+            "p4": 4,
+            "p5": 6
+          },
+          "old_correct": 72,
+          "paid_teaching": 3,
+          "profiles": {
+            "p0": [
+              16,
+              0,
+              0
+            ],
+            "p1": [
+              16,
+              0,
+              0
+            ],
+            "p2": [
+              16,
+              0,
+              0
+            ],
+            "p3": [
+              16,
+              0,
+              0
+            ],
+            "p4": [
+              16,
+              0,
+              0
+            ],
+            "p5": [
+              16,
+              0,
+              0
+            ]
+          },
+          "publication": 3,
+          "qualified": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "refused": 0,
+          "retained": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "spend": 6,
+          "stale_refused": 8,
+          "wrong": 0
+        }
+      ],
+      "records": 38,
+      "wire_bytes": 1143
+    },
+    "save": {
+      "epochs": [
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 1,
+          "holdout_disagreements": {},
+          "old_correct": 72,
+          "paid_teaching": 2,
+          "profiles": {},
+          "publication": 24,
+          "qualified": [],
+          "refused": 0,
+          "retained": [],
+          "spend": 26,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 2,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9
+          },
+          "old_correct": 72,
+          "paid_teaching": 0,
+          "profiles": {
+            "p0": [
+              0,
+              0,
+              16
+            ],
+            "p1": [
+              0,
+              0,
+              16
+            ],
+            "p2": [
+              0,
+              0,
+              16
+            ]
+          },
+          "publication": 3,
+          "qualified": [],
+          "refused": 48,
+          "retained": [],
+          "spend": 3,
+          "stale_refused": 8,
+          "wrong": 0
+        },
+        {
+          "bought": {},
+          "calls_terminal": 80,
+          "calls_train": 0,
+          "correct": 0,
+          "denials": [],
+          "epoch": 3,
+          "holdout_disagreements": {
+            "p0": 10,
+            "p1": 7,
+            "p2": 9,
+            "p3": 9,
+            "p4": 4,
+            "p5": 6
+          },
+          "old_correct": 72,
+          "paid_teaching": 0,
+          "profiles": {
+            "p0": [
+              0,
+              0,
+              16
+            ],
+            "p1": [
+              0,
+              0,
+              16
+            ],
+            "p2": [
+              0,
+              0,
+              16
+            ],
+            "p3": [
+              0,
+              0,
+              16
+            ],
+            "p4": [
+              0,
+              0,
+              16
+            ],
+            "p5": [
+              0,
+              0,
+              16
+            ]
+          },
+          "publication": 3,
+          "qualified": [],
+          "refused": 96,
+          "retained": [],
+          "spend": 3,
+          "stale_refused": 8,
+          "wrong": 0
+        }
+      ],
+      "records": 32,
+      "wire_bytes": 737
+    }
+  },
+  "wrong_version_refused": 176
+}

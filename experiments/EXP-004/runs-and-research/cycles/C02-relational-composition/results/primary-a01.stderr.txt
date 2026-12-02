@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-c02/repo/experiments/EXP-004/runs-and-research/cycles/C02-relational-composition/controller.py", line 173, in <module>
+    print(json.dumps(data,sort_keys=True,separators=(",", ":")))
+BrokenPipeError: [Errno 32] Broken pipe

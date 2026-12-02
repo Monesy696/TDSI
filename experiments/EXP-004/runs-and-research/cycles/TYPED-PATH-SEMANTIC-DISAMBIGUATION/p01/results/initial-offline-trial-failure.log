@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/trial.py", line 112, in <module>
+    print(e(experiment(iso,src,folder,prior)).decode())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/trial.py", line 86, in experiment
+    tmp.write_bytes(e(old));iso.child(dict(phase='extend',arm=a,menu=MENU),fit,tmp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/W00/gate/run.py", line 90, in child
+    reply = handle(json.loads(line))
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/trial.py", line 82, in fit
+    if id not in teach:teach[id]=ask('httpclient',[1,1],z,id)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/trial.py", line 70, in ask
+    return native(src,folder,target,adds,bans,raw,id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-maven/repo/experiments/EXP-004/runs-and-research/cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/p01/trial.py", line 43, in native
+    assert rc==0,str(log)
+           ^^^^^
+AssertionError: /tmp/tdsi-maven/native/train01/maven.log
+wall=1.771 user=3.815 sys=0.483

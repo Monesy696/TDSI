@@ -1,0 +1,16 @@
+# SCHEMA-P01: old verified predicate supplies a separating observation for a new composition
+Executed 2026-11-30 UTC on Dot Linux cloud worktree; source [official test suite](https://github.com/json-schema-org/JSON-Schema-Test-Suite/tree/e2a68a15cd490750fd6b95e604e4054d7d978d1f), freeze 8a2ce230364a0752147ce76fa1ee1959164d5a92, main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93. Both reference behaviors run in one locally installed jsonschema implementation, version 4.26.0; the independent assessor uses published test labels, also verifying those labels via the declared validator. These are not independent software implementations or E5. Scope is known finite family of local harmless schema compositions.
+
+Six actual teaching queries to standalone references produce two persisted primitive mappings (A = array, I = integer) at 298 measured serialized B. They pass eight disjoint standalone checks before any new probe, and the exact same snapshot goes to both masked endpoints and all policy arms. Fixed bank: either use the resolved result only, or also require the sibling assertion. With minimum 10, the active learner calls its own primitive to select -7 from the allowed menu (integer passes, sibling fails); exact ordinary enumeration selects the same. The receipt is from a real local validator with hidden dialect and needs a matching authority epoch. The saved rule is then actually invoked on official array/maxItems cases it never received during learning, not on the numeric calibration suite. The researchers had source access: do not call this a researcher-blind benchmark.
+
+| Policy | Official correct / 6 | Wrong | Refused | Extra observations per endpoint |
+|---|---:|---:|---:|---|
+| Active / exact ordinary (masked) | 6 | 0 | 0 | 1 (65 B legacy, 66 B modern) |
+| Authoritative declaration available | 6 | 0 | 0 | 0 (separate metadata regime) |
+| Fixed nonseparator 10 | 0 | 0 | 6 | 1 (65 B each) |
+| Stale epoch | 0 | 0 | 6 | 1 (56 / 57 B) |
+| Unsafe always legacy | 5 | 1 | 0 | 1 (65 B each) |
+
+All eight old controls and predeclared unsupported-query refusals hold per endpoint and arm. Only one of the three paired fixture instances changes across dialects. This is 2 scoped endpoint contracts, each with 3 checks, not six independent abilities. Metadata can resolve the normative contract without a behavioral query; its provenance or wire cost not included. Exact ordinary ties the adaptive policy on the registered hypothesis-separation objective, not a minimum-byte optimization. Endpoint identity, type predicates, shared operator bank and admissible scope were provided; no autonomous global validator or hypothesis discovery claim. Do not scale this narrow declared boundary merely to add passing cases.
+
+Use [preregistration](P01-REGISTRATION.md) and install versions pinned in trial.py; from p01 run `timeout 90s python trial.py PATH_TO_PINNED_SUITE >primary.json` then `timeout 90s python audit.py primary.json PATH_TO_PINNED_SUITE`, LC_ALL=C, PYTHONHASHSEED=0, wrapper 512 MiB AS. [Raw](p01/results/primary.json.xz.b64), [independent recalculation](p01/results/audit.json), [digests](p01/results/sha256.txt). Byte-identical detached replay 5,983 B, SHA-256 0d78ea90c7b2f7275695b11b482fb31a9f6201292cce7e91f3f21985ebd476c0. Primary/replay wall 1.252/1.177 s, audit 0.088 s. No whole-tree/network billing claim.

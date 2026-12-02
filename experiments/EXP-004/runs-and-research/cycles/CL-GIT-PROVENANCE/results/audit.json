@@ -1,0 +1,458 @@
+{
+  "graphs": [
+    {
+      "nodes": 267,
+      "sha": "d1d1ce7aa7118768ead1bf1a7bb1cba291d4663f63c33dec50ac1610f968c018"
+    },
+    {
+      "nodes": 280,
+      "sha": "1037a91e17e34292b4c128f481023bf02b1f5a4033b1a50fb9c22be35ac9598d"
+    },
+    {
+      "nodes": 312,
+      "sha": "86416dc55e6b63560647ee389e29e75ca26871a16b67489e7d6c2550d4b338df"
+    }
+  ],
+  "report": {
+    "candidate": {
+      "payload_bytes": 544541,
+      "phases": [
+        {
+          "cost": {
+            "calls": 127,
+            "edges": 269,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 127,
+            "n": 127,
+            "positive": 127,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": null,
+          "upper": {
+            "exact": 0,
+            "n": 0,
+            "positive": 0,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 1374,
+            "edges": 522,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": {
+            "contract": "upper/v1",
+            "depends": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+            "form": "left"
+          },
+          "upper": {
+            "exact": 560,
+            "n": 560,
+            "positive": 37,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 2750,
+            "edges": 1085,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": {
+            "contract": "upper/v1",
+            "depends": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+            "form": "left"
+          },
+          "upper": {
+            "exact": 1248,
+            "n": 1248,
+            "positive": 98,
+            "refuse": 0,
+            "wrong": 0
+          }
+        }
+      ],
+      "probes": [
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3dda2e2ab42610b9fbe394a7e19d00847fa72668"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "a202fa378448959319057a72a2d77aae8dba93e8"
+          ],
+          "value": false
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "de8cd1a963f4762277374c16800ddcf083facc29"
+          ],
+          "value": false
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "9686328195b4d21caaa4ae0c2131c747f6a182ec"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "24855659a970ec177b7ea5933ddc453218aba022"
+          ],
+          "value": false
+        }
+      ],
+      "snapshot_bytes": 1125,
+      "total_cost": {
+        "calls": 21495,
+        "edges": 21583,
+        "vm100": 0
+      }
+    },
+    "deprived": {
+      "payload_bytes": 515422,
+      "phases": [
+        {
+          "cost": {
+            "calls": 127,
+            "edges": 269,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 127,
+            "n": 127,
+            "positive": 127,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": null,
+          "upper": {
+            "exact": 0,
+            "n": 0,
+            "positive": 0,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 254,
+            "edges": 522,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": null,
+          "upper": {
+            "exact": 0,
+            "n": 560,
+            "positive": 37,
+            "refuse": 560,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 254,
+            "edges": 522,
+            "vm100": 0
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": null,
+          "upper": {
+            "exact": 0,
+            "n": 1248,
+            "positive": 98,
+            "refuse": 1248,
+            "wrong": 0
+          }
+        }
+      ],
+      "probes": [
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3dda2e2ab42610b9fbe394a7e19d00847fa72668"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "a202fa378448959319057a72a2d77aae8dba93e8"
+          ],
+          "value": false
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec"
+          ],
+          "value": true
+        }
+      ],
+      "snapshot_bytes": 636,
+      "total_cost": {
+        "calls": 3995,
+        "edges": 20520,
+        "vm100": 0
+      }
+    },
+    "ordinary": {
+      "payload_bytes": 544529,
+      "phases": [
+        {
+          "cost": {
+            "calls": 127,
+            "edges": 0,
+            "vm100": 114
+          },
+          "lower": {
+            "exact": 127,
+            "n": 127,
+            "positive": 127,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": null,
+          "upper": {
+            "exact": 0,
+            "n": 0,
+            "positive": 0,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 1374,
+            "edges": 0,
+            "vm100": 176
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": {
+            "contract": "upper/v1",
+            "depends": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+            "form": "left"
+          },
+          "upper": {
+            "exact": 560,
+            "n": 560,
+            "positive": 37,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        {
+          "cost": {
+            "calls": 2750,
+            "edges": 0,
+            "vm100": 312
+          },
+          "lower": {
+            "exact": 254,
+            "n": 254,
+            "positive": 243,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "old": {
+            "contract": "lower/v1",
+            "form": "reach",
+            "origin": "c9d2e4508cf07be28ebf60dc89fbe03dd615d88f"
+          },
+          "up": {
+            "contract": "upper/v1",
+            "depends": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+            "form": "left"
+          },
+          "upper": {
+            "exact": 1248,
+            "n": 1248,
+            "positive": 98,
+            "refuse": 0,
+            "wrong": 0
+          }
+        }
+      ],
+      "probes": [
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3dda2e2ab42610b9fbe394a7e19d00847fa72668"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "a202fa378448959319057a72a2d77aae8dba93e8"
+          ],
+          "value": false
+        },
+        {
+          "epoch": 0,
+          "phase": "fit-old",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "3da22e306a2e1351b8b15ec63ef19a08ce7a8dec"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "de8cd1a963f4762277374c16800ddcf083facc29"
+          ],
+          "value": false
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "9686328195b4d21caaa4ae0c2131c747f6a182ec"
+          ],
+          "value": true
+        },
+        {
+          "epoch": 1,
+          "phase": "fit-up",
+          "q": [
+            "18c6ff4e9c542480091d0b857ee0f692ae598132",
+            "24855659a970ec177b7ea5933ddc453218aba022",
+            "24855659a970ec177b7ea5933ddc453218aba022"
+          ],
+          "value": false
+        }
+      ],
+      "snapshot_bytes": 1125,
+      "total_cost": {
+        "calls": 21495,
+        "edges": 0,
+        "vm100": 5343
+      }
+    }
+  },
+  "terminal_sha": "0d8804af92ac1428af439952883f22650050ff0bb8dc8f8ca5c8953c0f31301d"
+}

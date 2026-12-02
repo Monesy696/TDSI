@@ -1,0 +1,161 @@
+{
+  "totals": {
+    "nosource": {
+      "anchored_refused": 4,
+      "drift_refused": 4,
+      "fragmented_refused": 4,
+      "marker_reads": 36,
+      "native_valid": 16,
+      "no_marker_refused": 4,
+      "proxy": 3384
+    },
+    "ordinary": {
+      "anchored_valid": 4,
+      "drift_refused": 4,
+      "fragmented_valid": 4,
+      "marker_reads": 24,
+      "native_valid": 16,
+      "no_marker_refused": 4,
+      "proxy": 17413
+    },
+    "quotient": {
+      "anchored_valid": 4,
+      "drift_refused": 4,
+      "fragmented_refused": 4,
+      "marker_reads": 12,
+      "native_valid": 16,
+      "no_marker_refused": 4,
+      "proxy": 17363
+    }
+  },
+  "worlds": [
+    {
+      "metrics": {
+        "nosource": {
+          "anchored_refused": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 9,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 849
+        },
+        "ordinary": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_valid": 1,
+          "marker_reads": 6,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4319
+        },
+        "quotient": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 3,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4362
+        }
+      },
+      "seed": 14041
+    },
+    {
+      "metrics": {
+        "nosource": {
+          "anchored_refused": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 9,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 873
+        },
+        "ordinary": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_valid": 1,
+          "marker_reads": 6,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4406
+        },
+        "quotient": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 3,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4448
+        }
+      },
+      "seed": 14042
+    },
+    {
+      "metrics": {
+        "nosource": {
+          "anchored_refused": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 9,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 815
+        },
+        "ordinary": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_valid": 1,
+          "marker_reads": 6,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4298
+        },
+        "quotient": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 3,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4222
+        }
+      },
+      "seed": 14043
+    },
+    {
+      "metrics": {
+        "nosource": {
+          "anchored_refused": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 9,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 847
+        },
+        "ordinary": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_valid": 1,
+          "marker_reads": 6,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4390
+        },
+        "quotient": {
+          "anchored_valid": 1,
+          "drift_refused": 1,
+          "fragmented_refused": 1,
+          "marker_reads": 3,
+          "native_valid": 4,
+          "no_marker_refused": 1,
+          "proxy": 4331
+        }
+      },
+      "seed": 14044
+    }
+  ]
+}

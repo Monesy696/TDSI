@@ -1,0 +1,13 @@
+{
+  "full_source_equals_projected_oracle": true,
+  "host_sqlite": "3.53.1",
+  "integrity": "ok",
+  "reduced_bytes": 124783,
+  "reduced_sha": "3bb756f44266af9cd0dbc9d8d908f29eb84e67c75b022408bc7cb94052372187",
+  "source_bytes": 1007616,
+  "source_sha": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+  "sql_source_exact_counts": {
+    "artist": 233,
+    "playlist": 14
+  }
+}

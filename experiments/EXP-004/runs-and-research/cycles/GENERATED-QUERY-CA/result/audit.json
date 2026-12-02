@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "abstract": {
+      "buys": 3,
+      "free_label_rows": 85,
+      "inspected": 72,
+      "pass": 2,
+      "refuse": 3,
+      "scored_torus_cell_steps": 1568,
+      "scored_unseen_centers": 988
+    },
+    "fixed": {
+      "buys": 4,
+      "free_label_rows": 85,
+      "inspected": 12,
+      "refuse": 5,
+      "scored_torus_cell_steps": 0,
+      "scored_unseen_centers": 0
+    },
+    "none": {
+      "buys": 0,
+      "free_label_rows": 85,
+      "inspected": 0,
+      "refuse": 5,
+      "scored_torus_cell_steps": 0,
+      "scored_unseen_centers": 0
+    },
+    "ordinary": {
+      "buys": 3,
+      "free_label_rows": 85,
+      "inspected": 2048,
+      "pass": 2,
+      "refuse": 3,
+      "scored_torus_cell_steps": 1568,
+      "scored_unseen_centers": 988
+    }
+  },
+  "audited_rows": 20
+}

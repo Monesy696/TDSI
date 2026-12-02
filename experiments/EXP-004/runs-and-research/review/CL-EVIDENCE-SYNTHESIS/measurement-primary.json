@@ -1,0 +1,28 @@
+{
+  "eligibility": {
+    "cgroup": [
+      "0::/"
+    ],
+    "files": {
+      "cgroup.subtree_control": false,
+      "cpu.stat": false,
+      "memory.peak": false
+    },
+    "mounted": false
+  },
+  "group_accounting_verified": false,
+  "parent_reaped_cpu_delta_s": 0.004992,
+  "wall_s": 0.18209073800005626,
+  "worker": {
+    "helpers": [
+      {
+        "cpu_ns": 123864134,
+        "rss": 14976
+      },
+      {
+        "cpu_ns": 123999396,
+        "rss": 14976
+      }
+    ]
+  }
+}

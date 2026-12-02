@@ -1,0 +1,1145 @@
+{
+  "version": 1,
+  "hypotheses": [
+    {
+      "id": "C01-H-ORDER",
+      "mechanisms": [
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E1",
+      "status": "limited",
+      "source": [
+        "CONCEPT-MAP.md",
+        "W00/REPORT-002.md",
+        "../../EXP-003/M1-DEV-002-REVIEW.md"
+      ],
+      "construct": "在可见信息固定时区分命名、优先级和语义可用性",
+      "prediction": "同槽内联与命名前置逐题等输出及计量；后移使歧义对的得分互换而不改变总通过",
+      "alternatives": [
+        "普通首个一致候选与顺序效应",
+        "实际语义调用节约或扩张"
+      ],
+      "refuter": "同槽对照不同，或同观测发生未解释的不同提交",
+      "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
+      "history": [
+        {
+          "level": "E0",
+          "status": "not-tested",
+          "stage": "registration"
+        }
+      ],
+      "scope": "fixed synthetic comparison only",
+      "evidence": "cycles/C01-order-identifiability/results/audit.json"
+    },
+    {
+      "id": "C01-H-ID",
+      "mechanisms": [
+        "H6",
+        "Q2"
+      ],
+      "level": "E1",
+      "status": "limited",
+      "prediction": "相同观测的两个不同外部目标不能由确定性单提交同时通过；拒答提供覆盖-错误选择",
+      "alternatives": [
+        "上下文或新合法观测可破除歧义"
+      ],
+      "refuter": "同信息独立正确两题，先检查身份、反馈或随机流泄漏",
+      "registration": "cycles/C01-order-identifiability/REGISTRATION.md",
+      "history": [
+        {
+          "level": "E0",
+          "status": "not-tested",
+          "stage": "registration"
+        }
+      ],
+      "scope": "fixed synthetic comparison only",
+      "evidence": "cycles/C01-order-identifiability/results/audit.json"
+    },
+    {
+      "id": "C02-H-STRUCTURED-REUSE",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "prediction": "同源两条独立验收路径能作为合取程序的子表达式，并独立核对完整输出。",
+      "evidence": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "scope": "固定有限合同，3/4/臂；没有测得增量能力，有冷态普通解释，没有新持续节点/第三层。"
+    },
+    {
+      "id": "C02-H-EAGER-NET",
+      "mechanisms": [
+        "H6",
+        "Q1"
+      ],
+      "level": "E2",
+      "status": "not-supported",
+      "prediction": "同覆盖且按登记口径 indexed 至少低 10% 代理总账。",
+      "refuter": "在相同合法任务上代理成本未达到门槛或正确覆盖下降",
+      "evidence": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "observed": "indexed 5904 vs demand 5713；相同 3/4，+191 而非节省。非 E4。"
+    },
+    {
+      "id": "TRUST-OBSERVABILITY-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2"
+      ],
+      "level": "E0",
+      "status": "planned",
+      "source": [
+        "W02/TRUST-AND-OBSERVABILITY.md"
+      ],
+      "prediction": "键与反馈一一相同时缓存与租约行动等价。改变合法观测才可能打破沉默漂移下不可区分性；比较探测净值。"
+    },
+    {
+      "id": "C03-H-TRUST-PROBE",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "not-supported",
+      "registration": "cycles/C03-trust-probes/REGISTRATION.md",
+      "result": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+      "freeze": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
+      "prediction": "等查询机会且不增加错数下，条件决策价值分配降低综合目标至少 5%。",
+      "result_summary": "少错 13/648，但综合目标 +790（+11.38%）；匹配缓存/租约轨迹完全一致。未发现能力扩张。"
+    },
+    {
+      "id": "C04-H-TRANSFER-QUOTIENT",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C04-cross-code/REGISTRATION.md",
+      "result": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "prediction": "足够见证下两带源策略应形成可执行的合成；假说要求固定折叠同覆盖且总账至少低10%。",
+      "result_summary": "常态同 4/4，但折叠成本 +222 代理单位（本条件 3566 对 3344）。普通方法另有碎片 4/4，折叠 0/4。零见证 7 个不同预测并拒答。"
+    },
+    {
+      "id": "C05-H-INDUCTION",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C05-two-stage/REGISTRATION.md",
+      "result": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "freeze": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "prediction": "同时保留原始证据、隔离终评旧模型，检查恢复后的覆盖及成本。",
+      "result_summary": "retain/rebuild 同一 5/18，工作 26321 对 37031（低 28.92%）；普通 hybrid 11/18，跨结构超出固定旧表示。"
+    },
+    {
+      "id": "C06-H-EVIDENCE",
+      "mechanisms": [
+        "H4",
+        "H5",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "limited",
+      "registration": "cycles/C06-evidence-reach/REGISTRATION.md",
+      "result": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "freeze": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "prediction": "匹配探测许可与费用，联合规划在启动费条件中可买到有更高可验证性的数据；交叉回放隔离原因。",
+      "result_summary": "exact 12/18 vs greedy 6/18 at common acquisition quota; changes follow the stream, not retained-vs-rebuilt fitting. Ordinary method; additional proxies 275491."
+    },
+    {
+      "id": "C07-SOURCE-PHASE",
+      "mechanisms": [
+        "H3",
+        "H4",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "limited-competing-explanation-preferred",
+      "hypothesis": "Fitted source phase lowers eight-label MAE versus fixed zero phase in physical command/response data.",
+      "result": "9.036 vs 16.347 macro MAE; ordinary same-label local adjustment 6.529 and best in four conditions, no distinctive reuse gain.",
+      "reference": "cycles/C07-optical-anchor/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C08-WORST-HISTORY",
+      "mechanisms": [
+        "W02",
+        "H1",
+        "H4",
+        "Q1",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "negative-limited",
+      "hypothesis": "Worst historical cell risk identifies more future errors than same-information pooled score at fixed review budget.",
+      "result": "68.877% vs 68.267% macro unchecked error; ordinary recent 67.024%; equally poor automatic adequacy.",
+      "reference": "cycles/C08-gas-drift/CYCLE-REPORT.md"
+    },
+    {
+      "id": "GROW-PERSISTENT-01",
+      "level": "E0",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "H8",
+        "Q2",
+        "Q3"
+      ],
+      "status": "candidate-unrun",
+      "hypothesis": "An actual earlier executable capability enables active observations and contributes to independent later callable capacity in the same system under a frozen external contract.",
+      "competing": [
+        "fixed grammar plus cheap synthesis",
+        "same raw experience and persistent reinduction",
+        "simple memorization or expanded search"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md"
+    },
+    {
+      "id": "TRUST-FUNDED-EXPLORATION-01",
+      "level": "E0",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "status": "candidate-unrun",
+      "hypothesis": "Net savings from dependent execution can finance previously unaffordable lawful evidence and add a verified capability at the same total resources and an exploration floor.",
+      "competing": [
+        "ordinary version cache and exploration explain savings",
+        "increased evaluations but no new standalone ability",
+        "evidence equivalent regardless of route"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md"
+    },
+    {
+      "id": "C09-PERSISTENT-GRAPH-A01",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-growth-with-ordinary-explanation",
+      "result": "Same fixed external contract adds 61 after first checkpoint; ordinary continuous SCC precisely matches; neither trust financing nor independent goal formation yet tested.",
+      "reference": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C10-SCOPED-REINVEST",
+      "parent": "TRUST-FUNDED-EXPLORATION-01",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-simulator-support-ordinary-equivalent",
+      "result": "84 simulated checks avoided vs fresh, 72 additional observations acquired, 175 versus 64 valid; exact ordinary cache same.",
+      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C11-RESTORE-DIRECTED-DEPENDENCY",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-execution-ordinary-equivalent",
+      "result": "Persisted relation called from isolated process with no source rows and used in new routine; 44/384 equals ordinary list and once-rebuild.",
+      "reference": "cycles/C11-persistent-node/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C12-LOCAL-DAG-SUPPORT",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-retention-ordinary-exact",
+      "result": "Identical Boolean states/event but distinct new truth; real exact revision 204/204, selective safe refusal 14 and stale false positives 9. Ordinary affected-source matches and stores less. No growth claim.",
+      "reference": "cycles/C12-local-revision/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C13-USE-DIRECTED-COVERAGE",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-growth-weighted-final-negative-ordinary-equal",
+      "result": "New executable route 0→16→32/64; ordinary weighted equal; flat 36 and final in-profile 100 vs 96. Reversal shifts choices in one of two wiring families.",
+      "reference": "cycles/C13-use-directed-growth/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C14-LATENT-REACTIVATION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-reactivation-ordinary-equivalent",
+      "result": "Eight independently executed compositions after certified adapter release vs none with recall disabled. Equal strong index; periodic four by fixed deadline.",
+      "reference": "cycles/C14-latent-reactivation/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C15-LAU-ADMISSION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H6",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "cue-conditional-ordinary-equivalent",
+      "result": "With one slot, informative cue gives 6/8 vs 4/8 fixed; no info 4/8 and retain all 8/8; ordinary expected utility identical in outcome.",
+      "reference": "cycles/C15-capacity-admission/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C16-UNTARGETED-RELATION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H6",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-nomination-ordinary-equal",
+      "reference": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "result": "96/144 versus equal ordinary and 48/144 under no-fallback mapper removal; ambiguous global abstains, limited view can execute one surviving law."
+    },
+    {
+      "id": "C17-RECURSIVE-FIELD",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q1",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-recursive-application-ordinary-equal",
+      "reference": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "result": "Actual C16 node informs second law and 64/128 complete. Ordinary exact inline/rederive match; no-fallback loss, alias rejected."
+    },
+    {
+      "id": "C18-SCOPED-DEPENDENT-REVISION",
+      "parent": "GROW-PERSISTENT-01",
+      "mechanisms": [
+        "H1",
+        "H2",
+        "H4",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "bounded-semantic-retention-ordinary-equal",
+      "reference": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "result": "64 extra proof-retained calls vs conservative; both affected scopes fully repaired; ordinary equality matches."
+    },
+    {
+      "id": "C19-BUDGET-CONVERSION",
+      "parent": "TRUST-FUNDED-EXPLORATION-01",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6",
+        "Q2",
+        "Q3"
+      ],
+      "level": "E2",
+      "status": "sparse-growth-broad-null-ordinary-equal",
+      "reference": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "result": "Sparse validation 12 vs 32 and exact 24 vs 12; broad extra two observations no executable gain; ordinary equivalent."
+    },
+    {
+      "id": "C20-SCOPE-IDENTIFIABILITY",
+      "parent": "IMPERFECT-SCOPE-TRUST",
+      "mechanisms": [
+        "H1",
+        "H4",
+        "H6"
+      ],
+      "level": "E2",
+      "status": "matched-omission-counterexample",
+      "prediction": "相同合法证据可以掩盖遗漏；仅验证拒答安全但损失覆盖；命中后花费与全验证一样仍可能少覆盖。",
+      "evidence": "missed sampled：4 个旧调用错误、2/32 新组合错误；verified 0错，但 24/64 routine；caught sampled 56/64 vs fresh 64/64。",
+      "reference": "cycles/C20-imperfect-scope/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C21-ORIENTED-JOIN-INDUCTION",
+      "parent": "TYPED-RELATIONAL-TRANSFER",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H5",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "limited-executable-relation-ordinary-equal",
+      "prediction": "唯一消歧后学会链式/汇聚关系；别名或混合语义时拒答。",
+      "evidence": "稳定世界各32/32，负控各32拒答，无基底全拒答，普通双向连接等效。",
+      "reference": "cycles/C21-typed-relations/CYCLE-REPORT.md"
+    },
+    {
+      "id": "C22-PERSISTED-TYPED-COMPOSITION",
+      "parent": "RECURSIVE-TYPED-VIEW",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H5",
+        "Q2"
+      ],
+      "level": "E2",
+      "status": "actual-composition-with-ordinary-equivalence",
+      "reference": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "evidence": "two stable worlds 32/32 each; denied 0, joint relearn matches with 256 instead of 4 hypothesis evaluations; fused matches with four."
+    },
+    {
+      "id": "C23-QUESTION-MENU-IDENTIFIABILITY",
+      "parent": "COUNTEREXAMPLE-QUESTION-OBJECT",
+      "level": "E2",
+      "mechanisms": [
+        "H5",
+        "H6",
+        "Q3"
+      ],
+      "status": "equal-ordinary-active-learning-with-open-class-counterexample",
+      "reference": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "evidence": "可问分歧点时两类各30/30；不可问全部拒答；类外可两票同而终评22/30错；强普通一样。"
+    },
+    {
+      "id": "C24-CATALOG-INDUCTION",
+      "parent": "EXTERNAL-RELATIONAL-GATE",
+      "level": "E2",
+      "mechanisms": [
+        "H2",
+        "H4",
+        "H5",
+        "Q2"
+      ],
+      "status": "catalog-profile-partial-and-ordinary-equal",
+      "reference": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
+      "evidence": "播放列表 250/250 含 8 个正例；艺人 400 拒答（候选三条）；普通 SQL 完全相同。"
+    },
+    {
+      "id": "CL-DEV-001-P0",
+      "level": "E2",
+      "status": "fixed-scope-workflow-gate-passed",
+      "reference": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+      "mechanisms": [
+        "W00",
+        "W01"
+      ],
+      "prediction": "实际有限训练形成可执行能力；独立终评可识别错误；非法来源/版本/依赖拒绝；累计超限停机。",
+      "evidence": "8/8 positive, 4 actual wrong under failure injection, 3 rejected release variants and exact restored outputs, cap47 and no grade."
+    },
+    {
+      "id": "C25-CATALOG-DISAGREEMENT",
+      "parent": "EXTERNAL-DISAGREEMENT-TRANSFER",
+      "level": "E2",
+      "status": "real-active-ordinary-equal-with-misspecification",
+      "reference": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-REINVEST-SPARSE-A01",
+      "parent": "CL-DEV-001-CONTINUOUS",
+      "level": "E2",
+      "status": "actual-paid-growth-ordinary-equal-with-wide-and-incomplete-null",
+      "reference": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "evidence": "Sparse: source verification 6, purchased labels 34 vs 24 save-only, exact new capabilities 3 vs 2. All old 64/64. Ordinary same contracts, lower counted operations."
+    },
+    {
+      "id": "G01-GIT-SET-DIFF",
+      "status": "limited-E2",
+      "hypothesis": "Frozen learned lower ancestry supports learning tip-specific provenance on a true nested commit graph.",
+      "risk": "typed grammar and nested histories; no general innovation claim",
+      "evidence": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "ordinary": "recursive closure exact and equal"
+    },
+    {
+      "id": "Y01-ADAPTED-UNCERTAINTY",
+      "status": "limited-E2",
+      "hypothesis": "A known reachability operation supports sound learned mutual reachability under declared alternatives.",
+      "evidence": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "rival": "ordinary closure matches; not due to custom learner vs mathematical monotonicity",
+      "negative": "treating unknown as absent makes 284 actual holdout errors"
+    },
+    {
+      "id": "D01-USEFUL-OBSERVATION",
+      "hypothesis": "Under a fixed ledger an informative optional-edge observation can unlock a previously inadmissible useful action.",
+      "evidence": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "boundary": "known optional set and fixed objective; no effect in asyncio; ordinary exact VOI matches"
+    },
+    {
+      "id": "F01-SURVIVING-ALIASES",
+      "hypothesis": "Retain equal-support variable mappings, retract failed uniqueness by release and reuse qualified mappings for a new fork.",
+      "evidence": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "negative": "stale wall time 3 confident errors on 6 real duplicate examples",
+      "rival": "ordinary full reprofile matches"
+    },
+    {
+      "id": "I01-SAME-BYTES-NOT-SEMANTICS",
+      "hypothesis": "Unique keys and unchanged observed facts do not identify an external remap.",
+      "evidence": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "status": "limited-E2",
+      "negative": "structure replay misidentifies 2 or 4, simple active ties, no-witness remains ambiguous"
+    },
+    {
+      "id": "M01-ATOMIC-FUNGIBILITY",
+      "hypothesis": "Verification and actual evidence returns can debit one persisted upper bound without stale-stage reset or parallel overspend.",
+      "status": "supported-E1-finite-gate-only",
+      "evidence": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+      "negative": "No evidence here for actual net growth, producer efficiency, or a secure general service."
+    },
+    {
+      "id": "M02-EVIDENCE-TO-CAPABILITY",
+      "hypothesis": "Actual authorized verification savings can pay for binding evidence that yields extra executable capabilities through a persisted lower ratio object.",
+      "status": "supported-limited-E2-ordinary-ties",
+      "evidence": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "negative": "No extra lawful evidence yields no missing profiled ability. SQLite incremental matches. Authored menus and labels; no production efficiency or autonomous goal claim."
+    },
+    {
+      "id": "DELAY-UNIT-GAIN-REGRET",
+      "hypothesis": "Local gain-per-credit ranking can lose to matched ordinary finite-horizon information value even when both know the possible complementary receipt.",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
+      "status": "precheck-supported-E1",
+      "negative": "At q=3/4 candidate buys I; ordinary chooses A. Missing-complement and version change controls preserved. Candidate full LAU/reserve not tested."
+    },
+    {
+      "id": "D1-R1-RESERVE-AND-INDEX",
+      "hypothesis": "Bounded early purchase can convert slack into new contract under complementary availability, but may lose on regret.",
+      "status": "limited-E2-negative-relative-to-ordinary",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "negative": "ordinary 23 vs 22; no-index ties outcomes and uses much less space, with 531 more logical operations; no E3"
+    },
+    {
+      "id": "D2-MATCHED-SEMANTIC-TRANSFER",
+      "hypothesis": "Independent Git event family can realize same delayed policies as Gapminder under identical observation structure.",
+      "evidence": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "status": "supported-limited-development-only",
+      "negative": "Ordinary still 23 vs candidate 22; no inference about new arrival schedules, no causal dormant object."
+    },
+    {
+      "id": "L02-CAUSAL-PERSISTED-RECORD",
+      "hypothesis": "A previously durable gap record can actually drive witnessed new executable capability.",
+      "status": "supported-limited-E2-no-relative-advantage",
+      "evidence": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "negative": "Ordinary covering and raw rebuild close identical paid relations; materialized gaps cost more dispatch VM callbacks in this sample."
+    },
+    {
+      "id": "SRG01-ROLE-EVIDENCE",
+      "hypothesis": "A separately acquired relation-role witness can make a generic reusable representation answer independently specified ancestry contracts.",
+      "status": "supported-in-fixture-exact-ordinary-tied",
+      "evidence": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "negative": "Zero with withheld evidence; wrong labels give wrong sets; does not identify a relative advantage or general structural barrier."
+    },
+    {
+      "id": "SRG02-MIGRATING-DEPENDENT-CALL",
+      "hypothesis": "Verified scoped lower object can carry into a genuinely different executable relation when its role contract stays stable.",
+      "status": "supported-in-fixture-ordinary-tie",
+      "evidence": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "negative": "Rotation requires fresh evidence; revoked scope refuses; no trust-specific advantage, no reinvestment measured."
+    },
+    {
+      "id": "CSB1-COMPLEMENTARY-ROLES",
+      "hypothesis": "Immediate payoff misses complementary role observations that yield more exact externally meaningful behaviors.",
+      "status": "limited-supported-if-available",
+      "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "negative": "Calendar withheld leaves same capability outcomes but exact spends one extra observation."
+    },
+    {
+      "id": "CSB2-GAP-REPLAY-VS-ORDINARY",
+      "hypothesis": "Persisted partial role can route spend to a new complementary witness after reopen.",
+      "status": "supported-within-candidate-relative-advantage-null",
+      "evidence": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "negative": "Ordinary raw-ledger restart ties with fewer VM steps and bytes; withheld receipt favors fallback."
+    },
+    {
+      "id": "P04-FIXED-MENU-IDENTIFIABILITY",
+      "hypothesis": "An authorized label helps only if it separates terminal-distinct surviving programs (or reveals misspecification).",
+      "status": "supported-as-fixture-boundary",
+      "evidence": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "negative": "Two real tasks remained ambiguous even with an available label. Constructive controls only; no real capability."
+    },
+    {
+      "id": "GQCA-CONSTRUCTIVE-ACCESS",
+      "hypothesis": "A generated lawful physical probe can separate unknown local map bits when the fixed observation menu cannot. Quotient compression is valid only while the grouping is sufficient.",
+      "status": "supported-in-engineered-simulator-not-unique",
+      "evidence": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "negative": "Two-hole, forbidden class and geometry conflict controls all refuse; exact ordinary experiment-design ties."
+    },
+    {
+      "id": "GQCA-RISK-DISTANCE-ALIAS",
+      "hypothesis": "Same-distance groups are interchangeable after an upgrade",
+      "status": "falsified-in-alias-control-under-frozen-menu",
+      "evidence": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "negative": "Positive and negative worlds produce identical legal data but distinct terminal rules. Do not promote geometry."
+    },
+    {
+      "id": "GQCA-ACTIVE-SPLIT",
+      "hypothesis": "A legal witness from a second orbit can eliminate a representation alias that the fixed demo cannot distinguish.",
+      "status": "supported-in-bounded-new-authored-geometry-no-separate-method-advantage",
+      "evidence": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "negative": "When the split witness is outside lawful scope, both exact methods refuse."
+    },
+    {
+      "id": "TZ-SCOPED-COMMON-SHIFT",
+      "hypothesis": "Supplied coupled-edge model enables identified sparse transfer to unobserved inverse mappings.",
+      "status": "supported-conditionally-no-independent-advantages",
+      "evidence": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "negative": "Independence of second edge or blocked second spring query makes it unidentifiable."
+    },
+    {
+      "id": "TZ-SCOPED-ASYMMETRIC-FRAGMENT",
+      "hypothesis": "Version-bound semantic scope and a real replacement can support complete contract despite asymmetric drift.",
+      "status": "supported-by-development-not-unique",
+      "evidence": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "negative": "Refuse when evidence not complete; blind reuse produced four false promotions. Ordinary incremental materialization equals candidate."
+    },
+    {
+      "id": "GT-DAY-TYPE-TRANSFER",
+      "hypothesis": "An observed weekday/Sat/Sun active profile transfers to another unflagged day of that type.",
+      "status": "falsified-on-real-feed",
+      "negative": "Both weekend anchors were bounded to a single day and the regular weekday profile did not include Fridays; three active-set and 24 composed-cell failures.",
+      "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md"
+    },
+    {
+      "id": "GT-CALENDAR-COMPLETE-COVERAGE",
+      "hypothesis": "Authorize scoped prior call only after evaluating complete version-bound calendar clauses.",
+      "status": "supported-in-development-no-unique-advantage",
+      "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "negative": "Stale and missing cases refuse; blind reuse wrong three."
+    },
+    {
+      "id": "GT-REINVEST-NEW-TOPOLOGY",
+      "hypothesis": "Reusing a proven scoped service component under a request cap can buy a new required topology observation.",
+      "status": "supported-for-fixed-interface-no-unique-advantage",
+      "evidence": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "negative": "No proof of better bytes/runtime; ordinary cached join ties, missing/stale fail closed."
+    },
+    {
+      "id": "SCAN-TYPED-SLOT-TRANSFER",
+      "hypothesis": "Induced operators over known executable slots compose to a previously unobserved verb family.",
+      "status": "supported-in-official-scaffolded-benchmark-no-unique-advantage",
+      "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "negative": "Withheld novel primitive or no operator acquisition prevented execution of any official new example."
+    },
+    {
+      "id": "SCAN-DIRECTION-TRANSFER",
+      "hypothesis": "Direction-parameter role pooling conditioned on observed sibling consistency admits a new template.",
+      "status": "supported-conditionally-no-unique-advantage",
+      "evidence": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "negative": "Uncoupled and known asymmetric sibling both refuse all unsupplied templates. Hidden counterexample not ruled out."
+    },
+    {
+      "id": "ID-P01-CONDITIONAL-COMPOSITION",
+      "hypothesis": "A legal distinguishing context admits a new composition only relative to an adequate candidate contract family.",
+      "status": "supported-conditional-absolute-assurance-falsified",
+      "evidence": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "negative": "Same full receipts at two model-conflicting deployments give 128 wrong of 160 for both methods in out-of-family fault."
+    },
+    {
+      "id": "FMA-P01-BOUNDARY-CHALLENGE",
+      "hypothesis": "A verified local primitive supports constructing an active challenge of composition, without itself granting composition trust.",
+      "status": "conditionally-supported-ordinary-tie",
+      "evidence": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "negative": "Stale answers cannot confer new ability. First valid observation cannot justify universal composition; 10 wrong under sign-selective service."
+    },
+    {
+      "id": "BYTE-P01-EARLY-RESERVE",
+      "hypothesis": "A bounded fixed-price priority for expiring complementary evidence improves results in a new budget economy.",
+      "status": "no-growth-effect-in-this-economic-design",
+      "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
+      "negative": "Priority changed order not holdings. Fully matched ordinary exact dominates under tighter cap. Stale c not exposed."
+    },
+    {
+      "id": "BYTE-P02-BINDING-SLOT-NESTED-VALUE",
+      "hypothesis": "The reserve helps only when time-limited evidence unlocks enough verified downstream reuse to offset lost immediate contract.",
+      "status": "conditionally-supported-no-ordinary-advantage",
+      "evidence": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "negative": "25% prior goes below ordinary; below/above threshold vanish when excluding R; stale legal receipt grants neither A nor R."
+    },
+    {
+      "id": "NHC-P01-LATE-WITNESS-FANOUT",
+      "hypothesis": "Later verified carrier can attest multiple distinct newly compiled historical comparisons without granting unrestricted inference.",
+      "status": "supported-within-contract-no-ordinary-advantage",
+      "evidence": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "negative": "Unsafe latest condition 17 wrong; stale costs budget but can source zero authorizations for affected tasks."
+    },
+    {
+      "id": "CART-P01-ORTHOGONAL-SURVIVOR",
+      "hypothesis": "Surviving non-identifying relations can reduce fresh evidence required for actual recovering lost capability.",
+      "status": "supported-in-affine-family-no-ordinary-advantage",
+      "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "negative": "Repeated or stale receipt and stale relation under one-query cap do not authorize recovery; no storage compression claim."
+    },
+    {
+      "id": "CART-P02-EXTERNAL-ORTHOGONAL-SURVIVOR",
+      "hypothesis": "A projection of an old real task execution can reduce fresh evidence for scoped reconstruction without identifying it alone.",
+      "status": "supported-within-family-matched-ordinary-tie",
+      "evidence": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "negative": "720 mixed commands refused; larger retained state; no growth or general guarantee."
+    },
+    {
+      "id": "W10-FORK-P01-SCOPED-FUSION",
+      "hypothesis": "A time-local scoped composition can be formed from two isolated capabilities, and revoking one dependency leaves unrelated valid capability unchanged.",
+      "status": "supported-in-finite-protocol-matched-ordinary-tie",
+      "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "negative": "Persistent exact ordinary tied; local coordination 1492 additional envelope B; unchecked prior version wrong 10/20."
+    },
+    {
+      "id": "W10-FORK-P02-SUPPORT-REDUCTION",
+      "hypothesis": "A domain-typed cancellation can remove semantic support of a composed callable even though a syntactic parent dependency was withdrawn.",
+      "status": "supported-in-declared-linear-scope-ordinary-ties",
+      "evidence": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "negative": "Human-readable same-name conflation yields 10/20 wrong; fixed protocol, no advantage beyond exact algebra."
+    },
+    {
+      "id": "REL-P01-SCOPED-CANCELLATION-LEARNING",
+      "hypothesis": "Actual differential evidence can identify a safe support-reduction rule within an advertised operator family.",
+      "status": "supported-only-in-family-misspecification-failed",
+      "evidence": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "negative": "Hybrid equals all legal teaching inputs but 16 wrong; ordinary same outcome with 2 fewer bytes."
+    },
+    {
+      "id": "SCHEMA-P01-PRIOR-TO-INFORMATIVE-LOCAL-PROBE",
+      "hypothesis": "A learned standalone predicate can nominate a useful probe of a bounded new composition and support scoped semantic transfer.",
+      "status": "supported-under-declared-two-mode-bank-no-ordinary-advantage",
+      "evidence": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "negative": "Fixed/expired refuse; unsafe old version wrong on one known official paired fixture. Real metadata avoids query."
+    },
+    {
+      "id": "ZIP-P01-RANGE-STATE-REINVEST",
+      "hypothesis": "A validated acquired index can trade retained state for real new in-budget source acquisitions rather than just a reported saving.",
+      "status": "supported-for-archive-resource-acquisition-ordinary-tie",
+      "evidence": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "negative": "No representation novelty; normal optimized ZipFile ties, no-reinvest/cold/stale refuse."
+    },
+    {
+      "id": "VOCAB-P01-REINVESTED-SOURCE-PROFILE",
+      "hypothesis": "Previously acquired external evidence can enable an executable validation representation not available in the old snapshot.",
+      "status": "supported-as-declared-activation-no-ordinary-advantage",
+      "evidence": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "negative": "Wrong identity and no data refuse. Blanket/default fixture diagnostic two wrong. No autonomous grammar discovery."
+    },
+    {
+      "id": "PATH-P01-CONSTRUCTED-EXECUTABLE-ROUTE",
+      "hypothesis": "A previously checked callable graph can use a new real relation receipt to construct a distinct route without an end-to-end template.",
+      "status": "supported-in-declared-unique-scope-no-ordinary-advantage",
+      "evidence": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "negative": "No new evidence or stale scope yields all new refusals, ordinary SQL ties."
+    },
+    {
+      "id": "MAVEN-P01-PATH-LOCAL-TRANSFER",
+      "hypothesis": "Independent contributing branches are sufficient to determine joint downstream presence under pinned coordinate metadata.",
+      "status": "failed-observed-embedded-maven-resolver",
+      "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+      "negative": "Observed yes,yes,no,no vs expected yes,yes,yes,no; exact ordinary equally wrong; order hypothesis not yet tested."
+    },
+    {
+      "id": "MAVEN-P02-ROOT-ORDER-MEDIATION",
+      "hypothesis": "At fixed equal-depth coordinates, switching only root order changes selected shared intermediate, flipping only unilateral-exclusion cases.",
+      "status": "supported-native-embedded-precise-scope",
+      "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
+      "negative": "Runtime or ordinary CLI plugin unverified; P01 rejected remains."
+    },
+    {
+      "id": "MAVEN-P03-NATIVE-TO-CLI-PARITY",
+      "hypothesis": "Same tested order/exclusion contexts select the same concrete compile artifact under actual offline Maven CLI and embedded native Resolver.",
+      "status": "supported-at-pinned-release-no-learning-effect",
+      "evidence": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "negative": "Does not establish other versions, runtime or artifact safety; P01 scope transfer still failed."
+    },
+    {
+      "id": "TXN-P01-CONTEXT-AWARE-PROBE-REALLOCATION",
+      "hypothesis": "Scope-valid reuse can substitute actual new observations for schedule rechecks and change actionable transaction timing.",
+      "status": "supported-with-authored-budget-ordinary-tie",
+      "evidence": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "negative": "Blind model fails event class but conservatively commits all; no practical gain from timing proved yet."
+    },
+    {
+      "id": "RETURN-P01-POST-ACTION-IDENTITY",
+      "hypothesis": "At fixed early observation with interposed allocation, late execution receipt is required to bind an exact companion id.",
+      "status": "supported-scoped-native-sqlite-ordinary-equal-or-fewer-ipc",
+      "evidence": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "negative": "Literal early allocation fails, standard in-engine guard needs no IPC. PostgreSQL unsupported in this environment."
+    },
+    {
+      "id": "SCC-P01-BUNDLE-COMPOSITION",
+      "hypothesis": "Whole dependency components can become reusable executable bundles while respecting independently evidenced immediate edges and verifying deferred obligations at commit.",
+      "status": "supported-in-insert-only-typed-graph-ordinary-tie",
+      "evidence": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+      "negative": "Flat atomic ordering fails 4 worlds, impossible immediate ring refuses, mundane scheduler ties."
+    },
+    {
+      "id": "MAKE-P01-SEMANTIC-EDGE-REPAIR",
+      "hypothesis": "A version-bound typed repair can change which descendants are safely reused in a real multi-stage build.",
+      "status": "supported-known-manifest-ordinary-delta-tie",
+      "evidence": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+      "negative": "All order-only-as-normal overbuild; stale blind misses 2; ordinary delta same."
+    },
+    {
+      "id": "COY-P01-CHANGED-SOURCE-REACTIVATES-NAMESPACE",
+      "hypothesis": "Live new catalog membership can trigger a valid new observation and executable rule without reusing empirically inaccurate old scope.",
+      "status": "supported-in-authored-order-and-real-source-ordinary-ties",
+      "evidence": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "negative": "Catalog alone, stale or no wake all deny; blind historical surrogate wrong 30 out of 72."
+    },
+    {
+      "id": "USGS-P01-UNIT-VALUE-VS-TOTAL-UNDER-EXPIRY",
+      "hypothesis": "An indivisible late contract can overturn cheap-first priority when early acquisition excludes it and expected total utility grows.",
+      "status": "supported-fixed-utility-window-ordinary-exact-ties",
+      "evidence": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+      "negative": "Density loses high branch, always wait loses low, stale paid denied, no claim of real source order."
+    },
+    {
+      "id": "USGS-P02-CONDITIONAL-COMPLEMENT",
+      "hypothesis": "A true late signal can shift actual subset acquisition and executable output under common budget.",
+      "status": "supported-in-authored-demand-exact-ordinary-ties",
+      "evidence": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+      "negative": "Low regime no gain vs masking; stale complement denied, no independent mechanism superiority."
+    },
+    {
+      "id": "XN-LEGAL-SEPARATION-OF-LATENT-DEPENDENCY",
+      "hypothesis": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable.",
+      "status": "candidate-not-yet-run",
+      "evidence": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+      "negative": "Audited results assume rule/utility structures or fail when structure is not identifiable. No new transfer claim from this audit."
+    },
+    {
+      "id": "ATTR-P01-PRIOR-PROJECTION-GATES-PILOT",
+      "hypothesis": "An admitted old projection can change choice of legitimate diagnostic and yield a callable new scoped dependency under a one-observation cap.",
+      "status": "supported-fixed-xor-family-ordinary-ties",
+      "evidence": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "negative": "One read cannot identify without admitted map; unknown epoch refuses even unchanged coordinates. Expected marginal cost cannot be inferred from check counts."
+    },
+    {
+      "id": "XSL-P01-TRUSTED-TRANSITIVE-RENEWAL",
+      "hypothesis": "Scoped unchanged closure plus one legal diagnostic maintains parallel callable coverage through a real localized transition.",
+      "status": "supported-authored-variants-exact-equivalent",
+      "evidence": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "negative": "Root unchanged alone produces three wrong, invalid proof refuses, no comparison with unknown relationship outside revision grammar."
+    },
+    {
+      "id": "UNI-P01-QUESTION-FROM-ADMITTED-OPERATORS",
+      "hypothesis": "Independent admitted operators plus a fixed comparison grammar can generate new order-sensitive contracts with independently executable witnesses.",
+      "status": "supported-finite-grammar-exact-ordinary-ties",
+      "evidence": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+      "negative": "One admitted table or stale epoch produces no proposals, alias collapses, raw concatenation of code-point outputs is unsound, unknown intermediate results not reachable."
+    },
+    {
+      "id": "CHUNK-P01-QUESTION-AS-PROBE-PRIOR",
+      "hypothesis": "A previously generated contrast can select legal canonical decomposition evidence; old scoped facts then admit persistent multi-symbol units rather than retraining old primitives.",
+      "status": "supported-finite-chunk-with-exact-ordinary-equivalence",
+      "evidence": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "negative": "U+0344 proves NFD inversion alone invalid; unobserved chunk refuses; authentic stale read pays but cannot authorize."
+    },
+    {
+      "id": "BLOCK-P01-EXPERIENCED-CHUNK-RELATIVE-BLOCKING",
+      "hypothesis": "Reusing already admitted chunk edges and inferred relative mark order permits a scoped learned conditional relation on triples.",
+      "status": "supported-bounded-development-exact-ordinary-ties",
+      "evidence": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "negative": "Sequential controls wrong, no multi-competitor/contextual generalization. All pilot hypotheses supplied."
+    },
+    {
+      "id": "MRO-P01-PRIOR-PROVIDER-ACTIVE-JOIN-HYPOTHESIS",
+      "hypothesis": "Qualified branch observations can induce discriminating joint questions even when local capabilities alone do not compose.",
+      "status": "supported-bounded-family-ordinary-ties-source-aware-less-acquisition",
+      "negative": "Public C3 rules directly solve; single diamond underidentifies; standalone super wrong in receiver context.",
+      "evidence": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "CSV-P01-LOCAL-CONTRAST-PARSER-STATE-EDIT",
+      "hypothesis": "A native counterexample to the old stateless lexer can select a scoped context role and decomposed local repair preserving old behavior.",
+      "status": "supported-in-supplied-local-grammar-exact-ordinary-tie",
+      "evidence": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+      "negative": "State topology supplied, stale witness loses affected cases, authoritative dialect options bypass acquisition."
+    },
+    {
+      "id": "RESID-P01-PREVIOUS-PLAIN-ACTIVE-STATE-SPLIT",
+      "hypothesis": "Residual counterexamples induce contextual continuation states without an authored state layout; retaining old slice reduces explicit learner requests.",
+      "status": "supported-bounded-topology-physical-cost-null",
+      "evidence": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "negative": "Teacher exhaustive pass equalizes actual end-to-end native parse observations. Not full CSV parsing or generalized equivalence."
+    },
+    {
+      "id": "PROOF-P01-BOUND-SAVES-PHYSICAL-NATIVE-READS",
+      "hypothesis": "Independent target-state limit and bound version metadata can permit conformance at reduced physical observation cost while preventing stale carryover.",
+      "status": "supported-within-source-build-and-scope-condition",
+      "negative": "Ordinary informed W obtains identical saving. Authored stale scope passes W but has a wrong terminal receipt. All-in proof cost and reinvestment not established.",
+      "evidence": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md"
+    },
+    {
+      "id": "STREAM-P01-PHYSICAL-REINVEST-QUALIFIES-NEW-ABILITY",
+      "hypothesis": "Certificate savings can actually buy evidence and yield a callable new contract without old losses at equal native call cap.",
+      "status": "purchase-supported-growth-not-supported",
+      "negative": "Both opaque learners exhaust a separate derived horizon rather than their credits, so all new cases refuse. Standards-informed arm solves without observations.",
+      "evidence": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md"
+    },
+    {
+      "id": "STREAM-P02-SAME-CAP-HORIZON-RECOVERY",
+      "hypothesis": "Removing the separate, undersized observation-table depth limit can let real reinvestment fund one additional callable without old loss under identical actual native-read cap.",
+      "status": "supported-within-small-family-ordinary-matches-outcome",
+      "negative": "Both unchanged depth-5 arms refuse; standard with given spec needs zero new reads; no unique algorithm, cumulative speed, or out-of-family claim.",
+      "evidence": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md"
+    },
+    {
+      "id": "BRIDGE-P01-NEEDS-RELATIONAL-EMISSION-WITNESS",
+      "hypothesis": "Same upstream validity does not determine downstream projections; independently admitted native operators compose via tested message semantics with version/role guards.",
+      "status": "supported-within-supplied-four-rivals-exact-ordinary-ties",
+      "negative": "Fixed probes leave seven ambiguous; blind reuse wrong three; no byte gate wrong one per scope; source-known no acquisition.",
+      "evidence": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "EQ-P01-INDUCED-COLLISION-WITNESS-AND-WIDTH-BRIDGE",
+      "hypothesis": "Previously acquired transform views can generate witness proposals and ground a changed native key equality conditional by codepoint width.",
+      "status": "supported-native-limited-vocabulary-ordinary-exact-ties",
+      "negative": "Global misses 10 changed results; wrong grammar properly refuses after common sentinel; explicit source informed solves all three with no fresh native queries.",
+      "evidence": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md"
+    },
+    {
+      "id": "FK-P01-ACQUIRED-EQUALITY-ROLE-TRANSFERS-TO-CASCADE",
+      "hypothesis": "Contrasting trusted equality leaf relations can select an interface owner that composes to predict native two-edge writes.",
+      "status": "supported-bounded-grammar-and-SQLite-text-scope",
+      "negative": "Ordinary exact ties, documented rule costs no probes, no evidence for purely induced cascade semantics; raw write triggers wrong three.",
+      "evidence": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "MIGR-P01-TRANSITIVE-BUT-VALUE-SENSITIVE-SCOPED-RENEWAL",
+      "hypothesis": "Verified ownership and transitive value sensitivity let persistent grants survive a local native migration while detecting a new write on unchanged downstream schema.",
+      "status": "supported-bounded-native-exact-ordinary-parity",
+      "negative": "Blind local stale misses two successes; structural-only needs three rechecks; known exact incremental control needs one, identical to candidate.",
+      "evidence": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md"
+    },
+    {
+      "id": "NS-P01-LATE-LINK-AND-WARM-NATIVE-RESOLUTION",
+      "hypothesis": "Signed unchanged callable evidence can wait for genuine native namespace activation and combine without requalifying all old leaf behavior under a shared action cap.",
+      "status": "supported-bounded-retention-and-ordinary-tie",
+      "negative": "Physical cache invalidation prerequisite; sham/no change and payload drift safely refuse; known ordinary retained does same.",
+      "evidence": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "OBJ-P01-LOOKUP-DOES-NOT-REBIND-LIVE-OBJECT",
+      "hypothesis": "Authentication of changed native lookup alone does not revoke or replace already bound objects; a separately qualified capability context avoids confusion.",
+      "status": "supported-bounded-native-ordinary-ties",
+      "negative": "Refresh-only wrong seven, one accidental output equality. Proper conventional same exact lifecycle. No claim on any arbitrary Python definitions.",
+      "evidence": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md"
+    },
+    {
+      "id": "PYPI-P01-COHORT-BIDIRECTIONAL-DECISION-VARIATION",
+      "hypothesis": "Chronologically split fixed authentic upload-cohort supports both timely and late states frequently enough for a causal delayed-evidence development comparison.",
+      "status": "frozen-gate-failed-not-fit",
+      "negative": "Train timely/late 6/17 and held 6/1; observed shift without causal claim. Heterogeneous current-yank/survivor bias; cannot infer historical availability.",
+      "evidence": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md"
+    },
+    {
+      "id": "RUST-P01-ACTUAL-DATED-COMPONENT-COAVAILABILITY",
+      "hypothesis": "Two fixed native dated blocks may exhibit enough bidirectional complete/incomplete transitions to support a causal timing comparison.",
+      "status": "freeze-gate-failed-all-complete",
+      "negative": "14 complete official schedules, zero transitions, no model or new learning contract. Do not widen until a separate non-cherry-picked scientific design requires it.",
+      "evidence": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md"
+    },
+    {
+      "id": "GATE-P01-PREREAD-VERIFICATION-PRESERVES-USABLE-BUDGET",
+      "hypothesis": "Independent scope check before downstream paid release prevents actual wrong-scope spend, preserving qualified new contract in a limited budget.",
+      "status": "supported-controlled-real-receipts-ordinary-equivalent",
+      "negative": "After-spend detects mismatch but no fallback; identical payload checksum passes numbers with incorrect scope; early need higher actual bytes and exact ordinary ties.",
+      "evidence": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md"
+    },
+    {
+      "id": "RESERVE-P01-OLD-EXACT-STILL-NOT-CURRENT",
+      "hypothesis": "A verified old immutable tuple preserves authorized historical callable across actual ref movement but cannot be silently transferred to latest scope.",
+      "status": "supported-bounded-native-ordinary-equivalent",
+      "negative": "Moving read matches 24 numerically but no exact historical proof. Same blob under diagnostic role refuses. Ordinary commit/path validation identical.",
+      "evidence": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "QID-P01-CONSENSUS-DONOR-ALIAS-FINDS-NOVELTY",
+      "hypothesis": "Old native transform aliases ranked by consensus can nominate a new verified cross-profile callable question under a strict actual budget.",
+      "status": "not-supported-in-frozen-native-batch",
+      "negative": "280 proposals shrink to 12 acquisitions/144 calls per arm; none reveal two-accepted reversal; invalid is not inequality. Both ordinary controls and fixed equal endpoint zero.",
+      "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
+    },
+    {
+      "id": "QID-P02-DISAGREEMENT-YIELDS-MORE-QUALIFIED-GOALS",
+      "hypothesis": "Given equal evidence cap, disagreement search yields more independently qualified newly nominated native relations than consensus ranking on a disjoint cohort.",
+      "status": "not-supported-choices-differ-yield-equal",
+      "negative": "11 exclusive candidates per policy did not yield any admitted goal. Same shared stem and two API roles succeed in both and ordinary.",
+      "evidence": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md"
+    },
+    {
+      "id": "BYTE-P01-VALIDATED-REUSE-ENABLES-PHYSICAL-BYTE-REINVESTMENT",
+      "hypothesis": "Accounting for producer and publication bytes still allows actual old validator reuse to fund a distinct callable acquisition under a shared capped trajectory.",
+      "status": "supported-resident-controlled-ordinary-equivalent",
+      "negative": "Full re-read denies final observation; unusually small native direct source cheaper than either learner; no disk restore measured.",
+      "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "BYTE-P02-COLD-RESTORE-PRESERVES-PROBE-MARGIN",
+      "hypothesis": "Under fixed cumulative application cap, exact old restart and separately discovered native capability fit together.",
+      "status": "not-supported-at-fixed-cap-for-registered-probe-arms",
+      "negative": "Compressed COTS snapshot saves 16 B, but still denies fourth probe. Authorized direct 48 B obtains both contracts at 2143 B with zlib.",
+      "evidence": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "GEO-P01-RETAINED-WORLD-PIXEL-RELATION-CHANGES-EXECUTION",
+      "hypothesis": "An old learned two-dimensional relation supplies testable composition candidates and admits a callable after one native paid witness.",
+      "status": "supported-bounded-controlled-native-ordinary-equivalent",
+      "negative": "Area stale copies numerically exact, not new behavior; Point stale eight wrong; ordinary same; native direct also works with fewer local reads when offered.",
+      "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md"
+    },
+    {
+      "id": "GEO-P02-SINGLE-WITNESS-CERTIFIES-CURRENT-NATIVE-SOURCE",
+      "hypothesis": "First matching sample plus TIFF fingerprint suffices under known native path.",
+      "status": "refuted-when-effective-source-can-change",
+      "negative": "Both frozen changed native worlds alias the first witness and fail 9/12 held. Different source or independent second probe rejects safely; ordinary direct succeeds.",
+      "evidence": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
+    },
+    {
+      "id": "FUSION-P01-NATIVE-COMPONENT-LATTICE-QUALIFIES-FUSION",
+      "hypothesis": "Separately fitted geometry and raw plane operations can form a new typed callable; reverse operation is not generally equivalent.",
+      "status": "supported-bounded-native-ordinary-equivalent",
+      "negative": "Native untyped 422 fails four, 420 exact. Exact central ties, no extra pipe overhead. Unauthorized stale outputs can still have identical hashes.",
+      "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "FUSION-P02-BOUND-CHOOSES-DEMONSTRABLY-DISTINGUISHING-NATIVE-EVIDENCE",
+      "hypothesis": "A retained qualified contract can direct choice of a genuinely identifying observation after a native component changes, without losing the old callable.",
+      "status": "supported-under-engineered-byte-cap-ordinary-exact-ties",
+      "negative": "Bijection preserves partitions; strongest ordinary does not need to rotate to select. Cheap-first times out by budget, stale prediction wrong on both changed scopes.",
+      "evidence": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "DYADIC-P01-OLD-ROUNDED-DOES-NOT-QUALIFY-EXACT-ORIENTATION",
+      "hypothesis": "Exact dyadic representation provides operative input that is irrecoverably lost in the correct rounded normalization for some valid vectors.",
+      "status": "supported-limited-native-ordinary-parity",
+      "negative": "15 wrong following valid old rounded direction; ordinary exact Fraction ties full exact; selected exponents do not establish worst cost.",
+      "evidence": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md"
+    },
+    {
+      "id": "DYADIC-P02-CANONICAL-QUOTIENT-PRESERVES-BOTH-ENDPOINTS",
+      "hypothesis": "Removing only positive length can preserve both endpoints in a smaller reset-safe checkpoint when proportional orientations repeat.",
+      "status": "supported-duplicated-corpus-ordinary-zlib-better-elsewhere",
+      "negative": "Ordinary byte compression retained 23 and 19 vs 20 and 12. Primitive key costs up to 302 B and can lose entire extreme subgroup.",
+      "evidence": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
+    },
+    {
+      "id": "MO-P01-REAL-DONOR-GRAFT-IDENTIFIABLE-WITH-BUDGET",
+      "hypothesis": "Recombine periodic tails and learned prefixes, then activate new real catalog behavior from lawful active receipts.",
+      "status": "not-supported-four-frozen-targets-legal-menu-prohibits-separation",
+      "negative": "Three transactions leave two models disagreeing only at holdout-only 5, 21 credits idle; ordinary same. Copy makes unjustified wrong calls in 2/4; actual metadata direct all exact.",
+      "evidence": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "MO-P02-MENU-SEPARATION-DOES-NOT-CERTIFY-COVERAGE",
+      "hypothesis": "Input-only menu partitions predict what can be distinguished among known models, but a native target may be out of class.",
+      "status": "supported-in-five-disjoint-catalog-scopes-ordinary-equivalent",
+      "negative": "One granted split produced four wrong unique matches; three masked by perfect small sample. Sole true family remained ambiguous. Ordinary minimax exactly matches.",
+      "evidence": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "CAL-P01-LEARNED-NATIVE-ROLE-COMPOSITION-HAS-TYPED-ORDER",
+      "hypothesis": "Three separately witnessed calendar roles compose into typed monthly recurrences, preserving old behavior; rank and boundary/count do not commute.",
+      "status": "supported-ordinary-native-tied-full-inner-audit",
+      "negative": "Wrong rank order wrong 13385/19200; clipping/count controls pass full inner but fail two boundaries each; ordinary full dateutil ties.",
+      "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "CAL-P02-INNER-REPEAT-DOES-NOT-ENTAIL-PHASE-REPEAT",
+      "hypothesis": "An inner proof can be reused without observations if the independent outer phase binds to absolute elapsed months and the real anchor; rolling only 4800 months breaks nondivisor rules.",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+      "negative": "25052 wrong under wrapped phase, nondivisor 0/3; wrong anchor 31802 wrong. Mature ordinary native ties correct reuse.",
+      "evidence": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "DOMAIN-P01-NORMAL-FORM-DOES-NOT-DETERMINE-DOMAIN",
+      "hypothesis": "Reuse of applied old evidence can purchase enough complementary v2 source witnesses to execute exact value-and-domain on new input.",
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "negative": "One missing bridge and one purchased stale bridge withheld capability; dropping domain makes five mistakes; ordinary cache and solver match.",
+      "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "DOMAIN-P02-PROVE-WITNESS-IRRELEVANT-BEFORE-REALLOCATION",
+      "hypothesis": "Current range can exclude all inputs where pending domain hypotheses disagree. This permits advancing a different callable under the same 64 B cap without guessing the missing data.",
+      "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+      "negative": "Closed edge disproves open-end shortcut (4 wrong, 20 unauthorized); always-buy works when absent irrelevant receipt has zero bytes; ordinary exact ties.",
+      "evidence": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "BUILD-P01-ROOT-IDENTITY-DOES-NOT-CERTIFY-TRANSITIVE-CLOSURE",
+      "hypothesis": "Private dependency roles and their topological use can preserve real executable build after local child transition; root identity is insufficient.",
+      "status": "reviewed-native-static-closure-ordinary-parity",
+      "negative": "Stale fails codec switch and authorizes outdated numerically exact output; naive DFS fails actual GNU linker. Mature ordinary ties.",
+      "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "BUILD-P02-ORDINARY-DIRECT-CAN-BEAT-REUSE-DELTA-BYTES",
+      "hypothesis": "Reuse can beat eager full review but not necessarily direct current exact information; ordinary aggregate current witness may be cheaper.",
+      "negative": "Actual ordinary direct matched six held outputs with fewer bytes in both worlds, rejecting scoped mechanism advantage for this scope.",
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "evidence": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "TZ-HELD-P1-SAVED-INVERTER-CHANGES-PAID-COVER",
+      "hypothesis": "Restarted inverse time map can restrict downstream acquisition without narrowing eligibility or deleting actual common instants.",
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "negative": "Compressed bulk fits all valid cases; no budget-limited extra completions. Ordinary exact ties costs and semantics; bypassed coverage injures 4 actual outputs.",
+      "evidence": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md"
+    },
+    {
+      "id": "UCD-GOAL-P0-FALSIFIED-NFC-CHUNK-CLOSURE-NOMINATES-REPAIR",
+      "hypothesis": "Applying independently accepted atomic normalizations and seeing actual composed-output mismatches can nominate the next missing boundary operator.",
+      "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+      "negative": "Simple concatenation wrong in 194 splits; conventional exact bulk is cheaper to ship. Online bounded exactness or caller advantage untested.",
+      "evidence": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md"
+    },
+    {
+      "id": "UCD-ONLINE-P1-VERIFIED-PREFIX-REDUCES-CARRY",
+      "hypothesis": "Scope-bound boundary facts can produce useful exact early output and refuse a too-large uncertain suffix.",
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "negative": "Native ICU boundary plus append matches; greedy chunk output wrong 26; attempted 53 B does not fit modeled 48 B.",
+      "evidence": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md"
+    }
+  ]
+}

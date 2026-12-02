@@ -1,0 +1,318 @@
+{
+  "evaluator": [
+    3,
+    13,
+    5
+  ],
+  "metrics": {
+    "s17": {
+      "clamp": {
+        "endpoints": {
+          "exact": 192,
+          "refuse": 2724
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 4,
+        "learned_states": 0,
+        "logical": {
+          "conform": 1,
+          "member": 9
+        },
+        "physical_first": {
+          "conform": 7,
+          "member": 7
+        },
+        "real_native_scalar_calls": 28,
+        "snapshot": 180,
+        "stop": "read-cap",
+        "wire": 43321
+      },
+      "prefix-cold": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": [
+              "D",
+              "DQ"
+            ],
+            "states_before": 3,
+            "word": "DQ"
+          },
+          {
+            "edit": [
+              "QQ",
+              "QQA"
+            ],
+            "states_before": 4,
+            "word": "QQA"
+          }
+        ],
+        "inherited_plain_derivations": 0,
+        "learned_states": 6,
+        "logical": {
+          "conform": 3,
+          "member": 52
+        },
+        "physical_first": {
+          "conform": 323,
+          "member": 41
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 389,
+        "stop": null,
+        "wire": 40394
+      },
+      "prefix-warm": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": [
+              "D",
+              "DQ"
+            ],
+            "states_before": 3,
+            "word": "DQ"
+          },
+          {
+            "edit": [
+              "QQ",
+              "QQA"
+            ],
+            "states_before": 4,
+            "word": "QQA"
+          }
+        ],
+        "inherited_plain_derivations": 10,
+        "learned_states": 6,
+        "logical": {
+          "conform": 3,
+          "member": 42
+        },
+        "physical_first": {
+          "conform": 327,
+          "member": 37
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 439,
+        "stop": null,
+        "wire": 40041
+      },
+      "suffix-cold": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          },
+          {
+            "edit": "A",
+            "states_before": 4,
+            "word": "QQA"
+          }
+        ],
+        "inherited_plain_derivations": 0,
+        "learned_states": 6,
+        "logical": {
+          "conform": 3,
+          "member": 45
+        },
+        "physical_first": {
+          "conform": 331,
+          "member": 33
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 368,
+        "stop": null,
+        "wire": 40070
+      },
+      "suffix-warm": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          },
+          {
+            "edit": "A",
+            "states_before": 4,
+            "word": "QQA"
+          }
+        ],
+        "inherited_plain_derivations": 10,
+        "learned_states": 6,
+        "logical": {
+          "conform": 3,
+          "member": 35
+        },
+        "physical_first": {
+          "conform": 335,
+          "member": 29
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 418,
+        "stop": null,
+        "wire": 39717
+      }
+    },
+    "s32": {
+      "clamp": {
+        "endpoints": {
+          "exact": 192,
+          "refuse": 2724
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 4,
+        "learned_states": 0,
+        "logical": {
+          "conform": 1,
+          "member": 9
+        },
+        "physical_first": {
+          "conform": 7,
+          "member": 7
+        },
+        "real_native_scalar_calls": 28,
+        "snapshot": 180,
+        "stop": "read-cap",
+        "wire": 43311
+      },
+      "prefix-cold": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": [
+              "D",
+              "DQ"
+            ],
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 0,
+        "learned_states": 4,
+        "logical": {
+          "conform": 2,
+          "member": 27
+        },
+        "physical_first": {
+          "conform": 340,
+          "member": 24
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 273,
+        "stop": null,
+        "wire": 36108
+      },
+      "prefix-warm": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": [
+              "D",
+              "DQ"
+            ],
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 6,
+        "learned_states": 4,
+        "logical": {
+          "conform": 2,
+          "member": 21
+        },
+        "physical_first": {
+          "conform": 344,
+          "member": 20
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 299,
+        "stop": null,
+        "wire": 35895
+      },
+      "suffix-cold": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 0,
+        "learned_states": 4,
+        "logical": {
+          "conform": 2,
+          "member": 22
+        },
+        "physical_first": {
+          "conform": 345,
+          "member": 19
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 261,
+        "stop": null,
+        "wire": 35888
+      },
+      "suffix-warm": {
+        "endpoints": {
+          "exact": 2916
+        },
+        "history": [
+          {
+            "edit": "Q",
+            "states_before": 3,
+            "word": "DQ"
+          }
+        ],
+        "inherited_plain_derivations": 6,
+        "learned_states": 4,
+        "logical": {
+          "conform": 2,
+          "member": 16
+        },
+        "physical_first": {
+          "conform": 349,
+          "member": 15
+        },
+        "real_native_scalar_calls": 728,
+        "snapshot": 287,
+        "stop": null,
+        "wire": 35675
+      }
+    }
+  },
+  "teacher": [
+    3,
+    12,
+    14
+  ]
+}

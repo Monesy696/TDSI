@@ -1,0 +1,43 @@
+
+[first]
+/bin/bash: line 1: /usr/bin/time: No such file or directory
+
+[second]
+Traceback (most recent call last):
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 122, in <module>
+    main()
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 119, in main
+    report[name]={'digest':digest,'raw_bytes':len(raw),'result':globals()[name](json.loads(raw))}
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 78, in mav2
+    out.setdefault(r['case'],{})[r['order']]=native_tree(r['tree'])
+                                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 69, in native_tree
+    return (t['artifactId']=='httpcore' and t['version']=='4.4.16' and t['scope']=='compile') or any(native_tree(a) for a in t.get('children',[]))
+            ~^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+real 0.05
+user 0.03
+sys 0.01
+
+[corrected]
+Traceback (most recent call last):
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 125, in <module>
+    main()
+  File "checkout/experiments/EXP-004/runs-and-research/cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/recompute.py", line 121, in main
+    assert hashlib.sha256(raw).hexdigest()==digest
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+real 0.03
+user 0.03
+sys 0.00
+
+[ok]
+real 0.04
+user 0.04
+sys 0.00
+
+[replay]
+real 0.06
+user 0.03
+sys 0.03

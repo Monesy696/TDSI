@@ -1,0 +1,175 @@
+{
+  "interpreter": [
+    3,
+    12,
+    14
+  ],
+  "worlds": {
+    "0": {
+      "full-recheck": {
+        "actual": 2174,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 0,
+        "denied": 1,
+        "fresh_bytes": 63,
+        "model": null,
+        "native_calls": 3,
+        "old_exact": 6,
+        "old_repeat": 446,
+        "proof": 279,
+        "refused": 8,
+        "wrong": 0
+      },
+      "only-save": {
+        "actual": 1665,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 0,
+        "denied": 0,
+        "fresh_bytes": 0,
+        "model": null,
+        "native_calls": 0,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 8,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual": 1756,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 91,
+        "model": [
+          0,
+          "typed"
+        ],
+        "native_calls": 4,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      },
+      "retained": {
+        "actual": 1756,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 91,
+        "model": [
+          0,
+          "typed"
+        ],
+        "native_calls": 4,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      },
+      "source-direct": {
+        "actual": 1713,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 48,
+        "model": "native-schema",
+        "native_calls": 0,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      }
+    },
+    "1": {
+      "full-recheck": {
+        "actual": 2175,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 0,
+        "denied": 1,
+        "fresh_bytes": 64,
+        "model": null,
+        "native_calls": 3,
+        "old_exact": 6,
+        "old_repeat": 446,
+        "proof": 279,
+        "refused": 8,
+        "wrong": 0
+      },
+      "only-save": {
+        "actual": 1665,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 0,
+        "denied": 0,
+        "fresh_bytes": 0,
+        "model": null,
+        "native_calls": 0,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 8,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual": 1757,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 92,
+        "model": [
+          2,
+          "typed"
+        ],
+        "native_calls": 4,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      },
+      "retained": {
+        "actual": 1757,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 92,
+        "model": [
+          2,
+          "typed"
+        ],
+        "native_calls": 4,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      },
+      "source-direct": {
+        "actual": 1713,
+        "cap": 2181,
+        "common": 1665,
+        "correct": 8,
+        "denied": 0,
+        "fresh_bytes": 48,
+        "model": "native-schema",
+        "native_calls": 0,
+        "old_exact": 6,
+        "old_repeat": 0,
+        "proof": 279,
+        "refused": 0,
+        "wrong": 0
+      }
+    }
+  }
+}

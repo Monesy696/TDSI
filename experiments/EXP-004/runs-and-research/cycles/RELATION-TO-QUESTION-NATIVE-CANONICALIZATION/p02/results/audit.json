@@ -1,0 +1,145 @@
+{
+  "arms": {
+    "consensus": {
+      "exact": 8,
+      "goals": [
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 2,
+      "qualified": 2,
+      "receipt_bytes": 1993,
+      "scopes": 261,
+      "wrong": 0
+    },
+    "disagreement": {
+      "exact": 8,
+      "goals": [
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 2,
+      "qualified": 2,
+      "receipt_bytes": 2188,
+      "scopes": 261,
+      "wrong": 0
+    },
+    "ordinary-sort": {
+      "exact": 8,
+      "goals": [
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "ss",
+            "\u00df"
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "native_spent": 144,
+      "proposal_work": 2238,
+      "proposed": 2,
+      "qualified": 2,
+      "receipt_bytes": 2188,
+      "scopes": 261,
+      "wrong": 0
+    },
+    "withheld": {
+      "exact": 0,
+      "goals": [],
+      "native_spent": 0,
+      "proposal_work": 0,
+      "proposed": 0,
+      "qualified": 0,
+      "receipt_bytes": 0,
+      "scopes": 0,
+      "wrong": 0
+    }
+  },
+  "decision_gate": true,
+  "exclusive": 11,
+  "full_matched_pool": 261,
+  "idna": "3.18",
+  "independent_version": [
+    3,
+    12,
+    14
+  ],
+  "terminal_pairs": 1
+}

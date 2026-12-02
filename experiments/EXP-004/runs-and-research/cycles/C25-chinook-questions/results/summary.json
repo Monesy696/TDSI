@@ -1,0 +1,375 @@
+{
+  "audited": true,
+  "branches": {
+    "agreement": {
+      "fixed": {
+        "disagreement_slice": {
+          "refuse": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present",
+          "mono",
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 6,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20912,
+          "snapshot_written_bytes": 20912,
+          "terminal_checks": 0,
+          "vm_ticks_100": 0
+        }
+      },
+      "object": {
+        "disagreement_slice": {
+          "refuse": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present",
+          "mono",
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 23997,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20914,
+          "snapshot_written_bytes": 20914,
+          "terminal_checks": 0,
+          "vm_ticks_100": 0
+        }
+      },
+      "sql": {
+        "disagreement_slice": {
+          "refuse": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present",
+          "mono",
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 23997,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20908,
+          "snapshot_written_bytes": 20908,
+          "terminal_checks": 0,
+          "vm_ticks_100": 5922
+        }
+      }
+    },
+    "full": {
+      "fixed": {
+        "disagreement_slice": {
+          "refuse": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present",
+          "mono",
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 6,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20912,
+          "snapshot_written_bytes": 20912,
+          "terminal_checks": 0,
+          "vm_ticks_100": 0
+        }
+      },
+      "object": {
+        "disagreement_slice": {
+          "exact": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "tn": 963,
+              "tp": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present"
+        ],
+        "logical_cost": {
+          "candidate_checks": 19998,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20912,
+          "snapshot_written_bytes": 20912,
+          "terminal_checks": 1000,
+          "vm_ticks_100": 0
+        }
+      },
+      "sql": {
+        "disagreement_slice": {
+          "exact": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "tn": 963,
+              "tp": 37
+            }
+          }
+        ],
+        "final_live": [
+          "present"
+        ],
+        "logical_cost": {
+          "candidate_checks": 23997,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20906,
+          "snapshot_written_bytes": 20906,
+          "terminal_checks": 1000,
+          "vm_ticks_100": 5918
+        }
+      }
+    },
+    "misspecified": {
+      "fixed": {
+        "disagreement_slice": {
+          "refuse": 11
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          }
+        ],
+        "final_live": [
+          "mono",
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 4,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20892,
+          "snapshot_written_bytes": 20892,
+          "terminal_checks": 0,
+          "vm_ticks_100": 0
+        }
+      },
+      "object": {
+        "disagreement_slice": {
+          "exact": 6,
+          "wrong": 5
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "fn": 5,
+              "tn": 963,
+              "tp": 32
+            }
+          },
+          {
+            "aggregate": {
+              "fn": 5,
+              "tn": 963,
+              "tp": 32
+            }
+          }
+        ],
+        "final_live": [
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 11999,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20905,
+          "snapshot_written_bytes": 20905,
+          "terminal_checks": 2000,
+          "vm_ticks_100": 0
+        }
+      },
+      "sql": {
+        "disagreement_slice": {
+          "exact": 6,
+          "wrong": 5
+        },
+        "epochs": [
+          {
+            "aggregate": {
+              "refused_neg": 963,
+              "refused_pos": 37
+            }
+          },
+          {
+            "aggregate": {
+              "fn": 5,
+              "tn": 963,
+              "tp": 32
+            }
+          },
+          {
+            "aggregate": {
+              "fn": 5,
+              "tn": 963,
+              "tp": 32
+            }
+          }
+        ],
+        "final_live": [
+          "dominant"
+        ],
+        "logical_cost": {
+          "candidate_checks": 23997,
+          "observed_labels": 2,
+          "snapshot_read_bytes": 20899,
+          "snapshot_written_bytes": 20899,
+          "terminal_checks": 2000,
+          "vm_ticks_100": 5918
+        }
+      }
+    }
+  },
+  "design_sha256": "5eb68c0838c49b26fb789b9d1b939aad1fe45a554a40132a4b876566f1aca8c6",
+  "heldout_count_by_class": {
+    "negative": 963,
+    "positive": 37
+  },
+  "ipc": {
+    "calls": 45,
+    "rx": 144881,
+    "tx": 820156
+  },
+  "no_outcome_conditioning": true,
+  "raw_runtime": [
+    {
+      "child_rss_kib": 12708,
+      "cpu_s": 0.37661799999999995,
+      "rss_kib": 17368,
+      "wall_s": 1.616006256999981
+    },
+    {
+      "child_rss_kib": 13120,
+      "cpu_s": 0.327686,
+      "rss_kib": 17920,
+      "wall_s": 1.3985852579999118
+    }
+  ]
+}

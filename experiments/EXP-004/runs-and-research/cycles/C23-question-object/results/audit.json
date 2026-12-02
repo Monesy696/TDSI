@@ -1,0 +1,624 @@
+{
+  "cells": {
+    "no-split": {
+      "contradiction": {
+        "fixed": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9907,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8368,
+            "bytes_written": 9911,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "ordinary": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8374,
+            "bytes_written": 9919,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        }
+      },
+      "hidden-mismatch": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8368,
+            "bytes_written": 9930,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "ordinary": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8374,
+            "bytes_written": 9938,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        }
+      },
+      "law-a": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8368,
+            "bytes_written": 9930,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "ordinary": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8374,
+            "bytes_written": 9938,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        }
+      },
+      "law-b": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8368,
+            "bytes_written": 9930,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "ordinary": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8374,
+            "bytes_written": 9938,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        }
+      }
+    },
+    "split": {
+      "contradiction": {
+        "fixed": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9907,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8360,
+            "bytes_written": 9904,
+            "evaluations": 13
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        },
+        "ordinary": {
+          "after_audit": 0,
+          "cost": {
+            "bytes_read": 8366,
+            "bytes_written": 9912,
+            "evaluations": 13
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        }
+      },
+      "hidden-mismatch": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9923,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 8,
+              "wrong": 22
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        },
+        "ordinary": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8371,
+            "bytes_written": 9931,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 8,
+              "wrong": 22
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        }
+      },
+      "law-a": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9923,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        },
+        "ordinary": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8371,
+            "bytes_written": 9931,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        }
+      },
+      "law-b": {
+        "fixed": {
+          "after_audit": 2,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9926,
+            "evaluations": 14
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            0,
+            8
+          ]
+        },
+        "object": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8365,
+            "bytes_written": 9923,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        },
+        "ordinary": {
+          "after_audit": 1,
+          "cost": {
+            "bytes_read": 8371,
+            "bytes_written": 9931,
+            "evaluations": 43
+          },
+          "epochs": [
+            {
+              "refuse": 30
+            },
+            {
+              "refuse": 30
+            },
+            {
+              "exact": 30
+            }
+          ],
+          "paid": 2,
+          "question": [
+            20,
+            23
+          ]
+        }
+      }
+    }
+  },
+  "human_confirmation": false,
+  "ipc": {
+    "from_child": 27260,
+    "processes": 144,
+    "to_child": 36136
+  },
+  "logical_equivalence": true,
+  "outside_family_risk": true,
+  "physical": [
+    {
+      "child_rss_kib": 9852,
+      "cpu_s": 0.570984,
+      "rss_kib": 13952,
+      "wall_s": 3.4391469620000237
+    },
+    {
+      "child_rss_kib": 9852,
+      "cpu_s": 0.496244,
+      "rss_kib": 13952,
+      "wall_s": 3.2185982450000097
+    }
+  ]
+}

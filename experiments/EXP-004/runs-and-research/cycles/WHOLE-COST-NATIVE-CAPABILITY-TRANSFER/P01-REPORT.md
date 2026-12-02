@@ -1,0 +1,20 @@
+# BYTE-P01 | Paid native observations form a second capability under a physical byte cap
+2026-12-01 UTC, managed Linux x86_64, CPython 3.12.14 and jsonschema 4.26.0. Separate native scorer uses iter_errors rather than is_valid; same library, not independent external adjudication. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93; freeze 6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96. [Registration](p01/REGISTRATION.md) · [Raw](p01/results/primary.json.xz.b64) · [Audit](p01/results/audit.json).
+
+Each of two controlled releases keeps an earlier approved object validator resident and adds an opaque native array behavior. On a common **2,181 actual application bytes** ledger, initial acquisition, producer's actual file reads across both epochs, and both native digest publications cost **1,665 B** including 279 B publication proof. Program refuses before label evaluation if the serialized maximum would exceed remaining cap. Native typed equality and per-release minimum were learned only from paid booleans (4 native calls). This is a usable distinct caller, not just another fetched file or preserved prediction.
+
+| Arm | Bytes, worlds 0 / 1 | Old exact (each) | New exact (each) | New refused (each) |
+|---|---:|---:|---:|---:|
+| Resident proof + reinvest | 1,756 / 1,757 | 6 | 8 | 0 |
+| Ordinary exact retained | 1,756 / 1,757 | 6 | 8 | 0 |
+| Retain but do not reinvest | 1,665 / 1,665 | 6 | 0 | 8 |
+| Full old re-read, then same learner | 2,174 / 2,175 | 6 | 0 | 8 |
+| Ordinary retained + buy native schema directly | 1,713 / 1,713 | 6 | 8 | 0 |
+
+The full old re-read costs 446 physical boundary bytes, then the fourth distinguishing observation is denied after three (63/64 B). Retention/reinvestment actually buys 91/92 B, not merely preserves the balance. Independently checked final includes new typed nested values where comparing raw strings, unsorted arrays or treating Boolean as integer is wrong. Both minimum lengths are recovered. Unverified epoch/role and unsupported-type tests refuse. Exact ordinary ties because its Boolean best-split metric is equivalent, and where the full new schema is lawfully available, **the least byte-intensive acquisition here is the 48-B direct schema**, which needs no learn-from-probes receipts. Do not recommend learning in place of that cheaper available route.
+
+Byte metric counts physically transferred contents of source/receipt reads with os.pread on owned files, not kernel metadata, OS copies, parser effort, native interpreter RSS or all cost. Producer internally reads schema for paid published digest and native evidence but the learner interface has only permitted responses unless on direct-source arm; no OS-process isolation claim. Original old source bytes/authority counted, but the resident validator stays in the same process, no restoration charges measured. No external corpora, proprietary source, or full-domain E5 claim. Common cap intentionally prevents completion only for the contrasted re-read-plus-probes workflow; no assertion that all full revalidation methods must fail.
+
+Raw 28,597 B SHA256 2975ad0478de3ce373bcc1ae62c44088a50a5950873ec82cffd010880a99dd21, detached replay byte-identical and independently rescored, audit d3c9c0596fc161e3c693735ededb19341ec916736b08ef693c36a5ba6c05fc4f. Process real/user/sys .21/.14/.07 s primary, .10/.10/.00 replay, .08/.07/.01 audit. Reproduce at freeze LC_ALL=C PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 timeout 30s python p01/trial.py > /tmp/byte.json; python p01/audit.py /tmp/byte.json.
+
+Next single cause check: impose an **actual cold worker restart** between epochs. Verify whether a valid old contract can be restored at a genuinely lower complete byte cost than re-reading, including durable checkpoint write/read, role validation, and independent tests. No special code or hidden old schema in restarted warm interpreter. Strong ordinary compressed canonical snapshot and direct native schema same authority. Keep the current cap/endpoint fixed if scientifically possible; if write+read erases the margin, retain that negative and do not loosen the budget retroactively. Then close this local cost mechanism line.

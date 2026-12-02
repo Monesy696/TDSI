@@ -1,0 +1,1154 @@
+{
+  "asyncio": {
+    "evaluator_graphs": 36,
+    "policies": {
+      "fixed": {
+        "actions": 16,
+        "actual_action": [
+          "asyncio.format_helpers",
+          "asyncio"
+        ],
+        "actual_queries": 2,
+        "benefits": [
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 2128,
+          "planning_reads": 2112
+        },
+        "costs": 48,
+        "cuts": [
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ]
+        ],
+        "lost": 0,
+        "queries": 32,
+        "realized_actual": 23,
+        "total_benefit": 368,
+        "unlocked": 0
+      },
+      "greedy": {
+        "actions": 16,
+        "actual_action": [
+          "asyncio.format_helpers",
+          "asyncio"
+        ],
+        "actual_queries": 0,
+        "benefits": [
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 2128,
+          "planning_reads": 10560
+        },
+        "costs": 16,
+        "cuts": [
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ]
+        ],
+        "lost": 0,
+        "queries": 0,
+        "realized_actual": 23,
+        "total_benefit": 368,
+        "unlocked": 0
+      },
+      "ordinary": {
+        "actions": 16,
+        "actual_action": [
+          "asyncio.format_helpers",
+          "asyncio"
+        ],
+        "actual_queries": 0,
+        "benefits": [
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 2128,
+          "planning_reads": 23232
+        },
+        "costs": 16,
+        "cuts": [
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ]
+        ],
+        "lost": 0,
+        "queries": 0,
+        "realized_actual": 23,
+        "total_benefit": 368,
+        "unlocked": 0
+      },
+      "reserve": {
+        "actions": 16,
+        "actual_action": [
+          "asyncio.format_helpers",
+          "asyncio"
+        ],
+        "actual_queries": 0,
+        "benefits": [
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24,
+          21,
+          23,
+          24,
+          24
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 2128,
+          "planning_reads": 2112
+        },
+        "costs": 16,
+        "cuts": [
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ],
+          [
+            "asyncio.format_helpers",
+            "asyncio"
+          ]
+        ],
+        "lost": 0,
+        "queries": 0,
+        "realized_actual": 23,
+        "total_benefit": 368,
+        "unlocked": 0
+      }
+    },
+    "reference": 5
+  },
+  "email": {
+    "evaluator_graphs": 40,
+    "policies": {
+      "fixed": {
+        "actions": 0,
+        "actual_action": null,
+        "actual_queries": 2,
+        "benefits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 1168,
+          "planning_reads": 1152
+        },
+        "costs": 32,
+        "cuts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lost": 0,
+        "queries": 32,
+        "realized_actual": 0,
+        "total_benefit": 0,
+        "unlocked": 0
+      },
+      "greedy": {
+        "actions": 16,
+        "actual_action": [
+          "email.charset",
+          "email"
+        ],
+        "actual_queries": 2,
+        "benefits": [
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17
+        ],
+        "changed_targets": 16,
+        "compiled": {
+          "counterfactual_graphs": 1168,
+          "planning_reads": 9216
+        },
+        "costs": 48,
+        "cuts": [
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ]
+        ],
+        "lost": 0,
+        "queries": 32,
+        "realized_actual": 36,
+        "total_benefit": 632,
+        "unlocked": 16
+      },
+      "ordinary": {
+        "actions": 16,
+        "actual_action": [
+          "email.charset",
+          "email"
+        ],
+        "actual_queries": 2,
+        "benefits": [
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17,
+          3,
+          36,
+          102,
+          17
+        ],
+        "changed_targets": 16,
+        "compiled": {
+          "counterfactual_graphs": 1168,
+          "planning_reads": 12672
+        },
+        "costs": 48,
+        "cuts": [
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ],
+          [
+            "email.message",
+            "email.policy"
+          ],
+          [
+            "email.charset",
+            "email"
+          ],
+          [
+            "email.mime.text",
+            "email.mime.nonmultipart"
+          ],
+          [
+            "email.utils",
+            "email.charset"
+          ]
+        ],
+        "lost": 0,
+        "queries": 32,
+        "realized_actual": 36,
+        "total_benefit": 632,
+        "unlocked": 16
+      },
+      "reserve": {
+        "actions": 0,
+        "actual_action": null,
+        "actual_queries": 0,
+        "benefits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 1168,
+          "planning_reads": 1152
+        },
+        "costs": 0,
+        "cuts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lost": 0,
+        "queries": 0,
+        "realized_actual": 0,
+        "total_benefit": 0,
+        "unlocked": 0
+      }
+    },
+    "reference": 9
+  },
+  "importlib": {
+    "evaluator_graphs": 56,
+    "policies": {
+      "fixed": {
+        "actions": 16,
+        "actual_action": [
+          "importlib.resources._common",
+          "importlib"
+        ],
+        "actual_queries": 2,
+        "benefits": [
+          6,
+          45,
+          13,
+          57,
+          6,
+          45,
+          13,
+          57,
+          6,
+          45,
+          14,
+          44,
+          6,
+          45,
+          14,
+          44
+        ],
+        "changed_targets": 8,
+        "compiled": {
+          "counterfactual_graphs": 640,
+          "planning_reads": 624
+        },
+        "costs": 48,
+        "cuts": [
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ]
+        ],
+        "lost": 0,
+        "queries": 32,
+        "realized_actual": 45,
+        "total_benefit": 460,
+        "unlocked": 0
+      },
+      "greedy": {
+        "actions": 16,
+        "actual_action": [
+          "importlib.resources._common",
+          "importlib"
+        ],
+        "actual_queries": 2,
+        "benefits": [
+          6,
+          45,
+          57,
+          57,
+          6,
+          45,
+          57,
+          57,
+          6,
+          45,
+          44,
+          44,
+          6,
+          45,
+          44,
+          44
+        ],
+        "changed_targets": 16,
+        "compiled": {
+          "counterfactual_graphs": 640,
+          "planning_reads": 4992
+        },
+        "costs": 40,
+        "cuts": [
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ]
+        ],
+        "lost": 0,
+        "queries": 24,
+        "realized_actual": 45,
+        "total_benefit": 608,
+        "unlocked": 0
+      },
+      "ordinary": {
+        "actions": 16,
+        "actual_action": [
+          "importlib.resources._common",
+          "importlib"
+        ],
+        "actual_queries": 1,
+        "benefits": [
+          6,
+          45,
+          57,
+          57,
+          6,
+          45,
+          57,
+          57,
+          6,
+          45,
+          44,
+          44,
+          6,
+          45,
+          44,
+          44
+        ],
+        "changed_targets": 16,
+        "compiled": {
+          "counterfactual_graphs": 640,
+          "planning_reads": 6864
+        },
+        "costs": 40,
+        "cuts": [
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.metadata",
+            "importlib.abc"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ],
+          [
+            "importlib.resources._common",
+            "importlib"
+          ]
+        ],
+        "lost": 0,
+        "queries": 24,
+        "realized_actual": 45,
+        "total_benefit": 608,
+        "unlocked": 0
+      },
+      "reserve": {
+        "actions": 16,
+        "actual_action": [
+          "importlib.resources._adapters",
+          "importlib.resources"
+        ],
+        "actual_queries": 0,
+        "benefits": [
+          6,
+          11,
+          13,
+          13,
+          6,
+          11,
+          13,
+          13,
+          6,
+          11,
+          14,
+          14,
+          6,
+          11,
+          14,
+          14
+        ],
+        "changed_targets": 0,
+        "compiled": {
+          "counterfactual_graphs": 640,
+          "planning_reads": 624
+        },
+        "costs": 16,
+        "cuts": [
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ],
+          [
+            "importlib.resources._adapters",
+            "importlib.resources"
+          ]
+        ],
+        "lost": 0,
+        "queries": 0,
+        "realized_actual": 11,
+        "total_benefit": 176,
+        "unlocked": 0
+      }
+    },
+    "reference": 5
+  }
+}

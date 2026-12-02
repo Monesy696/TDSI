@@ -1,0 +1,10 @@
+2026-11-30 17:27:31.621 PST [22] LOG:  starting PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 17:27:31.621 PST [22] LOG:  could not create Unix socket for address "/tmp/tdsi-pg-assets/scope/.s.PGSQL.54719": Operation not permitted
+2026-11-30 17:27:31.621 PST [22] WARNING:  could not create Unix-domain socket in directory "/tmp/tdsi-pg-assets/scope"
+2026-11-30 17:27:31.621 PST [22] FATAL:  could not create any Unix-domain sockets
+2026-11-30 17:27:31.621 PST [22] LOG:  database system is shut down
+2026-11-30 17:27:50.053 PST [8] LOG:  starting PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 17:27:50.053 PST [8] LOG:  could not create Unix socket for address "/tmp/tdsi-pg-assets/scope/.s.PGSQL.54719": Operation not permitted
+2026-11-30 17:27:50.053 PST [8] WARNING:  could not create Unix-domain socket in directory "/tmp/tdsi-pg-assets/scope"
+2026-11-30 17:27:50.053 PST [8] FATAL:  could not create any Unix-domain sockets
+2026-11-30 17:27:50.053 PST [8] LOG:  database system is shut down

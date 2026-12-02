@@ -1,0 +1,1569 @@
+{
+  "arms": {
+    "guarded": {
+      "month": {
+        "1": {
+          "apply": {
+            "request_bytes": 100891,
+            "restore": {
+              "bytes": 146,
+              "sha": "127a485b21795e0246628a48a6806e48ec93f4c5edef4f8f906c3c7adea79e9f"
+            },
+            "scores": {
+              "u": {
+                "natural": {
+                  "correct_no_match": 0,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 128,
+              "index_rows": 4452
+            }
+          },
+          "fit": {
+            "budget_negative": [
+              {
+                "accepted": false,
+                "cost": 10,
+                "spent_after": 2,
+                "spent_before": 2
+              }
+            ],
+            "query_reply_bytes": 36,
+            "receipts": [
+              {
+                "reference": 17535,
+                "spent": 1,
+                "subject": 4471,
+                "target": "u"
+              },
+              {
+                "reference": 562,
+                "spent": 2,
+                "subject": 20401,
+                "target": "u"
+              }
+            ],
+            "request_bytes": 104150,
+            "restore": null,
+            "result": [
+              {
+                "op": "out",
+                "state": {
+                  "fork": [],
+                  "generation": "1",
+                  "rel": {
+                    "u": {
+                      "evidence": [
+                        4471,
+                        20401
+                      ],
+                      "origin": "1",
+                      "source": "s",
+                      "target": "u",
+                      "variants": [
+                        [
+                          [
+                            4,
+                            2
+                          ],
+                          [
+                            3,
+                            5
+                          ]
+                        ],
+                        [
+                          [
+                            5,
+                            4
+                          ],
+                          [
+                            2,
+                            3
+                          ]
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "validation": {},
+                "work": {
+                  "calls": 510,
+                  "candidate_comparisons": 16,
+                  "index_rows": 33390,
+                  "training_rows": 2048
+                }
+              }
+            ],
+            "verdict": []
+          },
+          "learned": {
+            "fork": [],
+            "generation": "1",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "11": {
+          "apply": {
+            "request_bytes": 228557,
+            "restore": {
+              "bytes": 409,
+              "sha": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710"
+            },
+            "scores": {
+              "fork": {
+                "correct_no_match": 0,
+                "exact": 63,
+                "n": 63,
+                "refuse": 0,
+                "wrong": 0
+              },
+              "u": {
+                "natural": {
+                  "correct_no_match": 1,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 6,
+                  "n": 6,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              },
+              "v": {
+                "natural": {
+                  "correct_no_match": 14,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 6,
+                  "exact": 6,
+                  "n": 6,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "available": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 140,
+              "composition_rows": 70,
+              "index_rows": 7604
+            }
+          },
+          "fit": null,
+          "learned": {
+            "fork": [
+              {
+                "left": "u",
+                "right": "v",
+                "roots": [
+                  "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                  "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                ]
+              }
+            ],
+            "generation": "7",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "evidence": [
+                  268136,
+                  268871
+                ],
+                "origin": "7",
+                "source": "s",
+                "target": "v",
+                "variants": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "7": {
+          "apply": {
+            "request_bytes": 232057,
+            "restore": {
+              "bytes": 409,
+              "sha": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710"
+            },
+            "scores": {
+              "fork": {
+                "correct_no_match": 0,
+                "exact": 65,
+                "n": 65,
+                "refuse": 0,
+                "wrong": 0
+              },
+              "u": {
+                "natural": {
+                  "correct_no_match": 0,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              },
+              "v": {
+                "natural": {
+                  "correct_no_match": 9,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "available": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 192,
+              "composition_rows": 64,
+              "index_rows": 7778
+            }
+          },
+          "fit": {
+            "budget_negative": [
+              {
+                "accepted": false,
+                "cost": 10,
+                "spent_after": 4,
+                "spent_before": 4
+              }
+            ],
+            "query_reply_bytes": 36,
+            "receipts": [
+              {
+                "reference": 3219,
+                "spent": 3,
+                "subject": 268136,
+                "target": "v"
+              },
+              {
+                "reference": 3003,
+                "spent": 4,
+                "subject": 268871,
+                "target": "v"
+              }
+            ],
+            "request_bytes": 235337,
+            "restore": {
+              "bytes": 146,
+              "sha": "127a485b21795e0246628a48a6806e48ec93f4c5edef4f8f906c3c7adea79e9f"
+            },
+            "result": [
+              {
+                "op": "out",
+                "state": {
+                  "fork": [
+                    {
+                      "left": "u",
+                      "right": "v",
+                      "roots": [
+                        "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                        "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                      ]
+                    }
+                  ],
+                  "generation": "7",
+                  "rel": {
+                    "u": {
+                      "evidence": [
+                        4471,
+                        20401
+                      ],
+                      "origin": "1",
+                      "source": "s",
+                      "target": "u",
+                      "variants": [
+                        [
+                          [
+                            4,
+                            2
+                          ],
+                          [
+                            3,
+                            5
+                          ]
+                        ],
+                        [
+                          [
+                            5,
+                            4
+                          ],
+                          [
+                            2,
+                            3
+                          ]
+                        ]
+                      ]
+                    },
+                    "v": {
+                      "evidence": [
+                        268136,
+                        268871
+                      ],
+                      "origin": "7",
+                      "source": "s",
+                      "target": "v",
+                      "variants": [
+                        [
+                          [
+                            1
+                          ],
+                          [
+                            4
+                          ]
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "validation": {},
+                "work": {
+                  "calls": 255,
+                  "candidate_comparisons": 4,
+                  "index_rows": 36542,
+                  "training_rows": 512
+                }
+              }
+            ],
+            "verdict": []
+          },
+          "learned": {
+            "fork": [
+              {
+                "left": "u",
+                "right": "v",
+                "roots": [
+                  "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                  "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                ]
+              }
+            ],
+            "generation": "7",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "evidence": [
+                  268136,
+                  268871
+                ],
+                "origin": "7",
+                "source": "s",
+                "target": "v",
+                "variants": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "total_paid": 4
+    },
+    "ordinary": {
+      "month": {
+        "1": {
+          "apply": {
+            "request_bytes": 108010,
+            "restore": {
+              "bytes": 146,
+              "sha": "127a485b21795e0246628a48a6806e48ec93f4c5edef4f8f906c3c7adea79e9f"
+            },
+            "scores": {
+              "u": {
+                "natural": {
+                  "correct_no_match": 0,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 128,
+              "candidate_comparisons": 16,
+              "index_rows": 33390,
+              "training_rows": 2048
+            }
+          },
+          "fit": {
+            "budget_negative": [
+              {
+                "accepted": false,
+                "cost": 10,
+                "spent_after": 2,
+                "spent_before": 2
+              }
+            ],
+            "query_reply_bytes": 36,
+            "receipts": [
+              {
+                "reference": 17535,
+                "spent": 1,
+                "subject": 4471,
+                "target": "u"
+              },
+              {
+                "reference": 562,
+                "spent": 2,
+                "subject": 20401,
+                "target": "u"
+              }
+            ],
+            "request_bytes": 104151,
+            "restore": null,
+            "result": [
+              {
+                "op": "out",
+                "state": {
+                  "fork": [],
+                  "generation": "1",
+                  "rel": {
+                    "u": {
+                      "evidence": [
+                        4471,
+                        20401
+                      ],
+                      "origin": "1",
+                      "source": "s",
+                      "target": "u",
+                      "variants": [
+                        [
+                          [
+                            4,
+                            2
+                          ],
+                          [
+                            3,
+                            5
+                          ]
+                        ],
+                        [
+                          [
+                            5,
+                            4
+                          ],
+                          [
+                            2,
+                            3
+                          ]
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "validation": {},
+                "work": {
+                  "calls": 510,
+                  "candidate_comparisons": 16,
+                  "index_rows": 33390,
+                  "training_rows": 2048
+                }
+              }
+            ],
+            "verdict": []
+          },
+          "learned": {
+            "fork": [],
+            "generation": "1",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "11": {
+          "apply": {
+            "request_bytes": 235734,
+            "restore": {
+              "bytes": 409,
+              "sha": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710"
+            },
+            "scores": {
+              "fork": {
+                "correct_no_match": 0,
+                "exact": 63,
+                "n": 63,
+                "refuse": 0,
+                "wrong": 0
+              },
+              "u": {
+                "natural": {
+                  "correct_no_match": 1,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 6,
+                  "n": 6,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              },
+              "v": {
+                "natural": {
+                  "correct_no_match": 14,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 6,
+                  "exact": 6,
+                  "n": 6,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "available": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 140,
+              "candidate_comparisons": 12,
+              "composition_rows": 70,
+              "index_rows": 68657,
+              "training_rows": 1536
+            }
+          },
+          "fit": null,
+          "learned": {
+            "fork": [
+              {
+                "left": "u",
+                "right": "v",
+                "roots": [
+                  "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                  "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                ]
+              }
+            ],
+            "generation": "7",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "evidence": [
+                  268136,
+                  268871
+                ],
+                "origin": "7",
+                "source": "s",
+                "target": "v",
+                "variants": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "7": {
+          "apply": {
+            "request_bytes": 239352,
+            "restore": {
+              "bytes": 409,
+              "sha": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710"
+            },
+            "scores": {
+              "fork": {
+                "correct_no_match": 0,
+                "exact": 65,
+                "n": 65,
+                "refuse": 0,
+                "wrong": 0
+              },
+              "u": {
+                "natural": {
+                  "correct_no_match": 0,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              },
+              "v": {
+                "natural": {
+                  "correct_no_match": 9,
+                  "exact": 64,
+                  "n": 64,
+                  "refuse": 0,
+                  "wrong": 0
+                },
+                "tripwire": {
+                  "correct_no_match": 0,
+                  "exact": 0,
+                  "n": 0,
+                  "refuse": 0,
+                  "wrong": 0
+                }
+              }
+            },
+            "validation": {
+              "u": {
+                "available": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "available": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ],
+                "valid": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            },
+            "work": {
+              "calls": 192,
+              "candidate_comparisons": 20,
+              "composition_rows": 64,
+              "index_rows": 69962,
+              "training_rows": 2560
+            }
+          },
+          "fit": {
+            "budget_negative": [
+              {
+                "accepted": false,
+                "cost": 10,
+                "spent_after": 4,
+                "spent_before": 4
+              }
+            ],
+            "query_reply_bytes": 36,
+            "receipts": [
+              {
+                "reference": 3219,
+                "spent": 3,
+                "subject": 268136,
+                "target": "v"
+              },
+              {
+                "reference": 3003,
+                "spent": 4,
+                "subject": 268871,
+                "target": "v"
+              }
+            ],
+            "request_bytes": 235338,
+            "restore": {
+              "bytes": 146,
+              "sha": "127a485b21795e0246628a48a6806e48ec93f4c5edef4f8f906c3c7adea79e9f"
+            },
+            "result": [
+              {
+                "op": "out",
+                "state": {
+                  "fork": [
+                    {
+                      "left": "u",
+                      "right": "v",
+                      "roots": [
+                        "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                        "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                      ]
+                    }
+                  ],
+                  "generation": "7",
+                  "rel": {
+                    "u": {
+                      "evidence": [
+                        4471,
+                        20401
+                      ],
+                      "origin": "1",
+                      "source": "s",
+                      "target": "u",
+                      "variants": [
+                        [
+                          [
+                            4,
+                            2
+                          ],
+                          [
+                            3,
+                            5
+                          ]
+                        ],
+                        [
+                          [
+                            5,
+                            4
+                          ],
+                          [
+                            2,
+                            3
+                          ]
+                        ]
+                      ]
+                    },
+                    "v": {
+                      "evidence": [
+                        268136,
+                        268871
+                      ],
+                      "origin": "7",
+                      "source": "s",
+                      "target": "v",
+                      "variants": [
+                        [
+                          [
+                            1
+                          ],
+                          [
+                            4
+                          ]
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "validation": {},
+                "work": {
+                  "calls": 255,
+                  "candidate_comparisons": 4,
+                  "index_rows": 36542,
+                  "training_rows": 512
+                }
+              }
+            ],
+            "verdict": []
+          },
+          "learned": {
+            "fork": [
+              {
+                "left": "u",
+                "right": "v",
+                "roots": [
+                  "da04562885c5539aa8dbc9f4a39f649b6cf540b82509da281e1a89ab9f31f97b",
+                  "12ccc88d23bfa531c69f428d3b6c21ecac3043d4ff717c5fe56aab10a626afa0"
+                ]
+              }
+            ],
+            "generation": "7",
+            "rel": {
+              "u": {
+                "evidence": [
+                  4471,
+                  20401
+                ],
+                "origin": "1",
+                "source": "s",
+                "target": "u",
+                "variants": [
+                  [
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  [
+                    [
+                      5,
+                      4
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                ]
+              },
+              "v": {
+                "evidence": [
+                  268136,
+                  268871
+                ],
+                "origin": "7",
+                "source": "s",
+                "target": "v",
+                "variants": [
+                  [
+                    [
+                      1
+                    ],
+                    [
+                      4
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "total_paid": 4
+    }
+  },
+  "stale": {
+    "request_bytes": 228604,
+    "restore": {
+      "bytes": 409,
+      "sha": "1e0a3f8c302f5223c9a56b5582baf5015e3abed08399614ba5f18309ee6b8710"
+    },
+    "scores": {
+      "fork": {
+        "correct_no_match": 0,
+        "exact": 63,
+        "n": 63,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "u": {
+        "natural": {
+          "correct_no_match": 1,
+          "exact": 64,
+          "n": 64,
+          "refuse": 0,
+          "wrong": 0
+        },
+        "tripwire": {
+          "correct_no_match": 0,
+          "exact": 3,
+          "n": 6,
+          "refuse": 0,
+          "wrong": 3
+        }
+      },
+      "v": {
+        "natural": {
+          "correct_no_match": 14,
+          "exact": 64,
+          "n": 64,
+          "refuse": 0,
+          "wrong": 0
+        },
+        "tripwire": {
+          "correct_no_match": 6,
+          "exact": 6,
+          "n": 6,
+          "refuse": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "validation": {
+      "u": {
+        "available": [
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ],
+        "valid": [
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      "v": {
+        "available": [
+          [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ]
+        ],
+        "valid": [
+          [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    "work": {
+      "calls": 140,
+      "composition_rows": 70,
+      "index_rows": 5463
+    }
+  },
+  "wrong": {
+    "request_bytes": 228557,
+    "restore": {
+      "bytes": 409,
+      "sha": "dad5918f5d6ef04a4a8692e688349cb2a764fb0d86463030c32700b34d6ea255"
+    },
+    "scores": {
+      "fork": {
+        "correct_no_match": 0,
+        "exact": 0,
+        "n": 63,
+        "refuse": 63,
+        "wrong": 0
+      },
+      "u": {
+        "natural": {
+          "correct_no_match": 1,
+          "exact": 64,
+          "n": 64,
+          "refuse": 0,
+          "wrong": 0
+        },
+        "tripwire": {
+          "correct_no_match": 0,
+          "exact": 6,
+          "n": 6,
+          "refuse": 0,
+          "wrong": 0
+        }
+      },
+      "v": {
+        "natural": {
+          "correct_no_match": 14,
+          "exact": 64,
+          "n": 64,
+          "refuse": 0,
+          "wrong": 0
+        },
+        "tripwire": {
+          "correct_no_match": 6,
+          "exact": 6,
+          "n": 6,
+          "refuse": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "validation": {
+      "u": {
+        "available": [
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "valid": [
+          [
+            [
+              5,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      "v": {
+        "available": [
+          [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ]
+        ],
+        "valid": [
+          [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    "work": {
+      "calls": 140,
+      "index_rows": 7604
+    }
+  }
+}

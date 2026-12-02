@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "island": 382,
+    "lake": 225,
+    "river": 665,
+    "sea": 56
+  },
+  "invalid_reference_count": 0,
+  "learning_runs": 0,
+  "projection_sha": "4b964e5395aac739210844c9659cf141f67d507dc39fda0b1cc1d90c4c2f51e3",
+  "rows": {
+    "island-in-lake": 12,
+    "island-in-river": 14,
+    "island-in-sea": 488,
+    "lake-to-lake": 1,
+    "lake-to-river": 150,
+    "lake-to-sea": 3,
+    "river-through-lake": 74,
+    "river-to-lake": 72,
+    "river-to-river": 341,
+    "river-to-sea": 247,
+    "sea-bordering-recorded": 183
+  },
+  "scored_labels": 0,
+  "source_sha": "d44d3aca03c1ac4936691ed6442b68c60c96a0e75320c75e6be40f021fc34888",
+  "subject_splits": {
+    "island": [
+      139,
+      134,
+      109
+    ],
+    "lake": [
+      63,
+      79,
+      83
+    ],
+    "river": [
+      219,
+      224,
+      222
+    ],
+    "sea": [
+      19,
+      16,
+      21
+    ]
+  }
+}

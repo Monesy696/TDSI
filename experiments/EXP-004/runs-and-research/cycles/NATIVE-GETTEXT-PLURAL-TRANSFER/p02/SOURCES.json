@@ -1,0 +1,27 @@
+{
+  "es": {
+    "bytes": 143953,
+    "path": "/usr/share/locale/es/LC_MESSAGES/glib20.mo",
+    "sha256": "871a0704880292b315d371f261ebfe6510fd08003441eac2b85a7ba99af26e5a"
+  },
+  "is": {
+    "bytes": 15106,
+    "path": "/usr/share/locale/is/LC_MESSAGES/glib20.mo",
+    "sha256": "0650dd77a58290c433c1e3f09a33b40f7fe19cfd1e34bdbc9caad197fd7be9ce"
+  },
+  "ja": {
+    "bytes": 134573,
+    "path": "/usr/share/locale/ja/LC_MESSAGES/glib20.mo",
+    "sha256": "c509dee29d0ba18034d4728df9b1ac45160e4de998c489fe6f8c6dcb5c153424"
+  },
+  "lv": {
+    "bytes": 140038,
+    "path": "/usr/share/locale/lv/LC_MESSAGES/glib20.mo",
+    "sha256": "dedc9b65e5a74c89dfaf9259a779042ca0216eb13d4a59abd71009c25397b40a"
+  },
+  "sk": {
+    "bytes": 126718,
+    "path": "/usr/share/locale/sk/LC_MESSAGES/glib20.mo",
+    "sha256": "9ad42d625c646da3e93e33b50a35603c2d7bc1e80f6dc09a2ad1bf7a29645462"
+  }
+}

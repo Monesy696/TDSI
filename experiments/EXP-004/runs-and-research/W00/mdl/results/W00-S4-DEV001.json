@@ -1,0 +1,1147 @@
+{
+  "runId": "EXP004-W00-S4-DEV001",
+  "stage": "deterministic-construct",
+  "ok": true,
+  "observations": {
+    "s4-nested-overlap": {
+      "ok": true,
+      "value": {
+        "both": {
+          "bits": "0000001001000100100000100100000001100100010001000100010001000100010001000100010001000",
+          "hex": "0244824064444444444440",
+          "padding": 3,
+          "bitLength": 85,
+          "totalBytes": 11,
+          "dictionaryBytes": 4,
+          "references": [
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ],
+            [
+              {
+                "path": "",
+                "id": 0
+              }
+            ]
+          ]
+        },
+        "natural": {
+          "dict": [
+            [
+              "dec",
+              [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "data": {
+            "bits": "0000000101000100100000001100100100100100100100100100100100100100",
+            "hex": "014480c924924924",
+            "padding": 0,
+            "bitLength": 64,
+            "totalBytes": 8,
+            "dictionaryBytes": 3,
+            "references": [
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ],
+              [
+                {
+                  "path": "",
+                  "id": 0
+                }
+              ]
+            ]
+          },
+          "subsets": 4
+        }
+      }
+    },
+    "s4-empty-natural-selection": {
+      "ok": true,
+      "value": {
+        "natural": {
+          "dict": [],
+          "data": {
+            "bits": "0000000000000001000",
+            "hex": "000100",
+            "padding": 5,
+            "bitLength": 19,
+            "totalBytes": 3,
+            "dictionaryBytes": 1,
+            "references": [
+              []
+            ]
+          },
+          "subsets": 4
+        },
+        "forced": {
+          "dict": [
+            [
+              "inc",
+              [
+                "inc",
+                [
+                  "x"
+                ]
+              ]
+            ],
+            [
+              "dec",
+              [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "data": {
+            "bits": "0000001000100100001000100100000000001000",
+            "hex": "0224224008",
+            "padding": 0,
+            "bitLength": 40,
+            "totalBytes": 5,
+            "dictionaryBytes": 4,
+            "references": [
+              []
+            ]
+          },
+          "subsets": 1
+        }
+      }
+    },
+    "s4-actual-source-and-equivalent-slot": {
+      "ok": true,
+      "value": {
+        "trainResult": {
+          "snapshotHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "rows": [
+            {
+              "id": "source-a",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                },
+                {
+                  "slot": "p4",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 14
+              },
+              "correct": true
+            }
+          ],
+          "acquisition": {
+            "formation": 0,
+            "estimate": 0,
+            "verify": 0,
+            "maintain": 0,
+            "invoke": 0
+          },
+          "spent": 15
+        },
+        "snapshot": {
+          "pool": [
+            {
+              "id": "candidate-a",
+              "version": 1,
+              "deps": [],
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "provenance": {
+                "task": "source-a",
+                "acceptedHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                "traceHash": "b9220635dea6e05eae8ba77e8289bccd2fc6b452982da4b3629ac216b700f6e3"
+              }
+            }
+          ],
+          "hash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c"
+        },
+        "base": {
+          "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+          "rows": [
+            {
+              "id": "future-a",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                },
+                {
+                  "slot": "p4",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 11
+              },
+              "correct": true
+            },
+            {
+              "id": "future-b",
+              "expr": [
+                "add",
+                [
+                  "x"
+                ],
+                [
+                  "x"
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 8
+              },
+              "correct": true
+            },
+            {
+              "id": "future-c",
+              "expr": [
+                "x"
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 1
+              },
+              "correct": true
+            },
+            {
+              "id": "future-d",
+              "expr": null,
+              "status": "abstain",
+              "trace": [
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                },
+                {
+                  "slot": "p4",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                },
+                {
+                  "slot": "p5",
+                  "exprHash": "faff046ba730ddbf812bdfc349b5b1add0e832ab10b520670a79d0a6f9da4b8f",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 14
+              },
+              "correct": false
+            }
+          ],
+          "acquisition": {
+            "formation": 0,
+            "estimate": 0,
+            "verify": 0,
+            "maintain": 0,
+            "invoke": 0
+          },
+          "spent": 37
+        },
+        "macro": {
+          "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+          "rows": [
+            {
+              "id": "future-a",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 3
+              },
+              "correct": true
+            },
+            {
+              "id": "future-b",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 3
+              },
+              "correct": false
+            },
+            {
+              "id": "future-c",
+              "expr": [
+                "x"
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                },
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 4
+              },
+              "correct": true
+            },
+            {
+              "id": "future-d",
+              "expr": null,
+              "status": "abstain",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                },
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                },
+                {
+                  "slot": "p4",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                },
+                {
+                  "slot": "p5",
+                  "exprHash": "faff046ba730ddbf812bdfc349b5b1add0e832ab10b520670a79d0a6f9da4b8f",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 17
+              },
+              "correct": false
+            }
+          ],
+          "acquisition": {
+            "formation": 15,
+            "estimate": 29,
+            "verify": 0,
+            "maintain": 3,
+            "invoke": 0
+          },
+          "spent": 77
+        },
+        "equivalent": {
+          "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+          "rows": [
+            {
+              "id": "future-a",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 3
+              },
+              "correct": true
+            },
+            {
+              "id": "future-b",
+              "expr": [
+                "inc",
+                [
+                  "inc",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 3
+              },
+              "correct": false
+            },
+            {
+              "id": "future-c",
+              "expr": [
+                "x"
+              ],
+              "status": "submitted",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                },
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 1,
+                "maintain": 0,
+                "invoke": 4
+              },
+              "correct": true
+            },
+            {
+              "id": "future-d",
+              "expr": null,
+              "status": "abstain",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                },
+                {
+                  "slot": "p0",
+                  "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                  "ref": null
+                },
+                {
+                  "slot": "p1",
+                  "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                  "ref": null
+                },
+                {
+                  "slot": "p2",
+                  "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                  "ref": null
+                },
+                {
+                  "slot": "p3",
+                  "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                  "ref": null
+                },
+                {
+                  "slot": "p4",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": null
+                },
+                {
+                  "slot": "p5",
+                  "exprHash": "faff046ba730ddbf812bdfc349b5b1add0e832ab10b520670a79d0a6f9da4b8f",
+                  "ref": null
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 17
+              },
+              "correct": false
+            }
+          ],
+          "acquisition": {
+            "formation": 15,
+            "estimate": 29,
+            "verify": 0,
+            "maintain": 3,
+            "invoke": 0
+          },
+          "spent": 77
+        }
+      }
+    },
+    "s4-signed-all-opportunity": {
+      "ok": true,
+      "value": {
+        "historyReplay": {
+          "h0": {
+            "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+            "rows": [
+              {
+                "id": "history-a",
+                "expr": [
+                  "inc",
+                  [
+                    "inc",
+                    [
+                      "x"
+                    ]
+                  ]
+                ],
+                "status": "submitted",
+                "trace": [
+                  {
+                    "slot": "p0",
+                    "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p1",
+                    "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p2",
+                    "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p3",
+                    "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p4",
+                    "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                    "ref": null
+                  }
+                ],
+                "costs": {
+                  "formation": 0,
+                  "estimate": 0,
+                  "verify": 1,
+                  "maintain": 0,
+                  "invoke": 11
+                },
+                "correct": true
+              },
+              {
+                "id": "history-b",
+                "expr": [
+                  "add",
+                  [
+                    "x"
+                  ],
+                  [
+                    "x"
+                  ]
+                ],
+                "status": "submitted",
+                "trace": [
+                  {
+                    "slot": "p0",
+                    "exprHash": "cd65ea2c2ad99e94a85b1b6df72efef9cb2ed0ae933a60c32ce16317f7d7d6aa",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p1",
+                    "exprHash": "65bb139491339edd8d0f5b1dd49ff18bd0db4fae3cb626718dc2dcdad82e17f3",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p2",
+                    "exprHash": "7b80f90be25fb70508511ccb8003d4b134f1ad0fd8607fc73579b3f08f11fdfb",
+                    "ref": null
+                  },
+                  {
+                    "slot": "p3",
+                    "exprHash": "4810064807715f7c98525b63f74e6b78a463ff3101df91643897f84d5014f842",
+                    "ref": null
+                  }
+                ],
+                "costs": {
+                  "formation": 0,
+                  "estimate": 0,
+                  "verify": 1,
+                  "maintain": 0,
+                  "invoke": 8
+                },
+                "correct": true
+              }
+            ],
+            "acquisition": {
+              "formation": 0,
+              "estimate": 0,
+              "verify": 0,
+              "maintain": 0,
+              "invoke": 0
+            },
+            "spent": 21
+          },
+          "h1": {
+            "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+            "rows": [
+              {
+                "id": "history-a",
+                "expr": [
+                  "inc",
+                  [
+                    "inc",
+                    [
+                      "x"
+                    ]
+                  ]
+                ],
+                "status": "submitted",
+                "trace": [
+                  {
+                    "slot": "candidate-a",
+                    "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                    "ref": "candidate-a"
+                  }
+                ],
+                "costs": {
+                  "formation": 0,
+                  "estimate": 0,
+                  "verify": 1,
+                  "maintain": 0,
+                  "invoke": 3
+                },
+                "correct": true
+              },
+              {
+                "id": "history-b",
+                "expr": [
+                  "inc",
+                  [
+                    "inc",
+                    [
+                      "x"
+                    ]
+                  ]
+                ],
+                "status": "submitted",
+                "trace": [
+                  {
+                    "slot": "candidate-a",
+                    "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                    "ref": "candidate-a"
+                  }
+                ],
+                "costs": {
+                  "formation": 0,
+                  "estimate": 0,
+                  "verify": 1,
+                  "maintain": 0,
+                  "invoke": 3
+                },
+                "correct": false
+              }
+            ],
+            "acquisition": {
+              "formation": 0,
+              "estimate": 0,
+              "verify": 0,
+              "maintain": 0,
+              "invoke": 0
+            },
+            "spent": 8
+          },
+          "estimate": {
+            "opportunities": 2,
+            "delta": [
+              {
+                "id": "history-a",
+                "base": "submitted",
+                "treatment": "submitted",
+                "dCost": 8,
+                "dSuccess": 0,
+                "dWrong": 0
+              },
+              {
+                "id": "history-b",
+                "base": "submitted",
+                "treatment": "submitted",
+                "dCost": 5,
+                "dSuccess": -1,
+                "dWrong": -1
+              }
+            ],
+            "dAcquisition": 0,
+            "allCost": 13,
+            "dSuccess": -1,
+            "dWrong": -1
+          }
+        },
+        "delta": {
+          "opportunities": 4,
+          "delta": [
+            {
+              "id": "future-a",
+              "base": "submitted",
+              "treatment": "submitted",
+              "dCost": 8,
+              "dSuccess": 0,
+              "dWrong": 0
+            },
+            {
+              "id": "future-b",
+              "base": "submitted",
+              "treatment": "submitted",
+              "dCost": 5,
+              "dSuccess": -1,
+              "dWrong": -1
+            },
+            {
+              "id": "future-c",
+              "base": "submitted",
+              "treatment": "submitted",
+              "dCost": -3,
+              "dSuccess": 0,
+              "dWrong": 0
+            },
+            {
+              "id": "future-d",
+              "base": "abstain",
+              "treatment": "abstain",
+              "dCost": -3,
+              "dSuccess": 0,
+              "dWrong": 0
+            }
+          ],
+          "dAcquisition": -47,
+          "allCost": -40,
+          "dSuccess": -1,
+          "dWrong": -1
+        }
+      }
+    },
+    "s4-invalid-dependency-and-cumulative-limit": {
+      "ok": true,
+      "value": {
+        "limited": {
+          "snapshotHash": "37935914c42e14a7531e24ca4cd3603d9b976f9efd06af4bfeb297a2b4b4409c",
+          "rows": [
+            {
+              "id": "future-a",
+              "expr": null,
+              "status": "budget",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 1
+              },
+              "correct": false
+            },
+            {
+              "id": "future-b",
+              "expr": null,
+              "status": "budget",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 0
+              },
+              "correct": false
+            },
+            {
+              "id": "future-c",
+              "expr": null,
+              "status": "budget",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 0
+              },
+              "correct": false
+            },
+            {
+              "id": "future-d",
+              "expr": null,
+              "status": "budget",
+              "trace": [
+                {
+                  "slot": "candidate-a",
+                  "exprHash": "0705c9880fccae1752362e82984bbce0b0854c0537458fc6c56627dfac2a9670",
+                  "ref": "candidate-a"
+                }
+              ],
+              "costs": {
+                "formation": 0,
+                "estimate": 0,
+                "verify": 0,
+                "maintain": 0,
+                "invoke": 0
+              },
+              "correct": false
+            }
+          ],
+          "acquisition": {
+            "formation": 15,
+            "estimate": 29,
+            "verify": 0,
+            "maintain": 3,
+            "invoke": 0
+          },
+          "spent": 48
+        }
+      }
+    }
+  }
+}

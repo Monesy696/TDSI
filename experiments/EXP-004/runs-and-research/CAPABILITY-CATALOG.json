@@ -1,0 +1,1454 @@
+{
+  "capabilities": [
+    {
+      "id": "C02-TYPED-AND-OF-PATHS",
+      "version": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "status": "contract-demonstrated-not-incremental",
+      "level": "E2",
+      "applicability": "three 9-node-type layers with candidate typed two-path grammar, finite 9x9 output, adequate legal observations",
+      "dependency": "Actually accepted paths T0 and T1; both appear in B0/B2 outputs, existing grammar and index/memo policies supplied by researcher.",
+      "counterexample": "B3 (all edges empty) has identical observations across candidate programs and rejects; no achievement against cold.",
+      "independent_evaluation": "terminal controller predicate after child exit, SQLite independent recomputation; no external auditor",
+      "reference": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "incremental_gain": 0,
+      "opportunities_per_arm": 4,
+      "valid_per_arm": 3,
+      "code_freeze": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "snapshot": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802",
+      "separate_claims": {
+        "executed_capability": "Two accepted typed source paths executed in conjunction, 3/4 including the true limitations of the contract.",
+        "same_system_growth": "No demonstrated gain on a fixed same-system capability frontier.",
+        "mechanism_causality": "Renaming/materialization is not necessary; ordinary cold/other arms also 3/4.",
+        "strong_baseline_advantage": "No."
+      }
+    },
+    {
+      "id": "C04-WITNESSED-CROSS-CODE",
+      "level": "E2",
+      "status": "executed-known-contract-not-incremental",
+      "freeze": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "report": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "domain": "known cyclic finite semigroup and full tagged source supervision, seeded target encodings, lawful marker, fixed composite",
+      "evidence": "4 anchored tests passed both source-trained systems, ordinary adds 4 fragmented, source-free negative control none",
+      "counterexamples": [
+        "zero markers: 7 distinct outputs",
+        "drift: inconsistent transitions",
+        "fragmented n: strict N-only partition wrongly excludes solvable tasks"
+      ],
+      "license": "repository experiment; a supplied grammar and known primitive family are not new learned capacity",
+      "separate_claims": {
+        "executed_capability": "Source witness permits actual cross-code evaluation, normal 4/4.",
+        "same_system_growth": "Conditioned transfer demonstrated, not sustained same-system growth.",
+        "mechanism_causality": "No-marker 7-way ambiguity; strict collapse misses ordinary constraint successes.",
+        "strong_baseline_advantage": "No."
+      }
+    },
+    {
+      "id": "C05-FLAT-STANDALONE-LEARNED-ANF",
+      "level": "E2",
+      "status": "executed-staged-contract-not-incremental",
+      "freeze": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "report": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "domain": "8-bit generated functions with source affine classifiers and disjoint visible second-stage labels",
+      "evidence": "5/6 mixed contracts by retention, rebuild, or ordinary hybrid; flattened test model with no old calls; hybrid also 6/6 drift",
+      "counterexamples": [
+        "thin always rank deficient",
+        "uncovered latent combination",
+        "shift rejected by fixed old representation"
+      ],
+      "separate_claims": {
+        "executed_capability": "Source-learned features fed fitting; final flattened rule executed without original objects, 5/18.",
+        "same_system_growth": "Later standalone output observed; no extra coverage versus genuine rebuild, no persistent multi-round frontier test.",
+        "mechanism_causality": "Retain and independent rebuild paired on identical evidence; 28.92% proxy saving only with per-condition cold rebuild comparator.",
+        "strong_baseline_advantage": "No; ordinary mixed covers 11/18."
+      }
+    },
+    {
+      "id": "C06-EVIDENCE-ACQUISITION-AND-TYPED-FIT",
+      "level": "E2",
+      "status": "executed-limited-contract",
+      "freeze": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "report": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "lineage": [
+        "acquired source decoding",
+        "budgeted evidence selection",
+        "independent standalone target fit with selected evidence"
+      ],
+      "counterexamples": [
+        "budget-matched ceiling has insufficient rank",
+        "selection work cost increases sharply"
+      ],
+      "separate_claims": {
+        "executed_capability": "12/18 exact contracts on the synthetic lens, including 6 enabled entry cases.",
+        "same_system_growth": "Evidence changed what is learnable in this staged diagnostic, not a persistent multi-stage capability frontier.",
+        "mechanism_causality": "Cross replay attributes equal-evidence outcomes to evidence selection, not retained-object fit.",
+        "strong_baseline_advantage": "Not shown on full costs; ordinary exact planner explains benefit."
+      }
+    },
+    {
+      "id": "C09-INDEPENDENT-GRAPH-POLICY",
+      "level": "E2",
+      "freeze": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
+      "report": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "lineage": [
+        "paid action-0 transitions",
+        "discovered components used to distribute later probes",
+        "append-only persistent new edges",
+        "compiled externally executable action plans"
+      ],
+      "counterexamples": [
+        "40 refused at final checkpoint",
+        "ordinary SCC identical",
+        "fixed externally supplied action types"
+      ],
+      "separate_claims": {
+        "executed_capability": "Raw start/goal to exact sequence without source object.",
+        "same_system_growth": "27→51→88/128 with first-stage successes all retained.",
+        "mechanism_causality": "Fixed query caps; grouped selection changes probe coverage and outcomes vs hash, not same-evidence solver novelty.",
+        "strong_baseline_advantage": "None, ordinary SCC exactly equal."
+      }
+    },
+    {
+      "id": "C10-DRIFT-BOUND-POLICY-EXTENSION",
+      "level": "E2",
+      "freeze": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
+      "report": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "lineage": [
+        "paid lower walk observations",
+        "scope-version admissible reuse",
+        "actual extra paid action observations",
+        "bounded executable flat policies verified at final version"
+      ],
+      "counterexamples": [
+        "expired metadata denied",
+        "save-only has same 64/192 as fresh",
+        "free exact version metadata restricts scope"
+      ],
+      "separate_claims": {
+        "executed_capability": "175/192 final exact action paths, versus 64/192 with common reserve only.",
+        "same_system_growth": "Continuity and track retained by three serialized snapshots; world drifts; conclusions are paired at same final contract.",
+        "mechanism_causality": "Reinvestment intervention increases actual evidence by 72 calls, 111 additional correct acquisition; fixed same evidence closure.",
+        "strong_baseline_advantage": "None; ordinary exact cache identical."
+      }
+    },
+    {
+      "id": "C11-DIRECTED-NODE-TO-ONE-JUMP-WITNESS",
+      "level": "E2",
+      "freeze": "0455453319e624f0c0a82b6020134c70f51da037",
+      "report": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "lineage": [
+        "legal source DAG edges",
+        "independently certified byte-persisted directed relation",
+        "actual calls by isolated acquisition child",
+        "five later paid observations combined into one-jump program",
+        "independent upper-only process execution"
+      ],
+      "counterexamples": [
+        "strict reverse false",
+        "stale scope refused",
+        "without fallback ablation 5/384",
+        "ordinary serialized index and once-rebuild exactly 44/384"
+      ],
+      "separate_claims": {
+        "executed_capability": "44 independently validated witnesses; distinct lower and upper serialized callable artifacts.",
+        "same_system_growth": "Upper one-jump witness unavailable in lower state, no same-sealed-suite across checkpoints or long-horizon claim.",
+        "mechanism_causality": "Removed-node mediation and posthoc fixed-evidence split indicate effects on acquisition and directed composition.",
+        "strong_baseline_advantage": "None on matched plans; bitset stores fewer bytes than list but more than raw."
+      }
+    },
+    {
+      "id": "C12-REVISED-DIRECTED-LOOKUP",
+      "level": "E2",
+      "freeze": "9d04ec21d5fd8e901a727de814d38292dc36956e",
+      "report": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "lineage": [
+        "legal edge observations",
+        "certified supported v1 node",
+        "trusted deletion event",
+        "SHA-bound persisted v2 node",
+        "independent terminal lookup"
+      ],
+      "counterexamples": [
+        "same prior Boolean closure but divergent correct updated closure",
+        "passing stale-version check does not prevent nine stale false positives",
+        "ordinary sparse affected-source DFS matches every exact output and stores fewer bytes"
+      ],
+      "separate_claims": {
+        "executed_capability": "204/204 answers after a fresh restore; 37/37 retained positive, 9/9 invalidated correctly",
+        "same_system_growth": "No new capability frontier; revision only",
+        "mechanism_causality": "Boolean-only input indistinguishability; sufficient state repairs exactly without a source replay in candidate",
+        "strong_baseline_advantage": "None; ordinary exact maintenance matches."
+      }
+    },
+    {
+      "id": "C13-USE-DIRECTED-TYPED-ROUTE",
+      "level": "E2",
+      "freeze": "e596678bc877c6d021bb0167f7644d87fd5799a6",
+      "report": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "lineage": [
+        "independently certified ordinary DAG path index",
+        "recorded workload and actual route calls",
+        "two isolated budgeted bridge acquisition phases",
+        "persisted paid evidence",
+        "standalone route application and independent edge execution"
+      ],
+      "counterexamples": [
+        "cross-wired focused world targeted null at second window",
+        "flat coverage wins at final checkpoint on unweighted and weighted metrics",
+        "ordinary weighted method emits exactly the same routes"
+      ],
+      "separate_claims": {
+        "executed_capability": "32/64 exact explicit one-bridge paths, no wrong, 32 refuse.",
+        "same_system_growth": "Fixed held-out pairs 0→16→32; plain DAG inputs cannot satisfy the new external contract.",
+        "mechanism_causality": "Demand reversal changes the real evidence tape conditional on wiring; supports mediation without monotone performance benefit.",
+        "strong_baseline_advantage": "None: ordinary expected coverage exact same tape and outputs."
+      }
+    },
+    {
+      "id": "C14-REACTIVATED-TYPED-COMPOSITION",
+      "level": "E2",
+      "freeze": "9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8",
+      "report": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "lineage": [
+        "pre-adapter archived item code records",
+        "isolated learning of coordinate adapter",
+        "independent full-domain certificate",
+        "versioned typed recall",
+        "standalone executable composition"
+      ],
+      "counterexamples": [
+        "unmatched adapter yields zero",
+        "two consistent rules produce no certificate",
+        "old source version excluded",
+        "ordinary sorted index exactly matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "8/128 contract outputs, all eight eligible; zero wrong.",
+        "same_system_growth": "Identical fixed requests 0→8, no source reacquisition.",
+        "mechanism_causality": "Same certified adapter and archive, recall removed gives zero.",
+        "strong_baseline_advantage": "None: ordinary event-driven equality lookup matches."
+      }
+    },
+    {
+      "id": "C15-DELAYED-CONTRACT-WITH-CAPPED-ARCHIVE",
+      "level": "E2",
+      "freeze": "eba4bf55abc521711e9697d0b5c168c39a2a1a9b",
+      "report": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "lineage": [
+        "two legal zero-use evidence records",
+        "frozen one-record admission",
+        "later independently certified new adapter",
+        "isolated retained-only execution"
+      ],
+      "counterexamples": [
+        "uninformative cue stays at half",
+        "two informative-cue misses",
+        "keep both removes capacity limitation"
+      ],
+      "separate_claims": {
+        "executed_capability": "True held-out translation, 6/8 in informative and 4/8 in uninformative author controls for cue arm.",
+        "same_system_growth": "New capability adds usable contracts from retained support; admission experiment is not new cue learning.",
+        "mechanism_causality": "Capacity held fixed, typed recall common; admitted record is necessary and actually read.",
+        "strong_baseline_advantage": "None over ordinary expected-utility admission."
+      }
+    },
+    {
+      "id": "C16-SELF-NOMINATED-TWO-INPUT-RULE",
+      "level": "E2",
+      "freeze": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
+      "report": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "lineage": [
+        "lawful paired calibration",
+        "certified restored unary maps",
+        "unlabeled joint rows",
+        "one chosen two-input rule",
+        "standalone call on disjoint input pairs"
+      ],
+      "counterexamples": [
+        "ambiguity safe refusal",
+        "noise safe refusal",
+        "removal retains unrelated law and can disambiguate visible subset",
+        "ordinary group-by exactly matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "96/144 exact, 0 wrong, 42 distinct unseen input pairs.",
+        "same_system_growth": "Forms a previously unavailable two-argument law; no broad primitive/goal discovery claim.",
+        "mechanism_causality": "Needed mapper removal blocks two positive families without fallback.",
+        "strong_baseline_advantage": "None in coverage; residue computations are implementation-specific."
+      }
+    },
+    {
+      "id": "C17-TWO-LEVEL-DERIVED-CONTEXT-RULE",
+      "level": "E2",
+      "freeze": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
+      "report": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "lineage": [
+        "original hashed C16 artifact",
+        "callable acquired relation",
+        "independent new lawful observations",
+        "learned higher relation with derived field",
+        "isolated whole-chain application"
+      ],
+      "counterexamples": [
+        "one-field alias not growth",
+        "noise refused",
+        "ordinary inlining/rederivation equal",
+        "without derived feature, fixed restricted grammar refuses"
+      ],
+      "separate_claims": {
+        "executed_capability": "64/128, zero wrong, both positive true contexts.",
+        "same_system_growth": "Prior then downstream learned field+context function, all three inputs essential.",
+        "mechanism_causality": "Functional no-fallback treatment implicates derived representation; ordinary equivalents explain it.",
+        "strong_baseline_advantage": "None over primitive inlining."
+      }
+    },
+    {
+      "id": "C18-VERSIONED-SEMANTIC-RETAIN-AND-REPAIR",
+      "level": "E2",
+      "freeze": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
+      "report": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "lineage": [
+        "actual C17 learned chain",
+        "scoped projection evidence",
+        "retained unchanged output",
+        "full legal local observations",
+        "isolated repaired checkpoint"
+      ],
+      "counterexamples": [
+        "low-bit change invalidates same consumer",
+        "stale version matched but results were wrong",
+        "ordinary projected equality matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "Selective retention and 1,536/1,536 recovery per world.",
+        "same_system_growth": "Maintenance continuity and recovery only.",
+        "mechanism_causality": "Projection proof retains 64 true visible results in high-bit case.",
+        "strong_baseline_advantage": "None over ordinary equality cutoff."
+      }
+    },
+    {
+      "id": "C19-FINANCED-CHART-COMPOSITION",
+      "level": "E2",
+      "freeze": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
+      "report": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "lineage": [
+        "actual prior two-layer rule",
+        "paid versioned scoped verification",
+        "persistent exploration tape",
+        "exact independently checked charter",
+        "fresh terminal composition"
+      ],
+      "counterexamples": [
+        "broad update produces no extra executable abilities",
+        "sham charts refused",
+        "saved-only does not grow more",
+        "ordinary incremental matches"
+      ],
+      "separate_claims": {
+        "executed_capability": "Sparse final 24/32 vs 12/32 full/save; broad 12 for all.",
+        "same_system_growth": "Three fixed checkpoints, 0→12→24 sparse reinstating; core remains exact.",
+        "mechanism_causality": "Scopes buy additional evidence under actual shared simulator ledger; broad shows insufficiency.",
+        "strong_baseline_advantage": "None over ordinary scoped incremental policy."
+      }
+    },
+    {
+      "id": "C20-VERIFIED-SCOPE-COMPOSITION",
+      "level": "E2",
+      "freeze": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
+      "report": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+      "lineage": [
+        "C17 executable lower/upper composition",
+        "C19 fixed chart grammar",
+        "C20 explicit current-cell permission mask"
+      ],
+      "evidence": "Only observed-cell joins answered; 0 wrong throughout, but benign/missed v2 8/32 composed and 24/64 routine; 3 previously successful combinations become unavailable.",
+      "boundary": "Not a universal capability improvement; full verifier gave 12/32 and 64/64."
+    },
+    {
+      "id": "C21-ORIENTED-TYPED-VIEW",
+      "freeze": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
+      "level": "E2",
+      "report": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+      "lineage": [
+        "actual typed adjacency built from 64 observed edges",
+        "disclosure 4+4 example relations",
+        "unique learned orientation and relation symbols in immutable checkpoint",
+        "fresh held-out witness execution"
+      ],
+      "evidence": "C21 chain and converge distinct selected views, 32/32 each; alias and context no callable view.",
+      "boundary": "Fixed grammar, lawful base facts of unlabelled components already visible; ordinary join equals."
+    },
+    {
+      "id": "C22-CROSS-COMPONENT-VIEW",
+      "level": "E2",
+      "freeze": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
+      "report": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "lineage": [
+        "hashed real C21 fitted chain/convergence index and rule",
+        "one new legal directed cross-component relation",
+        "last two windows of Boolean training evidence",
+        "upper artifact called in no-label terminal"
+      ],
+      "evidence": "Two directions learned and executed, 24 positive validated dual witnesses and 40 correct negatives; no measurement failure after audit-only guard.",
+      "boundary": "Known lower reduced search; ordinary fused equal; joint induction recovers without prior. Authored graph family only."
+    },
+    {
+      "id": "C23-BOUNDED-DISAGREEMENT-REQUEST",
+      "level": "E2",
+      "freeze": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
+      "report": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "lineage": [
+        "actual C21 alias candidate graph and rival views",
+        "observed menu and two-branch prediction",
+        "restored question",
+        "paid Boolean and fixed check",
+        "separate terminal"
+      ],
+      "evidence": "Both in-grammar cases 30/30 at final if informative pair is permitted; outside grammar 22/30 wrong despite audit",
+      "boundary": "Same as ordinary two-hypothesis committee. No broad autonomy."
+    },
+    {
+      "id": "C24-PLAYLIST-DOMINANT-GENRE",
+      "level": "E2",
+      "freeze": "5802a42d0d0f0e5028d0db961f0f31642c779cd4",
+      "report": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
+      "lineage": [
+        "upstream Chinook media-derived IDs",
+        "lawful playlist-track and track-genre joins",
+        "persisted per-entity counts",
+        "unique fixed candidate after 50 labels"
+      ],
+      "evidence": "250/250 on 10 unseen labelled domains incl. 8 positive outputs, 0 wrong, SQL equals",
+      "boundary": "Unseen labels, lawful primitive facts already observed. Artist rule not acquired."
+    },
+    {
+      "id": "CL-DEV-001-P0-TYPED-RELATION",
+      "level": "E2",
+      "freeze": "975842bcd46903ae8abdde456c149a332154b13e",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+      "lineage": [
+        "shared lawful 16 primitive rows",
+        "recorded search and 2 paid Boolean lessons",
+        "manifest-bound actual accepted expression",
+        "separate execution and SQL judgement"
+      ],
+      "evidence": "8/8 on fixed nonteaching cases, wrong fixture 4/8, real provenance/rollback/cap controls.",
+      "boundary": "Small authored driver gate, not net learning under change."
+    },
+    {
+      "id": "C25-ARTIST-PRESENCE",
+      "level": "E2",
+      "freeze": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+      "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+      "lineage": [
+        "C24 unresolved fit",
+        "two paid disagreement observations",
+        "unique persisted rule"
+      ],
+      "evidence": "1000/1000 incl. 37 positives, ordinary SQL same",
+      "boundary": "One data source; true rule missing control missed five."
+    },
+    {
+      "id": "CL-A01-FUNDED-DEPENDENT-TRANSLATOR",
+      "level": "E2",
+      "freeze": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+      "report": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "lineage": [
+        "actual CL-P0 fitted typed relation",
+        "simulator-verified complete row scope",
+        "5+5 reissued legal label credits",
+        "8 metered observations for the distinct extra translator, 2 incomplete toward another",
+        "independent 8/8 release checks"
+      ],
+      "evidence": "One more usable capability vs save-only and full when sparse, no earlier capability loss and no wrong; ordinary achieved equivalent.",
+      "boundary": "Fixture conditional on cheap complete scope, no E3/E5."
+    },
+    {
+      "id": "G01-release-provenance",
+      "source": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+      "scope": "inclusive ancestors in first tip but not comparison tip; pinned real DAG",
+      "evidence": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "origin": "three paid native ancestry probes + three paid native difference probes",
+      "dependency": "42d879c98b8b942cfe1a076c34d2070a178e234262ddaaddfd738c04047fdb88",
+      "confirmed": false,
+      "grade": "limited E2",
+      "result": "1248/1248; 624 new-anchor rows; ordinary equal, wrong dependency refuses"
+    },
+    {
+      "id": "Y01-robust-static-import-cycles",
+      "source": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+      "evidence": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "scope": "static CPython package relation, four optional candidate edges with exhaustive coverage",
+      "origin": "G01 paid lower object, exact class, new typed adapter and 2 paid three-valued observations",
+      "result": "1412/1412 on two other packages, including 486 uncertain; ordinary matches; old 254/254",
+      "confirmed": false,
+      "grade": "limited E2"
+    },
+    {
+      "id": "F01-weather-aircraft-fork",
+      "source": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+      "evidence": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "scope": "anonymized flight observations in a single public 2013 NYC source; weather-to-aircraft sets over sealed sampled flights",
+      "origin": "two learned role mappings from observed uniqueness/inclusion and four paid native row receipts",
+      "result": "65/65 July and 63/63 November without new labels, ordinary exact; wrong dependency refuses",
+      "grade": "limited E2",
+      "confirmed": false
+    },
+    {
+      "id": "M02-PAID-DEPENDENT-COMPARISON",
+      "level": "limited E2",
+      "freeze": "bc2ca49ec1191c54a80546de51b507bd641a4eb6",
+      "report": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "source_initial_state": "df92f57146269f4b990eda4f015ee9e94673679a04cd2fa65e3a2eb08a0831f8",
+      "candidate_state_sha256": [
+        "df92f57146269f4b990eda4f015ee9e94673679a04cd2fa65e3a2eb08a0831f8",
+        "c63f56e1c10d6246017e4db40d4af6a729ea47133c613547deda9c1230cb61d8",
+        "1edc958f2ce66c6a117a99d46f73694eb633345ffae49ea0debc19020ec04d7f"
+      ],
+      "lineage": [
+        "two legal field-binding records produce scoped ratio object",
+        "actual e2 and e3 delta publisher transaction and authorized receipts",
+        "actual ratio interface invocation for active disagreement and for new terminal calls",
+        "two additional production-budget receipts relative to pooled full recheck"
+      ],
+      "evidence": "96/96 candidate/ordinary, pooled full 64/96 correct with 32 refusals, masked 80/96 with no guessed answers",
+      "boundary": "faithful finite designed profile family on embargoed countries from real Gapminder; no general empirical claim; wrong lower version refuses all",
+      "confirmed": false
+    },
+    {
+      "id": "D1-R1-AFFINE-DELAYED-COMPARISON",
+      "level": "limited E2",
+      "freeze": "dab873dcd043d548d1a782a08f6fd728379a4cd6",
+      "report": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "scope": "authored receipt semantics on untouched Gapminder subset",
+      "lineage": [
+        "original M02 ratio object",
+        "actual leased parent and legally purchased masked witness",
+        "later complement / version revalidation",
+        "independent holdout comparator calls"
+      ],
+      "boundary": "ordinary parity in 6/7 worlds and outperforms candidate in regret world; no external confirmation",
+      "confirmed": false
+    },
+    {
+      "id": "D2-ANCESTRY-DEPENDENT-EVENT-CONTRACTS",
+      "level": "held-out semantic development transfer",
+      "freeze": "b22f8ff2f38f811c15e0abfb41c0d04bf1081cfb",
+      "report": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "lineage": [
+        "G01 native-probe-fitted lower/v1",
+        "complete Click parent relation bound to source digest",
+        "actual delayed receipts and source-guarded upper invocation",
+        "native Git exact external assessment"
+      ],
+      "boundary": "One external graph family with unchanged public arrival design; wrong parent guards block all dependent calls; no E5",
+      "confirmed": false
+    },
+    {
+      "id": "L02-DORMANT-CATALOGUE-CALLS",
+      "level": "limited E2",
+      "freeze": "c607f57391daf391c1b3f4353315c95034127a83",
+      "report": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "lineage": [
+        "paid anonymous old column role binding",
+        "durable scope/port/expiry gap read and linked real M01 receipt",
+        "persisted upper catalogue set-operation at correct old object digest",
+        "native SQL directed holdout evaluation"
+      ],
+      "boundary": "three designed operations in one music catalogue, indexed/rebuild comparison equivalent, no human independent confirmation",
+      "confirmed": false
+    },
+    {
+      "id": "SRG01-ORDERED-GIT-ANCESTRY",
+      "level": "limited E2",
+      "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
+      "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "available": [
+        "first-parent-chain",
+        "merged-side-exclusive"
+      ],
+      "lineage": [
+        "metered native Git commit-header role",
+        "scoped callable binding",
+        "native Git complete held-out sets and independent recomputation"
+      ],
+      "boundary": "5,375-node Flask DAG, 20 binary merge roots, two mirrored adapter labelings; ordinary exact filter equal; no independence across mirrors",
+      "counterexample": "withheld, opposite, and wrong-scope",
+      "confirmed": false
+    },
+    {
+      "id": "SRG02-FIRST-INTRODUCTION-ON-LINE",
+      "level": "limited E2",
+      "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
+      "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "lineage": [
+        "archived SRG01 binding and implementation",
+        "allowlisted migration or real fresh header",
+        "actual stored first-parent call",
+        "monotonic search",
+        "native Git and separate DAG dataflow audit"
+      ],
+      "boundary": "Flask 3.1.0 and 3.1.1, 33 disjoint new targets at two tips; causal cut of call removes only new contract; ordinary version-aware equal",
+      "confirmed": false
+    },
+    {
+      "id": "CSB1-CROSS-GRAIN-OPAQUE-BIKE",
+      "level": "limited E2",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "lineage": [
+        "exact enumeration on opaque real hours",
+        "source-grounded per-role metadata",
+        "persisted fitted artifact",
+        "independent SQLite and civil-calendar external checks"
+      ],
+      "availability": {
+        "both": [
+          "daily totals"
+        ],
+        "myopic": [
+          "early scoped totals"
+        ],
+        "exact-normal": [
+          "workday registered share",
+          "busiest nonwork date by casual rentals"
+        ],
+        "exact-withheld": [
+          "early scoped totals"
+        ]
+      },
+      "boundary": "one UCI cohort, known supplied coarse grammar and authored alias and economics, no independent researcher confirmation",
+      "confirmed": false
+    },
+    {
+      "id": "CSB2-ROLE-RESTART-AGGREGATES",
+      "level": "limited E2",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "lineage": [
+        "actual CSB1 fit",
+        "role ledger restart",
+        "complementary role instead of repeating calendar",
+        "independent code scored genuine new weekday and ISO-week contracts"
+      ],
+      "boundary": "one 2012 UCI corpus with authored release regimes, special index not needed, no external human confirmation",
+      "confirmed": false
+    },
+    {
+      "id": "GQCA-01-LIFE-LIKE-TRANSITION",
+      "level": "E2",
+      "status": "development-pass",
+      "origin": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+      "applicability": "Frozen Life/HighLife local observation contracts, sufficient center/count quotient and legal class probe",
+      "trace": [
+        "actual received labels and learned program saved in raw transcripts",
+        "494 local checks per callable, 784 independent cell-steps per callable; exact matched ordinary tie",
+        "three unresolved, scope and contradiction controls refuse"
+      ],
+      "cost": "17 free labels and one paid legal simulator response per successful world; abstract 18 physical representative inspections, ordinary 512 per active case",
+      "confirmed": false,
+      "version_follow_up": {
+        "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+        "result": "Persisted original HighLife callable retained; geometry child failed zero-error gate and is not admitted."
+      }
+    },
+    {
+      "id": "GQCA-03-SCOPED-GEOMETRIC-RESIDUAL",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "applicability": "Only declared three-neighbor D4 geometry, scope and complete two-bit family",
+      "trace": [
+        "source-linked actual HighLife callable and separate learned residual",
+        "3 changed exact contracts in scoped synthetic worlds, no probe access causes refusal",
+        "no superiority against same-information ordinary exact planner"
+      ],
+      "cost": "9 actual paid labels across 5 worlds per active arm, 9 old fit calls; 5,176 old calls during contract evaluation",
+      "confirmed": false
+    },
+    {
+      "id": "TZ-P01-VERSIONED-TIME-MAPPING",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
+      "applicability": "IANA Chisinau 2024/2025 with supplied joint-edge envelope, UTC offsets and tested local folds/gaps",
+      "trace": [
+        "two lawful spring observations acquire common shift per changed annual instance",
+        "retained reviewed old caller, independently tested new UTC and local mappings",
+        "equivalent ordinary exact paired control; outside model not verified"
+      ],
+      "cost": "9 labels, 236 reply bytes, 825 common old node bytes per arm across 5 cases",
+      "confirmed": false
+    },
+    {
+      "id": "TZ-P02-AUTHORIZED-PARTIAL-VERSION-COMPOSITION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
+      "applicability": "Local IANA semantic digests with fixed valid scope and approved replacement; Tehran 1978/Tokyo 2025",
+      "trace": [
+        "real version-specific offsets; one replacement carries exact new fourth quarter; 147 actual calls to retained old partitions in scorer",
+        "wrong version or missing replacement rejected; ordinary exact incremental equality"
+      ],
+      "cost": "2,014 wire bytes, 5 manifests, 3 fragment attempts across five cases (one true changed commit)",
+      "confirmed": false
+    },
+    {
+      "id": "GT-P02-AUTHORIZED-SERVICE-TO-CONNECTION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "applicability": "Pinned MBTA Red/Orange projection with complete scoped GTFS calendar clauses and fixed research transfer contract",
+      "trace": [
+        "actual acquired P01 model from published transcript used on four new dates after coverage match",
+        "six exact dates and 36 independent connection cells, 3/3 old anchors retained, missing/wrong source refused",
+        "ordinary exact updates tie, no broader extrapolation claim"
+      ],
+      "cost": "3 actual packet attempts, 1433 request/response bytes per guarded arm",
+      "confirmed": false
+    },
+    {
+      "id": "GT-P03-NEW-CONNECTION-UNDER-REINVESTMENT",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "freeze": "82c645e30460b294f88fdeef6963b774aefb7863",
+      "applicability": "Pinned Blue↔Orange via State schedule only, exact four-date Orange reuse and legal Blue/topology scoped data",
+      "trace": [
+        "actual P02 references consumed in scorer for 4 dates",
+        "two real fetched packets produced 32 exact new schedule cells, 32 previous corridor cells retained",
+        "matched ordinary gives same capability; only save or no prior cannot under request cap"
+      ],
+      "cost": "9 requests and 392132 wire bytes across 5 cases per successful policy; no net byte savings",
+      "confirmed": false
+    },
+    {
+      "id": "SCAN-P01-ACQUIRED-OPERATOR-COMPOSITION",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "freeze": "17eabdef6436fbcdd3f0f41066cde7ad173ada35",
+      "applicability": "Official SCAN primitive-addition jump with supplied grammar scaffold and coded candidate family",
+      "trace": [
+        "ten actually observed atomic functions serialized and reloaded; sixteen lawful non-jump observations fit role operators",
+        "7706 official holdouts and 128 old holdouts exact; both independent mechanisms exact tie",
+        "no standalone jump or no composition refuse on new family"
+      ],
+      "cost": "26 receipts, 1461 reply bytes, 30 reloaded dependency uses in fit; 33340 evaluation calls",
+      "confirmed": false
+    },
+    {
+      "id": "SCAN-P02-ACQUIRED-DIRECTION-PARAMETER",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
+      "applicability": "Official SCAN around_right, supplied structural factoring with held-out entire modifier-direction template",
+      "trace": [
+        "12 source commands retained by actual lineage and 7 new receipts; eight retained base atoms",
+        "4476 full held-out and 7 old controls exact; strong ordinary version-space ties; unpooled and conflicting receipt refuse"
+      ],
+      "cost": "7 receipts, 503 reply bytes; 34/544 defined fit proxies, no actual speed claim",
+      "confirmed": false
+    },
+    {
+      "id": "ID-P01-VERSION-BOUND-COMPOSED-NFC-POLICY",
+      "level": "E2",
+      "status": "development-pass-model-scoped",
+      "origin": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
+      "applicability": "Declared two-family artificial deployment space with current distinguishing receipts; not a claim of novel NFC primitive or production policy discovery",
+      "trace": [
+        "Existing native NFC reused; legal receipts select actual branch and stored proof drives held-out predictions",
+        "Both scopes covered: 640/640 policy cases, identical ordinary; outside-family 128/160 wrong"
+      ],
+      "cost": "4 observation requests total per fully evidenced trial, <=202 actual nominal response bytes",
+      "confirmed": false
+    },
+    {
+      "id": "FMA-P01-SCOPED-ROUNDING-POLICY",
+      "level": "E2",
+      "status": "attained-under-declared-scope",
+      "origin": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "applicability": "Bounded finite decimal operands and known candidate family, current signed probes and retained native decimal primitives",
+      "trace": [
+        "Boot receipts persist verified calls, second stage queries nonzero contrast, third stage executes specific local compositions",
+        "1,025/1,025 policy correct incl 22 disputed, no ordinary advantage; stale accepts none of disputed"
+      ],
+      "cost": "4 total legal receipts; 133–142 reply bytes in fresh active trajectories; 227 final state bytes",
+      "confirmed": false
+    },
+    {
+      "id": "BYTE-P02-A-THEN-K-R",
+      "level": "E1",
+      "status": "heldout-executable-synthetic-scoped",
+      "origin": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "applicability": "Controlled affine contract, given typed R composition and two relearnable packets for A plus K packet; current version only.",
+      "trace": [
+        "Early a stored in isolated process; later c verifies A; node R invokes A and K on 5 fresh inputs after snapshot reload",
+        "No hidden label or source in learner; invalid c rejects A and R"
+      ],
+      "cost": "521 actual charged simulated wire bytes in successful chain, no real charges",
+      "confirmed": false
+    },
+    {
+      "id": "NHC-P01-VERSIONED-REVISION-COMPARISON",
+      "level": "E2",
+      "status": "development-pass-scoped",
+      "origin": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
+      "applicability": "Real archived NOAA OFCL/BEST with nominal cycles and declared exact wind-error comparison, not live access or forecasts.",
+      "trace": [
+        "Saved 6-snapshot callable receives remaining 5 then selects 2 legal B-deck rows bundles",
+        "8 dependent comparisons pass by current proofs, ordinary same count with different chosen keys; 4 older calls retained"
+      ],
+      "cost": "1582 B lab wire including original 1296 B underlying records, no real fees",
+      "confirmed": false
+    },
+    {
+      "id": "CART-P01-REGENERATED-A-R",
+      "level": "E1",
+      "status": "restored-not-new-growth",
+      "origin": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "applicability": "Declared finite affine semantics with invertible retained K and valid independent fresh receipt.",
+      "trace": [
+        "A and R called in genuine empty-dependency clone first and both refuse all",
+        "Nonidentifying live relation constrains space to 101; a second equation reconstructs A and executable R",
+        "O/K and reconstructed A/R each pass 7 disjoint inputs; matched conventional ties"
+      ],
+      "cost": "43 bytes fresh, 84 bytes requisite retained state; cold calibration 88 bytes fresh",
+      "confirmed": false
+    },
+    {
+      "id": "CART-P02-RESTORED-RIGHT-AROUND",
+      "level": "E1",
+      "status": "restored-not-new-growth",
+      "origin": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "applicability": "Declared SCAN ordered repeated atomic pair; left counterpart unavailable.",
+      "trace": [
+        "Old compiled trace supplies count projection",
+        "New external prefix projection makes right-around option unique",
+        "3753 exact, 720 refuse, 7 old controls retained; matched ordinary ties"
+      ],
+      "cost": "38 B fresh plus 569 B starting snapshot, cold two 68 B plus 489 B",
+      "confirmed": false
+    },
+    {
+      "id": "W10-FORK-P01-PAIRED-LOCAL-COORDINATE",
+      "level": "E1",
+      "status": "compiled-window-conditional-then-revoked",
+      "origin": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "freeze": "d98b912650055b576acb231206662c4335417aca",
+      "applicability": "Q4 1978 scoped current Tehran/New York exact piecewise clock offsets; no general clock ability.",
+      "trace": [
+        "Separate node programs formed on own lawful receipts",
+        "Paired operator passed 20 independent checks only during both valid scope proofs",
+        "Left revoked, replay denied; right preserves 140 clean calls"
+      ],
+      "cost": "516 B source plus 1492 separately metered envelopes; exact central tied",
+      "confirmed": false
+    },
+    {
+      "id": "W10-FORK-P02-SAME-ORIGIN-DEPLETION-SURVIVOR",
+      "level": "E1",
+      "status": "retained-via-normalized-typed-proof",
+      "origin": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "applicability": "Known integer-linear IANA local-clock differences, same UTC argument and same immutable evidence identity.",
+      "trace": [
+        "Forked P01 valid stage, one new Tokyo legal packet",
+        "Compiled two scoped differences and normalized their declared composition",
+        "Removed Tehran payload and retained 20/20 same-origin difference; mixed releases deliberately fail"
+      ],
+      "cost": "157 B new shared prefix, 516 B historical reuse; 88+269 B authored event envelopes",
+      "confirmed": false
+    },
+    {
+      "id": "REL-P01-SQLITE-AGGREGATE-SUPPORT-DIFFERENCE",
+      "level": "E1",
+      "status": "development-pass-with-model-precondition",
+      "origin": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+      "applicability": "Declared small integer SUM / SUM DISTINCT family, disjointness certificate mandatory for DISTINCT.",
+      "trace": [
+        "Selected actual duplicate probe",
+        "Committed explicit typed operator and invoked with hidden shared bag excluded",
+        "Failure on authored out-of-family hybrid remains recorded"
+      ],
+      "cost": "74 B learner query wire, 47 B committed snapshot, ordinary 72 B",
+      "confirmed": false
+    },
+    {
+      "id": "SCHEMA-P01-SCOPED-DIRECT-REFERENCE-SIBLING",
+      "level": "E1",
+      "status": "development-pass-official-bounded-fixture",
+      "origin": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
+      "applicability": "Authorized fixed local pointer and checked integer/array assertion family, version-bound; not general JSON Schema.",
+      "trace": [
+        "Persisted roles matched six legal stand-alone observations",
+        "Proposed real separating numerical probe on masked endpoint",
+        "Executed learned composition with existing array predicate on disjoint official fixture; unsupported refuses"
+      ],
+      "cost": "298 B common stage, added 65/66 B per masked endpoint; equal ordinary",
+      "confirmed": false
+    },
+    {
+      "id": "ZIP-P01-SCOPED-SOURCE-RANGE-FETCH",
+      "level": "E1",
+      "status": "development-pass-standard-range-index",
+      "origin": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+      "applicability": "Pinned public single-volume bounded unencrypted ZIP.",
+      "trace": [
+        "Computed exact directory range from real suffix",
+        "Retained typed node in distinct process",
+        "Fetched two independent payloads; prior old passes, absent/stale refuse"
+      ],
+      "cost": "16,767 B persisted; 23,999 cumulative raw source B (32,521 B lab wire) on retained arms",
+      "confirmed": false
+    },
+    {
+      "id": "VOCAB-P01-VERSIONED-KEYWORD-ACTIVATION",
+      "level": "E1",
+      "status": "development-pass-scoped-normative-profile",
+      "origin": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+      "applicability": "Specific locally declared schema profiles, 2019 and 2020, limited known keywords.",
+      "trace": [
+        "Real archived ZIP member independently verified before fitting",
+        "Scope representation compiled, fitter never receives cases/answers",
+        "Official 10 exact, old 6 retained and 2 unsupported controls denied; exact ordinary ties"
+      ],
+      "cost": "889 raw / 1315 wire historical; zero new source, 577 B serialized typed state",
+      "confirmed": false
+    },
+    {
+      "id": "PATH-P01-PLAYLIST-ARTIST-SET",
+      "level": "E1",
+      "status": "development-pass-data-and-relation-limited",
+      "origin": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+      "applicability": "Pinned numeric Chinook catalog via four-edge partial relation route; not a generic semantic discovery pipeline.",
+      "trace": [
+        "Two source metadata receipts compile old program and exact native qualification",
+        "Real current Album metadata connects new endpoint",
+        "18 matching sets, prior 18 retained, unsupported refuses, exact SQL ties"
+      ],
+      "cost": "146 extension bytes; 491 cumulative metadata B, shared 124783 B data, 318 B final plan",
+      "confirmed": false
+    },
+    {
+      "id": "TXN-P01-TRANSACTION-STAGE-PLAN",
+      "level": "E1",
+      "status": "development-pass-scoped-context-observation",
+      "origin": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+      "applicability": "Pinned authored transaction configurations, no production deployment.",
+      "trace": [
+        "Old capability passed independent native lookups before reallocation",
+        "Native precondition estimates stored by three new contexts",
+        "Independently executed nine safe latest repair plans; fixed exact ordinary ties"
+      ],
+      "cost": "4 receipts, 344 serialized bytes",
+      "confirmed": false
+    },
+    {
+      "id": "RETURN-P01-NATIVE-LATE-ID-BINDER",
+      "level": "E1",
+      "status": "development-pass-scoped-ordinary-recipe",
+      "origin": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+      "applicability": "SQLite one insertion to one scoped companion transaction, fixed reproducible schedule and transport.",
+      "trace": [
+        "Learned need for late binding from two actual results",
+        "Bound real native returned id and request",
+        "Ordinary split ties and server-native late binding equally safe; stale and duplicate controls handled"
+      ],
+      "cost": "90 B measured calibration; 149 B split-worker IPC on normal committed case; five successful actor SQL statements",
+      "confirmed": false
+    },
+    {
+      "id": "SCC-P01-SCOPE-TYPED-COMPONENT-PLAN",
+      "level": "E1",
+      "status": "development-pass-executable-bundle-closed-world",
+      "origin": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+      "freeze": "8a38660e6012fbce014ecf95ca23c8fa78241c04",
+      "applicability": "Scoped SQLite insert-only graph tasks with native edge proof",
+      "trace": [
+        "Native receipt determines actual enforce-at-insert or commit",
+        "Component bundle serialized and reopened without oracle",
+        "Native 8 exact commits and impossible case refusal, ordinary ties"
+      ],
+      "cost": "928 B summed across five fitted worlds for candidate, not system-wide benchmark",
+      "confirmed": false
+    },
+    {
+      "id": "MAKE-P01-TYPED-REBUILD-RENEWAL",
+      "level": "E1",
+      "status": "development-pass-known-manifest-and-dag",
+      "origin": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+      "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
+      "applicability": "GNU Make 4.4.1 narrowly authored build graph, authority bound to manifest requiring re-observation.",
+      "trace": [
+        "Actual Make metadata stored and carried over between five phases",
+        "Revision buys one rule; isolated plan drives real target outputs in matched forks",
+        "Native output intact, full refresh correct but standard delta ties"
+      ],
+      "cost": "545 wire B, separate native reference; 26 actual candidate recipes",
+      "confirmed": false
+    },
+    {
+      "id": "COY-P01-PINNED-NEW-CATALOG-OFFSET",
+      "level": "E1",
+      "status": "development-pass-scoped-version-class",
+      "origin": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+      "applicability": "IANA 2025b new identity comparison against pinned 2025a source with actual complete TZif.",
+      "trace": [
+        "Real absent 2025a then real 2025b tab entry awakens pending source request",
+        "Actual source bytes compiled and stored independent of native evaluation",
+        "72 new exact, old five retained, stale paid but refused, ordinary ties"
+      ],
+      "cost": "6610 application wire B including old and new; new TZif 2126 B; state 6230 B",
+      "confirmed": false
+    },
+    {
+      "id": "ATTR-P01-VERSIONED-PATH-XOR",
+      "level": "E2",
+      "status": "scoped-development-ordinary-ties",
+      "origin": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+      "applicability": "Authored Git custom path-attribute scopes within supplied group-projection XOR family; actual runtime outputs pinned to version.",
+      "trace": [
+        "Old projection learned from four legal native receipts, then passed four separate calls before use",
+        "Projection selected a gate-eligible pilot; true receipt disambiguated polarity",
+        "Second reopened callable 96/96 scoped calls (12 instances); old retained, new revoked on actual row drift",
+        "Exact ordinary same evidence and same 96/96"
+      ],
+      "cost": "4 old + 1 pilot per admitted trajectory; 1,788 native stdout B / 17,160 broker IPC B summed across 12 indexed trajectories, separate counters",
+      "confirmed": false
+    },
+    {
+      "id": "XSL-P01-SCOPED-TEMPLATE-CHOICE",
+      "level": "E2",
+      "status": "native-scoped-renewal-with-ordinary-tie",
+      "origin": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "freeze": "d5d068397951bbf38eeba2168c653d7353d5c2c9",
+      "applicability": "Authored XSLT normal templates with bounded import/include and supplied op match tags, whole closure broker proof.",
+      "trace": [
+        "Native singleton token maps qualified on fresh payloads",
+        "Legal triple disambiguates one of three prediction rules",
+        "One independent scope kept, other safe refusal then renewed with one new reply; ordinary same"
+      ],
+      "cost": "6 old + 2 initial + 1 renewal, 74 native observation output bytes; 6200 IPC B indexed",
+      "confirmed": false
+    },
+    {
+      "id": "UNI-P01-ORDER-CONTRAST-GENERATOR",
+      "level": "E2",
+      "status": "bounded-native-executable-questions-exact-ordinary-ties",
+      "origin": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+      "freeze": "858571573477dc8796d756cf9e0103014b7659b5",
+      "applicability": "Frozen finite UTF-8 training alphabet; isolated scalar fields, known atomic intermediates, fixed commutation question grammar and provided delimiter.",
+      "trace": [
+        "Observed five opaque atomic operators from native oracle and independently confirmed old maps",
+        "Autonomously selected and named three distinguishable operator pairs and actual witnesses within supplied grammar",
+        "Produced both order outputs on 22 new guarded strings with ICU parity; unsafe composition 3 exact-output errors off scope"
+      ],
+      "cost": "5 batches, 3375 actual scalar observations, 117559 broker bytes on candidate, 55577 bytes state",
+      "confirmed": false
+    },
+    {
+      "id": "CHUNK-P01-CANONICAL-TWO-SYMBOL-BRIDGE",
+      "level": "E2",
+      "status": "persistent-narrow-chunk-rewrite-exact-ordinary-equivalence",
+      "origin": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+      "applicability": "Known Unicode 15 atom tables, stable bar-delimited fields, two acquired canonical Greek pair rewrites, no arbitrary spanning composition.",
+      "trace": [
+        "Actual UNI-P01 snapshot and generated fold/NFKC witness proposal lineage",
+        "Three observed canonical decomposition receipts plus licensed control, two scope-admitted pair edges",
+        "Reopened into 6 independently checked native order contrasts plus 22 old retained; stale and exclusion handled"
+      ],
+      "cost": "Four fresh reads, 14 UTF-8 value B, 274 acquisition IPC B, 6690 total additional broker B; ordinary same acquisition and 6692 additional",
+      "confirmed": false
+    },
+    {
+      "id": "BLOCK-P01-BRIDGED-RELATIVE-CONTEXT",
+      "level": "E2",
+      "status": "narrow-native-executable-relative-context",
+      "origin": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
+      "applicability": "Known Unicode 15 starter and exactly one learned target plus one proven noncomposing observed blocker in admitted separated fields.",
+      "trace": [
+        "Used stored old actual pair table as hypothesis ingredient",
+        "Derived class order from legal directional NFD receipts, isolated NFC ensures blockers cannot compose",
+        "Two different legal pilot outputs identify blocking, transfer via learned class equality to other stored chunk",
+        "Native I/O 8/8 with six old exact, exact ordinary ties"
+      ],
+      "cost": "10 current scalar observations, 42 physical UTF-8 output bytes, 2505/2507 additional application IPC B",
+      "confirmed": false
+    },
+    {
+      "id": "MRO-P01-SCOPED-RECEIVER-ANCHORED-PROVIDER",
+      "level": "E2",
+      "status": "native-scoped-capability-with-exact-ordinary-equivalence",
+      "origin": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md",
+      "freeze": "db28f6b74ecc1f0b8a8bfae8e9c07e738246f866",
+      "applicability": "Plain authored CPython graph, one learned method tag per provider, masked rule semantics with C3 candidate in supplied algorithms.",
+      "trace": [
+        "Six old native branch checks independently admitted",
+        "Two adaptive queries select one ordering hypothesis",
+        "Saved callable evaluates 11 scoped direct/super calls, correct crossed graph refusal, all six old still exact"
+      ],
+      "cost": "8 actual receipts 152 B native return values, 4047 B indexed cumulative IPC, baseline similar, authority uses six, 227 B state",
+      "confirmed": false
+    },
+    {
+      "id": "CSV-P01-CONTRAST-DERIVED-QUOTE-TRANSITIONS",
+      "level": "E2",
+      "status": "native-scoped-new-contextual-lexer",
+      "origin": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+      "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
+      "applicability": "Two configured native csv.reader scopes, provided finite action template and candidate delimiters/quote markers, no empty/multiline records.",
+      "trace": [
+        "Qualified old splitter from legal actual outputs",
+        "Two paired native rows uncover quote marker; four local observation rows identify supported edits",
+        "Persisted state handles 16 new native cases, six old retained, selective stale refusal"
+      ],
+      "cost": "3+6 native reads each world, 1597/1599 cumulative application IPC B indexed, exact ordinary +2",
+      "confirmed": false
+    },
+    {
+      "id": "RESID-P01-DERIVED-CONTINUATION-MACHINE",
+      "level": "E2",
+      "status": "native-finite-continuation-state-learning-ordinary-equivalence",
+      "origin": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+      "applicability": "Known scoped CSV glyph roles, learned array automata on opaque symbolic prefixes for append-delimiter status through measured depths.",
+      "trace": [
+        "Actual earlier old parser state and authenticated alphabet roles",
+        "Observed real paired native prefix/extension outputs; counterexamples split observational equivalence without supplied topology",
+        "Reopened 6/4 state machines all 2916 heldout per dialect; exact ordinary agrees and clamp safely refuses"
+      ],
+      "cost": "728 fresh actual native parse calls per successful arm including bounded conformance; several fewer logical membership requests but no physical savings",
+      "confirmed": false,
+      "later_evidence": {
+        "run": "PROOF-P01",
+        "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+        "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+        "judgment": "Same old strict callable requalified at 90 vs 728 physical reader calls for native development. Scope/build provenance conditional, no newly acquired capability."
+      }
+    },
+    {
+      "id": "STREAM-P02-DERIVED-BUFFERING-STATUS",
+      "level": "E2",
+      "status": "learned-native-callable-ordinary-equal-endpoint",
+      "origin": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
+      "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+      "applicability": "Strict UTF-8 streaming pending/malformed/clean over a prescribed three byte-role microalphabet only; no generic decode or emitted content",
+      "trace": [
+        "Reopen prior verified CSV capability",
+        "Buy 127 actual decoder pairs within surviving balance; no developer answers injected",
+        "Five-state learned callable persisted/reopened; 729 exact in external split, 726 unqueried shapes; independent runtime agrees",
+        "Controls: original horizon halts both opaque variants, authored standard solves directly, unsupported cases refuse"
+      ],
+      "cost": "90 old physical calls plus 254 decoder invocations, 11,569 app IPC bytes; match ordinary prefix at 90+272; proof/binary identity cost separate",
+      "confirmed": false
+    },
+    {
+      "id": "BRIDGE-P01-VALIDITY-AND-CSV-PROJECTION",
+      "level": "E2",
+      "status": "new-scoped-composition-old-operators-reopened",
+      "origin": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+      "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+      "applicability": "Native incremental UTF-8 vs UTF-8-SIG staged codec with full BOM atom feeds strict CSV append-delimiter projection in finite alphabet and depth. No arbitrary decoding or parse.",
+      "trace": [
+        "Reuse two independently learned callable snapshots",
+        "Select two outcome-partition probes in two actual epochs",
+        "Authorize only epoch-bound mapping, reopen old scope, holdout 16 each zero wrong",
+        "Blind reuse and byte-gate ablation wrong; ordinary exact matches"
+      ],
+      "cost": "10 actual native calls per epoch and 2,903 application IPC B including reopen in indexed path; source-given zero fresh native",
+      "confirmed": false
+    },
+    {
+      "id": "EQ-P01-DERIVED-CONDITIONAL-NATIVE-KEY-EQUALITY",
+      "level": "E2",
+      "status": "scoped-new-native-adapter-relative-growth-ordinary-equivalent",
+      "origin": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+      "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+      "applicability": "Actual SQLite BINARY and NOCASE TEXT equality in admitted finite scalar corpus and length up to 12; no NUL/unknown types or RTRIM.",
+      "trace": [
+        "Reopen paid and verified Unicode lookup source",
+        "Generate 35 distinct transform maps and 390 legal collision probes; ambiguity retained",
+        "Buy actual 7 and 5 source receipts respectively; carry identity or width-conditional comparison",
+        "Independent stored-join true 24 each; genuine mismatch scope refused"
+      ],
+      "cost": "7/5 native acquisitions; 1 further out-of-grammar receipt, 393852 IPC B across three scopes including re-open; carry prior 3375 options observations",
+      "confirmed": false
+    },
+    {
+      "id": "FK-P01-DERIVED-PARENT-EQUALITY-AND-TWO-EDGE-TRANSFER",
+      "level": "E2",
+      "status": "new-native-role-binding-with-scoped-write-transfer",
+      "origin": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
+      "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+      "applicability": "SQLite enforced deferred TEXT FK with BINARY/NOCASE keys, valid chain and unchanged CASCADE operator. Nontext and disabled enforcement excluded.",
+      "trace": [
+        "Reopened BINARY and NOCASE learned equality relations",
+        "Proposed two mixed-role dialects using same generated ASCII case contrast",
+        "Grounded parent ownership from real commit/rollback, reused within supplied cascade law",
+        "Independent 12+12 exact; raw byte-only semantics miss three"
+      ],
+      "cost": "two paid staged transactions and 23 exposed SQL invocations, 135231 application bytes indexed; explicit source baseline zero acquisition",
+      "confirmed": false,
+      "later_evidence": {
+        "run": "MIGR-P01",
+        "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+        "judgment": "Learned parent/equality survives real middle-table edit. Transitive semantic requalification 1 vs full 5, matched ordinary ties; not new grammar."
+      }
+    },
+    {
+      "id": "NS-P01-PERSISTED-NATIVE-NAMESPACE-AFFINE-COMPOSITION",
+      "level": "E2",
+      "status": "native-composition-two-author-controlled-fixtures",
+      "origin": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
+      "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+      "applicability": "Actual CPython disk+ZIP namespace on user-owned harmless fixed affine leaves, exact unchanged payload, explicit marker and refreshed scope.",
+      "trace": [
+        "Independently observe actual disk function and authorized archive payload",
+        "Detect native marker arrival at unchanged payload digest",
+        "Refresh and verify real native route, persist composed leaf pair, independently score 8 exact"
+      ],
+      "cost": "7 acquired transactions per positive fixture vs lost replay cannot activate; 70/68 member B; ordinary same",
+      "confirmed": false
+    },
+    {
+      "id": "QID-P02-NATIVE-PAIR-POLICY-ALIAS-COMPATIBILITY",
+      "level": "E2",
+      "status": "bounded-known-relation-induced-ordinary-parity",
+      "origin": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
+      "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
+      "applicability": "One stem pair, three measured native conversion profiles with two validated reversal contrasts; guarded family of four frames; no general IDNA behavior.",
+      "trace": [
+        "Earlier observed scalar transform donor reopened",
+        "261 candidate alias pairs proposed without native canonicalization results",
+        "Under 144 native calls, observed qualifying reversal and persisted guarded callable",
+        "8/8 framed across two profile contrasts; same success in consensus and ordinary exact"
+      ],
+      "cost": "144 native per complete arm, 1993/2188 serialized receipts, scoped exact; prior donor not free",
+      "confirmed": false
+    },
+    {
+      "id": "BYTE-P01-NATIVE-TYPED-ARRAY-VALIDATION",
+      "level": "E2",
+      "status": "new-controlled-native-learned-contract-ordinary-equivalent",
+      "origin": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
+      "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
+      "applicability": "Native Draft2020-12 uniqueness and min-items within supplied finite typed grammar and two authored versions; old still resident; not arbitrary schema induction.",
+      "trace": [
+        "Cumulative producer and publication paid native reads",
+        "Same exact approved old JSON object validator stays; saved second representation delivery",
+        "Four native observations select typed recursive equality and a minimum; native terminal checks eight in each scope",
+        "Ordinary ties, direct schema cheaper, full rerun stalls"
+      ],
+      "cost": "1756/1757 physical boundary B incl. 1665 common; 91/92 evidence; 48 B direct",
+      "confirmed": false
+    },
+    {
+      "id": "GEO-P01-SCOPED-ROTATED-WORLD-VALUE-RELATION",
+      "level": "E2",
+      "status": "bounded-controlled-native-ordinary-parity",
+      "origin": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+      "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+      "applicability": "Two frozen rotated GDAL Point fixtures in fixed old vs official half-pixel compatibility family with scoped authorization; Area matching is not new behavior.",
+      "trace": [
+        "Buy three actual old landmarks and fit old affine",
+        "Use old inverse composition with GDAL pixel sampler to nominate discordant point",
+        "Actual compatibility pixel value selects unique admissible map",
+        "Execute old 4 exact and new 12 exact per Point scope; stale eight wrong; audit by CLI"
+      ],
+      "cost": "Four capped authority reads; 257/268 serialized B; 18 local pixel read calls; ordinary exact ties; metadata direct fewer local reads",
+      "confirmed": false
+    },
+    {
+      "id": "FUSION-P01-SCOPED-NATIVE-PLANE-ROTATION",
+      "level": "E2",
+      "status": "bounded-native-composition-ordinary-parity",
+      "origin": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
+      "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
+      "applicability": "Controlled 4:4:4, 4:2:2 and 4:2:0 raw input, two rotate directions and learned U/V plane in ordinary finite grammar, only on admitted native-plane coordinates.",
+      "trace": [
+        "Observe an actual gray rotation and actual selected plane in old scope",
+        "Receive new scoped format plane observation from actual native provider",
+        "Compose executed branch transforms, score original and current, revoke and replay",
+        "Actual FFmpeg exact receive independently scored"
+      ],
+      "cost": "3 native observations, actual raster 408/372 B and subprocess learner pipes 1263/1192 B; central exact ties with zero worker pipe bytes",
+      "confirmed": false
+    },
+    {
+      "id": "DYADIC-P01-SCOPED-EXACT-BINARY64-ORIENTATION",
+      "level": "E2",
+      "status": "native-convention-composition-ordinary-parity",
+      "origin": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+      "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+      "applicability": "Orientation sign of finite, nonzero 2D binary64 input pairs; not determinant magnitude or pre-rounded real geometry.",
+      "trace": [
+        "Choose old L2 convention from one native response",
+        "Choose mantissa/exponent convention from two real native receipts",
+        "Compose exact integer-scaled products; do not use rounded unit outputs to infer sign",
+        "Validate both old and new with separate Decimal and IEEE bit paths"
+      ],
+      "cost": "Three native receipt acquisitions, 326 serialized B, 79–98 B exact tuple encoding for compared pair; ordinary exact ties",
+      "confirmed": false
+    },
+    {
+      "id": "CAL-P01-TYPED-MONTHLY-ORDINAL",
+      "level": "E2",
+      "status": "scoped-full-gregorian-cycle-ordinary-parity",
+      "origin": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
+      "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
+      "applicability": "Four fixed MONTHLY INTERVAL=1 Gregorian signed ordinal rules, offline date only, 7 distinct bounded window/count cases; not full RFC.",
+      "trace": [
+        "Three actual separately observed native roles",
+        "Compose valid monthly set, filter intersection then signed rank",
+        "Apply anchor, visibility and occurrence COUNT separately",
+        "Independent exact 4800 months per rule; ordinary dateutil ties"
+      ],
+      "cost": "3 native calls and 224 serialized B; separate 19200 independent monthly evaluations, 7 boundaries",
+      "confirmed": false
+    },
+    {
+      "id": "CAL-P02-PHASE-BOUND-MONTHLY-ORDINAL",
+      "version": "88be0a57e7316eead863a6b59c9557b59170929f",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Fixed naive Gregorian monthly rules with typed inner masks, valid DTSTART, finite window and predeclared interval 3,7,11.",
+      "dependency": "CAL-P01 typed proof archive by SHA plus declared absolute anchor and stage interval; phase constructor is supplied, not autonomously inferred.",
+      "counterexample": "Wrapping both layers at 4800 months breaks all three nondivisor scopes; stale anchor breaks all four.",
+      "independent_evaluation": "Separate Gregorian iterator with interval stepping and date rank before independent slicing; mature dateutil ties; detached replay byte exact; no external reviewer.",
+      "reference": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+      "resources": "3 historical native learning calls reused; zero new paid learning observations; 16009 primary scope table lookups; selected JSON 98646 B.",
+      "incremental_gain": 3,
+      "separate_claims": {
+        "executed_capability": "3/3 newly exercised interval-and-anchor scopes plus retained divisor control.",
+        "same_system_growth": "Extends executable contract using a researcher-supplied phase layer, not proof of autonomous growth.",
+        "comparison": "Native dateutil ties exact outputs; no measured same-budget superiority."
+      }
+    },
+    {
+      "id": "DOMAIN-P01-WITNESSED-RATIONAL-COMPOSITION",
+      "version": "a0334caad169264746f0d054758d331839a9f811",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Current native version; finite rational holes of cubic denominator, invertible affine-over-affine bridge with finite pole and exact arithmetic.",
+      "dependency": "Two old 32 B SymPy receipts and typed certified reuse; two 32 B late new authoritative frames; retained on actual fsynced data.",
+      "reference": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+      "counterexample": "Two identical normalized values require distinct excluded sets; missing/wrong epoch refuse and erased domains produce five wrong.",
+      "independent_evaluation": "Exact fraction unreduced behavior plus independent policy-ledger recount and detached replay; not external.",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two distinct newly earned live artifact contracts.",
+        "growth": "Two/zero paired reinvest vs do not reinvest; staged effect for fixed menu.",
+        "advantage": "None; ordinary equivalent measured."
+      }
+    },
+    {
+      "id": "DOMAIN-P02-RANGE-AWARE-NESTED-CALIBRATION",
+      "version": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Exactly two staged saved candidate rational partial functions, original reduced value fixed; quadratic shift has witnessed current closed range and calibrated affine parameters sealed until later.",
+      "dependency": "DOMAIN-P01 two independently archived artifact scopes, actual hashed trace; current versioned range, domain reachability restriction, source only when relevant, separate calibration bytes.",
+      "reference": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+      "counterexample": "At offset 9/2 closed edge makes uncertainty relevant; missing selector means refuse. Stale epoch must never authorize.",
+      "independent_evaluation": "Independent proved range condition, true unnormalized exact formula execution, byte ledger and detached exact replay.",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Accepted three new base-scope and two new calibrated-scope contracts.",
+        "growth": "Extra calibrated outcome from genuinely different receipt at equal 64 B cap vs eager control in one world.",
+        "advantage": "None relative to ordinary exact preimage."
+      }
+    },
+    {
+      "id": "BUILD-P01-SCOPED-STATIC-COMPOSITION",
+      "version": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Scoped acyclic static archive dependency diamond; role-based curated metadata grammar and real installed static dependencies.",
+      "dependency": "Verified persisted GMP/zlib/Zstd leaf flags, current local private edges, minimum child version, payload ordering.",
+      "counterexample": "Root-only reuses stale codec or wrongly permits downgraded yet executable contract. First-seen DFS puts GMP early; actual undefined symbols.",
+      "independent_evaluation": "Native compile/link/run plus separate exact Python oracle and full detached byte replay.",
+      "reference": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two checked valid transitive build worlds each exact on three held queries.",
+        "growth": "Adds executable fixture composition with scoped inference; no iso-resource exploration claim.",
+        "advantage": "None over mature pkgconf."
+      }
+    },
+    {
+      "id": "BUILD-P02-WITNESSED-NATIVE-CXX-REPORT",
+      "version": "8f9cdcf2b6e48957900e4791b399067000c35978",
+      "status": "contract-demonstrated-ordinary-cheaper",
+      "level": "E2",
+      "applicability": "Two exact current matching archived build profiles and scoped C++ report dependency under bounded native response layer.",
+      "dependency": "BUILD-P01 exact scope digest and native public/private/GMP++ receipts; separate C++ compilation/streamed factorial.",
+      "counterexample": "Old-version transport fails scope; ordinary native direct query meets cap cheaper in both legitimate profiles.",
+      "independent_evaluation": "Independent Python integer/hash/primality/factorial semantics plus exact receipt recount and detached replay.",
+      "reference": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+      "incremental_gain": 2,
+      "separate_claims": {
+        "executed": "Two newly exercised downstream builds, each 3/3.",
+        "growth": "Call-through keeps old tests; scoped budget method beats eager recheck only.",
+        "advantage": "No: strongest ordinary ties exact output with 21 B and 3 B less."
+      }
+    },
+    {
+      "id": "TZ-HELD-P1-COUPLED-INTERVAL-UNION",
+      "version": "ea4747e0ce8b0baa90c5a1930537e231e9695d0b",
+      "status": "contract-demonstrated-ordinary-parity",
+      "level": "E2",
+      "applicability": "Pinned tzdata release, supported UTC coverage, exact finite interval labels, both applied version-bound native authorities.",
+      "dependency": "Current carried A executable inverse generated from real paid A frame; adaptive B offset packets, admitted version and full projection coverage.",
+      "counterexample": "Withdrawing last evidence yields 4 wrong empty claims if scope checks omitted; old-labelled packets can return numerically right but unauthorized.",
+      "independent_evaluation": "Fresh secondwise ZoneInfo PEP 495 roundtrip, exact science program and full byte-identical detached rerun.",
+      "reference": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md",
+      "separate_claims": {
+        "executed": "16 full authorized coupled outputs across fixed four pairs, safe refusal in 8 controls.",
+        "growth": "Genuinely reuses A across fresh processes to form B callable. Budget not binding; no count superiority.",
+        "advantage": "Ordinary exact partition matches; scoped query cheaper than fixed bulk in 2 cases."
+      }
+    },
+    {
+      "id": "UCD-ONLINE-P1-IRREVERSIBLE-NFC-PREFIX",
+      "version": "fc1b2136519359fdf1a9a4fe3f502b4d34438c02",
+      "level": "E2",
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "applicability": "Exact NFC on fixed 895-character input palette, model and epoch; append-only.",
+      "dependency": "Actual discrepancy nominations, persisted ICU boundary bits and exact NFC; no future input.",
+      "counterexample": "Out-of-scope, stale and large suffix; naive append wrong.",
+      "independent_evaluation": "Official source and Python whole reference plus actual journal after actor; detached exact.",
+      "reference": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md",
+      "separate_claims": {
+        "executed": "25 exact contracts, 3 safe refusals.",
+        "growth": "Scoped operator formed after actual error-derived nomination.",
+        "advantage": "None over ordinary ICU."
+      }
+    }
+  ],
+  "note": "W00 engineering controls and historical reruns are not newly obtained TDSI capabilities.",
+  "reading_guide": "calibration/DIRECTION-CALIBRATION.md"
+}

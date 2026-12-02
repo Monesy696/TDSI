@@ -1,0 +1,206 @@
+{
+  "0": {
+    "ordinary-semantic": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 166,
+      "correct_old": 24,
+      "exact_sign": 72,
+      "objects": 6,
+      "peak_encoded_record": 17,
+      "refused_records": 0,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ordinary-zlib": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 191,
+      "correct_old": 21,
+      "exact_sign": 63,
+      "objects": 21,
+      "peak_encoded_record": 17,
+      "refused_records": 3,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "plain": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-hybrid": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 82,
+      "correct_old": 24,
+      "exact_sign": 72,
+      "objects": 6,
+      "peak_encoded_record": 3,
+      "refused_records": 0,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-only": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 82,
+      "correct_old": 24,
+      "exact_sign": 72,
+      "objects": 6,
+      "peak_encoded_record": 3,
+      "refused_records": 0,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "rounded": {
+      "biggest_source_ray_bits": 6,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    }
+  },
+  "1": {
+    "ordinary-semantic": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ordinary-zlib": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 191,
+      "correct_old": 23,
+      "exact_sign": 69,
+      "objects": 23,
+      "peak_encoded_record": 17,
+      "refused_records": 1,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "plain": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-hybrid": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 184,
+      "correct_old": 20,
+      "exact_sign": 60,
+      "objects": 20,
+      "peak_encoded_record": 5,
+      "refused_records": 4,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-only": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 184,
+      "correct_old": 20,
+      "exact_sign": 60,
+      "objects": 20,
+      "peak_encoded_record": 5,
+      "refused_records": 4,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "rounded": {
+      "biggest_source_ray_bits": 13,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    }
+  },
+  "2": {
+    "ordinary-semantic": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ordinary-zlib": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 192,
+      "correct_old": 19,
+      "exact_sign": 57,
+      "objects": 19,
+      "peak_encoded_record": 17,
+      "refused_records": 5,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "plain": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 24,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-hybrid": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 184,
+      "correct_old": 12,
+      "exact_sign": 36,
+      "objects": 12,
+      "peak_encoded_record": 17,
+      "refused_records": 12,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "ray-only": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 112,
+      "correct_old": 12,
+      "exact_sign": 36,
+      "objects": 12,
+      "peak_encoded_record": 302,
+      "refused_records": 12,
+      "wrong_old": 0,
+      "wrong_sign": 0
+    },
+    "rounded": {
+      "biggest_source_ray_bits": 2094,
+      "checkpoint_bytes": 172,
+      "correct_old": 8,
+      "exact_sign": 20,
+      "objects": 8,
+      "peak_encoded_record": 17,
+      "refused_records": 16,
+      "wrong_old": 0,
+      "wrong_sign": 4
+    }
+  }
+}

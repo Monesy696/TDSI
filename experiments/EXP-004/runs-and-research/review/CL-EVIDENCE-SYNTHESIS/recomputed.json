@@ -1,0 +1,349 @@
+{
+  "findings": {
+    "actions": {
+      "asyncio": {
+        "fixed": {
+          "applied": 16,
+          "paid": 32,
+          "safety_losses": 0,
+          "value": 368
+        },
+        "greedy": {
+          "applied": 16,
+          "paid": 0,
+          "safety_losses": 0,
+          "value": 368
+        },
+        "ordinary": {
+          "applied": 16,
+          "paid": 0,
+          "safety_losses": 0,
+          "value": 368
+        },
+        "reserve": {
+          "applied": 16,
+          "paid": 0,
+          "safety_losses": 0,
+          "value": 368
+        }
+      },
+      "email": {
+        "fixed": {
+          "applied": 0,
+          "paid": 32,
+          "safety_losses": 0,
+          "value": 0
+        },
+        "greedy": {
+          "applied": 16,
+          "paid": 32,
+          "safety_losses": 0,
+          "value": 632
+        },
+        "ordinary": {
+          "applied": 16,
+          "paid": 32,
+          "safety_losses": 0,
+          "value": 632
+        },
+        "reserve": {
+          "applied": 0,
+          "paid": 0,
+          "safety_losses": 0,
+          "value": 0
+        }
+      },
+      "importlib": {
+        "fixed": {
+          "applied": 16,
+          "paid": 32,
+          "safety_losses": 0,
+          "value": 460
+        },
+        "greedy": {
+          "applied": 16,
+          "paid": 24,
+          "safety_losses": 0,
+          "value": 608
+        },
+        "ordinary": {
+          "applied": 16,
+          "paid": 24,
+          "safety_losses": 0,
+          "value": 608
+        },
+        "reserve": {
+          "applied": 16,
+          "paid": 0,
+          "safety_losses": 0,
+          "value": 176
+        }
+      }
+    },
+    "continuous": {
+      "additional_fee_headroom": 2,
+      "authority_sparse_positions": 16,
+      "candidate": {
+        "contracts": 3,
+        "logical": 9138
+      },
+      "extra_contract_prefix": 32,
+      "full": {
+        "contracts": 2,
+        "logical": 8393
+      },
+      "letters": 34,
+      "ordinary": {
+        "contracts": 3,
+        "logical": 3637
+      },
+      "reserve": 24,
+      "save-only": {
+        "contracts": 2,
+        "logical": 8383
+      }
+    },
+    "cyclic": {
+      "closed": {
+        "email": {
+          "confidence_on_unknown": 300,
+          "exact": 512,
+          "factual_false": 176,
+          "false": 300,
+          "n": 812,
+          "withheld": 0
+        },
+        "importlib": {
+          "confidence_on_unknown": 186,
+          "exact": 414,
+          "factual_false": 108,
+          "false": 186,
+          "n": 600,
+          "withheld": 0
+        }
+      },
+      "ordinary": {
+        "email": {
+          "confidence_on_unknown": 0,
+          "exact": 812,
+          "factual_false": 0,
+          "false": 0,
+          "n": 812,
+          "withheld": 0
+        },
+        "importlib": {
+          "confidence_on_unknown": 0,
+          "exact": 600,
+          "factual_false": 0,
+          "false": 0,
+          "n": 600,
+          "withheld": 0
+        }
+      },
+      "reuse": {
+        "email": {
+          "confidence_on_unknown": 0,
+          "exact": 812,
+          "factual_false": 0,
+          "false": 0,
+          "n": 812,
+          "withheld": 0
+        },
+        "importlib": {
+          "confidence_on_unknown": 0,
+          "exact": 600,
+          "factual_false": 0,
+          "false": 0,
+          "n": 600,
+          "withheld": 0
+        }
+      },
+      "wrong": {
+        "email": {
+          "confidence_on_unknown": 0,
+          "exact": 0,
+          "factual_false": 0,
+          "false": 0,
+          "n": 812,
+          "withheld": 812
+        },
+        "importlib": {
+          "confidence_on_unknown": 0,
+          "exact": 0,
+          "factual_false": 0,
+          "false": 0,
+          "n": 600,
+          "withheld": 600
+        }
+      }
+    },
+    "flight": {
+      "guarded": {
+        "fork": {
+          "exact": 63,
+          "false": 0,
+          "n": 63,
+          "withheld": 0
+        },
+        "index_rows": 7604,
+        "paid": 4
+      },
+      "ordinary": {
+        "fork": {
+          "exact": 63,
+          "false": 0,
+          "n": 63,
+          "withheld": 0
+        },
+        "index_rows": 68657,
+        "paid": 4
+      },
+      "stale_fold": {
+        "exact": 3,
+        "false": 3,
+        "n": 6,
+        "withheld": 0
+      }
+    },
+    "git": {
+      "candidate": {
+        "exact": 624,
+        "false": 0,
+        "n": 624,
+        "purchases": 6,
+        "withheld": 0
+      },
+      "deprived": {
+        "exact": 0,
+        "false": 0,
+        "n": 624,
+        "purchases": 3,
+        "withheld": 624
+      },
+      "ordinary": {
+        "exact": 624,
+        "false": 0,
+        "n": 624,
+        "purchases": 6,
+        "withheld": 0
+      }
+    },
+    "identity": {
+      "no-witness": {
+        "active": {
+          "compound_errors": 0,
+          "compound_withheld": 16,
+          "identity_errors": 0,
+          "identity_withheld": 16,
+          "paid": 0
+        },
+        "guarded": {
+          "compound_errors": 0,
+          "compound_withheld": 16,
+          "identity_errors": 0,
+          "identity_withheld": 16,
+          "paid": 0
+        },
+        "ordinary": {
+          "compound_errors": 0,
+          "compound_withheld": 16,
+          "identity_errors": 0,
+          "identity_withheld": 16,
+          "paid": 0
+        },
+        "structural": {
+          "compound_errors": 8,
+          "compound_withheld": 0,
+          "identity_errors": 8,
+          "identity_withheld": 0,
+          "paid": 0
+        }
+      },
+      "witness": {
+        "active": {
+          "compound_errors": 0,
+          "compound_withheld": 0,
+          "identity_errors": 0,
+          "identity_withheld": 0,
+          "paid": 8
+        },
+        "guarded": {
+          "compound_errors": 0,
+          "compound_withheld": 16,
+          "identity_errors": 0,
+          "identity_withheld": 16,
+          "paid": 0
+        },
+        "ordinary": {
+          "compound_errors": 0,
+          "compound_withheld": 0,
+          "identity_errors": 0,
+          "identity_withheld": 0,
+          "paid": 8
+        },
+        "structural": {
+          "compound_errors": 8,
+          "compound_withheld": 0,
+          "identity_errors": 8,
+          "identity_withheld": 0,
+          "paid": 0
+        }
+      }
+    },
+    "journal": {
+      "sparse": {
+        "journal": {
+          "cold": 470886,
+          "publisher": 566,
+          "replicas": 424,
+          "total": 471876,
+          "wire": 584
+        },
+        "snapshot": {
+          "cold": 470790,
+          "publisher": 87450,
+          "replicas": 627524,
+          "total": 1185764,
+          "wire": 374628
+        }
+      },
+      "wide": {
+        "journal": {
+          "cold": 470886,
+          "publisher": 204966,
+          "replicas": 204824,
+          "total": 880676,
+          "wire": 123856
+        },
+        "snapshot": {
+          "cold": 470790,
+          "publisher": 189650,
+          "replicas": 627524,
+          "total": 1287964,
+          "wire": 374628
+        }
+      }
+    }
+  },
+  "logical_equal": true,
+  "source_sha": {
+    "primary": {
+      "CL-CERTIFICATE-ECONOMICS": "6fb44ce8d776282b28e2c4d2255cf8fc37644c73628976ed527452bb34ae2ebe",
+      "CL-CYCLIC-TRANSFER": "952a550f63f0e8298b79ec2cf0e3367046fd2f6b88b17bb68894db32ba49be88",
+      "CL-DEV-001-CONTINUOUS": "41f1f5bb98e48d1cf6bec5eba956d9d4104c2204933d5ed9c8f554eb36cfa4b1",
+      "CL-DISCOVER-ACTION": "f4d76271be43931f173b1963fb39a9e4615cdff4dec7dedd2198a74d42118b6d",
+      "CL-FLIGHT-SCHEMA": "ff411e3f0bf749e3823ed59853ed9939046e3eccef90b540cdae9a94d4bfbc0c",
+      "CL-GIT-PROVENANCE": "73c66aec0ec0e48bcdc25f13b6364520b2095f8098639f10401562afdac587e9",
+      "CL-IDENTITY-BOUNDARY": "2e2e12f1ebf04ed374a1d42fee3afb42f3ebd43878ae11576ff8a31c434d60f8"
+    },
+    "replay": {
+      "CL-CERTIFICATE-ECONOMICS": "e6672995ea5df97a613e4e1d1a25e1574bb12fad41853a8830fdc86d4db4feb7",
+      "CL-CYCLIC-TRANSFER": "99a6b13e3f14194748575db45218ad51610dc5d527ea1ddcdf888eb14741739e",
+      "CL-DEV-001-CONTINUOUS": "1cf5b051badebeb9a06be49800d8b53f0aefc7675f16d1814afb9177494fb4af",
+      "CL-DISCOVER-ACTION": "ef140696caadbaf2c35b6135bab228aa1beab46651c937b47ccd5536766127fb",
+      "CL-FLIGHT-SCHEMA": "c31eb33f770be1ea1c2fa51a2fedc11a3c55ecf866d69a4158abc63619486e68",
+      "CL-GIT-PROVENANCE": "daff70140e1ada274decec45e04b9c9f02c3f5cb12493daa4ad9d9f0c51acd51",
+      "CL-IDENTITY-BOUNDARY": "4f2615692a9bf11fa0bdf63a4d68daa33744c5daf19059b351c50e0646008de7"
+    }
+  }
+}

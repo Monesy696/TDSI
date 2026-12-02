@@ -1,0 +1,334 @@
+{
+  "scores": {
+    "blind-old": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": false,
+        "extra": [],
+        "missing": [
+          "dash",
+          "viz"
+        ],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      }
+    ],
+    "flat": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [
+          "bloom",
+          "dash",
+          "ledger",
+          "ops",
+          "rank",
+          "scanA",
+          "scanB",
+          "side",
+          "stats",
+          "viz"
+        ],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [
+          "ops",
+          "scanB"
+        ],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [
+          "bloom",
+          "cache",
+          "dash",
+          "ledger",
+          "ops",
+          "rank",
+          "scanB",
+          "viz"
+        ],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [
+          "bloom",
+          "cache",
+          "ledger",
+          "ops",
+          "rank",
+          "scanA",
+          "scanB",
+          "side",
+          "stats"
+        ],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 99
+      }
+    ],
+    "ordinary_delta": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 99
+      }
+    ],
+    "refresh": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 447
+      }
+    ],
+    "stale": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": false,
+        "extra": [],
+        "missing": [
+          "clock",
+          "dash",
+          "viz"
+        ],
+        "observations": 0,
+        "refused": true,
+        "wire": 0
+      }
+    ],
+    "typed": [
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 446
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 0,
+        "refused": false,
+        "wire": 0
+      },
+      {
+        "exact_output": true,
+        "extra": [],
+        "missing": [],
+        "observations": 1,
+        "refused": false,
+        "wire": 99
+      }
+    ]
+  },
+  "trace": [
+    [
+      "clock",
+      "scanA",
+      "scanB",
+      "bloom",
+      "side",
+      "stats",
+      "dash",
+      "prep",
+      "cache",
+      "ops",
+      "viz",
+      "rank",
+      "ledger"
+    ],
+    [
+      "clock"
+    ],
+    [
+      "scanA",
+      "bloom",
+      "side",
+      "stats",
+      "dash",
+      "viz",
+      "rank",
+      "ledger"
+    ],
+    [
+      "prep"
+    ],
+    [
+      "clock",
+      "dash",
+      "viz"
+    ]
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "pairs": [
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 971,
+          "cost_shift": 4831,
+          "cost_source": 997,
+          "cost_thin": 414,
+          "mix_refused": 1,
+          "proxy": 7213,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 418,
+          "cost_mix": 696,
+          "cost_shift": 5897,
+          "cost_source": 997,
+          "cost_thin": 467,
+          "mix_valid": 1,
+          "proxy": 8057,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 242,
+          "cost_mix": 1286,
+          "cost_shift": 2667,
+          "cost_source": 997,
+          "cost_thin": 982,
+          "mix_valid": 1,
+          "proxy": 5932,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 242,
+          "cost_mix": 696,
+          "cost_shift": 2077,
+          "cost_source": 997,
+          "cost_thin": 392,
+          "mix_valid": 1,
+          "proxy": 4162,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55031
+    },
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 985,
+          "cost_shift": 4803,
+          "cost_source": 997,
+          "cost_thin": 414,
+          "mix_refused": 1,
+          "proxy": 7199,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 418,
+          "cost_mix": 771,
+          "cost_shift": 6113,
+          "cost_source": 997,
+          "cost_thin": 477,
+          "mix_valid": 1,
+          "proxy": 8358,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 242,
+          "cost_mix": 1353,
+          "cost_shift": 2904,
+          "cost_source": 997,
+          "cost_thin": 984,
+          "mix_valid": 1,
+          "proxy": 6238,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 242,
+          "cost_mix": 771,
+          "cost_shift": 2322,
+          "cost_source": 997,
+          "cost_thin": 402,
+          "mix_valid": 1,
+          "proxy": 4492,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55032
+    },
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 978,
+          "cost_shift": 4755,
+          "cost_source": 1026,
+          "cost_thin": 416,
+          "mix_refused": 1,
+          "proxy": 7175,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 418,
+          "cost_mix": 807,
+          "cost_shift": 6152,
+          "cost_source": 1026,
+          "cost_thin": 488,
+          "mix_valid": 1,
+          "proxy": 8473,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 242,
+          "cost_mix": 1402,
+          "cost_shift": 3006,
+          "cost_source": 1026,
+          "cost_thin": 1008,
+          "mix_valid": 1,
+          "proxy": 6442,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 242,
+          "cost_mix": 807,
+          "cost_shift": 2411,
+          "cost_source": 1026,
+          "cost_thin": 413,
+          "mix_valid": 1,
+          "proxy": 4657,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55033
+    },
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 988,
+          "cost_shift": 4875,
+          "cost_source": 1033,
+          "cost_thin": 422,
+          "mix_refused": 1,
+          "proxy": 7318,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 418,
+          "cost_mix": 778,
+          "cost_shift": 6188,
+          "cost_source": 1033,
+          "cost_thin": 488,
+          "mix_valid": 1,
+          "proxy": 8487,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 242,
+          "cost_mix": 1385,
+          "cost_shift": 2938,
+          "cost_source": 1033,
+          "cost_thin": 1018,
+          "mix_valid": 1,
+          "proxy": 6374,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 242,
+          "cost_mix": 778,
+          "cost_shift": 2331,
+          "cost_source": 1033,
+          "cost_thin": 411,
+          "mix_valid": 1,
+          "proxy": 4553,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55034
+    },
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 980,
+          "cost_shift": 4717,
+          "cost_source": 999,
+          "cost_thin": 423,
+          "mix_refused": 1,
+          "proxy": 7119,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 176,
+          "cost_mix": 1153,
+          "cost_shift": 5615,
+          "cost_source": 999,
+          "cost_thin": 466,
+          "mix_refused": 1,
+          "proxy": 8233,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 0,
+          "cost_mix": 1221,
+          "cost_shift": 2515,
+          "cost_source": 999,
+          "cost_thin": 991,
+          "mix_refused": 1,
+          "proxy": 5726,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 0,
+          "cost_mix": 619,
+          "cost_shift": 1913,
+          "cost_source": 999,
+          "cost_thin": 389,
+          "mix_refused": 1,
+          "proxy": 3920,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55035
+    },
+    {
+      "metrics": {
+        "flat": {
+          "blind_evaluated": 176,
+          "cost_mix": 977,
+          "cost_shift": 4819,
+          "cost_source": 1022,
+          "cost_thin": 418,
+          "mix_refused": 1,
+          "proxy": 7236,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "hybrid": {
+          "blind_evaluated": 418,
+          "cost_mix": 778,
+          "cost_shift": 6133,
+          "cost_source": 1022,
+          "cost_thin": 487,
+          "mix_valid": 1,
+          "proxy": 8420,
+          "shift_valid": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "rebuild": {
+          "blind_evaluated": 242,
+          "cost_mix": 1372,
+          "cost_shift": 2919,
+          "cost_source": 1022,
+          "cost_thin": 1006,
+          "mix_valid": 1,
+          "proxy": 6319,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        },
+        "retain": {
+          "blind_evaluated": 242,
+          "cost_mix": 778,
+          "cost_shift": 2325,
+          "cost_source": 1022,
+          "cost_thin": 412,
+          "mix_valid": 1,
+          "proxy": 4537,
+          "shift_refused": 1,
+          "thin_refused": 1,
+          "wrong_points": 0
+        }
+      },
+      "seed": 55036
+    }
+  ],
+  "totals": {
+    "flat": {
+      "blind_evaluated": 1056,
+      "cost_mix": 5879,
+      "cost_shift": 28800,
+      "cost_source": 6074,
+      "cost_thin": 2507,
+      "mix_refused": 6,
+      "proxy": 43260,
+      "shift_valid": 6,
+      "thin_refused": 6,
+      "wrong_points": 0
+    },
+    "hybrid": {
+      "blind_evaluated": 2266,
+      "cost_mix": 4983,
+      "cost_shift": 36098,
+      "cost_source": 6074,
+      "cost_thin": 2873,
+      "mix_refused": 1,
+      "mix_valid": 5,
+      "proxy": 50028,
+      "shift_valid": 6,
+      "thin_refused": 6,
+      "wrong_points": 0
+    },
+    "rebuild": {
+      "blind_evaluated": 1210,
+      "cost_mix": 8019,
+      "cost_shift": 16949,
+      "cost_source": 6074,
+      "cost_thin": 5989,
+      "mix_refused": 1,
+      "mix_valid": 5,
+      "proxy": 37031,
+      "shift_refused": 6,
+      "thin_refused": 6,
+      "wrong_points": 0
+    },
+    "retain": {
+      "blind_evaluated": 1210,
+      "cost_mix": 4449,
+      "cost_shift": 13379,
+      "cost_source": 6074,
+      "cost_thin": 2419,
+      "mix_refused": 1,
+      "mix_valid": 5,
+      "proxy": 26321,
+      "shift_refused": 6,
+      "thin_refused": 6,
+      "wrong_points": 0
+    }
+  }
+}

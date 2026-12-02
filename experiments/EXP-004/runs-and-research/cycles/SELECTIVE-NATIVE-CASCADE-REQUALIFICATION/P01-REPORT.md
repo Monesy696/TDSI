@@ -1,0 +1,19 @@
+# MIGR-P01 | A local SQLite edit changed an unchanged grandchild's writes
+2026-12-01 UTC, managed Linux x86_64, SQLite 3.53.1 under CPython 3.12.14 and independent SQLite 3.46.1 under CPython 3.13.5. Main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93; preregistration and freeze b343b15193cbea8d8c177e6788ed9c60a1551efe. Limited engineering E2. [Registration](p01/REGISTRATION.md) · [Raw, including actual image bytes](p01/results/primary.json.xz.b64) · [Independent replay of both images](p01/results/audit.json).
+
+The trial reopens the learned FK ownership and two equality nodes. A real file-backed migration of a copy rebuilds middle table C (NOCASE→BINARY); P/G raw DDL and all three original equal data rows and actual FK edges remain unchanged. Foreign keys were restored and independently checked before qualification. The two original output projections that stop at P/C are unaffected; for the full chain only two of ten held-out outcomes differ, both case-only writes. Example eΩ→EΩ updates P/C before and after, but G changes from eΩ to EΩ only after migration. The native output was exact stored bytes, not just logical key equivalence. Old and new native outcomes were checked from independent files on the separate SQLite build.
+
+| Refresh policy | Actual change rechecks | Top-level SQL calls | Changed scope correct/wrong/refused |
+|---|---:|---:|---:|
+| Full native | 5 | 43 | 10/0/0 |
+| Ordinary coarse dependency closure | 3 | 27 | 10/0/0 |
+| Scoped semantic sensitivity | 1 | 9 | 10/0/0 |
+| Ordinary exact value-change propagation, same proof | 1 | 9 | 10/0/0 |
+| Blind local schema carryover | 0 | 0 | 8/2/0 |
+| Missing provenance | 0 | 0 | 0/0/10 |
+
+Both semantic policies use the same supplied class-specific code semantics and same graph/learned relation; the native receipt validates one changed class, not a universal proof. A bad edge manifest and actual disabled enforcement also deny. The original and edited files remain untouched across staged trials; restoring a disposable copy of the original reproduces the original file SHA and ref/row checks. Old qualified snapshots remain intact and native held-out old answers are preserved. No new algorithm or independent advantage; scoped revival/requalification rather than a newly learned grammar.
+
+Costs: images 28,672 B and 36,864 B (one full copy per actual witness), so targeted new recheck copied 36,864 B vs full 184,320 B, separate from migration/storage. Common 77 exposed SQL invocations for initial fixtures, migration and old qualifications; additional 17 for disabled/readback and restore checks; 172 for both independent held-out groups in each primary/replay (the separately implemented auditor uses independent SQL/backup). Top-level SQL and file bytes are not VM opcodes, timings or all-in economics. Primary/replay/audit process real, user, sys seconds .05/.04/.00, .05/.02/.02, .04/.03/.01. Raw 93,054 B SHA256 36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468 with byte-identical detached replay; audit c105f8bbf206e1d7ff9d303cb5f028cc8769bcd52668b1524b0b944ca8343716. Original image SHA 6b6839ad1c8ab4584e96581911d770c4c81da696c74a7a2af9904761db8da1f3; migrated c453e3f91c0a2a9c9e4c7ec4a048a3c71383ce87374894a24b035d08f68ae44b.
+
+Reproduce at freeze from this directory: LC_ALL=C PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 timeout 20s python p01/trial.py > /tmp/migrate.json; /usr/bin/python3 p01/audit.py /tmp/migrate.json. Do not apply migration to any external database. This closes the SQLite collation causal sequence. Next choose a native task in a distinct environment to test whether a transferable, partially validated capability can become a resource for later new problems, and explicitly price recurring validation and resource reinvestment. Do not run another unchanged SQLite migration.

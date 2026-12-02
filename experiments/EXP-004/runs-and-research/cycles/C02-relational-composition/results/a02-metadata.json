@@ -1,0 +1,47 @@
+{
+  "run_id": "C02-A02",
+  "code_freeze": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+  "transport_freeze": "a9de49e134fb5669647e9eee4a939c29d478bb69",
+  "environment": {
+    "os": "Debian 13.7 x86_64",
+    "python": "3.12.14",
+    "isolated_python": "3.13.5",
+    "bubblewrap": "0.12.0"
+  },
+  "attempt_start_utc": {
+    "primary": "2026-11-29T15:11:50Z",
+    "replay": "2026-11-29T15:11:52Z"
+  },
+  "pipeline_exit": {
+    "primary": 0,
+    "replay": 0
+  },
+  "raw_sha256": {
+    "primary.json": "03cafadff2c6c9f2356b0ae75378b76c644fbfeb0f4d8de7eb48fca7c1d1b496",
+    "replay.json": "aaeed1108d1b9cd7599c67947ead2222e4647c2d4610fc137c4403df2500c557",
+    "audit.json": "3c9660c0e5a3422eae94b0714bd3f95aec6affa69d266b3db56d7e435e1236ce"
+  },
+  "snapshot_digest": "724a0ec9c714a3c41faad3dab2514a95658a040c562d886df8e77e099266b802",
+  "raw_bytes": {
+    "primary.json": 724672,
+    "replay.json": 724672,
+    "audit.json": 1344
+  },
+  "measurements": {
+    "primary": {
+      "child_cpu_s": 0.075338,
+      "child_rss_kib": 11576,
+      "parent_cpu_s": 0.40679299999999996,
+      "parent_rss_kib": 15744,
+      "wall": 1.3593546209999658
+    },
+    "replay": {
+      "child_cpu_s": 0.06611099999999999,
+      "child_rss_kib": 12176,
+      "parent_cpu_s": 0.404481,
+      "parent_rss_kib": 16512,
+      "wall": 1.2445506949999299
+    }
+  },
+  "audit": "audit-a02.json"
+}

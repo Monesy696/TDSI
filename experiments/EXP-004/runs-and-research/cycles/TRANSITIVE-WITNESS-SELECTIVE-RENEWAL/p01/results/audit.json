@@ -1,0 +1,212 @@
+{
+  "changed_native": [
+    10,
+    11,
+    13
+  ],
+  "metrics": {
+    "bad-proof/change": {
+      "counts": {
+        "postscore/first": {
+          "refuse": 4
+        },
+        "postscore/other": {
+          "refuse": 4
+        },
+        "prescore/first": {
+          "refuse": 4
+        },
+        "prescore/other": {
+          "refuse": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 98,
+      "wire": 5501
+    },
+    "bad-proof/same": {
+      "counts": {
+        "postscore/first": {
+          "refuse": 4
+        },
+        "postscore/other": {
+          "refuse": 4
+        },
+        "prescore/first": {
+          "refuse": 4
+        },
+        "prescore/other": {
+          "refuse": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 98,
+      "wire": 5501
+    },
+    "global/change": {
+      "counts": {
+        "postscore/first": {
+          "refuse": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "refuse": 4
+        },
+        "prescore/other": {
+          "refuse": 4
+        }
+      },
+      "native_observed_b": 74,
+      "renewal_observations": 1,
+      "state_bytes": 245,
+      "wire": 5790
+    },
+    "global/same": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "ok": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 393,
+      "wire": 6304
+    },
+    "indexed/change": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "refuse": 4
+        }
+      },
+      "native_observed_b": 74,
+      "renewal_observations": 1,
+      "state_bytes": 393,
+      "wire": 6200
+    },
+    "indexed/same": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "ok": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 393,
+      "wire": 6307
+    },
+    "ordinary/change": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "refuse": 4
+        }
+      },
+      "native_observed_b": 74,
+      "renewal_observations": 1,
+      "state_bytes": 393,
+      "wire": 6203
+    },
+    "ordinary/same": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "ok": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 393,
+      "wire": 6310
+    },
+    "root-only/change": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 1,
+          "wrong": 3
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "ok": 1,
+          "wrong": 3
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 393,
+      "wire": 6313
+    },
+    "root-only/same": {
+      "counts": {
+        "postscore/first": {
+          "ok": 4
+        },
+        "postscore/other": {
+          "ok": 4
+        },
+        "prescore/first": {
+          "ok": 4
+        },
+        "prescore/other": {
+          "ok": 4
+        }
+      },
+      "native_observed_b": 64,
+      "renewal_observations": 0,
+      "state_bytes": 393,
+      "wire": 6313
+    }
+  },
+  "spec_cases": 28
+}

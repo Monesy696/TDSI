@@ -1,0 +1,40 @@
+{
+  "arms": {
+    "full-h5": {
+      "correct": 2187,
+      "native_development_parses": 728,
+      "refused": 0,
+      "wrong": 0
+    },
+    "ordinary-W": {
+      "correct": 2187,
+      "native_development_parses": 90,
+      "refused": 0,
+      "wrong": 0
+    },
+    "stale-blind-W": {
+      "correct": 2186,
+      "native_development_parses": 90,
+      "refused": 0,
+      "wrong": 1
+    },
+    "stale-guarded-W": {
+      "correct": 0,
+      "native_development_parses": 0,
+      "refused": 2187,
+      "wrong": 0
+    }
+  },
+  "binary_bytes": 30894944,
+  "cert_comparison": "conditional",
+  "independent_engine": [
+    3,
+    13,
+    5
+  ],
+  "mutation": "AAAAAAA",
+  "reuse_graph": true,
+  "source_bytes": 53096,
+  "suite_size": 45,
+  "terminal_native_parses": 4374
+}

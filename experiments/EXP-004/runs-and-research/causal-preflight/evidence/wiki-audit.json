@@ -1,0 +1,1151 @@
+{
+  "counts": {
+    "split_review": 7,
+    "split_certificate": 2,
+    "split_menu": 2,
+    "split_hold": 2,
+    "lau_same_actions": 8,
+    "W1_vs_ADAPT_tie": 7,
+    "W1_vs_ADAPT_loss": 1
+  },
+  "actual_debits": 1514,
+  "source_unique": 554,
+  "exact_models": 96,
+  "exact_visited": 1236,
+  "modes": {
+    "gain": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 0,
+        "cert": {
+          "A": false,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 0,
+        "cert": {
+          "A": false,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "loss": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 0,
+        "cert": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 0,
+        "cert": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "neutral": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "same": {
+      "E0": {
+        "rank": [
+          "A",
+          "A"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "A"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "A"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "A"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "A"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "revoked": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "B",
+          "X"
+        ],
+        "net": 0,
+        "obs": 24
+      }
+    },
+    "absent": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "duplicate": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "P",
+        "hold": [
+          "A",
+          "B",
+          "P"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "P",
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    },
+    "stale": {
+      "E0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W0": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "E1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "W1": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "B",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      },
+      "ADAPT": {
+        "rank": [
+          "A",
+          "B"
+        ],
+        "review": "A",
+        "review_pass": 1,
+        "cert": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "menu": [
+          "X",
+          "Y"
+        ],
+        "choice": "X",
+        "hold": [
+          "A",
+          "B",
+          "X"
+        ],
+        "net": 1,
+        "obs": 24
+      }
+    }
+  },
+  "by_arm": {
+    "E0": {
+      "eligibility_checks": 23,
+      "index_writes": 23,
+      "menu_ranked": 20,
+      "ranking_evals": 16,
+      "worlds": 8,
+      "obs": 192,
+      "source_share": 554,
+      "cpu_ns": 10706295,
+      "old_kept": 14,
+      "new": 8,
+      "net": 6,
+      "duplicate": 1,
+      "version_revoked": 1,
+      "budget_refused": 8,
+      "terminal_pass": 66,
+      "terminal_wrong": 0,
+      "terminal_reject": 54,
+      "peak_bytes": 700
+    },
+    "W0": {
+      "eligibility_checks": 23,
+      "index_writes": 23,
+      "menu_ranked": 20,
+      "ranking_evals": 16,
+      "worlds": 8,
+      "obs": 192,
+      "source_share": 554,
+      "cpu_ns": 11011861,
+      "old_kept": 14,
+      "new": 8,
+      "net": 6,
+      "duplicate": 1,
+      "version_revoked": 1,
+      "budget_refused": 8,
+      "terminal_pass": 66,
+      "terminal_wrong": 0,
+      "terminal_reject": 54,
+      "peak_bytes": 700
+    },
+    "E1": {
+      "dependency_reads": 2,
+      "dependency_writes": 23,
+      "eligibility_checks": 21,
+      "index_writes": 23,
+      "menu_ranked": 20,
+      "ranking_evals": 16,
+      "worlds": 8,
+      "obs": 192,
+      "source_share": 554,
+      "cpu_ns": 11001663,
+      "old_kept": 14,
+      "new": 8,
+      "net": 6,
+      "duplicate": 1,
+      "version_revoked": 1,
+      "budget_refused": 8,
+      "terminal_pass": 66,
+      "terminal_wrong": 0,
+      "terminal_reject": 54,
+      "peak_bytes": 924
+    },
+    "W1": {
+      "dependency_reads": 2,
+      "dependency_writes": 23,
+      "eligibility_checks": 21,
+      "index_writes": 23,
+      "menu_ranked": 20,
+      "ranking_evals": 16,
+      "worlds": 8,
+      "obs": 192,
+      "source_share": 554,
+      "cpu_ns": 11664535,
+      "old_kept": 14,
+      "new": 8,
+      "net": 6,
+      "duplicate": 1,
+      "version_revoked": 1,
+      "budget_refused": 8,
+      "terminal_pass": 66,
+      "terminal_wrong": 0,
+      "terminal_reject": 54,
+      "peak_bytes": 924
+    },
+    "ADAPT": {
+      "eligibility_checks": 23,
+      "index_writes": 23,
+      "planning_states": 132,
+      "worlds": 8,
+      "obs": 192,
+      "source_share": 554,
+      "cpu_ns": 11484801,
+      "old_kept": 15,
+      "new": 8,
+      "net": 7,
+      "duplicate": 1,
+      "version_revoked": 1,
+      "budget_refused": 8,
+      "terminal_pass": 69,
+      "terminal_wrong": 0,
+      "terminal_reject": 51,
+      "peak_bytes": 701
+    }
+  },
+  "audit_cpu_ns": 202783085
+}

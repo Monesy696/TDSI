@@ -1,0 +1,473 @@
+{
+  "audited_python": [
+    3,
+    13,
+    5
+  ],
+  "worlds": {
+    "0": {
+      "clean": {
+        "hash-only": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "ordinary": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "no-remedy": {
+        "hash-only": {
+          "calibration_bytes": 15,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 0,
+          "correct": 0,
+          "credits": 1,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 15,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 0,
+          "correct": 0,
+          "credits": 1,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "same-bytes-role": {
+        "hash-only": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 13,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "wrong-epoch": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 232,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 232,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "wrong-role": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 13,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      }
+    },
+    "1": {
+      "clean": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "ordinary": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "no-remedy": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 0,
+          "correct": 0,
+          "credits": 1,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 0,
+          "correct": 0,
+          "credits": 1,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "same-bytes-role": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "wrong-epoch": {
+        "hash-only": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 232,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 14,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 116,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 232,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      },
+      "wrong-role": {
+        "hash-only": {
+          "calibration_bytes": 13,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 1,
+          "wrong": 4,
+          "wrong_scope": 1
+        },
+        "ordinary": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 0,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "post": {
+          "calibration_bytes": 13,
+          "correct": 0,
+          "credits": 4,
+          "proof_bytes": 117,
+          "refused": 4,
+          "verifier_children": 1,
+          "wasted": 1,
+          "wrong": 0,
+          "wrong_scope": 0
+        },
+        "pre": {
+          "calibration_bytes": 14,
+          "correct": 4,
+          "credits": 5,
+          "proof_bytes": 233,
+          "refused": 0,
+          "verifier_children": 2,
+          "wasted": 0,
+          "wrong": 0,
+          "wrong_scope": 0
+        }
+      }
+    }
+  }
+}

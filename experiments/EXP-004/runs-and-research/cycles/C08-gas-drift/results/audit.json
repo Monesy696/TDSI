@@ -1,0 +1,54 @@
+{
+  "logical_replay": true,
+  "macro": {
+    "confidence:32": {
+      "support_rate": 0.6927340212015423,
+      "unchecked_rate": 0.6775667125481186
+    },
+    "confidence:8": {
+      "support_rate": 0.694195840263256,
+      "unchecked_rate": 0.6790795816408288
+    },
+    "distance:32": {
+      "support_rate": 0.7073693718930851,
+      "unchecked_rate": 0.6919665803172114
+    },
+    "distance:8": {
+      "support_rate": 0.6944535146236239,
+      "unchecked_rate": 0.6792651792651793
+    },
+    "pooled:32": {
+      "support_rate": 0.6979230365048641,
+      "unchecked_rate": 0.6826746158913322
+    },
+    "pooled:8": {
+      "support_rate": 0.6911887558910645,
+      "unchecked_rate": 0.6760088772895009
+    },
+    "recent:32": {
+      "support_rate": 0.685397139221715,
+      "unchecked_rate": 0.670243056418503
+    },
+    "recent:8": {
+      "support_rate": 0.690682478045783,
+      "unchecked_rate": 0.6755448832286248
+    },
+    "trust:32": {
+      "support_rate": 0.7040229354208248,
+      "unchecked_rate": 0.6887745148072929
+    },
+    "trust:8": {
+      "support_rate": 0.6911887558910645,
+      "unchecked_rate": 0.6760088772895009
+    },
+    "uniform:32": {
+      "support_rate": 0.6976343137516422,
+      "unchecked_rate": 0.6826160494371343
+    },
+    "uniform:8": {
+      "support_rate": 0.6963896682997807,
+      "unchecked_rate": 0.6812986877018058
+    }
+  },
+  "status": "pass"
+}

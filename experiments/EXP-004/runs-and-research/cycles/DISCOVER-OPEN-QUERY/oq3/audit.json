@@ -1,0 +1,54 @@
+{
+  "inclusion": {
+    "contracts": {
+      "lake-inflow-river-sea": {
+        "passed": false,
+        "positive_roots": 0
+      },
+      "lake-through-river-sea": {
+        "passed": false,
+        "positive_roots": 14
+      },
+      "sea-upstream-lake": {
+        "passed": false,
+        "positive_roots": 9
+      },
+      "sea-upstream-river": {
+        "passed": false,
+        "positive_roots": 10
+      }
+    },
+    "nonempty": 5,
+    "spend": 17,
+    "stage_spend": [
+      11,
+      6
+    ]
+  },
+  "residual": {
+    "contracts": {
+      "lake-inflow-river-sea": {
+        "passed": false,
+        "positive_roots": 0
+      },
+      "lake-through-river-sea": {
+        "passed": false,
+        "positive_roots": 14
+      },
+      "sea-upstream-lake": {
+        "passed": false,
+        "positive_roots": 9
+      },
+      "sea-upstream-river": {
+        "passed": false,
+        "positive_roots": 10
+      }
+    },
+    "nonempty": 7,
+    "spend": 17,
+    "stage_spend": [
+      11,
+      6
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+Sun Nov 29 13:59:44 UTC 2026
+v24.22.3
+5b0558f035328523003099b2b219292497dede37
+refs/audit/pr1 be49bc751fd44549c8314c11b42324b1cb1e08ad 110df39c5f5b2ec9ba867272d4884ce1d8ad3be1
+refs/audit/pr2 490bb2be44ca10eadcc9fac63216ec693c88afb7 c6d94198e13b7da1e6d43f30dd20e94d90da97e8
+refs/audit/pr3 aa62cd8250636dde488378fa728a292414f1ab44 3e0a85f47efd13745a497591ec9afc7a89b0696a
+refs/audit/pr4 2432cadf133688f6ef9bfd42d607cab060908ae5 41743645a49e4e7ae84cdda60b78045381f46b22
+refs/audit/pr5 660410f4058653f8a385721524a5c64497a79559 4351e5c493cdb44f17f20fd63e8722f321de51ff
+refs/audit/pr6 5b0558f035328523003099b2b219292497dede37 4c370e8366197d73e56f643ba5a94afb3d9a2736
+PASS [positive] T1 semantics agree + hand example — [["p1","p2"],["p2","p2"],["p3","p4"]]
+PASS [positive] T1b all ops cross-implementation + hand inter
+PASS [positive] T2 correct candidate validated via independent evaluator — equal=true logCalls=2
+PASS [negative] T3 wrong rule rejected — equal=false
+PASS [negative] T4 legal-but-inapplicable structure rejected — {"ok":false,"stage":"independent","code":"EVAL_ERROR"}
+PASS [negative] T5 illegal binding explicit failure — {"ok":false,"stage":"binding","code":"ILLEGAL_BINDING","detail":"ILLEGAL_BINDING: x not in universe: p9"}
+PASS [negative] T5b missing/extra/range params rejected
+PASS [negative] T6 D homonym: qualified-only resolution, cross-domain rejected
+PASS [negative] T7 dependency cycle rejected
+PASS [negative] T8 missing dependency rejected
+PASS [negative] T9 expansion limit + undeclared dep rejected
+PASS [positive] T10 version bump invalidates cache — {"dropped":1,"oldSemver":"1.0.0","newSemver":"1.0.1"}
+PASS [negative] T11 evaluator rejects illegal pair world
+PASS [negative] T12 stale dep version rejected
+PASS [positive] T13 pool hash identity + contamination detected
+PASS [negative] T14 hard budget interrupt — spent=50 charges=50
+PASS [positive] T15 recovery no-refund + re-interrupt — spent=100
+PASS [negative] T16 undefined op rejected
+PASS [negative] T17 missing independent evaluator fails
+PASS [positive] T18 separated ledgers + physical metrics
+PASS [positive] T19 billed membership queries correct
+PASS [negative] T20 public info contains no ground truth
+
+RA-0 tests: 22/22 passed, 0 failed
+status=0

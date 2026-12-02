@@ -1,0 +1,9 @@
+Execution: timeout 65s python controller.py | gzip -n | head -c 524288 (pipefail enabled; external stderr captured)
+Replay: clean detached worktree at same frozen SHA; same command
+primary exit=0 stderr_bytes=0 compressed_bytes=2911
+replay exit=0 stderr_bytes=0 compressed_bytes=2914
+Original analysis exit=1: audit-A01.stderr.txt. Corrected analysis exit=0 on the same two records.
+acd6d7f918ee8d9e25c914063ee77a9e36e67f234450db1910dc1adf79275adc  primary.json
+45a242a5d528d1d4e8be4022a38d40fdc384cee1e4e22929972d9dcb4e0fd33a  replay.json
+54e054bf725eb7c869cc87852c23c28e651d101db9fe384955be6ae12a2fa8dc  audit.json
+c4988d019799037d29ac83610fbfee4f665578d7c443c82e1f80ba47356bf4a0  audit.py

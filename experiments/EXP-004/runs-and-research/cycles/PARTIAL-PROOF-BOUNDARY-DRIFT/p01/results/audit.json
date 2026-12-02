@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67",
+  "elig": {
+    "keys": 264,
+    "queries": 5544,
+    "max_path": 4,
+    "changed": [],
+    "pivotal": [],
+    "official_changes": 0
+  },
+  "rows": []
+}

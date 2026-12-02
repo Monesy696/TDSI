@@ -1,0 +1,313 @@
+{
+  "flips": [
+    1,
+    2
+  ],
+  "native_cases": 16,
+  "pairs": [
+    {
+      "adds": [
+        1,
+        1
+      ],
+      "bans": [
+        0,
+        0
+      ],
+      "case": 0,
+      "orders": [
+        [
+          "httpmime",
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc",
+          "httpmime"
+        ]
+      ],
+      "result": [
+        true,
+        true
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        1,
+        1
+      ],
+      "bans": [
+        0,
+        1
+      ],
+      "case": 1,
+      "orders": [
+        [
+          "httpmime",
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc",
+          "httpmime"
+        ]
+      ],
+      "result": [
+        true,
+        false
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        1,
+        1
+      ],
+      "bans": [
+        1,
+        0
+      ],
+      "case": 2,
+      "orders": [
+        [
+          "httpmime",
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc",
+          "httpmime"
+        ]
+      ],
+      "result": [
+        false,
+        true
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        1,
+        1
+      ],
+      "bans": [
+        1,
+        1
+      ],
+      "case": 3,
+      "orders": [
+        [
+          "httpmime",
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc",
+          "httpmime"
+        ]
+      ],
+      "result": [
+        false,
+        false
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        1,
+        0
+      ],
+      "bans": [
+        0,
+        0
+      ],
+      "case": 4,
+      "orders": [
+        [
+          "httpmime"
+        ],
+        [
+          "httpmime"
+        ]
+      ],
+      "result": [
+        true,
+        true
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        1,
+        0
+      ],
+      "bans": [
+        1,
+        0
+      ],
+      "case": 5,
+      "orders": [
+        [
+          "httpmime"
+        ],
+        [
+          "httpmime"
+        ]
+      ],
+      "result": [
+        false,
+        false
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "httpmime",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        0,
+        1
+      ],
+      "bans": [
+        0,
+        0
+      ],
+      "case": 6,
+      "orders": [
+        [
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc"
+        ]
+      ],
+      "result": [
+        true,
+        true
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    },
+    {
+      "adds": [
+        0,
+        1
+      ],
+      "bans": [
+        0,
+        1
+      ],
+      "case": 7,
+      "orders": [
+        [
+          "fluent-hc"
+        ],
+        [
+          "fluent-hc"
+        ]
+      ],
+      "result": [
+        false,
+        false
+      ],
+      "retained_httpclient": [
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ],
+        [
+          [
+            "fluent-hc",
+            "httpclient"
+          ]
+        ]
+      ]
+    }
+  ]
+}

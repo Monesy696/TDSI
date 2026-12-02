@@ -1,0 +1,40 @@
+{
+  "ambiguous": [
+    [
+      "FilledNotFilled/FilledNotFilled4",
+      17
+    ],
+    [
+      "FilledNotFilled/FilledNotFilled9",
+      8
+    ]
+  ],
+  "counts": {
+    "direct": {
+      "refused": 30
+    },
+    "learned": {
+      "refused": 30
+    },
+    "local": {
+      "refused": 30
+    }
+  },
+  "reasons": {
+    "direct": {
+      "ambiguity": 2,
+      "no-model": 23,
+      "shape": 5
+    },
+    "learned": {
+      "ambiguity": 2,
+      "no-model": 23,
+      "shape": 5
+    },
+    "local": {
+      "no-model": 25,
+      "shape": 5
+    }
+  },
+  "roster": 30
+}

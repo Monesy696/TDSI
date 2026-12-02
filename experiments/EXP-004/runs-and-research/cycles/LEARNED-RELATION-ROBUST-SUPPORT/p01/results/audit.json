@@ -1,0 +1,268 @@
+{
+  "results": {
+    "bag": {
+      "fixed": {
+        "bytes": 72,
+        "chosen": null,
+        "counts": {
+          "disjoint": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 46,
+        "probe": [
+          1,
+          2
+        ]
+      },
+      "ordinary": {
+        "bytes": 72,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          1
+        ]
+      },
+      "spread": {
+        "bytes": 74,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          3,
+          3,
+          3
+        ]
+      },
+      "unsafe": {
+        "bytes": 72,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          2
+        ]
+      }
+    },
+    "hybrid": {
+      "fixed": {
+        "bytes": 72,
+        "chosen": null,
+        "counts": {
+          "disjoint": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 46,
+        "probe": [
+          1,
+          2
+        ]
+      },
+      "ordinary": {
+        "bytes": 72,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          },
+          "overlap": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          1
+        ]
+      },
+      "spread": {
+        "bytes": 74,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          },
+          "overlap": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          3,
+          3,
+          3
+        ]
+      },
+      "unsafe": {
+        "bytes": 72,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          },
+          "overlap": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          2
+        ]
+      }
+    },
+    "set": {
+      "fixed": {
+        "bytes": 72,
+        "chosen": null,
+        "counts": {
+          "disjoint": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 46,
+        "probe": [
+          1,
+          2
+        ]
+      },
+      "ordinary": {
+        "bytes": 72,
+        "chosen": "set",
+        "counts": {
+          "disjoint": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          1
+        ]
+      },
+      "spread": {
+        "bytes": 74,
+        "chosen": "set",
+        "counts": {
+          "disjoint": {
+            "exact": 24,
+            "refuse": 0,
+            "wrong": 0
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 24,
+            "wrong": 0
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          3,
+          3,
+          3
+        ]
+      },
+      "unsafe": {
+        "bytes": 72,
+        "chosen": "bag",
+        "counts": {
+          "disjoint": {
+            "exact": 16,
+            "refuse": 0,
+            "wrong": 8
+          },
+          "overlap": {
+            "exact": 0,
+            "refuse": 0,
+            "wrong": 24
+          }
+        },
+        "persistent_bytes": 47,
+        "probe": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "sqlite": "3.53.1",
+  "terminal": 48,
+  "terminal_input_bytes": 1129
+}

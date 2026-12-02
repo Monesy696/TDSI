@@ -1,0 +1,15 @@
+# PATH-P01: a genuine foreign-key receipt lets an old partial route become a new callable
+Executed 2026-12-01 UTC on Dot Linux cloud, freeze 7c171821a9a70d1baba3bc4672a46231cb9cd0f5, main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93. [Preregistered](P01-REGISTRATION.md). [Pinned Chinook artifact](https://github.com/lerocha/chinook-database/blob/7f67772503d71ba90f19283c38e93923addb43fa/ChinookDatabase/DataSources/Chinook_Sqlite.sqlite), 1,007,616 B SHA-256 7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15; C24 projected numeric catalog-only graph 124,783 B, no name, purchase or contact field exposed. Host SQLite 3.53.1. Only sanctioned SQLite metadata/data paths accessed read-only.
+
+Worker constructed Playlist→Entry→Track→Genre from two actual schema observations (345 B). Parent checked every one of its 18 old outputs against the native source before allowing stage 2; Boolean labels and answers never travel back. Stage 2 starts from its persisted graph and old callable, then one actual Album foreign-key receipt (146 B) provides the missing relation. Learner proposes Playlist→Entry→Track→Album→Artist and compiles it into a fresh executable route from the given endpoint pair; no supplied end-to-end route. Ordinary recursive SQLite route enumeration and resulting SQL JOIN returns the same and shares legal resources. This is functional graph construction inside a supplied relationship language, not autonomous generation of goals or arbitrary discovering semantics from rows.
+
+| Approach | New correct / 18 | Wrong | Refused | Old / 18 | Rec. metadata B | Persistent state B |
+|---|---:|---:|---:|---:|---:|---:|
+| Typed traversal | 18 | 0 | 0 | 18 | 491 | 318 |
+| Strong ordinary SQL | 18 | 0 | 0 | 18 | 491 | 318 |
+| No reinvest | 0 | 0 | 18 | 18 | 345 | 206 |
+| Stale Album witness | 0 | 0 | 18 | 18 | 435 | 206 |
+
+New outcomes include 14 nonempty and four legitimate empty sets, 686 unique playlist–artist pairs; refusal is different from an empty answer. One authored unsupported destination refuses in all arms. The stale control's shorter string envelope costs 90 extra B and is rejected; data remaining identical does not grant authority. The C24 projection is the same shared data cost, not free observations, and no claim of exact CPU parity, universe-wide semantics, or independent E5. Scientific next step is to distinguish alternative executable paths that happen to have same endpoint types, rather than add more unambiguous graph sizes.
+
+Reproduce using pinned source and p01: `timeout 90s python trial.py CHINOOK_SQLITE >primary.json; timeout 90s python audit.py primary.json CHINOOK_SQLITE`, LC_ALL=C, PYTHONHASHSEED=0, 512 MiB wrapper AS. Independent audit uses distinct hand-authored reference SQL against the unmodified database. [Raw](p01/results/primary.json.xz.b64), [audit](p01/results/audit.json), [digests](p01/results/sha256.txt). Byte-identical raw replay 12,075 B SHA-256 704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93, walls 0.653/0.633s, audit 0.269s. No whole-tree memory count.

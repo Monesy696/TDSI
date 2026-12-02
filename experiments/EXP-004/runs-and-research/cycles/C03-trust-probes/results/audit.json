@@ -1,0 +1,306 @@
+{
+  "by_regime": {
+    "bursty": {
+      "cache": {
+        "correct": 203,
+        "fast": 144,
+        "loss": 260,
+        "safe": 72,
+        "total_objective": 1828,
+        "work": 1568,
+        "wrong": 13
+      },
+      "lease": {
+        "correct": 203,
+        "fast": 144,
+        "loss": 260,
+        "safe": 72,
+        "total_objective": 1828,
+        "work": 1568,
+        "wrong": 13
+      },
+      "periodic": {
+        "correct": 213,
+        "fast": 129,
+        "loss": 60,
+        "probe": 24,
+        "safe": 87,
+        "total_objective": 1895,
+        "work": 1835,
+        "wrong": 3
+      },
+      "value": {
+        "correct": 213,
+        "fast": 113,
+        "loss": 60,
+        "probe": 24,
+        "safe": 103,
+        "total_objective": 2239,
+        "work": 2179,
+        "wrong": 3
+      }
+    },
+    "flipping": {
+      "cache": {
+        "correct": 168,
+        "fast": 144,
+        "loss": 1356,
+        "safe": 72,
+        "total_objective": 2924,
+        "work": 1568,
+        "wrong": 48
+      },
+      "lease": {
+        "correct": 168,
+        "fast": 144,
+        "loss": 1356,
+        "safe": 72,
+        "total_objective": 2924,
+        "work": 1568,
+        "wrong": 48
+      },
+      "periodic": {
+        "correct": 172,
+        "fast": 145,
+        "loss": 1280,
+        "probe": 24,
+        "safe": 71,
+        "total_objective": 3035,
+        "work": 1755,
+        "wrong": 44
+      },
+      "value": {
+        "correct": 181,
+        "fast": 118,
+        "loss": 1074,
+        "probe": 24,
+        "safe": 98,
+        "total_objective": 3228,
+        "work": 2154,
+        "wrong": 35
+      }
+    },
+    "static": {
+      "cache": {
+        "correct": 207,
+        "fast": 144,
+        "loss": 334,
+        "safe": 72,
+        "total_objective": 1902,
+        "work": 1568,
+        "wrong": 9
+      },
+      "lease": {
+        "correct": 207,
+        "fast": 144,
+        "loss": 334,
+        "safe": 72,
+        "total_objective": 1902,
+        "work": 1568,
+        "wrong": 9
+      },
+      "periodic": {
+        "correct": 208,
+        "fast": 149,
+        "loss": 280,
+        "probe": 24,
+        "safe": 67,
+        "total_objective": 2015,
+        "work": 1735,
+        "wrong": 8
+      },
+      "value": {
+        "correct": 212,
+        "fast": 120,
+        "loss": 124,
+        "probe": 24,
+        "safe": 96,
+        "total_objective": 2268,
+        "work": 2144,
+        "wrong": 4
+      }
+    }
+  },
+  "mean_paired_difference": {
+    "correct": 1.0833333333333333,
+    "loss": -30.166666666666668,
+    "total_objective": 65.83333333333333,
+    "work": 96,
+    "wrong": -1.0833333333333333
+  },
+  "opportunities_per_arm": 648,
+  "paired": [
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 106,
+        "work": 106,
+        "wrong": 0
+      },
+      "regime": "static",
+      "seed": 3031
+    },
+    {
+      "difference": {
+        "correct": 4,
+        "loss": -156,
+        "total_objective": -65,
+        "work": 91,
+        "wrong": -4
+      },
+      "regime": "static",
+      "seed": 3032
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 106,
+        "work": 106,
+        "wrong": 0
+      },
+      "regime": "static",
+      "seed": 3033
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 106,
+        "work": 106,
+        "wrong": 0
+      },
+      "regime": "static",
+      "seed": 3034
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 71,
+        "work": 71,
+        "wrong": 0
+      },
+      "regime": "bursty",
+      "seed": 4031
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 126,
+        "work": 126,
+        "wrong": 0
+      },
+      "regime": "bursty",
+      "seed": 4032
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 81,
+        "work": 81,
+        "wrong": 0
+      },
+      "regime": "bursty",
+      "seed": 4033
+    },
+    {
+      "difference": {
+        "correct": 0,
+        "loss": 0,
+        "total_objective": 66,
+        "work": 66,
+        "wrong": 0
+      },
+      "regime": "bursty",
+      "seed": 4034
+    },
+    {
+      "difference": {
+        "correct": 3,
+        "loss": -68,
+        "total_objective": 33,
+        "work": 101,
+        "wrong": -3
+      },
+      "regime": "flipping",
+      "seed": 5031
+    },
+    {
+      "difference": {
+        "correct": -1,
+        "loss": 26,
+        "total_objective": 117,
+        "work": 91,
+        "wrong": 1
+      },
+      "regime": "flipping",
+      "seed": 5032
+    },
+    {
+      "difference": {
+        "correct": 1,
+        "loss": -36,
+        "total_objective": 50,
+        "work": 86,
+        "wrong": -1
+      },
+      "regime": "flipping",
+      "seed": 5033
+    },
+    {
+      "difference": {
+        "correct": 6,
+        "loss": -128,
+        "total_objective": -7,
+        "work": 121,
+        "wrong": -6
+      },
+      "regime": "flipping",
+      "seed": 5034
+    }
+  ],
+  "totals": {
+    "cache": {
+      "correct": 578,
+      "fast": 432,
+      "loss": 1950,
+      "safe": 216,
+      "total_objective": 6654,
+      "work": 4704,
+      "wrong": 70
+    },
+    "lease": {
+      "correct": 578,
+      "fast": 432,
+      "loss": 1950,
+      "safe": 216,
+      "total_objective": 6654,
+      "work": 4704,
+      "wrong": 70
+    },
+    "periodic": {
+      "correct": 593,
+      "fast": 423,
+      "loss": 1620,
+      "probe": 72,
+      "safe": 225,
+      "total_objective": 6945,
+      "work": 5325,
+      "wrong": 55
+    },
+    "value": {
+      "correct": 606,
+      "fast": 351,
+      "loss": 1258,
+      "probe": 72,
+      "safe": 297,
+      "total_objective": 7735,
+      "work": 6477,
+      "wrong": 42
+    }
+  }
+}

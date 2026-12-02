@@ -1,0 +1,35 @@
+{
+  "complete_construction_check": true,
+  "per": {
+    "8801": {
+      "bits+full": 8,
+      "bits+identity": 0,
+      "removed+full": 4,
+      "removed+identity": 1
+    },
+    "8802": {
+      "bits+full": 17,
+      "bits+identity": 0,
+      "removed+full": 15,
+      "removed+identity": 1
+    },
+    "8803": {
+      "bits+full": 9,
+      "bits+identity": 3,
+      "removed+full": 3,
+      "removed+identity": 2
+    },
+    "8804": {
+      "bits+full": 10,
+      "bits+identity": 0,
+      "removed+full": 4,
+      "removed+identity": 1
+    }
+  },
+  "total": {
+    "bits+full": 44,
+    "bits+identity": 3,
+    "removed+full": 26,
+    "removed+identity": 5
+  }
+}

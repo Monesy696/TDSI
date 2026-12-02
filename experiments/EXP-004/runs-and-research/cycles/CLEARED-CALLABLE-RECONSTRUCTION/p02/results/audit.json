@@ -1,0 +1,65 @@
+{
+  "arms": {
+    "cold": {
+      "calls": 19370,
+      "cost": 38,
+      "exact": 0,
+      "old": 7,
+      "refuse": 4473,
+      "snapshot_bytes": 489,
+      "wrong": 0
+    },
+    "cold_two": {
+      "calls": 19370,
+      "cost": 68,
+      "exact": 3753,
+      "old": 7,
+      "refuse": 720,
+      "snapshot_bytes": 489,
+      "wrong": 0
+    },
+    "erased": {
+      "calls": 19370,
+      "cost": 0,
+      "exact": 0,
+      "old": 7,
+      "refuse": 4473,
+      "snapshot_bytes": 569,
+      "wrong": 0
+    },
+    "ordinary": {
+      "calls": 19370,
+      "cost": 38,
+      "exact": 3753,
+      "old": 7,
+      "refuse": 720,
+      "snapshot_bytes": 569,
+      "wrong": 0
+    },
+    "restore": {
+      "calls": 19370,
+      "cost": 38,
+      "exact": 3753,
+      "old": 7,
+      "refuse": 720,
+      "snapshot_bytes": 569,
+      "wrong": 0
+    },
+    "stale": {
+      "calls": 19370,
+      "cost": 38,
+      "exact": 0,
+      "old": 7,
+      "refuse": 4473,
+      "snapshot_bytes": 515,
+      "wrong": 0
+    }
+  },
+  "candidates": {
+    "both": 1,
+    "count_only": 2,
+    "order_only": 4
+  },
+  "legal": 3,
+  "terminal": 4473
+}

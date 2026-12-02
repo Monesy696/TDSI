@@ -1,0 +1,285 @@
+{
+  "status": "PASS",
+  "n": 1025,
+  "discordant_by_sign": [
+    10,
+    12
+  ],
+  "legal_grid": 36,
+  "hash": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9",
+  "contexts": 51,
+  "groups": [
+    {
+      "world": "native",
+      "arm": "construct",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 242,
+      "receipt_bytes": 142,
+      "boot_bytes": 149,
+      "stored_bytes": 227,
+      "probe_predictions": 2
+    },
+    {
+      "world": "native",
+      "arm": "ordinary",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 242,
+      "receipt_bytes": 142,
+      "boot_bytes": 149,
+      "stored_bytes": 228,
+      "probe_predictions": 12
+    },
+    {
+      "world": "native",
+      "arm": "fixed",
+      "stale": false,
+      "policy": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 0,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 224,
+      "receipt_bytes": 133,
+      "boot_bytes": 149,
+      "stored_bytes": 233,
+      "probe_predictions": 2
+    },
+    {
+      "world": "split",
+      "arm": "construct",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 0,
+        "wrong": 22
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 242,
+      "receipt_bytes": 133,
+      "boot_bytes": 149,
+      "stored_bytes": 227,
+      "probe_predictions": 2
+    },
+    {
+      "world": "split",
+      "arm": "ordinary",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 0,
+        "wrong": 22
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 242,
+      "receipt_bytes": 133,
+      "boot_bytes": 149,
+      "stored_bytes": 228,
+      "probe_predictions": 12
+    },
+    {
+      "world": "split",
+      "arm": "fixed",
+      "stale": false,
+      "policy": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 0,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 224,
+      "receipt_bytes": 133,
+      "boot_bytes": 149,
+      "stored_bytes": 233,
+      "probe_predictions": 2
+    },
+    {
+      "world": "mixed",
+      "arm": "construct",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1015,
+        "refuse": 0,
+        "wrong": 10
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": {
+        "exact": 1015,
+        "refuse": 0,
+        "wrong": 10
+      },
+      "query_bytes": 242,
+      "receipt_bytes": 137,
+      "boot_bytes": 149,
+      "stored_bytes": 227,
+      "probe_predictions": 2
+    },
+    {
+      "world": "mixed",
+      "arm": "ordinary",
+      "stale": false,
+      "policy": {
+        "exact": 1025,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1015,
+        "refuse": 0,
+        "wrong": 10
+      },
+      "disputed": {
+        "exact": 22,
+        "refuse": 0,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": {
+        "exact": 1015,
+        "refuse": 0,
+        "wrong": 10
+      },
+      "query_bytes": 242,
+      "receipt_bytes": 137,
+      "boot_bytes": 149,
+      "stored_bytes": 228,
+      "probe_predictions": 12
+    },
+    {
+      "world": "mixed",
+      "arm": "fixed",
+      "stale": false,
+      "policy": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 0,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": {
+        "exact": 1015,
+        "refuse": 0,
+        "wrong": 10
+      },
+      "query_bytes": 224,
+      "receipt_bytes": 133,
+      "boot_bytes": 149,
+      "stored_bytes": 233,
+      "probe_predictions": 2
+    },
+    {
+      "world": "native",
+      "arm": "construct",
+      "stale": true,
+      "policy": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "normative": {
+        "exact": 1003,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "disputed": {
+        "exact": 0,
+        "refuse": 22,
+        "wrong": 0
+      },
+      "unsafe_pool_first_fused": null,
+      "query_bytes": 242,
+      "receipt_bytes": 132,
+      "boot_bytes": 149,
+      "stored_bytes": 233,
+      "probe_predictions": 2
+    }
+  ]
+}

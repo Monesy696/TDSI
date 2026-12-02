@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/tdsi-c16/repo/experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/audit.py", line 100, in <module>
+    print(json.dumps(analyse(*(json.load(open(path)) for path in sys.argv[1:])),indent=2,sort_keys=True))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tdsi-c16/repo/experiments/EXP-004/runs-and-research/cycles/C16-relation-nomination/audit.py", line 74, in analyse
+    assert s["apply_map_calls"]==(320 if rule else 0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

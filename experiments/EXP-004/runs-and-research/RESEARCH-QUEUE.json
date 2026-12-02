@@ -1,0 +1,1181 @@
+{
+  "version": 1,
+  "selection": "按可识别性、信息增益、风险、不重复调参排序",
+  "issues": [
+    {
+      "id": "C01",
+      "priority": 0,
+      "status": "reviewed",
+      "why": "一次匹配对照区分顺序与实质调用，低成本校正历史解释",
+      "deps": [
+        "W00 OS隔离构念"
+      ],
+      "hypotheses": [
+        "C01-H-ORDER",
+        "C01-H-ID"
+      ],
+      "resources": "2源、20探测，双 worktree，每次20秒"
+    },
+    {
+      "id": "RA-INTEGRATION",
+      "priority": 0,
+      "status": "partial-E2",
+      "why": "C02 已在实际带类型关系域连接来源、预算、隔离终评和组合执行；历史 RA 公平性/族隔离/完整生命周期未结。不要重复无新增价值的小构念。",
+      "deps": [
+        "C01",
+        "完整累计成本",
+        "同源谱系及族隔离"
+      ],
+      "question": "相同局部搜索策略在完整学习成本下能否给新结构族净增益？",
+      "next": "在新机制研究中验证跨语义族和不泄漏的表示对齐",
+      "result": "cycles/C02-relational-composition/CYCLE-REPORT.md"
+    },
+    {
+      "id": "TRUST-DRIFT",
+      "priority": 2,
+      "status": "reviewed-E2-limited",
+      "why": "独立向下信任，判别成熟版本缓存而非证明复用更强",
+      "deps": [
+        "W02 合同输入/请求与合法反馈等信息",
+        "已验证的独立计量与终评路径"
+      ],
+      "draft": "W02/REGISTRATION-DRAFT.md",
+      "next": "保留普通缓存；有价值的新问题是未来相关性下的合法证据寿命与净决策价值，需与等成本普通方法对照，不再重复当前四步策略。",
+      "derivation": "W02/TRUST-AND-OBSERVABILITY.md",
+      "result": "cycles/C03-trust-probes/CYCLE-REPORT.md"
+    },
+    {
+      "id": "OTHER",
+      "priority": 3,
+      "status": "mapped",
+      "why": "有标的才启动，不按清单刷完",
+      "deps": [
+        "MECHANISM-MATRIX 具体各包门槛"
+      ],
+      "coverage": "见 CONCEPT-MAP 对 H1–H8/Q1–Q4 的映射；E5 阻塞"
+    },
+    {
+      "id": "ALIGN-COMPOSE",
+      "priority": 2,
+      "status": "reviewed-E2-limited",
+      "question": "只从合法对齐见证学习跨不同图编码的角色映射，能否比普通关系连接/视图缓存，在固定预算内完成训练未见的再抽象合同？",
+      "why": "C02 同语法热冷覆盖完全相同；真正的新信息可能隐藏在跨表示协议而非预计算",
+      "deps": [
+        "事前冻结错配/有歧义映射负控",
+        "独立评估器",
+        "等信息的普通对齐算法与完整获取账"
+      ],
+      "prior": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "next": "有付费源知识和见证时可跨多个状态表示；普通约束可解释，固定折叠在碎片条件漏解。停止调这一构造。",
+      "result": "cycles/C04-cross-code/CYCLE-REPORT.md"
+    },
+    {
+      "id": "TWO-STAGE-GROWTH",
+      "status": "reviewed-E2-limited",
+      "priority": 2,
+      "question": "独立验收过的中间能力，在等信息和完整成本条件下是否加速下一阶段真正形成未见能力，而不是仅缓存第一次答案？",
+      "comparators": [
+        "普通流式规则/精确记忆",
+        "完整同资源重学",
+        "删除中间能力但保留原始数据"
+      ],
+      "controls": [
+        "能力独立可调用且可隔离删除",
+        "预冻结下游任务族和真实负例",
+        "下游没有标签或直接隐藏结构注入"
+      ],
+      "prior": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "result": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "next": "已知同证据下保留节约重建代理成本，未带来能力增量；普通混合方法覆盖更多。勿重复当前有限二元空间。"
+    },
+    {
+      "id": "EVIDENCE-REACH",
+      "status": "reviewed-E2-limited",
+      "priority": 2,
+      "question": "在相同合法查询能力和预算下，已验收的中间能力是否让系统找到普通规则没找到的新证据？",
+      "comparators": [
+        "同动作空间的普通主动学习/选实验",
+        "原始经验保持的消融",
+        "同一固定终评的两种证据相互回放"
+      ],
+      "controls": [
+        "目标学习和最终推理阶段分离",
+        "都能接触相同基础动作",
+        "统计证据是否改变可学习结果，不能把节点/探测次数当能力"
+      ],
+      "prior": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "result": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "next": "等权限等物理采样额度下 exact 12/18、同解码贪心6/18，差异完全随证据流；普通组合设计解释且代理成本差距大。不要把压过同域低价贪心当作新发明。"
+    },
+    {
+      "id": "PUBLIC-ANCHOR",
+      "status": "reviewed-E2-limited",
+      "priority": 0,
+      "question": "当经验和目标不来自同一实验脚本，这些保留、抽象和证据机制还能否相对与普通强方法显示有效成本/可解域变化？",
+      "controls": [
+        "可公开复核的原始数据与许可",
+        "任务族事前分割、目标标签隔离",
+        "配对强基线、全成本、拒答与漂移"
+      ],
+      "prior": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "result": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+      "next": "不在已看过的 255 批调参。等 8 条标定时普通自由相位更强。"
+    },
+    {
+      "id": "PUBLIC-SHIFT-CHECKS",
+      "status": "reviewed-E2-limited",
+      "priority": 0,
+      "question": "外部真实机制漂移下，能否省掉重复判断且维持可靠性，同时胜过普通带不确定性的验证？",
+      "controls": [
+        "独立变化单元、可复核真值和失效定义",
+        "匹配信息、权限、失败分母和累计预算",
+        "普通不确定性验证及固定采样同为基线"
+      ],
+      "prior": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+      "result": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "next": "等复查最差历史落后，现有分类器不宜无监督复用；不在终评批反复调参。"
+    },
+    {
+      "id": "EXECUTABLE-NEW-RULE",
+      "status": "planned",
+      "priority": 1,
+      "question": "在不提供任务变换模板或隐藏答案的外部合同上，保留的自主关系能否组合出可独立执行的新规则并扩张可解域？",
+      "controls": [
+        "公开任务池按仅看输入的规则冻结，题族分离，不把公开数据当外部密封",
+        "同信息普通程序合成与原始经验检索，完全计入来源构建及目标求解",
+        "候选真正运行；对照拷贝、内联和直接重学，独立目标输出判定"
+      ],
+      "prior": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "role": "standalone environment anchor, not persistent growth proof",
+      "input_preflight": "calibration/ARC-INPUT-PREFLIGHT.json"
+    },
+    {
+      "id": "PERSISTENT-GROWTH-LOOP",
+      "priority": 1,
+      "status": "C09-E2-precursor-run",
+      "question": "固定外部合同下，同一系统能否在三批持续经历中借助已形成可依赖能力，探索并形成初态无、可独立执行的新能力？净节省能否在同预算内改变这条轨迹？",
+      "competing": [
+        "ordinary persistent program synthesis and active evidence collection",
+        "same-source persistent rebuilding",
+        "direct inlining with equal semantics",
+        "same-evidence replay"
+      ],
+      "controls": [
+        "shared registered compute/label budgets and bounded non-immediate exploration allotment",
+        "external holdout, no follow-up feedback, refusals and preserved failures",
+        "acquired abilities recorded separately from benchmark advantage"
+      ],
+      "reference": "calibration/DIRECTION-CALIBRATION.md",
+      "result": "cycles/C09-persistent-graph/CYCLE-REPORT.md"
+    },
+    {
+      "id": "VERIFY-SAVINGS-REINVESTMENT",
+      "status": "C10-E2-precursor-run",
+      "priority": 1,
+      "question": "同总预算下，依赖有效范围与版本省去的净检查能否购买额外证据并形成下一项可验证能力？",
+      "controls": [
+        "普通版本缓存/持续重学同获资源",
+        "同证据回放与固定的非即时探索保底",
+        "合法原始输入至可执行新增合同和撤回后的边界负控"
+      ],
+      "prior": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "result": "cycles/C10-invest-savings/CYCLE-REPORT.md"
+    },
+    {
+      "id": "RELATION-TO-QUESTION",
+      "priority": 1,
+      "status": "reviewed-bounded-nomination-ordinary-equivalent-closed",
+      "question": "能力状态中的旧变量能否让系统提名未给定的新关系问题，并使所收证据支持一个独立可执行的新能力？",
+      "controls": [
+        "事前冻结外部的新颖性与合法性标准；不让学习器自己划定成功",
+        "同通用语言、行动、预算下普通结构发现/分区细化与主动选实验",
+        "保留前态、同源同证据、无法区分关系的负例"
+      ],
+      "prior": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "role": "parallel conceptual branch after feasible persistent callable nodes",
+      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
+      "result": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md"
+    },
+    {
+      "id": "PERSISTENT-CALLABLE-NODE",
+      "priority": 1,
+      "status": "C11-E2-precursor-run",
+      "question": "先验收并持久化的有向关系表示能否在下一轮作为真正被调用的节点，帮助获得后续可独立执行能力？",
+      "controls": [
+        "从非可逆有向结构逐步扩展；隔离启动、源日志移除、记录真实调用",
+        "普通持久索引与同经验每版本一次重算对照",
+        "方向和版本反例、证据匹配及完整成本"
+      ],
+      "reference": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "result": "cycles/C11-persistent-node/CYCLE-REPORT.md"
+    },
+    {
+      "id": "LOCAL-NODE-REVISION",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "同一外部增删事实下，成熟节点能否局部修改、精确保留不失效的已有关系并供后续调用？",
+      "controls": [
+        "同闭包异支持成对反例；普通有向受影响源重算",
+        "区分陈旧正报、无差别拒绝与正确部分保留",
+        "实际持久化/读写/版本/调用和后续独立判定"
+      ],
+      "prior": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "result": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "next": "使用普通局部修复索引；这里没有新增能力或独有优势，不反复调删边。"
+    },
+    {
+      "id": "USE-DRIVEN-NODE-LEARNING",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "实际旧节点调用能否驱动收集合法的新证据，并使同一系统在固定外部合同下学到下一项独立可调用能力？",
+      "controls": [
+        "预先规定新能力合同，评分独立，不把调用计数或改版本当成长",
+        "等权限、等成本普通主动学习；同证据复算与隔离重启",
+        "保留有界非即时收益探索，不同时引入潜伏唤醒"
+      ],
+      "prior": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "result": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "next": "普通加权覆盖完全解释；早期加权领先、最后反落后于平权。不要调整本构造找正效应。"
+    },
+    {
+      "id": "LATENT-REACTIVATION",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "后来通过独立验证的能力，能否使之前合法保存但不实用的证据参与完成新合同？何种更新条件下值得唤醒？",
+      "controls": [
+        "同证据、同容量及同维护成本的普通依赖索引与周期复查",
+        "区别有真实事实支持的潜伏能力与确切 null；负例不复查刷结果",
+        "无唤醒消融；冻结外部合同，新能力必须真实调用并经独立执行"
+      ],
+      "prior": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "result": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "next": "保留普通类型+版本索引；下一问题应该单独检验事前容量下的证据选择。"
+    },
+    {
+      "id": "LAU-CAPACITY-ADMISSION",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "新能力尚未知时，有限容量里的合法线索能否帮助保留事实，并使后来真正执行的能力更多？",
+      "controls": [
+        "普通期望效用、固定选择和保留全部上界；线索有信息和无信息负控",
+        "同一召回和外部合同；先冻结存留决策再验证新能力；被逐出的记录不能从日志泄漏",
+        "把保留、唤醒、执行和每项成本分别计量；不把已知数字算例当实验证据"
+      ],
+      "prior": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "result": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "next": "普通期望效用足够；固定表不扩种子，下一步提高关系发现与组合结构而非重复 admission。"
+    },
+    {
+      "id": "ENDOGENOUS-RELATION-NOMINATION",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "经验证旧能力能否让系统自行提名一个任务未指定的新关系，在留出实例上成为可复用的独立可执行能力？",
+      "controls": [
+        "先冻结外部新颖性和求解判据；不提供目标关系实例及标签给提名者",
+        "等语言、证据、预算和输出的普通关系归纳；旧节点可控消融；可能只是重命名的反例",
+        "同证据复算，保留无法唯一识别和无规则世界；先限一个结构因素，再考虑增加持续阶段"
+      ],
+      "prior": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "result": "cycles/C16-relation-nomination/CYCLE-REPORT.md"
+    },
+    {
+      "id": "RECURSIVE-DERIVED-INTERFACE",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "经过独立验收的两个输入关系，能否成为下一个新关系的实际输入和可持续生长的表示？",
+      "controls": [
+        "普通等信息组合与原语重建；移除首层结点",
+        "新表示和旧表达的语义等价对照，拒绝仅缩短表达",
+        "留出输入与表达契约固定，保留歧义或无关系负例"
+      ],
+      "prior": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "result": "cycles/C17-derived-interface/CYCLE-REPORT.md"
+    },
+    {
+      "id": "DEPENDENT-REVISION",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "真实持久的多级依赖遇到一项局部证据变化时，是否能仅撤回受影响的上层调用，再从合法新证据局部恢复？",
+      "controls": [
+        "共享依赖和独立依赖；普通依赖传播和完整重算",
+        "旧版本错误正报、未受影响旧能力、重启和有界修复后再验证",
+        "只干预一项局部范围或语义；预算和全部失败分开"
+      ],
+      "prior": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "result": "cycles/C18-dependent-revision/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CLOSED-LOOP-BUDGET-REINVESTMENT",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "多层变化中的实际证据复用节省，扣除审查成本后能否在共用预算里转为独立验收的新能力，而非仅少算？",
+      "controls": [
+        "持续世界的全验证、只节省不再投入、普通依赖增量；每组保留非即时收益份额",
+        "不同结构的冻结任务与外部评估；误报、拒答、节省、全部维护和新能力分别计量",
+        "多个阶段真实持久状态，不为阳性扩样"
+      ],
+      "prior": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "result": "cycles/C19-budget-growth/CYCLE-REPORT.md"
+    },
+    {
+      "id": "IMPERFECT-SCOPE-TRUST",
+      "priority": 0,
+      "status": "reviewed-E2-with-counterexample",
+      "question": "作用域提示有遗漏时，哪些有界验证仍支持净探索，什么时候必须退回普通保守复查？",
+      "controls": [
+        "冻结无遗漏、真实遗漏与不可区分的负控；等信息普通分层复查和全验证",
+        "包含实际错误、撤回、可计价、独立增长指标",
+        "避免沿已有玩具调整到正效应，给未验证区域合法小额探索"
+      ],
+      "prior": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "result": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+      "next": "停止同表调参；在另一独立关系族测试结构复杂度。未证明抽查安全或净增长。"
+    },
+    {
+      "id": "TYPED-RELATIONAL-TRANSFER",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "在非表格的有向跨类型关系世界，系统能否以旧的可执行关系自主提名和验证一个新的可复用视图，并在外部新任务上实际使用？",
+      "why": "离开同一 4×4 环境，增加关系结构一个因素而保持预算、少阶段、固定独立验收；不再寻找更好的固定探测。",
+      "controls": [
+        "强普通物化视图或带类型关系连接",
+        "同源禁用与等价内联；防候选答案泄漏",
+        "冻结无歧义、角色互换与错误连接负控；同时记录维护、成本和失败"
+      ],
+      "resources": "先登记单一有界版本和真实前置；如不具区分力则写阻塞，不调用未授权算力。",
+      "result": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+      "next": "以实际持久规则再抽象；别名案例转成辨别性问题备选，不重复跑更多同构图。"
+    },
+    {
+      "id": "RECURSIVE-TYPED-VIEW",
+      "priority": 0,
+      "status": "reviewed-E2-actual-lineage",
+      "question": "实际已学的 C21 视图能否成为跨分量新关系的输入，在相同新证据预算下导出真实可调用能力？",
+      "deps": [
+        "冻结并核对 C21 原始数据与所选视图哈希",
+        "记录独立的关系访问，不从旧标签重拟合代替",
+        "一种额外关系，不同时加入其他规模因子"
+      ],
+      "controls": [
+        "普通融合/展开，等信息、等资源",
+        "真实去掉旧视图；禁止错误接口降级后伪造答案",
+        "歧义或类型交叉负控"
+      ],
+      "result": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "next": "保存实际已学的两个下层/上层接口；不继续堆预定标签。"
+    },
+    {
+      "id": "COUNTEREXAMPLE-QUESTION-OBJECT",
+      "priority": 0,
+      "status": "reviewed-E2-limited",
+      "question": "在现有证据支持多种解释时，能否持久化一个具体可合法检验的辨别问题，并在有限探索资源内解决？",
+      "controls": [
+        "等预算普通最小分歧查询和固定顺序",
+        "无可用鉴别证据负控",
+        "区分开放的未知目标与固定合同的主动学习"
+      ],
+      "design": "匹配可问/不可问的区分点；双方只收到固定合同允许的 Boolean；另列见证可选性，见证不同只在独一或允许集不相交时区分；不改 C21 评分。",
+      "rivals": [
+        "普通假说委员会挑分歧",
+        "同预算固定顺序",
+        "一致猜测作为独立的按题选择，不等于晋升整条规则"
+      ],
+      "negative": [
+        "无区分权限",
+        "候选语法外",
+        "终评与提问对严格分离"
+      ],
+      "result": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "next": "普通主动学习可解释；停止同构分歧玩具。见证合同及按题一致性未实测。"
+    },
+    {
+      "id": "EXTERNAL-RELATIONAL-GATE",
+      "priority": 0,
+      "status": "reviewed-E2-partial",
+      "question": "真实外部来源的异质关系能否在隔离的任务族与累计全链路成本下支持新可执行视图，而非依赖生成器和教师先给的候选？",
+      "controls": [
+        "验证公开源许可证、去除敏感字段并固定数据哈希",
+        "普通 SQL 连接及预算匹配",
+        "源证据、教学、终评分开，明确可达目标及反例",
+        "先检验 W00 同源、全阶段成本和防泄漏；前置不足就在各自独立支线修"
+      ],
+      "next": "保留艺人拒答，不重选原训练/终评；单独登记新证据机制。",
+      "result": "cycles/C24-catalog-transfer/CYCLE-REPORT.md"
+    },
+    {
+      "id": "EXTERNAL-DISAGREEMENT-TRANSFER",
+      "priority": 0,
+      "status": "reviewed-E2-side-complete",
+      "question": "真实艺人关系的三个候选仍混淆，主动挑选极少量合法标签能否在新的实体终评上恢复可执行规则？",
+      "deps": [
+        "C24 实际未解快照及数字投影哈希",
+        "任何新终评实体排除 C24 所有教学与终评实体",
+        "相同预算固定次序和普通 SQL 分歧，另有无可问分歧控制"
+      ],
+      "next": "一次可区分的新协议，不增加 C24 固定标签或改旧结果；之后转向变更时的持续维护。",
+      "result": "cycles/C25-chinook-questions/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-DEV-001-P0-GATE",
+      "priority": 0,
+      "status": "reviewed-E2-driver-controls",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-DEV-001-CONTINUOUS",
+      "priority": 0,
+      "status": "reviewed-E2-sparse-only-ordinary-equal",
+      "question": "同一条持续轨迹，旧能力复用能否在同预算风险边界下释放验证支出并实际购买新证据？",
+      "controls": [
+        "独立冻结下游结构、终评与去重任务族",
+        "普通可维护增量以及完全复验",
+        "同源只省不再投入和再投入",
+        "预冻结零误答/保留和新增标准；漏报和不依赖旧能力负控"
+      ],
+      "note": "主线优先。Chinook C25 是独立的一轮开发诊断。",
+      "result": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "next": "不扩大同构样本；下一批优先证明受影响范围的证据不依赖全量复查等假设。"
+    },
+    {
+      "id": "CL-CERTIFICATE-ECONOMICS",
+      "priority": 0,
+      "status": "reviewed-limited-engineering-E2",
+      "question": "在可独立核对的范围证据生成、生命周期维护和真实依赖变化成本算入之后，还剩多少可用来学习？",
+      "controls": [
+        "强普通事务日志/增量索引",
+        "计入共享证明方的实际工作或收费，固定证据权限",
+        "与本轮边界或不同语义族的更难反例对照，不增加同构样本"
+      ],
+      "result": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
+      "next": "窄台账诊断完成，未建立可花费预算或增长。"
+    },
+    {
+      "id": "CL-GIT-PROVENANCE",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "next": "Switch relation semantics; stop ancestry repetition."
+    },
+    {
+      "id": "CL-CYCLIC-TRANSFER",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "next": "Stop further closed graph labels unless they lead to genuinely new goals and actions."
+    },
+    {
+      "id": "CL-DISCOVER-ACTION",
+      "status": "reviewed-limited-E2",
+      "priority": 1,
+      "result": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "next": "Retire static import graph fixture."
+    },
+    {
+      "id": "CL-FLIGHT-SCHEMA",
+      "status": "reviewed-limited-E2",
+      "priority": 0,
+      "result": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "question": "Autonomously propose typed join roles; detect real time-zone key drift; compose already learned joins.",
+      "next": "Real alias-loss control delivered, no same-clock repeats."
+    },
+    {
+      "id": "CL-IDENTITY-BOUNDARY",
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "priority": 1,
+      "next": "Retire aircraft fixture; consider process-budget native gate."
+    },
+    {
+      "id": "CL-SHARED-OBSERVATION-M02",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "next": "Shift to delayed or complementary observation value with ordinary budgeted exploration; do not re-tune this known fixture.",
+      "design": "cycles/CL-SHARED-OBSERVATION/PREREG-GROWTH-DESIGN.md"
+    },
+    {
+      "id": "CL-DELAYED-EVIDENCE-MAIN",
+      "priority": 0,
+      "status": "D1-reviewed-D2-unopened",
+      "result": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "next": "Independent native Git event contract on sealed Click family; freeze and execute without D1 tuning."
+    },
+    {
+      "id": "LAU-PARTIAL-CAUSAL",
+      "priority": 1,
+      "status": "reviewed-limited-E2",
+      "result": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "next": "Freeze actual dormant record consume vs ordinary fair rebuild. Count event lineage, real receipts, raw reconstruction, missed/false wakes, costs. Do not rerun D1 or D2."
+    },
+    {
+      "id": "DISCOVER-OPEN-QUERY",
+      "priority": 1,
+      "status": "OQ3-reviewed-closed",
+      "prior": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "next": "Choose unknown external family; compare actual autonomous hypothesis proposal against conventional active structural selection, same budgets and independent admissibility/terminal.",
+      "source": "cycles/DISCOVER-OPEN-QUERY/ACCESSION.md",
+      "result": "cycles/DISCOVER-OPEN-QUERY/OQ3-REPORT.md"
+    },
+    {
+      "id": "SEMANTIC-ROLE-GIT",
+      "priority": 1,
+      "status": "SRG02-reviewed",
+      "result": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "next": "Close binary role work; switch to a compound semantic role family using matched cost, support from registered real-world tasks, and a contrast in actual acquisition."
+    },
+    {
+      "id": "COMPOUND-SEMANTIC-BIKE",
+      "priority": 1,
+      "status": "CSB2-reviewed-closed",
+      "result": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "next": "Switch corpus and mechanism; no more fixed bike role schedules."
+    },
+    {
+      "id": "ARC-REPRESENTATION",
+      "priority": 1,
+      "status": "P04-reviewed-closed",
+      "result": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "next": "Independent legal active-input-generation experiment rather than repeated ARC queries."
+    },
+    {
+      "id": "GQCA-REABSTRACTION",
+      "priority": 1,
+      "status": "P03-reviewed-line-closed",
+      "result": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "next": "No more synthetic geometry samples."
+    },
+    {
+      "id": "REAL-VERSION-OBSERVABILITY",
+      "priority": 1,
+      "status": "P02-reviewed-line-closed",
+      "next": "Different release with real asymmetric drift; no extra Moldova years.",
+      "result": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md"
+    },
+    {
+      "id": "REAL-COMPOSITION-CONNECTION",
+      "status": "P03-reviewed-series-closed",
+      "priority": 1,
+      "next": "New topology composition and verified reinvestment versus ordinary exact, no same-feed date retuning.",
+      "result": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md"
+    },
+    {
+      "id": "EXTERNAL-TYPED-DISCOVERY",
+      "status": "SCAN-P02-closed",
+      "priority": 1,
+      "next": "Orthogonal official template holdout, with provenance-filtered primitive lineage and exact conventional grammar control.",
+      "result": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md"
+    },
+    {
+      "id": "SAFE-ABSTRACTION-IDENTIFIABILITY",
+      "status": "unicode-line-closed",
+      "priority": 1,
+      "next": "Do not scale fixed partition; use active falsification against realistic source of omitted structure if worth testing.",
+      "result": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "ACTIVE-MODEL-FALSIFICATION",
+      "priority": 1,
+      "status": "decimal-line-closed",
+      "next": "Constructed challenge ties matched ordinary exact query; do not enlarge menu purely to reduce a proxy ratio.",
+      "result": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md"
+    },
+    {
+      "id": "PARTIAL-PROOF-BOUNDARY-DRIFT",
+      "priority": 1,
+      "status": "CLDR-pair-closed-ineligible",
+      "next": "Find orthogonal real data with documented prequalification; do not retune this pair or treat no exposure as no effect.",
+      "result": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md"
+    },
+    {
+      "id": "CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT",
+      "status": "done",
+      "priority": 1,
+      "next": "Re-score normalized event traces from real composition series to separate lawful evidence gains, ordinary ties, byte savings, blind guard faults and eligibility. Seek actual divergent strong comparison from changing graph structure, or record evidence limit.",
+      "result": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md"
+    },
+    {
+      "id": "NOVEL-EVIDENCE-ECONOMICS",
+      "priority": 1,
+      "status": "fixed-prior-affine-line-closed",
+      "next": "No new sample or respecification in this setup.",
+      "result": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md"
+    },
+    {
+      "id": "EXTERNALLY-ANCHORED-ARRIVAL-BYTES",
+      "status": "nominal-NOAA-line-closed",
+      "priority": 1,
+      "next": "Use if fresh hypothesis distinguishes conditional safety or late-label consumption; confirmed original publication clock still missing.",
+      "result": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md"
+    },
+    {
+      "id": "CLEARED-CALLABLE-RECONSTRUCTION",
+      "status": "affine-gate-reviewed-line-closed",
+      "priority": 1,
+      "next": "No extra tests on same two coefficient family.",
+      "result": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md"
+    },
+    {
+      "id": "CART-EXTERNAL-NONIDENTIFYING-RELATION",
+      "status": "reviewed-scoped-recovery-closed",
+      "priority": 1,
+      "next": "No more SCAN deprivation sample scaling.",
+      "result": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md"
+    },
+    {
+      "id": "W10-COMPLEMENTARY-FORK-EVIDENCE",
+      "status": "reviewed-declared-typed-diamond-line-closed",
+      "priority": 1,
+      "next": "Exact ordinary fully explains effect; no expanded same-family result seeking.",
+      "result": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md"
+    },
+    {
+      "id": "LEARNED-RELATION-ROBUST-SUPPORT",
+      "status": "reviewed-two-class-plus-counterexample-closed",
+      "priority": 1,
+      "next": "No repeated fit of known teaching-horizon adversary.",
+      "result": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md"
+    },
+    {
+      "id": "EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION",
+      "status": "reviewed-official-fixture-gate-closed",
+      "priority": 1,
+      "next": "Do not scale the declared sibling selector for positives.",
+      "result": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md"
+    },
+    {
+      "id": "ABILITY-CONDITIONED-LEGAL-OBSERVATION",
+      "status": "reviewed-resource-acquisition-only-line-closed",
+      "priority": 1,
+      "next": "Persistent ordinary index ties; do not enlarge corpus to increase positive count.",
+      "result": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "REINVESTED-OBSERVATION-CHANGES-REPRESENTATION",
+      "status": "reviewed-real-profile-compilation-closed",
+      "priority": 1,
+      "next": "Do not expand cases of the same known vocabulary rules.",
+      "result": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md"
+    },
+    {
+      "id": "CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES",
+      "status": "reviewed-real-unambiguous-route-gate",
+      "priority": 1,
+      "next": "No larger unique-route cases without new prediction.",
+      "result": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md"
+    },
+    {
+      "id": "TYPED-PATH-SEMANTIC-DISAMBIGUATION",
+      "status": "reviewed-native-cli-parity-closed",
+      "priority": 1,
+      "next": "Original P01 failed remains; no more same mechanism repetitions.",
+      "result": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md"
+    },
+    {
+      "id": "CONTEXT-INDEXED-PROOF-REINVESTMENT",
+      "status": "reviewed-native-fixed-context-closed",
+      "priority": 1,
+      "next": "No added runs on the same fixed flags.",
+      "result": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md"
+    },
+    {
+      "id": "ORDER-FEASIBILITY-AND-CONTEXT-PROOF",
+      "status": "reviewed-native-sqlite-late-id-closed-postgresql-blocked",
+      "priority": 1,
+      "next": "No retest on another seed. If PostgreSQL allowed on a future authorized environment treat queue assay as separate.",
+      "result": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION",
+      "status": "reviewed-native-bundled-orders-closed",
+      "priority": 1,
+      "next": "No increasing insertion-only cycle sizes.",
+      "result": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md"
+    },
+    {
+      "id": "PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER",
+      "status": "reviewed-five-native-phases-known-dag-closed",
+      "priority": 1,
+      "next": "Do not increase known graph sizes to repeat fixed result.",
+      "result": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md"
+    },
+    {
+      "id": "PARTIAL-CHANGE-LOG-DORMANT-RELATION",
+      "status": "reviewed-true-catalog-activation-closed",
+      "priority": 1,
+      "next": "No repeating a single named zone or teaching callback mechanism.",
+      "result": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md"
+    },
+    {
+      "id": "UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION",
+      "status": "reviewed-native-source-real-price-authored-timing-closed",
+      "priority": 1,
+      "next": "No more repeats of same two-strategy threshold.",
+      "result": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE",
+      "status": "reviewed-combinatorial-known-value-closed",
+      "priority": 1,
+      "next": "Stop fitting same task weights; consider only new independent source or true discovery of dependencies.",
+      "result": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md"
+    },
+    {
+      "id": "MECHANISM-DISCRIMINATION-CROSS-NATIVE-REVIEW",
+      "status": "closed-recomputed-no-pooled-estimate",
+      "priority": 1,
+      "next": "Recompute cross-native units, do not merge denominators. Identify which growth mechanism remains viable against mature baselines and which next genuinely independent causal prediction matters.",
+      "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md"
+    },
+    {
+      "id": "LATENT-DEPENDENCY-LEGAL-SEPARATION",
+      "status": "reviewed-scoped-projection-and-polarity-closed",
+      "priority": 1,
+      "next": "Select a new native environment where a legal targeted observation can distinguish an unknown dependency with identical marginals; compare ordinary exact active information gain and no reuse; abort if relation is predeclared or nonidentifiable.",
+      "result": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md"
+    },
+    {
+      "id": "RELATION-FAMILY-IDENTIFICATION-WITH-SELECTIVE-RENEWAL",
+      "status": "reviewed-native-bounded-closed",
+      "priority": 1,
+      "next": "Find a genuinely new boundary: rival relation families with observationally identical marginals, where a legally available conditional witness can identify the family. Explicitly consider cost-matched ordinary modelling and selective renewal without relying on unverified guessed scope.",
+      "result": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md"
+    },
+    {
+      "id": "CAPABILITY-COMPOSED-QUESTION-GENERATION",
+      "status": "reviewed-native-finite-question-generation-closed",
+      "priority": 1,
+      "next": "Evaluate a new question or relation type generated by combining independently acquired callable competencies, not a provided menu of contract outcomes. Require legal observations, frozen novelty test, independent semantic validation, strong exact ordinary candidate generator, and negative equivalence/unsupported controls.",
+      "result": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md"
+    },
+    {
+      "id": "INDUCED-CONTEXT-CHUNK-BOUNDARY",
+      "status": "reviewed-native-canonical-bridge-closed",
+      "priority": 1,
+      "next": "Use admitted order questions as starting points to detect a representation boundary; try a capped legal observation of context/chunk semantics with new held-out joining cases and mature ordinary segmentation, no blind expansion of atom alphabet. Score actual output strings and order-difference separately; retain unknown/refusal.",
+      "result": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md"
+    },
+    {
+      "id": "REABSTRACT-RELATIVE-ORDER-AND-BLOCKING",
+      "status": "reviewed-native-scoped-blocking-closed",
+      "priority": 1,
+      "next": "Test higher-order re-abstraction: can previously admitted chunks support discovery of a verified relative order or blocking relation on three+ observed positions, rather than more independent from-scratch pairs? Compare exact ordinary under the same evidence, blind reorder and unknown context.",
+      "result": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md"
+    },
+    {
+      "id": "INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION",
+      "status": "reviewed-independent-native-family-closed",
+      "priority": 1,
+      "next": "Seek a native task family independent of Unicode settings that tests how acquired abstractions can select a new conditional question or evidence opportunity with comparable objective and mature ordinary competitor. Test out-of-family failure and nonidentifiability rather than reusing Unicode rules.",
+      "result": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "CONTRAST-DRIVEN-REPRESENTATION-REPAIR",
+      "status": "reviewed-evidence-local-edits-closed",
+      "priority": 1,
+      "next": "Seek a native representation-change and repair assay. An actually qualified existing grammar must fail or abstain under new legal evidence; the learner may propose a new relation without its solution labels, restore old scope, and be independently scored on distinct fresh inputs. Include source-aware ordinary and exact information-matched alternatives.",
+      "result": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md"
+    },
+    {
+      "id": "OBSERVABLE-RESIDUAL-STATE-INDUCTION",
+      "status": "reviewed-native-state-inference-closed",
+      "priority": 1,
+      "next": "Test inducing contextual state count/topology from residual continuation behavior rather than supplying the enclosing-state grammar. Include bounded opaque membership queries, stronger ordinary automaton learning, witness/holdout independence, and unknown states.",
+      "result": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md"
+    },
+    {
+      "id": "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE",
+      "status": "reviewed-conditional-cost-result-closed",
+      "priority": 1,
+      "next": "Put proved old verification and legal new streaming-decoder observations on one physical native-call ledger. Preregister a truly new callable contract, same actual evidence and budget with standard methods, hide test shapes, compare only-save against reinvestment. Native UTF-8 strict/replacement diagnostic confirms pending state despite identical singleton error bits; treat as public diagnostic only, not as learned evidence. Price certificate and I/O separately.",
+      "result": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md"
+    },
+    {
+      "id": "REINVEST-PHYSICAL-SAVING-STREAMING",
+      "status": "reviewed-funded-but-no-new-capability",
+      "priority": 1,
+      "next": "One controlled horizon correction only: configure both learner and broker membership horizon from finite table depths (not from heldout outcomes); same 728-call cap, oracle training family, W and full controls. Fresh sealed length-6/new bytes with same threshold, old-horizon ablation. Preserve failure; close local line after correction regardless of sign.",
+      "deps": [
+        "PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE"
+      ],
+      "result": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md"
+    },
+    {
+      "id": "STREAM-BOUNDED-HORIZON-CORRECTION",
+      "status": "reviewed-one-correction-closed",
+      "priority": 1,
+      "next": "Do not retune the streaming horizon. Test a native cross-operator emission bridge under a real layer policy change, e.g. UTF-8 vs UTF-8-SIG BOM semantics feeding strict CSV. Reuse old callable(s) only on valid domain, distinguish opaque evidence from source-informed program, require hard stale/refusal and separately frozen end-to-end native outcome.",
+      "deps": [
+        "REINVEST-PHYSICAL-SAVING-STREAMING"
+      ],
+      "result": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-EMISSION-BRIDGE-COMPOSABILITY",
+      "status": "reviewed-native-bridge-closed",
+      "priority": 1,
+      "next": "Move to a semantically distinct native scope (native equality/join, possibly admitted learned Unicode folds plus SQLite collations). Generate candidate missing cross-layer witnesses from existing callable disagreements and legal roles, rather than supply a table of bridge hypotheses. Share information and finite grammar with ordinary search, freeze distinct final task, and preserve standard-informed and no-evidence controls.",
+      "deps": [
+        "STREAM-BOUNDED-HORIZON-CORRECTION"
+      ],
+      "result": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "INDUCED-CROSS-LAYER-WITNESS-FAMILY",
+      "status": "reviewed-generated-equality-family-closed",
+      "priority": 1,
+      "next": "Use the learned SQLite key-equivalence contracts to generate actionable cross-operator role witnesses (candidate native parent vs child foreign-key collation). Require an actual staged constraint outcome and enforce old/new/reversal scopes. Compare exact conventional scope mapping with the same receipt and the SQL source-known comparator. Expand nesting/role dependencies, not the number of repeated row shapes.",
+      "deps": [
+        "NATIVE-EMISSION-BRIDGE-COMPOSABILITY"
+      ],
+      "result": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION",
+      "status": "reviewed-native-role-and-transfer-closed",
+      "priority": 1,
+      "next": "Use the admitted FK role and staged/cascade contracts to test selective requalification across one genuine local SQLite schema collation migration. Diagnostic: unchanged third-level schema can exhibit changed write trace through transitive dependency. Keep true persistence, a full-recheck and strong ordinary change evaluator, compare qualified coverage, exact bytes, physical SQL work and authentic off/stale failures.",
+      "deps": [
+        "INDUCED-CROSS-LAYER-WITNESS-FAMILY"
+      ],
+      "result": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "SELECTIVE-NATIVE-CASCADE-REQUALIFICATION",
+      "status": "reviewed-native-migration-closed",
+      "priority": 1,
+      "next": "Close local SQLite line. Find a semantically distinct native setting with one real transition making a previously unimplemented composition newly possible. Reuse legal callable facts and a persistent ledger; compare ordinary incremental reuse, no-retain, and tied resource reinvestment. Reject new task if it merely relabels old family or requires synthetic reward logic.",
+      "deps": [
+        "NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION"
+      ],
+      "result": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md"
+    },
+    {
+      "id": "NEW-NATIVE-LATE-COMPOSABILITY",
+      "status": "reviewed-late-native-affordance",
+      "priority": 1,
+      "next": "Test native split identity: a loaded namespace remains in sys.modules even after finder invalidation when a late regular package should take precedence in a new process. Close local after one honest experiment on object vs availability identity; same-budget conventional control, active old process vs fresh native interpreter, heldout actual returned functionality.",
+      "deps": [
+        "SELECTIVE-NATIVE-CASCADE-REQUALIFICATION"
+      ],
+      "result": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
+      "status": "reviewed-native-bound-object-closed",
+      "priority": 1,
+      "next": "Pivot back to delayed-evidence decision quality: determine whether a trustworthy native source supports actual first-availability timing and a verifiable downstream callable, then learn a time-causal arrival prior with future-only holdout rather than authored probabilities. Keep same calendar information, planning budget and latency costs for strong ordinary method. If documentation only preserves latest updates, retain a negative provenance audit and do not infer first availability.",
+      "deps": [
+        "NEW-NATIVE-LATE-COMPOSABILITY"
+      ],
+      "result": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md"
+    },
+    {
+      "id": "OBSERVED-ARRIVAL-PRIOR-PROVENANCE",
+      "status": "reviewed-provenance-and-frozen-gate-failure",
+      "priority": 1,
+      "next": "Fixed PyPI-300s cohort closed without fit. Find a different objective/source with historical observation timestamps and executable scope, or resume an independent new mechanism. Do not expand this cohort or select duration using outcomes.",
+      "deps": [
+        "NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP",
+        "CL-DELAYED-EVIDENCE"
+      ],
+      "result": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md"
+    },
+    {
+      "id": "INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE",
+      "status": "reviewed-dated-native-manifest-gate-failed",
+      "priority": 1,
+      "next": "Two real temporal cohorts failed frozen gates for different reasons (PyPI later late-class sparsity; Rust no availability changes). No more source/calendar hunting in next batch. Do an independent reproducible cross-lineage evidence/measurement audit (post RESID to current), select the next causal discriminator, and keep terminal samples distinct from independent capability units.",
+      "deps": [
+        "OBSERVED-ARRIVAL-PRIOR-PROVENANCE"
+      ],
+      "result": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md"
+    },
+    {
+      "id": "LINEAGE-CLAIM-AND-COST-AUDIT",
+      "status": "reviewed-lineage-and-qualifier-matrix",
+      "priority": 1,
+      "next": "Measure independent pre-use verification causally, before granting downstream paid acquisition/action. Compare post-hoc validation and ordinary fail-closed pre-use verification with the same info/budget. Use real local native admission/source receipts, one valid-looking wrong-scope control and one clean control, actual wrong or wasted actions and independent terminal capability.",
+      "deps": [
+        "INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE"
+      ],
+      "result": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md"
+    },
+    {
+      "id": "CAUSAL-INDEPENDENT-PREUSE-GATE",
+      "status": "reviewed-controlled-real-preuse-gate",
+      "priority": 1,
+      "next": "Test pre-use proof expiry through a benign real version transition before native read, distinguish immutable version-bound reservations from repeated verify and use stale locator; include unchanged stable and byte-equal scope mismatch, same ordinary model and physical credit/byte ledgers. Retain timing result without unique-algorithm claim.",
+      "deps": [
+        "LINEAGE-CLAIM-AND-COST-AUDIT"
+      ],
+      "result": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-VERSION-BOUND-PROOF-RESERVATION",
+      "status": "reviewed-native-historic-current-closed",
+      "priority": 1,
+      "next": "Return to RELATION-TO-QUESTION after closing local identity. Choose a falsifiable new native question where an existing model proposes the executable target/missing relationship itself (not only probes); freeze input-only candidate language, novelty criterion, strong equally informed ordinary synthesis, and independently validated external payoff.",
+      "deps": [
+        "CAUSAL-INDEPENDENT-PREUSE-GATE"
+      ],
+      "result": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md"
+    },
+    {
+      "id": "RELATION-DISAGREEMENT-VS-CONSENSUS",
+      "status": "reviewed-choices-diverge-yield-ties-closed",
+      "priority": 1,
+      "next": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER. Distinct native test, not further IDNA or scope-only renewal: producer + authorization + real transport/observation byte budget on one time line, immutable actual public structured source with reproducible archive or controlled local release. Learn an executable consumer contract on fresh held inputs from paid evidence rather than mere member fetch. Same-info ordinary strong adaptive/retained and full-cost controls. Avoid ARC/Chinook repeats without a genuinely new falsifier.",
+      "deps": [
+        "RELATION-TO-QUESTION"
+      ],
+      "result": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md"
+    },
+    {
+      "id": "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER",
+      "priority": 1,
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+      "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet.",
+      "deps": [
+        "RELATION-DISAGREEMENT-VS-CONSENSUS"
+      ],
+      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DURABLE-RESTORE-COST-BOUNDARY",
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+      "priority": 1,
+      "next": "Preflight a different native hierarchy: ground an already verified pixel sampler into an executable world-coordinate sampler. Only admit a frozen GDAL task if controlled metadata restriction can be natural and choices genuinely discriminate; equal GDAL/affine baseline, authorized metadata, cold activation costs, fresh tile-scoped labels and stale-role control. No new numerical scope yet.",
+      "deps": [
+        "WHOLE-COST-NATIVE-CAPABILITY-TRANSFER"
+      ],
+      "result": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-COORDINATE-RELATION-GROUNDING",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
+      "priority": 1,
+      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
+      "deps": [
+        "NATIVE-DURABLE-RESTORE-COST-BOUNDARY"
+      ],
+      "result": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-COORDINATE-PROFILE-ALIAS",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
+      "priority": 1,
+      "next": "NATIVE-TYPED-FORK-COMPOSITION. Preflight showed native FFmpeg format/order contrast on sample frame, not learned capability. If measurable, design an actual bounded pair of separate role learners and test same-information unique fusion across known pixel contract, changed plane subsampling, delayed version/revocation, preserved old capability and deterministic ordinary typed/central baselines. Log frame byte traffic and work. No supplement to geometry line.",
+      "deps": [
+        "NATIVE-COORDINATE-RELATION-GROUNDING"
+      ],
+      "result": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-TYPED-FORK-COMPOSITION",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
+      "priority": 1,
+      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
+      "deps": [
+        "NATIVE-COORDINATE-PROFILE-ALIAS",
+        "COMPLEMENTARY-FORK-EVIDENCE"
+      ],
+      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
+      "priority": 1,
+      "next": "NATIVE-REPRESENTATION-EXTREME-DIRECTION preflight: ordinary numeric code can fail to form a direction from a valid finite extreme vector, while true absolute magnitude may deliberately overflow. Test whether separately acquired scale-lift and direction contracts can compose a true reusable representation and discover a geometric query that stays well-conditioned. Use Decimal/sufficient independent score plus strongest conventional BLAS-style stable scaling; charge exact work and include nonfinite zero and opposite signs. Avoid just repeating ambiguity selection or proving obvious norm overflow; no high precision run yet.",
+      "deps": [
+        "NATIVE-TYPED-FORK-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-REPRESENTATION-EXTREME-DIRECTION",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
+      "priority": 1,
+      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
+      "deps": [
+        "NATIVE-DISTINGUISHING-SEMANTIC-UPDATE"
+      ],
+      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-EXACT-RAY-RETENTION",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
+      "priority": 1,
+      "next": "NATIVE-GETTEXT-PLURAL-TRANSFER: verify actual independently authored on-disk Debian .mo catalog contract. Require distinct legitimate message/role oracle, integer count grammar proposals from separate lawful training catalogs, held source/date or disjoint languages, real interface costs, strong ordinary header (if equally allowed) and finite mathematical period solver. Do not imply any catalog work is done beyond file availability; pivot if transfer has no genuinely independent test.",
+      "deps": [
+        "NATIVE-REPRESENTATION-EXTREME-DIRECTION"
+      ],
+      "result": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-GETTEXT-PLURAL-TRANSFER",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
+      "priority": 1,
+      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
+      "deps": [
+        "NATIVE-EXACT-RAY-RETENTION"
+      ],
+      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
+      "priority": 1,
+      "next": "NATIVE-CALENDAR-ORDINAL-COMPOSITION: verify separately learned monthly weekday/day-of-month validity and signed set-position roles and whether correctly typed composition actually yields new recurrence on unknown ranges. Include independent Gregorian interpreter and strong standard direct RFC5545 baseline, negative before-vs-after filter, skipped months or leap Feb, no live calendar events.",
+      "deps": [
+        "NATIVE-GETTEXT-PLURAL-TRANSFER"
+      ],
+      "result": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-CALENDAR-ORDINAL-COMPOSITION",
+      "status": "reviewed-native-typed-ordinal-full-cycle-ordinary-parity",
+      "priority": 1,
+      "next": "NATIVE-RECURRENCE-PHASE-PROOF: challenge use of inner 4800-month Gregorian summary for outer MONTHLY INTERVAL and anchored phase. Test divisors/nondivisors, true exact lcm, altered anchors and old inner ability unchanged; compare independent Gregorian plus ordinary dateutil reference. Exclude development fixtures; no local time/special rules/real calendar.",
+      "deps": [
+        "NATIVE-PLURAL-IDENTIFIABILITY-CERTIFICATE"
+      ],
+      "result": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md"
+    },
+    {
+      "id": "NATIVE-RECURRENCE-PHASE-PROOF",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+      "priority": 1,
+      "next": "NATIVE-PARTIAL-DOMAIN-COMPOSITION: preflight only, real SymPy cancellation loses holes (development expression excluded). Require a fixed transformed-rational family with same visible canceled function but different original domains, an actual delayed independently versioned denominator witness, persistent reuse, cumulative observed-byte ledger and fixed equally lawful ordinary exact-domain active comparison; check whether reusing prior approved facts frees budget that buys downstream standalone capability. Do not infer superiority from unsafe simplify-and-substitute. Do not run if only a restatement of calendar/SQLite guards or if no real policy contrast.",
+      "deps": [
+        "NATIVE-CALENDAR-ORDINAL-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-PARTIAL-DOMAIN-COMPOSITION",
+      "priority": 1,
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "next": "NATIVE-REACHABILITY-WITNESS: check a new partial-function nested composition with persistent DOMAIN-P01 domain provenance. Distinguish absent witness and provably irrelevant witness only after restricted range transport. Freeze near-boundary and version negative, compare ordinary exact range reduction with same measured spending and independently executable new task. No further repeated finite grid; if no different choice or measurable growth, pivot.",
+      "deps": [
+        "NATIVE-RECURRENCE-PHASE-PROOF"
+      ],
+      "result": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "NATIVE-REACHABILITY-WITNESS",
+      "priority": 1,
+      "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+      "next": "NATIVE-BUILD-DEPENDENCY-COMPOSITION: preflight only, actual managed pkgconf 1.8.1 and cc confirmed. Seek at least three staged distinct real build/metadata contracts: public/shared closure vs hidden static transitive relationship, same-snapshot changed prefix/version, and a compiled non-network C task outside the training modules. Use native pkgconf as strong ordinary and link+execute as independent terminal authority. No extra install or synthetic attempt if native inputs are insufficient; reject if merely a renamed guard or no meaningful later autonomous choice.",
+      "deps": [
+        "NATIVE-PARTIAL-DOMAIN-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "NATIVE-BUILD-DEPENDENCY-COMPOSITION",
+      "priority": 1,
+      "status": "reviewed-native-static-closure-ordinary-parity",
+      "next": "NATIVE-SCOPED-BUILD-ATTESTATION: preflight a differentiated inventory of legitimate reusable archive/export proofs, actual late build diagnostics with largest-useful ambiguity, and held downstream compilation under common capped receipt interface. Ordinary dependency/version-aware incremental resolver must have same access and strongest native tool; focus authorized exact-build adoption, not fabricating unavailable libraries or pretending matched total cost. Pivot if same source contract offers direct cheap exact answer or no new coverage is possible.",
+      "deps": [
+        "NATIVE-REACHABILITY-WITNESS"
+      ],
+      "result": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md"
+    },
+    {
+      "id": "NATIVE-SCOPED-BUILD-ATTESTATION",
+      "priority": 1,
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "next": "CL-EVIDENCE-FRONTIER-AUDIT: one bounded scientific integrity pass over CL-DEV-001-P0/CONTINUOUS, CL-DELAYED-EVIDENCE D1/D2 and selected linked native closures. Verify actual frozen artifacts, extract per-arm net growth, old lost, wrong/refusal, cap and baseline, and distinguish direct mechanism effect versus matched strongest ordinary advantage. No pooling across unlike domains, no reruns or expanded resources solely for positive effects. Publish evidence frontier and one genuinely missing differentiating condition before selecting a larger native three-stage benchmark. Do not claim E5.",
+      "deps": [
+        "NATIVE-BUILD-DEPENDENCY-COMPOSITION"
+      ],
+      "result": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md"
+    },
+    {
+      "id": "CL-EVIDENCE-FRONTIER-AUDIT",
+      "priority": 1,
+      "status": "retrospective-recount-complete-no-new-experiment",
+      "next": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY: choose a prospective independently sourced native benchmark with a different purchase/dependency graph, three actual persistent stages, at least one candidate nominated from observable discrepancy, and independently fixed held evaluation including false admission. Test legal decision contrast first, preserve exact/strong ordinary direct access, reject authored-repeat or access-limited artifacts. No experiments finished for this new scope.",
+      "deps": [
+        "NATIVE-SCOPED-BUILD-ATTESTATION"
+      ],
+      "result": "cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md"
+    },
+    {
+      "id": "CL-INDEPENDENT-ACQUISITION-TOPOLOGY",
+      "priority": 1,
+      "status": "native-development-gate-read-no-policy-comparison",
+      "next": "TZ-COUPLED-INTERVAL-ROUTING: development-only positive legality test with complete native direct/compressed costs shared. Reject single-year single-zone false contrast. For a coupled real-zone inverse interval task, compare exact compressed ordinary, capability-derived aggregate probes and ordinary active search on new source dependency graph. Require actual three-stage persistence and externally fixed overlap/negative contracts with a discrepancy-nominated next query. Only access authorized deterministic release split after prospective rules. If compact ordinary or general receipts make choices identical or incomparable, record and pivot.",
+      "deps": [
+        "CL-EVIDENCE-FRONTIER-AUDIT"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md"
+    },
+    {
+      "id": "TZ-COUPLED-INTERVAL-ROUTING",
+      "priority": 1,
+      "status": "native-conditional-route-receipts-verified-no-held-comparison",
+      "next": "TZ-COUPLED-HELD-ACQUISITION: register admissible fixed/auditable prices and new deterministic cohort from untouched names, excluding Chicago and all development. Test independently restarted verified A callable, UTC-component nomination, real B receipt use, complete held UTC overlap and refusal/false admission with equal-information ordinary exact/active search. Allow the same typed packet and direct/batched native sources; no free clairvoyant access to quote sizes. Include actual gap and empty, incomplete/version, disconnected cases. If all reasonable policies equivalent report exact ordinary mechanism, not advantage.",
+      "deps": [
+        "CL-INDEPENDENT-ACQUISITION-TOPOLOGY"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md"
+    },
+    {
+      "id": "TZ-COUPLED-HELD-ACQUISITION",
+      "priority": 1,
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "next": "CL-DATA-NOMINATED-GOAL: choose next independent public native relational/measured corpus, not a repeated TZ quota. Use development-only mechanism calibrations to show that observations can generate a genuinely different executable target and an enforced common scarce option. Do not claim benefit from preset output groups or tighten a revealed budget. Preserve equal best exact/compressed ordinary route. Advance only if independently meaningful callable conditions and prospective fixed stop exist.",
+      "deps": [
+        "TZ-COUPLED-INTERVAL-ROUTING"
+      ],
+      "result": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md"
+    },
+    {
+      "id": "CL-DATA-NOMINATED-GOAL",
+      "priority": 1,
+      "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+      "next": "UCD-ONLINE-IRREVERSIBLE-PREFIX: prospective proof/measurement of stateful normalization with actual prefix emission before late chunks. Use disjoint official equivalence groups, compile boundary carry using authorized observations, allow ordinary native ICU incremental/streaming. Freeze observable output fidelity, latency/retention and hard carry caps independently. Unknown/overflow refuses; late composition/reorder and normal healthy cases separately. Measure executed old/new capability and costs; no rerun for advantage and no file or role alteration just to help candidate.",
+      "deps": [
+        "TZ-COUPLED-HELD-ACQUISITION"
+      ],
+      "result": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md"
+    },
+    {
+      "id": "UCD-ONLINE-IRREVERSIBLE-PREFIX",
+      "priority": 1,
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "next": "UCD-STREAM-MATCH-COMPOSITION: test the already certified output release capability on a downstream exact streaming-event contract with independently fixed normalized-position semantics and genuinely restarted earlier state. Preserve ordinary ICU incremental plus exact matcher, raw/normalized mismatch, absent late mark and unsupported carry negatives. At most one bounded path before pivot.",
+      "deps": [
+        "CL-DATA-NOMINATED-GOAL"
+      ],
+      "result": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md"
+    },
+    {
+      "id": "UCD-STREAM-MATCH-COMPOSITION",
+      "priority": 1,
+      "status": "deferred-by-core-next-direction",
+      "next": "Preserved; authored downstream target is not the priority mechanism now.",
+      "deps": [
+        "UCD-ONLINE-IRREVERSIBLE-PREFIX"
+      ]
+    },
+    {
+      "id": "CORE-NEXT-VERTICAL-SLICE",
+      "priority": 0,
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+      "design": "architecture/CORE-NEXT/ARCHITECTURE.md",
+      "result": "architecture/CORE-NEXT/vertical/REPORT.md"
+    },
+    {
+      "id": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE",
+      "priority": 0,
+      "status": "prospective-design-gate",
+      "next": "CORE-NEXT-OPEN-PROPOSAL-COMPARISON-GATE: prospective target-free competition with at least two different feasible semantic capability types plus a blocked residual, independently frozen oracle/held strata/support/value/risk, and real shared selection/information constraint. Use common grammar and strongest ordinary autonomous proposal/synthesis; callable removal retains lawful observations and re-derivation. No series of researcher-assigned experiments; decline fake or unidentifiable comparisons.",
+      "deps": [
+        "CORE-NEXT-VERTICAL-SLICE"
+      ]
+    }
+  ]
+}

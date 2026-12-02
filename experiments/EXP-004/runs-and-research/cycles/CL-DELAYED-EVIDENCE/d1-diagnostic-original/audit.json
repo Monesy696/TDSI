@@ -1,0 +1,2430 @@
+{
+  "candidate_minus_ordinary": {
+    "absent": -1,
+    "ambiguous": 0,
+    "long": 0,
+    "on-time": 0,
+    "regret": -1,
+    "revoked": 0,
+    "same-stage": 0
+  },
+  "mean_net": {
+    "candidate": "3",
+    "no-index": "3",
+    "no-reserve": "3",
+    "ordinary": "23/7"
+  },
+  "worlds": {
+    "absent": {
+      "candidate": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11174,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 2,
+        "new": [
+          4,
+          8
+        ],
+        "refused": 24,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ]
+        ],
+        "work": 622,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 973,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 2,
+        "new": [
+          4,
+          8
+        ],
+        "refused": 24,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ]
+        ],
+        "work": 502,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11193,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ]
+        ],
+        "work": 616,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 928,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8,
+              16
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ]
+        ],
+        "work": 376,
+        "wrong": 0
+      }
+    },
+    "ambiguous": {
+      "candidate": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 11383,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          1,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [],
+            61
+          ]
+        ],
+        "work": 985,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 1026,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          1,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [],
+            61
+          ]
+        ],
+        "work": 1169,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11193,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [
+              "b+i0",
+              "b+i1",
+              "b+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "b+i1+i2",
+              "b+i1+r",
+              "b+i2+r"
+            ],
+            [],
+            60
+          ],
+          [
+            [
+              "dup+i0",
+              "dup+i1",
+              "dup+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            60
+          ]
+        ],
+        "work": 971,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 978,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          [
+            "dup"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          1
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            0
+          ]
+        ],
+        "work": 734,
+        "wrong": 0
+      }
+    },
+    "long": {
+      "candidate": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 11384,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          1,
+          1
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [
+              2
+            ],
+            57
+          ]
+        ],
+        "work": 1324,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 1077,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          1,
+          1
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [
+              2
+            ],
+            57
+          ]
+        ],
+        "work": 1508,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11195,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [
+              "b+i0",
+              "b+i1",
+              "b+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "b+i1+i2",
+              "b+i1+r",
+              "b+i2+r"
+            ],
+            [],
+            60
+          ],
+          [
+            [
+              "c+i0",
+              "c+i1",
+              "c+i2",
+              "dup+i0",
+              "dup+i1",
+              "dup+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+i0+i1",
+              "c+i0+i2",
+              "c+i0+r",
+              "c+i1+i2",
+              "c+i1+r",
+              "c+i2+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            60
+          ]
+        ],
+        "work": 1296,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 1028,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          [
+            "c",
+            "dup"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          2
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [
+              1,
+              2
+            ],
+            0
+          ]
+        ],
+        "work": 1282,
+        "wrong": 0
+      }
+    },
+    "on-time": {
+      "candidate": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 11175,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          2,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1,
+              2
+            ],
+            57
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [],
+            57
+          ]
+        ],
+        "work": 1268,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 1077,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          2,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1,
+              2
+            ],
+            57
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r"
+            ],
+            [],
+            57
+          ]
+        ],
+        "work": 1452,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11195,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [
+              "b+i0",
+              "b+i1",
+              "b+i2",
+              "c+i0",
+              "c+i1",
+              "c+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "b+i1+i2",
+              "b+i1+r",
+              "b+i2+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+i0+i1",
+              "c+i0+i2",
+              "c+i0+r",
+              "c+i1+i2",
+              "c+i1+r",
+              "c+i2+r"
+            ],
+            [],
+            60
+          ],
+          [
+            [
+              "dup+i0",
+              "dup+i1",
+              "dup+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            60
+          ]
+        ],
+        "work": 1231,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 1024,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 4,
+        "new": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "refused": 8,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          2,
+          0
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8
+            ],
+            0
+          ],
+          [
+            [],
+            [
+              1,
+              2
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ]
+        ],
+        "work": 1356,
+        "wrong": 0
+      }
+    },
+    "regret": {
+      "candidate": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11176,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 2,
+        "new": [
+          4,
+          8
+        ],
+        "refused": 24,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ]
+        ],
+        "work": 1257,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 975,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 2,
+        "new": [
+          4,
+          8
+        ],
+        "refused": 24,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ]
+        ],
+        "work": 1137,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11195,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ]
+        ],
+        "work": 1251,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 929,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8,
+              16
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ]
+        ],
+        "work": 1234,
+        "wrong": 0
+      }
+    },
+    "revoked": {
+      "candidate": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 11384,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          [
+            "r"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": true,
+        "stage_paid": [
+          3,
+          1,
+          2
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "dup+r",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            57
+          ]
+        ],
+        "work": 1701,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 1143,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [
+            "b"
+          ],
+          [
+            "r"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": true,
+        "stage_paid": [
+          3,
+          1,
+          2
+        ],
+        "wake": [
+          [
+            [
+              "a+i2",
+              "i0+i2",
+              "i1+i2",
+              "a+b+i2",
+              "a+c+i2",
+              "a+dup+i2",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i2+r",
+              "b+i0+i2",
+              "b+i1+i2",
+              "c+i0+i2",
+              "c+i1+i2",
+              "dup+i0+i2",
+              "dup+i1+i2",
+              "i0+i1+i2",
+              "i0+i2+r",
+              "i1+i2+r"
+            ],
+            [
+              4,
+              8
+            ],
+            60
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ],
+          [
+            [
+              "a+dup",
+              "dup+i0",
+              "dup+i1",
+              "dup+r",
+              "a+b+dup",
+              "a+c+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            57
+          ]
+        ],
+        "work": 1885,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11387,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [
+            "b"
+          ],
+          [
+            "r"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": true,
+        "stage_paid": [
+          3,
+          1,
+          2
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            61
+          ],
+          [
+            [
+              "dup+i0",
+              "dup+i1",
+              "dup+i2",
+              "dup+r",
+              "a+b+dup",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+dup+r",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+dup+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+dup+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            57
+          ]
+        ],
+        "work": 1686,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 28,
+        "bytes_peak": 1094,
+        "decisions": [
+          [
+            "a",
+            "i0",
+            "i1"
+          ],
+          [],
+          [
+            "dup",
+            "r"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          4,
+          8
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": true,
+        "stage_paid": [
+          3,
+          0,
+          3
+        ],
+        "wake": [
+          [
+            [],
+            [
+              4,
+              8
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            0
+          ]
+        ],
+        "work": 1810,
+        "wrong": 0
+      }
+    },
+    "same-stage": {
+      "candidate": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 11386,
+        "decisions": [
+          [
+            "a",
+            "c",
+            "i0"
+          ],
+          [],
+          [
+            "dup"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          2,
+          4
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          1
+        ],
+        "wake": [
+          [
+            [
+              "a+b",
+              "a+i1",
+              "a+i2",
+              "b+i0",
+              "c+i1",
+              "c+i2",
+              "i0+i1",
+              "i0+i2",
+              "a+b+c",
+              "a+b+dup",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+b+r",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+c+r",
+              "b+dup+i0",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+i0+i1",
+              "c+i0+i2",
+              "c+i1+i2",
+              "c+i1+r",
+              "c+i2+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "i0+i1+i2",
+              "i0+i1+r",
+              "i0+i2+r"
+            ],
+            [
+              2,
+              4
+            ],
+            57
+          ],
+          [
+            [],
+            [],
+            57
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ]
+        ],
+        "work": 1322,
+        "wrong": 0
+      },
+      "no-index": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 1029,
+        "decisions": [
+          [
+            "a",
+            "c",
+            "i0"
+          ],
+          [],
+          [
+            "dup"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          2,
+          4
+        ],
+        "refused": 16,
+        "reserve": [
+          "a"
+        ],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          1
+        ],
+        "wake": [
+          [
+            [
+              "a+b",
+              "a+i1",
+              "a+i2",
+              "b+i0",
+              "c+i1",
+              "c+i2",
+              "i0+i1",
+              "i0+i2",
+              "a+b+c",
+              "a+b+dup",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+b+r",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+c+r",
+              "b+dup+i0",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+i0+i1",
+              "c+i0+i2",
+              "c+i1+i2",
+              "c+i1+r",
+              "c+i2+r",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "i0+i1+i2",
+              "i0+i1+r",
+              "i0+i2+r"
+            ],
+            [
+              2,
+              4
+            ],
+            57
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            61
+          ]
+        ],
+        "work": 1357,
+        "wrong": 0
+      },
+      "no-reserve": {
+        "actual_old_interface_calls": 12,
+        "bytes_peak": 11195,
+        "decisions": [
+          [
+            "i0",
+            "i1",
+            "i2"
+          ],
+          [],
+          []
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          4,
+          8,
+          16
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          0
+        ],
+        "wake": [
+          [
+            [
+              "a+i0",
+              "a+i1",
+              "a+i2",
+              "b+i0",
+              "b+i1",
+              "b+i2",
+              "c+i0",
+              "c+i1",
+              "c+i2",
+              "a+b+i0",
+              "a+b+i1",
+              "a+b+i2",
+              "a+c+i0",
+              "a+c+i1",
+              "a+c+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "a+i0+i1",
+              "a+i0+i2",
+              "a+i0+r",
+              "a+i1+i2",
+              "a+i1+r",
+              "a+i2+r",
+              "b+c+i0",
+              "b+c+i1",
+              "b+c+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "b+i0+i1",
+              "b+i0+i2",
+              "b+i0+r",
+              "b+i1+i2",
+              "b+i1+r",
+              "b+i2+r",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "c+i0+i1",
+              "c+i0+i2",
+              "c+i0+r",
+              "c+i1+i2",
+              "c+i1+r",
+              "c+i2+r"
+            ],
+            [
+              4,
+              8,
+              16
+            ],
+            60
+          ],
+          [
+            [],
+            [],
+            60
+          ],
+          [
+            [
+              "dup+i0",
+              "dup+i1",
+              "dup+i2",
+              "a+dup+i0",
+              "a+dup+i1",
+              "a+dup+i2",
+              "b+dup+i0",
+              "b+dup+i1",
+              "b+dup+i2",
+              "c+dup+i0",
+              "c+dup+i1",
+              "c+dup+i2",
+              "dup+i0+i1",
+              "dup+i0+i2",
+              "dup+i0+r",
+              "dup+i1+i2",
+              "dup+i1+r",
+              "dup+i2+r"
+            ],
+            [],
+            60
+          ]
+        ],
+        "work": 1283,
+        "wrong": 0
+      },
+      "ordinary": {
+        "actual_old_interface_calls": 44,
+        "bytes_peak": 976,
+        "decisions": [
+          [
+            "a",
+            "c",
+            "i0"
+          ],
+          [],
+          [
+            "dup"
+          ]
+        ],
+        "denials": 0,
+        "lost_old": 0,
+        "net": 3,
+        "new": [
+          1,
+          2,
+          4
+        ],
+        "refused": 16,
+        "reserve": [],
+        "revalidated": false,
+        "stage_paid": [
+          3,
+          0,
+          1
+        ],
+        "wake": [
+          [
+            [],
+            [
+              2,
+              4
+            ],
+            0
+          ],
+          [
+            [],
+            [],
+            0
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            0
+          ]
+        ],
+        "work": 1178,
+        "wrong": 0
+      }
+    }
+  }
+}

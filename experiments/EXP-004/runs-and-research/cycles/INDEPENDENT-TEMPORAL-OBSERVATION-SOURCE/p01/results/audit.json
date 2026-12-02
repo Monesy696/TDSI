@@ -1,0 +1,25 @@
+{
+  "cohorts": [
+    {
+      "confirmed": 7,
+      "gate": false,
+      "status": "CCCCCCC",
+      "transitions": [],
+      "unknown": 0
+    },
+    {
+      "confirmed": 7,
+      "gate": false,
+      "status": "CCCCCCC",
+      "transitions": [],
+      "unknown": 0
+    }
+  ],
+  "exact_outputs": 14,
+  "issued_gets": 28,
+  "observed_bytes": 13819767,
+  "progress": false,
+  "transport_manifest": {
+    "200": 14
+  }
+}

@@ -1,0 +1,18 @@
+# MAKE-P01: ordinary and order-only edges have different experimental meaning
+Executed 2026-12-01 UTC in Dot Linux cloud; freeze 9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158, main 42a7717dc8f18a3ee9dc82605b317c7cbe73fd93. [Registration, pre-run corrections](P01-REGISTRATION.md). GNU Make 4.4.1 real build and metadata mode, [native prerequisite types](https://www.gnu.org/software/make/manual/make.html#Prerequisite-Types). Synthetic six source and 13 derived files, two overlapping requested goals, bounded deterministic clock. No production repository, remote code execution, or real performance extrapolation. Revision and precise changed target name come from an authored accurate contract; this does not prove autonomy at detecting omitted manifest changes.
+
+The learner compiled observed normal and order-only prerequisites from real Make output, persisted the graph, and reused it in a fresh process at each stage. Driver forks each candidate from the same authoritative pre-stage native history, not six separate self-mutating live systems. Candidate executes its planned build directly in each fork, against frozen revisions. The reference runs real Make; a separate script regenerates files and invokes native recipes, with separately authored deterministic emissions. Artifact hash correctness and exactly which recipes ran are separate endpoints.
+
+| Mutation phase | Native measurements | Scoped indexed / exact ordinary delta |
+|---|---|---|
+| Initial build | 13 real recipes | Same |
+| Order-only clock input | clock only | Same |
+| Normal input A | eight downstream recipes | Same |
+| Order-only prep input | prep only | Same |
+| Clock dependency of dash becomes normal + clock input changes | clock, dash, viz | Same |
+
+Each matched arm executes 26 correct recipes and all reachable outputs have identical content to GNU Make across all five stages. A deliberately flat rule also leaves correct hashes but adds 29 unnecessary recipes across stages. The stale-oblivious policy gets all old stages right but misses dash and viz and returns stale artifacts after the semantic edit; the stale-aware nonrenewal arm refuses. The verified non-changing outputs do not become invalid simply because unrelated order-only work occurred.
+
+The scoped and ordinary delta methods each spend 446 application IPC bytes on initial metadata plus 99 B on the changed-rule receipt (545 B total). Full-refresh ordinary spends 893 B total and is exact; its extra 348 B is relative to a deliberately less efficient *metadata acquisition mode*, not superiority over mature incremental methods. Real GNU Make matches exactly; its internal file reads, recipe time, total storage and manifests are outside broker wire accounting. This shows semantic repair and one-source renewal under the stated budget, not generalized safe transference or a unique TDSI advantage.
+
+[Raw](p01/results/primary.json.xz.b64), [decision audit](p01/results/audit.json), [fresh independent native audit](p01/results/audit-native.json), [checksums](p01/results/sha256.txt). Exact native-inclusive replay 57,878 B, SHA-256 ab4695dcc7ddb052aec8a5d28478e6ee3e65a18eec4273c96b7fdd3d8984ceba. Wall 7.538/7.536 s, native audit 0.637s, separate decision audit 0.024s. Reproduce from p01 with GNU Make 4.4.1, LC_ALL=C, PYTHONHASHSEED=0, 512 MiB outer AS: `timeout 90s python trial.py >primary.json; python audit.py primary.json; python audit_native.py primary.json`. Do not scale this authored known DAG for more positives. Next look for independent ambiguity in a partially informative change log, where a verified observation can clarify a previously dormant relation.

@@ -1,0 +1,1574 @@
+{
+  "schemaVersion": 1,
+  "program": "EXP-004/TIRP",
+  "identity": "published-initial-plan-not-execution-results",
+  "date": "2026-11-29",
+  "entryMain": "8d9a58d81e387d3e983f107894d04f932ec271c2",
+  "latestHistoricalLab": "5b0558f035328523003099b2b219292497dede37",
+  "readme": "Copy to execution directory EVIDENCE-LEDGER.json. Preserve initial plan. Each record is a new work package, not a claim about all historical evidence. Dependencies mean credible measurement/availability, not a positive result; conditional subtasks follow the matrix. Add append-only per-run evidence and corrections.",
+  "evidenceLevels": {
+    "E0": "hypothesis or plan",
+    "E1": "executed mechanism",
+    "E2": "external-contract capability within stated domain",
+    "E3": "bounded held-out development transfer",
+    "E4": "development causal increment with strong controls and complete cost plus fresh replication",
+    "E5": "independent preregistered confirmation"
+  },
+  "executionStatus": [
+    "planned",
+    "running",
+    "submitted",
+    "reviewed",
+    "blocked",
+    "superseded"
+  ],
+  "scientificVerdict": [
+    "supported",
+    "limited",
+    "not-supported",
+    "negative",
+    "equivalent",
+    "inconclusive",
+    "not-tested"
+  ],
+  "modules": {
+    "W00": {
+      "title": "理论溯源、历史审计与科学基础修复",
+      "priority": "P0",
+      "dependsOn": [],
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "RA-DEV-001 S1–S5 必须修复与实际驱动回归",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W01": {
+      "title": "真实能力基准与能力卡",
+      "priority": "P0",
+      "dependsOn": [
+        "W00"
+      ],
+      "hypotheses": [
+        "H1",
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "已有程序/合同执行证据不等于冻结未见族能力",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W02": {
+      "title": "向下信任、TAU 与可撤销依赖",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H1",
+        "H4"
+      ],
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "历史额外门控/验证存在风险成本权衡，持久许可净增量未知",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W03": {
+      "title": "自主 MRA、跨表示关系、再抽象",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "历史二层形成、给定映射迁移与隐藏式候选池问题",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W04": {
+      "title": "功能价值、组合检索与稀疏路由",
+      "priority": "P0",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H2",
+        "H6"
+      ],
+      "questions": [
+        "Q3",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "固定池和真实MDL、估值全成本需修复；局部搜索价值待复验",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W05": {
+      "title": "注意力证据、主动反例与双循环",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H3"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "RA-3与标准信息增益在本构造等价；关系代理与真实注意力分开",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W06": {
+      "title": "向上信任、有界探索与 LAU",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H2",
+        "H4",
+        "H8"
+      ],
+      "questions": [
+        "Q2",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "LAU未获得可区分唤醒测试；上下共享机制未验证",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W07": {
+      "title": "多批次成长、自主目标和问题空间",
+      "priority": "P1",
+      "dependsOn": [
+        "W01",
+        "W03"
+      ],
+      "hypotheses": [
+        "H6",
+        "H8"
+      ],
+      "questions": [
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "有限任务覆盖和新问题/表示分开；连续复利未证明",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W08": {
+      "title": "信任×抽象及探索协同",
+      "priority": "P1",
+      "dependsOn": [
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "hypotheses": [
+        "H1",
+        "H4",
+        "H6"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "以因子可识别而非正效应作为前置",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W09": {
+      "title": "认知连续性与隔离 CART",
+      "priority": "P1",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H7"
+      ],
+      "questions": [],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "须真正进程中断；备份恢复不等于再生",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W10": {
+      "title": "分布式局部学习、融合与稀疏",
+      "priority": "P2",
+      "dependsOn": [
+        "W00",
+        "W01",
+        "W02"
+      ],
+      "hypotheses": [
+        "H5"
+      ],
+      "questions": [
+        "Q1",
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "先有限消息网络；同总资源；神经权重稀疏另计",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    },
+    "W11": {
+      "title": "冻结模型接入、外部复验与确认准备",
+      "priority": "P2",
+      "dependsOn": [
+        "W00",
+        "W01"
+      ],
+      "hypotheses": [
+        "H1",
+        "H3",
+        "H5",
+        "H6"
+      ],
+      "questions": [
+        "Q4"
+      ],
+      "status": "planned",
+      "scientificVerdict": "not-tested",
+      "evidenceLevel": "E0",
+      "historicalBoundary": "真实模型、许可、资源与外部独立评审条件；E5未授权",
+      "scope": null,
+      "registration": null,
+      "frozenCodeSha": null,
+      "runRecords": [],
+      "capabilityIds": [],
+      "reviewRecords": [],
+      "issueIds": [],
+      "blockers": [],
+      "nextAction": "Read master plan and matrix; verify prerequisites; register before execution."
+    }
+  },
+  "formalConfirmation": {
+    "status": "blocked",
+    "authorized": false,
+    "missing": [
+      "external independent design and review",
+      "sealed final assessment",
+      "frozen statistical and risk protocol with justified sample size",
+      "user approval to initiate confirmation"
+    ]
+  },
+  "originalTheoryVersion": "4.0 checkpoint / 4.1–4.3+ discussions unchanged",
+  "executionEvidence": [
+    {
+      "id": "W00-GATE-001",
+      "level": "E1",
+      "verdict": "limited",
+      "source": "cc74e2ff3c856b971c84ee7fe843d19795253ac8",
+      "report": "W00/gate/REPORT-001.md",
+      "raw": "W00/gate/results/W00-GATE-001.json",
+      "scope": "single fixed Z7 integration fixture; not RA reproduction, generalization, or confirmed ability"
+    },
+    {
+      "id": "W00-GATE-002",
+      "level": "E1",
+      "source": "cbbc08009c610e7c0244ef0f0425b3b0cb15a1ee",
+      "verdict": "limited",
+      "scope": "read-only real invocation; file/network negative controls; no family transfer",
+      "report": "W00/REPORT-002.md",
+      "raw": "W00/gate/results/W00-GATE-002-gate2.json"
+    },
+    {
+      "id": "EXP004-W00-S4-DEV001",
+      "level": "E1",
+      "source": "cbbc08009c610e7c0244ef0f0425b3b0cb15a1ee",
+      "verdict": "limited",
+      "scope": "fixed synthetic exact MDL, equivalent slot and unfavorable full-acquisition comparator",
+      "report": "W00/REPORT-002.md",
+      "raw": "W00/mdl/results/W00-S4-DEV001.json"
+    },
+    {
+      "id": "C01",
+      "level": "E1",
+      "verdict": "limited",
+      "source": "6ba9081fcba8678c4aae3e3f3e3243641575d4bc",
+      "scope": "one constructed paired search-order fixture, no held-out family",
+      "report": "cycles/C01-order-identifiability/CYCLE-REPORT.md",
+      "raw": "cycles/C01-order-identifiability/results/primary.json"
+    },
+    {
+      "id": "C02-A02",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "72b7015c0494be7760ea72331dd56d6877e87b5f",
+      "report": "cycles/C02-relational-composition/CYCLE-REPORT.md",
+      "raw": "cycles/C02-relational-composition/results/primary-a02.json.gz.b64",
+      "scope": "Synthetic typed composed contract; no benefit vs cold; eager proxy +191 vs ordinary demand memo."
+    },
+    {
+      "id": "C03",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "bcb6ead88ea2f19c783b08a4ea91b95336b61660",
+      "report": "cycles/C03-trust-probes/CYCLE-REPORT.md",
+      "raw": "cycles/C03-trust-probes/results/primary.json.gz.b64",
+      "scope": "fixed synthetic operating contract, ordinary cache and lease equivalent; fewer wrong outputs, larger proxy total objective"
+    },
+    {
+      "id": "C04",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "a9deb5094c40adc455b86fd761b12706d0e4dbc1",
+      "report": "cycles/C04-cross-code/CYCLE-REPORT.md",
+      "raw": "cycles/C04-cross-code/results/primary.json.gz.b64",
+      "scope": "finite same-family cross-encoding executable contract; ordinary solver strong; quotient not an increment"
+    },
+    {
+      "id": "C05-A02",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "ddaea854b7d7e0f303b826cc28aa4e319ff92276",
+      "report": "cycles/C05-two-stage/CYCLE-REPORT.md",
+      "raw": "cycles/C05-two-stage/results/primary.json.gz.b64",
+      "scope": "ordinary compact-fit retention saves rebuilding, not necessary for new contract; fallback stronger coverage"
+    },
+    {
+      "id": "C06",
+      "level": "E2",
+      "verdict": "limited",
+      "source": "7892f0c0de18269cd2d6c7e2a281f8338b4928af",
+      "report": "cycles/C06-evidence-reach/CYCLE-REPORT.md",
+      "raw": "cycles/C06-evidence-reach/results/primary.json.gz.b64",
+      "scope": "ordinary planning changes evidence and learnability in synthetic contract, high overhead, no independent novelty"
+    },
+    {
+      "id": "C07-A01",
+      "level": "E2",
+      "verdict": "limited-negative-against-strong-control",
+      "source": "24ab8b55c4d940da1fa69c8218dddfac4896e517",
+      "report": "cycles/C07-optical-anchor/CYCLE-REPORT.md",
+      "raw": "cycles/C07-optical-anchor/results/primary.json.gz.b64",
+      "scope": "single external physical apparatus, normalized phase helps fixed optics, loses to equal-label local free phase"
+    },
+    {
+      "id": "C08-A01",
+      "level": "E2",
+      "verdict": "negative-reuse-diagnostic",
+      "source": "6cdb1be7e0277d84ec6c9224a6ae39fc46bd51bc",
+      "report": "cycles/C08-gas-drift/CYCLE-REPORT.md",
+      "raw": "cycles/C08-gas-drift/results/primary.json.gz.b64",
+      "scope": "shared frozen classifier on three physical time blocks; 32 checks each, worse than pooled/recent"
+    },
+    {
+      "id": "CAL-2026-11-30",
+      "level": "E0",
+      "verdict": "direction-and-input-only-preflight-no-learner-trial",
+      "source": "18c6ff4e9c542480091d0b857ee0f692ae598132",
+      "report": "calibration/DIRECTION-CALIBRATION.md",
+      "artifact": "calibration/ARC-INPUT-PREFLIGHT.json",
+      "scope": "original experimental records retained; proof obligations separated"
+    },
+    {
+      "id": "C09-A01",
+      "level": "E2",
+      "verdict": "bounded-same-system-growth-no-unique-advantage",
+      "source": "7b6327b6e76c708520114493c6e3549ac40cdbf6",
+      "report": "cycles/C09-persistent-graph/CYCLE-REPORT.md",
+      "raw": "cycles/C09-persistent-graph/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C10-A01",
+      "level": "E2",
+      "verdict": "bounded-resource-mediation-ordinary-cache-equivalent",
+      "source": "4e106c63f6c2bca8d5bdb79d8450d2ca09e25bbe",
+      "report": "cycles/C10-invest-savings/CYCLE-REPORT.md",
+      "raw": "cycles/C10-invest-savings/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C11-A01",
+      "level": "E2",
+      "verdict": "persistent-callable-directed-node-no-independent-advantage",
+      "source": "0455453319e624f0c0a82b6020134c70f51da037",
+      "report": "cycles/C11-persistent-node/CYCLE-REPORT.md",
+      "raw": "cycles/C11-persistent-node/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C12-A01",
+      "level": "E2",
+      "verdict": "local-revision-not-growth-ordinary-exact",
+      "source": "9d04ec21d5fd8e901a727de814d38292dc36956e",
+      "report": "cycles/C12-local-revision/CYCLE-REPORT.md",
+      "raw": "cycles/C12-local-revision/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C13-A01",
+      "level": "E2",
+      "verdict": "actual-growth-ordinary-equivalent-weighted-policy-not-better",
+      "source": "e596678bc877c6d021bb0167f7644d87fd5799a6",
+      "report": "cycles/C13-use-directed-growth/CYCLE-REPORT.md",
+      "raw": "cycles/C13-use-directed-growth/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C14-A01",
+      "level": "E2",
+      "verdict": "retained-evidence-acquires-later-callable-use-ordinary-equivalent",
+      "source": "9c6c9cb460db2dd42a245ca030f30c57e2cb1cd8",
+      "report": "cycles/C14-latent-reactivation/CYCLE-REPORT.md",
+      "raw": "cycles/C14-latent-reactivation/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C15-A01",
+      "level": "E2",
+      "verdict": "scarce-archive-cue-conditional-ordinary-equal",
+      "source": "eba4bf55abc521711e9697d0b5c168c39a2a1a9b",
+      "report": "cycles/C15-capacity-admission/CYCLE-REPORT.md",
+      "raw": "cycles/C15-capacity-admission/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C16-A02",
+      "level": "E2",
+      "verdict": "nominated-unassigned-law-within-fixed-grammar-ordinary-equivalent",
+      "source": "a58ce9172a54b336b9b8ea077e4c8ba8367ed8bc",
+      "report": "cycles/C16-relation-nomination/CYCLE-REPORT.md",
+      "raw": "cycles/C16-relation-nomination/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C17-A01",
+      "level": "E2",
+      "verdict": "actual-prior-node-input-of-later-rule-ordinary-equivalent",
+      "source": "c16ff115f4ac8d6f74f6f8bcfff942b90ddff704",
+      "report": "cycles/C17-derived-interface/CYCLE-REPORT.md",
+      "raw": "cycles/C17-derived-interface/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C18-A01",
+      "level": "E2",
+      "verdict": "scoped-reactive-retention-and-repair-ordinary-equivalent",
+      "source": "71b26f5f8ef305327a9bdff79b025d479b95dc50",
+      "report": "cycles/C18-dependent-revision/CYCLE-REPORT.md",
+      "raw": "cycles/C18-dependent-revision/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C19-A01",
+      "level": "E2",
+      "verdict": "measured-credit-reinvestment-conditional-capability-growth",
+      "source": "51f59760f9f76007a67fc6e6e2d81dbac27f83c4",
+      "report": "cycles/C19-budget-growth/CYCLE-REPORT.md",
+      "raw": "cycles/C19-budget-growth/results/primary.json.gz.b64"
+    },
+    {
+      "id": "C20-A01",
+      "level": "E2",
+      "verdict": "scope-authenticity-insufficient-matched-counterexample",
+      "source": "851a17444d27f0f8b81e9a9e09828d9196f3bf5a",
+      "report": "cycles/C20-imperfect-scope/CYCLE-REPORT.md",
+      "notes": "No E3/E5. Ordinary full validation retains routine coverage under incomplete reports; clean/missed observational equivalence."
+    },
+    {
+      "id": "C21-A01",
+      "level": "E2",
+      "verdict": "two-distinct-typed-views-ordinary-equal",
+      "source": "486d5fe3fad3eb75d376e64e383c40186d247ef3",
+      "report": "cycles/C21-typed-relations/CYCLE-REPORT.md",
+      "notes": "64 correct/128 v2, 64 safe refusals, no wrong, including ambiguous and mixed positives excluded; unchanged ordinary joins, no formal confirmation."
+    },
+    {
+      "id": "C22-A01",
+      "level": "E2",
+      "verdict": "audited-fitted-view-composition-marginal-search-difference",
+      "source": "b1ecf7cdecc98df6e8c77895b93dccca11d99de4",
+      "report": "cycles/C22-recursive-typed-view/CYCLE-REPORT.md",
+      "notes": "Original audit-only exception archived; same two raw executions independently recomputed by corrected guard."
+    },
+    {
+      "id": "C23-A01",
+      "level": "E2",
+      "source": "692968ecdb8a8f64ed72cf35d9592ed620a55ddd",
+      "report": "cycles/C23-question-object/CYCLE-REPORT.md",
+      "verdict": "learned-disagreement-query-ordinary-equal-unknown-class-failure",
+      "notes": "Actual permitted request executed after restore; holdout remains sealed. No formal validation."
+    },
+    {
+      "id": "C24-A01",
+      "level": "E2",
+      "verdict": "real-catalog-contract-partial-transfer-with-alias",
+      "source": "5802a42d0d0f0e5028d0db961f0f31642c779cd4",
+      "report": "cycles/C24-catalog-transfer/CYCLE-REPORT.md",
+      "notes": "Two contracts on one real-derived data source. Replayed SQL masks match direct upstream SQL, not independent human review."
+    },
+    {
+      "id": "CL-DEV-001-P0-A01",
+      "level": "E2",
+      "verdict": "workflow-gate-positive-and-failure-controls",
+      "source": "975842bcd46903ae8abdde456c149a332154b13e",
+      "report": "cycles/CL-DEV-001-P0/CYCLE-REPORT.md",
+      "notes": "Qualified source/lineage, exact cross-stage debit, runtime isolation and independent SQL judge. No complete historical RA revalidation."
+    },
+    {
+      "id": "C25",
+      "level": "E2",
+      "source": "188cf7f00444eb89bc0c2e6d1ff7889b920f3e3b",
+      "report": "cycles/C25-chinook-questions/CYCLE-REPORT.md",
+      "verdict": "real-catalog-disambiguation-with-missed-positives",
+      "notes": "1000/1000 when representable, 5 wrong in class misspecification; SQL matches."
+    },
+    {
+      "id": "CL-DEV-001-CONTINUOUS-A01",
+      "level": "E2",
+      "source": "c6da84ea7c353f88b079f58befe9d8ec79afa16c",
+      "report": "cycles/CL-DEV-001-CONTINUOUS/CYCLE-REPORT.md",
+      "verdict": "paid-incremental-extra-operator-with-safety",
+      "notes": "Real dependent extra receipt-to-operator chain; incomplete/wide null; ordinary equivalent; no external confirmation."
+    },
+    {
+      "run": "CL-CERTIFICATE-ECONOMICS",
+      "status": "reviewed",
+      "judgment": "limited engineering E2",
+      "freeze": "09b548b0452bd67f7b125290541daaf65f69f471",
+      "report": "cycles/CL-CERTIFICATE-ECONOMICS/CYCLE-REPORT.md",
+      "scope": "cost and exact membership; no downstream new capability",
+      "ordinary": "transaction journal vs shared publisher snapshot"
+    },
+    {
+      "run": "CL-GIT-PROVENANCE",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "scope": "pinned real nested Git history only",
+      "freeze": "786bfdd463c7e0255d12e0d6fdd985d04ec64c65",
+      "report": "cycles/CL-GIT-PROVENANCE/CYCLE-REPORT.md",
+      "ordinary": "equal coverage and paid labels"
+    },
+    {
+      "run": "CL-CYCLIC-TRANSFER",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "f8d3f9b5c64b2fd43545dbb657b81cb438171dcf",
+      "report": "cycles/CL-CYCLIC-TRANSFER/CYCLE-REPORT.md",
+      "scope": "closed optional edges, static imports, three packages in one build",
+      "ordinary": "matched bitset closure exact and equal"
+    },
+    {
+      "run": "CL-DISCOVER-ACTION",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "c58473d943d3408875549da5c6a7b7d8f6c8195f",
+      "report": "cycles/CL-DISCOVER-ACTION/CYCLE-REPORT.md",
+      "scope": "safe graph action selection, no new persistent ability",
+      "ordinary": "same average, one less query on actual importlib"
+    },
+    {
+      "run": "CL-FLIGHT-SCHEMA",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "58d7df470a1d90a3250baa1e1d9219e9acae846d",
+      "report": "cycles/CL-FLIGHT-SCHEMA/CYCLE-REPORT.md",
+      "scope": "role discovery, real clock fold, generic fork, one source",
+      "ordinary": "equal correctness and information; more index rows in this reprofile implementation"
+    },
+    {
+      "run": "CL-IDENTITY-BOUNDARY",
+      "status": "reviewed",
+      "judgment": "limited-E2",
+      "freeze": "e2aed53736ed62f9157e3a445a7771d69e7786af",
+      "report": "cycles/CL-IDENTITY-BOUNDARY/CYCLE-REPORT.md",
+      "scope": "simulated declared identity contracts on actual source; positive only with legal witnesses",
+      "ordinary": "partitions match"
+    },
+    {
+      "run": "CL-SHARED-OBSERVATION-M01",
+      "status": "reviewed",
+      "judgment": "E1 finite gate control only",
+      "freeze": "fff20995595d6e8b8fb292ca658315c73e57d3f1",
+      "report": "cycles/CL-SHARED-OBSERVATION/METER-REPORT.md",
+      "scope": "authored source, no new ability"
+    },
+    {
+      "run": "CL-SHARED-OBSERVATION-M02",
+      "status": "reviewed",
+      "judgment": "limited-E2 finite policy intervention",
+      "freeze": "bc2ca49ec1191c54a80546de51b507bd641a4eb6",
+      "report": "cycles/CL-SHARED-OBSERVATION/CYCLE-REPORT.md",
+      "scope": "real Gapminder panel and authored publisher/semantics; old 216/216 per arm; 6 vs 4 vs 0 fully callable profiles, ordinary ties",
+      "raw": {
+        "primary.json": "cc426e4fdd6b49709e1728e6f750720e67916a8683ab8fbdd8eb7db1e9ac12d7",
+        "replay.json": "b80802b6be6238c3cbd4a7d28e54f03dcf74ae8f3b1f6b48cfd76cef885f6651",
+        "audit.json": "d5085bcb98c5e484769e41702ca1acbebfecd8b4bf6a929068c2f923b0eafd7f"
+      }
+    },
+    {
+      "run": "CL-DELAYED-EVIDENCE-PRECHECK",
+      "status": "reviewed",
+      "judgment": "E1 falsification preflight only",
+      "freeze": "3b23d09f99eb17597217ef85bc167bef69664961",
+      "report": "cycles/CL-DELAYED-EVIDENCE/PRECHECK-REPORT.md",
+      "raw": {
+        "audit.json": "ada5524a291b59dadca4b609b54c42d70893b2fc3c111bf4f4d47a5243dd85b0",
+        "primary.json": "93d1978bf68c0588f8a8f56f01984c3bc63734491c3e787aff651bacb2edc391",
+        "replay.json": "9143eb6e3bd45120ebacd5ab981abfa6d738ad97db03de7be9659262a883294a"
+      }
+    },
+    {
+      "run": "CL-DELAYED-EVIDENCE-D1-original",
+      "status": "reviewed",
+      "judgment": "primary quarantined: candidate minimal-combination defect",
+      "freeze": "a4330470402e3ea9293c5dc17a06a937df90149b",
+      "report": "cycles/CL-DELAYED-EVIDENCE/D1-DEFECT-REPORT.md"
+    },
+    {
+      "run": "CL-DELAYED-EVIDENCE-D1-R1",
+      "status": "reviewed",
+      "judgment": "limited E2; ordinary leads by one in designed worlds",
+      "freeze": "dab873dcd043d548d1a782a08f6fd728379a4cd6",
+      "report": "cycles/CL-DELAYED-EVIDENCE/CYCLE-REPORT.md",
+      "raw": {
+        "primary.json": "001d18407e95b93f61750a3380b96a87167a7967b3cc4685cc99ba9f2d567057",
+        "replay.json": "6f95551e0d3ed9d57a14b7d05c1c70f8b3ec4447dfd8f2ebde7738edb26857f1",
+        "audit.json": "6951543c31531dc24b800f854807db1e6543f38ccca7f7d2f27e9cf84d950316",
+        "regression.json": "58ec21bc8095e007149488424e1bfadf66ba81e4ddef0dba75b57762669ca8a7"
+      }
+    },
+    {
+      "run": "CL-DELAYED-EVIDENCE-D2",
+      "status": "reviewed",
+      "judgment": "held-out semantic replication; matched authored arrival tapes; no advantage",
+      "freeze": "b22f8ff2f38f811c15e0abfb41c0d04bf1081cfb",
+      "report": "cycles/CL-DELAYED-EVIDENCE/D2-REPORT.md",
+      "raw": {
+        "primary.json": "20f70cad080c2bb0d283eef1f02d85b2b39bd4bded192cefdeb59863a317345a",
+        "replay.json": "46753bef28e4b929505da36408b03308e677780ec03283b49c08b9aa418866d1",
+        "audit.json": "73af8780c2750c038c6a1228608427cc172b132534a3a282b1396932e851b0d7"
+      }
+    },
+    {
+      "run": "LAU-WAKE-L01",
+      "status": "reviewed",
+      "judgment": "E1 gate only: persistent record actually used, ordinary equivalent",
+      "freeze": "e26d30e6961f2c3b6b75a6ec5b524e6344a3acff",
+      "report": "cycles/CL-LAU-WAKE/GATE-REPORT.md",
+      "raw": {
+        "audit.json": "0a1850634a250063841ca9b53dd6a7af7296617a3b5cc99ee20a6c6d9d33a89a",
+        "primary.json": "b02aa6a09a60124f6c06113423d42c55def702d373e90e81118e71d1a8217610",
+        "replay.json": "e068fdad72c1eced4781e57a2544d1a2204b77617706c7ee530b264985562b2a"
+      }
+    },
+    {
+      "run": "LAU-WAKE-L02",
+      "status": "reviewed",
+      "judgment": "limited E2, actual stored gap use, equivalent ordinary",
+      "freeze": "c607f57391daf391c1b3f4353315c95034127a83",
+      "report": "cycles/CL-LAU-WAKE/CYCLE-REPORT.md",
+      "raw": {
+        "primary.json": "ee8c97afc9e4eedfc3cfeff7a84aa0661eba4b012c632117e415a159d10cd6fc",
+        "replay.json": "d2fffbe1e96b7e6f603ceb1565bb620e63bb7e533496b4cad6a4b040c997c210",
+        "audit.json": "6f1a875083bb188166cd25fa4caf723133fa6cf17d8f4a9ba02e5105f24ec86d"
+      }
+    },
+    {
+      "run": "SRG01",
+      "status": "reviewed",
+      "judgment": "limited E2; same two abilities after one actual role receipt; exact baseline tied",
+      "freeze": "e7b19f5114f8ad62e4d1aa5f95241b8cf8584457",
+      "report": "cycles/SEMANTIC-ROLE-GIT/CYCLE-REPORT.md",
+      "raw_sha256": "cc69437ff806989a5fb9dda535cd2a36393a18d8e3c749a834490e7dcb7e3271"
+    },
+    {
+      "run": "SRG02",
+      "status": "reviewed",
+      "judgment": "limited E2, actual archived lower callable reused and causally cut; version-aware ordinary tied",
+      "freeze": "dfee3d8c04a1c4832a4fc6d6c95ef8d24387fd00",
+      "report": "cycles/SEMANTIC-ROLE-GIT/SRG02-REPORT.md",
+      "raw_sha256": "b80bebf5ad484f0bd3b99f2ed68316305ae0b22a1a0fff817949436ae687873b"
+    },
+    {
+      "run": "CSB1",
+      "status": "reviewed",
+      "judgment": "limited E2; real arithmetic fit and compound queries, exact 2 vs myopic 1 if available; tie if withheld",
+      "freeze": "02d5049f9dc321d3fe7e8c6aa1387aebfd2cb039",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB1-REPORT.md",
+      "raw_sha256": "36cd6a0714045c0b28e0260410c83a96871ee8181d78d632a06dd9b3f093a199"
+    },
+    {
+      "run": "CSB2",
+      "status": "reviewed",
+      "judgment": "limited E2; actual restart, both full arms 2/0/1/0, ordinary lower VM/bytes; cold duplicate evidence",
+      "freeze": "ac02dc7afb841b1b39f8f45659daabcd8f291573",
+      "report": "cycles/COMPOUND-SEMANTIC-BIKE/CSB2-REPORT.md",
+      "raw_sha256": "727d1f12d252d2d21ca6286f71a613608eaebcc69f9ea55916f43dd67ea4409c"
+    },
+    {
+      "run": "ARC-P01",
+      "status": "reviewed",
+      "judgment": "E1 low grammar coverage; 1/24 exact in each cohort, support gate failed, no representation transfer",
+      "freeze": "e9c26c495ccaf9c9dd6c45ca721930b5e1f47ea2",
+      "report": "cycles/ARC-REPRESENTATION/PILOT-REPORT.md",
+      "raw_sha256": "059c3152020d59d52fe45be129a198727e1e02d96ad2d4d4d49f6ba294f25291"
+    },
+    {
+      "run": "ARC-P02",
+      "status": "reviewed",
+      "judgment": "E1 36 no-fit refusals in all; no comparative transfer or capability",
+      "freeze": "2f5727abdc565ae96a2547e497a58cfbfe2b697c",
+      "report": "cycles/ARC-REPRESENTATION/P02-REPORT.md",
+      "raw_sha256": "8e79071f7cf6ea1fc7063631132169d04c76886cba9df00582e269bd445d1cde"
+    },
+    {
+      "run": "ARC-P03",
+      "status": "reviewed",
+      "judgment": "E1 constructive controls pass, 0/30 real; two executable but ambiguous rule sets",
+      "freeze": "6c9fb9c966e69133f5f556b9effb440e3b18c744",
+      "report": "cycles/ARC-REPRESENTATION/P03-REPORT.md",
+      "raw_sha256": "cd305d550f7be9296e1b76ebd6367335ee30c2cb500fad939126ad25898dd76a"
+    },
+    {
+      "run": "ARC-P04",
+      "status": "reviewed",
+      "judgment": "E1 active controls pass; no real task gain, two ambiguous cases have zero-value query menu",
+      "freeze": "30fdc72fc61a9b42bbcb5e50fdbf8df5c082065d",
+      "report": "cycles/ARC-REPRESENTATION/P04-REPORT.md",
+      "raw_sha256": "6bfb2445a94340917b6550581d04f9c4c71d52d07f5b6d64a2bc122ac43e1492"
+    },
+    {
+      "run": "GQCA-01",
+      "status": "reviewed",
+      "judgment": "E2 in scoped mathematical simulator: generated probe causal vs fixed access; ordinary exact ties; strong cap and misspecification negative controls",
+      "freeze": "fc8fa592f9cf70cd2d469fb321fef3447c94669f",
+      "report": "cycles/GENERATED-QUERY-CA/REPORT.md",
+      "raw_sha256": "5efc6c4036ea206e37f45c2fdf2ddda772200fd8de35fcadf4e1a2c2afd714a2"
+    },
+    {
+      "run": "GQCA-02",
+      "status": "reviewed-no-promotion",
+      "judgment": "Actual old-callable retention plus fitted spatial relation gives generalization within assumed model but negative control is observationally aliased; 2 wrong new masks and 13 wrong cell-steps, exact ordinary ties",
+      "freeze": "c4a418003ffb20fc61236277a2d1ce667032e508",
+      "report": "cycles/GENERATED-QUERY-CA/P02-REPORT.md",
+      "raw_sha256": "f3a78c9d6654d5c7bd8642663a3e33288307ad99d64f3e0dbdaa64e8a557adb3"
+    },
+    {
+      "run": "GQCA-03",
+      "status": "reviewed-synthetic-line-closed",
+      "judgment": "E2 controlled transfer; 3 changed contracts and one stable, old retained, correct scope refusal and ordinary exact tie",
+      "freeze": "c4cd8622d5ffa92aa322e0f3a04132aff37354c5",
+      "report": "cycles/GENERATED-QUERY-CA/P03-REPORT.md",
+      "raw_sha256": "90fe16ecd02d62246892091551e8a169810c8b43ade9b23775e7102189c881c0"
+    },
+    {
+      "run": "TZ-P00",
+      "status": "reviewed-engineering-source-gate",
+      "judgment": "IANA pinned source cross-check 352 UTC and 20 local inverse agreements; genuine changes and controls. No learning yet.",
+      "freeze": "1eb39224b52b5d5fa0d4dea4a99960aa02567d04",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P00-REPORT.md",
+      "raw_sha256": "e8899a942a2dda479c02c6e109e7df1c01eb6f18f4e586d46404da1f35dfd834"
+    },
+    {
+      "run": "TZ-P01",
+      "status": "reviewed-development",
+      "judgment": "2 true changed IANA schedules and 2 unchanged exact, retained old, same ordinary paired exact, broader unidentifiable model abstains",
+      "freeze": "e35041a266ebae12b82d809a8517cd440b4f0b07",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P01-REPORT.md",
+      "raw_sha256": "b6de6475039c074eeeb8e825eb08445651553642b532ecb9a3497ff968248ffc"
+    },
+    {
+      "run": "TZ-P02",
+      "status": "reviewed-line-closed",
+      "judgment": "One asymmetrically changed and one stable real contract passed; missed/stale/scope refused; ordinary incremental exactly ties; blind wrong four",
+      "freeze": "8d60c348b564158cc1fe08abb92b29918df86a30",
+      "report": "cycles/REAL-VERSION-OBSERVABILITY/P02-REPORT.md",
+      "raw_sha256": "48a2fe40ddee525b4f1ef88c64eb4b82fb4c150ae1ab65009f369ebe480d9bf8"
+    },
+    {
+      "run": "GT-P00",
+      "status": "reviewed-source-gate",
+      "judgment": "60 official timetable join contracts agree across Python and SQL; dropping exceptions changes 22, modulo-day changes 56; no learning yet",
+      "freeze": "2a3070299f99957cd029ea65f94fe3c802bc64d4",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P00-REPORT.md",
+      "raw_sha256": "6ee89cacd06c0da953a37a3fbf02d747c80ece90c2986a7f2730bcbde93517de"
+    },
+    {
+      "run": "GT-P01",
+      "status": "reviewed-transfer-risk-gate-failed",
+      "judgment": "Real fitted and reloaded day node correct on 4, wrong on 3 unflagged date signatures; zero wrong gate failed. Ordinary tie; exact-date safety vs no generalization.",
+      "freeze": "b1ceddc31e2a65a3b50a0bfc59d419aac2ec3e54",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P01-REPORT.md",
+      "raw_sha256": "47054f77f5dda89b58d86379570da77432063349662a44f37288dabe9cdf232e"
+    },
+    {
+      "run": "GT-P02",
+      "status": "reviewed-scoped-correction-closed",
+      "judgment": "6/6 new dates, 36 connection cells exact; 2 refused correctly; actual P01 profile reused 4; full ordinary ties",
+      "freeze": "dab9288fa118c6a9f17a0a59246623d2b3bae6b1",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P02-REPORT.md",
+      "raw_sha256": "c0ba6e2db2d712c63b12b2b78d4315bc76f3eef6fb4b4d623fdcfd83791a005d"
+    },
+    {
+      "run": "GT-P03",
+      "status": "reviewed-series-closed",
+      "judgment": "Actual recheck credit spent on new topology; 32 new and 32 old exact; both correct safe methods tie, ordinary work proxy smaller; no byte savings.",
+      "freeze": "82c645e30460b294f88fdeef6963b774aefb7863",
+      "report": "cycles/REAL-COMPOSITION-CONNECTION/P03-REPORT.md",
+      "raw_sha256": "1829b92a7d5b93c6e3967165b97df622708b58501d40214ebfa619dfe7ff9331"
+    },
+    {
+      "run": "SCAN-P01",
+      "status": "reviewed-development",
+      "judgment": "26 actual observations, 7706 official new and 128 withheld old exact, no-jump/no-compose controls refuse; ordinary exact ties",
+      "freeze": "17eabdef6436fbcdd3f0f41066cde7ad173ada35",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P01-REPORT.md",
+      "raw_sha256": "ab2d9cc32c433f2f622a14a7328c130a8e827b0fe36fa671e6c4fba077e35789"
+    },
+    {
+      "run": "SCAN-P02",
+      "status": "reviewed-series-closed",
+      "judgment": "4476 complete official directional holdouts exact, original artifacts preserved after isolated provenance counter labeling defect, exact ordinary ties",
+      "freeze": "fcd3016a6bb83e474c986f834d7ccdb31c2f4247",
+      "report": "cycles/EXTERNAL-TYPED-DISCOVERY/P02-REPORT.md",
+      "raw_sha256": "28151ce2c320e6810d33b25b57758df4705a2a15bc3808fbf3c5af901538d782"
+    },
+    {
+      "run": "ID-P01",
+      "status": "reviewed-conditional-pass-model-miss-negative",
+      "judgment": "Ordinary exact ties all outputs; both 128 wrong if behavior violates model on terminal cases despite same receipts; first bank gate failed before any scoring",
+      "freeze": "c064fbfee1991d23e44e8c2e7355284aabb780e9",
+      "report": "cycles/SAFE-ABSTRACTION-IDENTIFIABILITY/P01-REPORT.md",
+      "raw_sha256": "06a2027403abb3dfc687b11e1f63d6bba9854b40d048d882a4bbae70ad07f412"
+    },
+    {
+      "run": "FMA-P01",
+      "status": "reviewed-active-v-fixed-positive-ordinary-tie",
+      "judgment": "Two actual signed cancellation probes, 22/22 disputed cases per deployment with active and matched ordinary, fixed/stale refuse all; unsafe single-scope pooling wrong on ten.",
+      "freeze": "cf6fdb4295502f05a3309472b1a6381cfccd2c84",
+      "report": "cycles/ACTIVE-MODEL-FALSIFICATION/P01-REPORT.md",
+      "raw_sha256": "6b321fd634fabbf8952296fe6eae55d6ed8aa2794887ce5c10ca1e5ec0f912b9"
+    },
+    {
+      "run": "CLDR-P01",
+      "status": "reviewed-source-ineligible",
+      "judgment": "Zero raw atom and resolved result changes in 5544 fixed cells; adaptation deliberately not run, no zero effect claim",
+      "report": "cycles/PARTIAL-PROOF-BOUNDARY-DRIFT/P01-REPORT.md",
+      "freeze": "6f45bf02281cc79fd88c3c4dc3d5e1d64f95750c",
+      "raw_sha256": "9d736975f7e185b4a485cdb3c493b0a80bfcea76bdf8c750550dba90ef2b4e67"
+    },
+    {
+      "run": "XA-P01",
+      "status": "reviewed-retrospective-audit",
+      "judgment": "All selected matched ordinary ties/negative retained; D1/D2 same 28 / 28 complete decision/contract trajectories, semantic transfer not independent economic replication; GT-P03 actual paid topology far larger than skipped receipt",
+      "freeze": "6f0787ae97edad05f7ae09eeb6a1947689b22e93",
+      "report": "cycles/CROSS-CYCLE-CAUSAL-EVIDENCE-AUDIT/REPORT.md",
+      "raw_sha256": "a1a2b3d427f735294a91c374997523c390013b62ffba94c97e0e9180b7c42d3d"
+    },
+    {
+      "run": "BYTE-P01",
+      "status": "reviewed-new-economic-test-ordinary-ahead",
+      "judgment": "40 real isolated protocol trajectories, reserve vs no reserve same contract sets, strong ordinary 12 vs candidate 10 at 540B, tie 14 at 650B. Stale c never bought; control not exposed.",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/REPORT.md",
+      "freeze": "e4f7c1eecbe062ceaf1e86d6455f5b38a2098cbf",
+      "raw_sha256": "1df1914e0daa4e6d1fe69c22bf37038b04d6a525252f63b15fe42d1b4a822ef7"
+    },
+    {
+      "run": "BYTE-P02",
+      "status": "reviewed-reserve-contrast-active-stale-exposed",
+      "judgment": "48 actual trajectories, first-slot contrast; threshold 2+2p vs 3; ordinary Bayes weakly dominates fixed reserve; verified R reuse and five real stale rejections.",
+      "freeze": "d49a4ffab0b1ac6bc2d14fa1c1ecf0143c6ddb70",
+      "report": "cycles/NOVEL-EVIDENCE-ECONOMICS/P02-REPORT.md",
+      "raw_sha256": "418ecc59c2f238ba9e07075db369740d0642a0a08870f8240501eaf54ed06b6d"
+    },
+    {
+      "run": "NHC-P00",
+      "status": "reviewed-source-qualification-only",
+      "judgment": "11 real NOAA nominal cycles, 32550 scoped original bytes, 87 exact end-source joins and 50 real revisions (17 improve/16 equal/17 worse). No verified issuance access and no learner ran.",
+      "freeze": "a32655c0f9dc63ac590588c27cdee5b5e20ac00c",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P00-REPORT.md",
+      "raw_sha256": "eabf2e0d99bf3c124824b7e1327add4e5a517817d19250caec34da0d1d993b07"
+    },
+    {
+      "run": "NHC-P01",
+      "status": "reviewed-external-derived-contract-ordinary-tie",
+      "judgment": "2 actual NOAA evidentiary locations support 8 disputed comparisons at 1582 B, matches exact ordinary upper; fixed 3; stale 4; unsafe 17 errors. Correct audit separates lucky guesses.",
+      "freeze": "b128f32fdac8224667bf7014427a2345d370c3b8",
+      "report": "cycles/EXTERNALLY-ANCHORED-ARRIVAL-BYTES/P01-REPORT.md",
+      "raw_sha256": "17188e3c913726dda0ba058e1b3b6a342206213c657e0771b9c12a9f85e01c16"
+    },
+    {
+      "run": "CART-P01",
+      "status": "reviewed-controlled-deprivation-and-regeneration",
+      "judgment": "No old A/R source mounted in recovery; 101 prior candidates; verified relation+one new receipt uniquely rebuilds; ordinary identical, cold needs two; repeats/stale refuse.",
+      "freeze": "2b89d2201b894d342850d399369e4be903e1bb3a",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P01-REPORT.md",
+      "raw_sha256": "2d0137fcce4ed681b65433817fe88c5f51ed3496b2a4e076b5de05953b486e8f"
+    },
+    {
+      "run": "CART-P02",
+      "status": "reviewed-external-deprivation-and-partial-recovery",
+      "judgment": "3753 exact/4473, 720 refuse, zero wrong, 7 old retained; receipt bytes 38 vs calibrated cold 68, matched ordinary ties.",
+      "freeze": "9d40bef292f0a4f1b3bb0a3e048953f3e5c2e534",
+      "report": "cycles/CLEARED-CALLABLE-RECONSTRUCTION/P02-REPORT.md",
+      "raw_sha256": "aa1a68895a79b0e1949a1b70bba797e29c1f8da851548da9e204aa30d3e02597"
+    },
+    {
+      "run": "W10-FORK-P01",
+      "status": "reviewed-finite-local-fusion-with-revocation",
+      "judgment": "20/20 current fusion; 10/20 stale unchecked wrong; safe replay after revoke denied, NY 140/140 per arm; same central safety, extra scoped envelopes.",
+      "freeze": "d98b912650055b576acb231206662c4335417aca",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P01-REPORT.md",
+      "raw_sha256": "bd8bee3d9e02f4e85acb7bb96680e8a141e1687cde091a3892af753869cd2cd5"
+    },
+    {
+      "run": "W10-FORK-P02",
+      "status": "reviewed-derived-safe-call-after-common-input-revoke",
+      "judgment": "20/20 same-origin difference after revoke with X physically unmounted; 20/20 refusal on genuine dep and mixed scopes; name-only gives 10 wrong; exact ordinary tied.",
+      "freeze": "8252936ebe305b9dc420e49ada1d12244c9dfb08",
+      "report": "cycles/COMPLEMENTARY-FORK-EVIDENCE/P02-REPORT.md",
+      "raw_sha256": "22a2ca7aac16796886cbd95b6ec943da53e3617f7bc00ae0fd006beb9a2943a1"
+    },
+    {
+      "run": "REL-P01",
+      "status": "reviewed-scoped-operator-identification-and-model-counterexample",
+      "judgment": "SUM 48 exact; DISTINCT 24 exact and 24 denied, hybrid 16 wrong; ordinary exact same outcomes at 72 vs 74 B.",
+      "freeze": "f6ea6d5a704c4f3599ab38c843452effb31ec446",
+      "report": "cycles/LEARNED-RELATION-ROBUST-SUPPORT/P01-REPORT.md",
+      "raw_sha256": "429f4697a296d3851394b6d7c3c34f155dd7c36b2f1d5aca28dd535977415167"
+    },
+    {
+      "run": "SCHEMA-P01",
+      "status": "reviewed-normative-and-masked-dialect-gate",
+      "judgment": "6/6 exact official across two scoped endpoints; equal ordinary; declaration-aware uses zero extra observations; unsafe 1 wrong.",
+      "freeze": "8a2ce230364a0752147ce76fa1ee1959164d5a92",
+      "report": "cycles/EXTERNAL-ADAPTIVE-CONTRACT-EXTENSION/P01-REPORT.md",
+      "raw_sha256": "0d78ea90c7b2f7275695b11b482fb31a9f6201292cce7e91f3f21985ebd476c0"
+    },
+    {
+      "run": "ZIP-P01",
+      "status": "reviewed-two-new-real-payloads-and-equal-index-control",
+      "judgment": "2 exact retrieved members at 23,999 cumulative raw B, 2,413 fresh B after old stage. Cold directory read denied, exact ordinary ties. Not two independently acquired abilities.",
+      "freeze": "2589236170bf81340dd42e72493c5ff385e1fe85",
+      "report": "cycles/ABILITY-CONDITIONED-LEGAL-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "2e42bc6abdc52b516ccc50099ca35e50e58d9e63baf068d1b524f6ce936fd3b7"
+    },
+    {
+      "run": "VOCAB-P01",
+      "status": "reviewed-real-reused-source-and-scoped-representation",
+      "judgment": "Official 10/10 and 6 old; ordinary ties; 2 wrong in installed default diagnostic and blanket, 2 controls refuse. Exact reused 889 raw bytes.",
+      "freeze": "8052e22f44735f5043f845a9beb529a3283d1b59",
+      "report": "cycles/REINVESTED-OBSERVATION-CHANGES-REPRESENTATION/P01-REPORT.md",
+      "raw_sha256": "9793c3c7c7841a3b0cc35c6bb42328e1b038972b48b13dc764285d8fdbddd88e"
+    },
+    {
+      "run": "PATH-P01",
+      "status": "reviewed-external-path-construction-under-scope",
+      "judgment": "Qualified old 18/18 before extension, new 18/18 incl 14 nonempty, ordinary matches, no reinvest/stale all new refusal.",
+      "freeze": "7c171821a9a70d1baba3bc4672a46231cb9cd0f5",
+      "report": "cycles/CONSTRUCTED-RELATION-OVER-EXTERNAL-TRACES/P01-REPORT.md",
+      "raw_sha256": "704e478174b0ec0562f4a5727ef2f30aac4bd8166d521d09067d26360b220c93"
+    },
+    {
+      "run": "MAVEN-P01",
+      "status": "held-frozen-assumption-counterexample-not-promoted",
+      "judgment": "12 native offline dependency collections; registered terminal fails; active and ordinary 7/8, distinct error in global veto, saved every raw tree.",
+      "freeze": "ceac4172157634226f50a39270a3e9cfb7ab70fb",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P01-REPORT.md",
+      "raw_sha256": "0f82199c10c0507bdf5b1d9c1d677abfce35a7ecfa58f509c67a06935abb3cca"
+    },
+    {
+      "run": "MAVEN-P02",
+      "status": "reviewed-order-only-causal-embedded",
+      "judgment": "Two predicted joint flips, six invariant paired controls, identical full native replay; no learner advantage measured.",
+      "freeze": "735210a1f51219ccb13682388663dd3c135b3f4d",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P02-REPORT.md",
+      "raw_sha256": "77cdf585df65fb672a768bd10674aea10755d791c3cc07f6ff3fad74a586f87f"
+    },
+    {
+      "run": "MAVEN-P03",
+      "status": "reviewed-stock-cli-compile-artifacts-12-parity-cases",
+      "judgment": "12/12 contexts match native collect on actual checksum-pinned artifacts; full detached CLI replay; no ability promotion.",
+      "freeze": "60a0ef50ec13752170e4aef9c47e6ee958d875a0",
+      "report": "cycles/TYPED-PATH-SEMANTIC-DISAMBIGUATION/P03-REPORT.md",
+      "raw_sha256": "83579d490f756c65bd011629ba45a86e1811dec82fc184c2446eb8784d94f455"
+    },
+    {
+      "run": "TXN-P01",
+      "status": "reviewed-real-native-context-and-plan-execution",
+      "judgment": "3 vs 1 fresh contexts, nine against three correct in native execution; ordinary ties; blind predictions fail but valid early commits; two SQLite versions agree.",
+      "freeze": "9e060d3df5787e92937a561de44de4bc159f3677",
+      "report": "cycles/CONTEXT-INDEXED-PROOF-REINVESTMENT/P01-REPORT.md",
+      "raw_sha256": "8b90ca95227034fab7d44563595c06e3beeceb51a3cbdce21dab53c3c7667790"
+    },
+    {
+      "run": "RETURN-P01",
+      "status": "reviewed-real-two-connection-late-bind",
+      "judgment": "71/72 on equal early prefix, one fixed integrity rollback; typed and ordinary match; SQL guard has no split-worker IPC; no-op/stale preserved.",
+      "freeze": "68b66c2655db1a35939836aea8a35628db88809a",
+      "report": "cycles/ORDER-FEASIBILITY-AND-CONTEXT-PROOF/P01-REPORT.md",
+      "raw_sha256": "56dd1da56325c1cb3644e354b31fa3341ccec75ef6f6050ad2a60c81d218201e"
+    },
+    {
+      "run": "SCC-P01",
+      "status": "reviewed-native-schedules-dual-sqlite-comparison",
+      "judgment": "4 feasible/5 worlds, 8 committed and 2 safe refusals; exhaustive 144 schedules per engine; ordinary ties and flat commits one world.",
+      "freeze": "8a38660e6012fbce014ecf95ca23c8fa78241c04",
+      "report": "cycles/NATIVE-DEPENDENCY-CYCLE-EXECUTABLE-ABSTRACTION/P01-REPORT.md",
+      "raw_sha256": "093b09e124d8d5e056c5ee1a7d2958285f37d72d74c74e8f4fc4f1b2deabfc0a"
+    },
+    {
+      "run": "MAKE-P01",
+      "status": "reviewed-native-five-phase-rebuild-and-content",
+      "judgment": "13 derived across 5 phases, 26 exact recipes, flat adds 29, blind misses two at edit, ordinary delta ties, fresh native audit same.",
+      "freeze": "9da2ae68bc1b6189dcb98ff9e6c5a71d0afc8158",
+      "report": "cycles/PROOF-CARRYING-ADAPTIVE-REPAIR-TRANSFER/P01-REPORT.md",
+      "raw_sha256": "ab4695dcc7ddb052aec8a5d28478e6ee3e65a18eec4273c96b7fdd3d8984ceba"
+    },
+    {
+      "run": "COY-P01",
+      "status": "reviewed-real-timezone-new-namespace-activation",
+      "judgment": "72/72 after 2,126 true raw new rule B, all old, matched ordinary ties; blind 30 wrong; real archives and native scoring.",
+      "freeze": "03cc81005f531f7161294e1562ef8d05401ba923",
+      "report": "cycles/PARTIAL-CHANGE-LOG-DORMANT-RELATION/P01-REPORT.md",
+      "raw_sha256": "95c7eb504c8a83aec27a9eac1a0134b9629ddf1c04292cbbc527f5f46c94a664"
+    },
+    {
+      "run": "USGS-P01",
+      "status": "reviewed-real-archive-cost-authored-declared-reveal",
+      "judgment": "2 and 3.25 mean across paired regimes; exact ordinary same, cheap density stuck at 2, expired proof leaves zero, independent parsing.",
+      "freeze": "e638e7af1ecc0d5cb9c26553fef78e4d541d9827",
+      "report": "cycles/UNEQUAL-VALUE-DELAYED-EXTERNAL-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "99246000f82dfc78785c8fdae8b33ebac6cfac6f2493151bfc4e4ee4bb134311"
+    },
+    {
+      "run": "USGS-P02",
+      "status": "reviewed-real-combinatorial-receipts-and-conditioned-call",
+      "judgment": "50 trajectories, adaptive 20 vs masked17 high, low21 tie, ordinary exact ties both; scope-failed paid M only E remains.",
+      "freeze": "34a1ae092c77387e61868e72d636529d1e9d128e",
+      "report": "cycles/POST-SIGNAL-COMBINATORIAL-EVIDENCE-CHOICE/P01-REPORT.md",
+      "raw_sha256": "09039872b8e5c59702cce42c5941e862bbe2a89405c4d88d93fdc60150d31420"
+    },
+    {
+      "run": "XN-P01",
+      "status": "reviewed-fixed-nine-input-retrospective",
+      "judgment": "Native scoped executable gains and distinct ablation effects preserved. No incremental superiority to strong exact baselines in these inputs; no pooled denominators or promotion.",
+      "freeze": "8d659691351d57fe24e28c70b58cf0ff562ce940",
+      "report": "cycles/CROSS-NATIVE-CLAIM-BOUNDARIES/P01-REPORT.md",
+      "raw_sha256": "db103f0b1fbc1167a2d884ce7b7f3bb9291764ef9e721d0bbbe8ae5af98157b7"
+    },
+    {
+      "run": "ATTR-P01",
+      "status": "reviewed-native-scoped-legal-evidence-development",
+      "judgment": "12/12 indexed and exact ordinary, 6/12 fixed, 0/12 without old map or with obsolete receipt. Actual one-group drift, conservative refusal, no new grammar claim.",
+      "freeze": "a30f1ce2ea01b47bf2a00ae587b5859d4d5b1dde",
+      "report": "cycles/ADMITTED-PROJECTION-SELECTS-LEGAL-WITNESS/P01-REPORT.md",
+      "raw_sha256": "9a9292b85deb909614870166736a9cccfb8cf98c13180effdf4e18c66793ab96"
+    },
+    {
+      "run": "XSL-P01",
+      "status": "reviewed-native-selective-scope-renewal",
+      "judgment": "Both mature matched policies safely preserve 4 unaffected then renew 4 affected with one real reply; root-only wrong 3; all-scope invalidation loses unaffected despite one renewal.",
+      "freeze": "d5d068397951bbf38eeba2168c653d7353d5c2c9",
+      "report": "cycles/TRANSITIVE-WITNESS-SELECTIVE-RENEWAL/P01-REPORT.md",
+      "raw_sha256": "0ac2c96f46c20ed96bc14a8e137b72653aa51e301881fb54802076f7c639900f"
+    },
+    {
+      "run": "UNI-P01",
+      "status": "reviewed-native-finite-generated-question-and-unsafe-output-control",
+      "judgment": "Three scoped questions discovered from opaque acquired primitives; exact ordinary equal. Guarded 22/22, raw safe refused 4, raw unsafe wrong outputs 3 (not wrong inequality flags). ICU independent check.",
+      "freeze": "858571573477dc8796d756cf9e0103014b7659b5",
+      "report": "cycles/COMPOSED-QUESTIONS-UNICODE-ORDER/P01-REPORT.md",
+      "raw_sha256": "5c11d29195c0bc11cb9a700bf8e3e95f7a242b74ec59ec7c26a59448d8d28ce3"
+    },
+    {
+      "run": "CHUNK-P01",
+      "status": "reviewed-paid-native-chunk-rewrite-both-order-outputs",
+      "judgment": "Two scoped chunk nodes via generated questions, 6/6 new, 22/22 old retained, ordinary exact ties. Blind inversion permits invalid excluded composition; wrong-epoch receipt loses one scope only.",
+      "freeze": "01cb7c088e9c9571f9f4ca6eed2ed640fbf0c3a3",
+      "report": "cycles/INDUCED-CONTEXT-CHUNK-BOUNDARY/P01-REPORT.md",
+      "raw_sha256": "aeaad6141476a475953f5e1de5b58ee96110b374eac9820522279a7094e40a18"
+    },
+    {
+      "run": "BLOCK-P01",
+      "status": "reviewed-native-conditional-bridge-over-prior-chunks",
+      "judgment": "Two low/equal pilot contexts identify relative blocking; second chunk transferred 8/8; exact ordinary ties, always/never wrong, stale or no pilot refuse; old six exact",
+      "freeze": "782c1e7f9b071ca6614a41b7057140a330a3779b",
+      "report": "cycles/REABSTRACT-RELATIVE-ORDER-AND-BLOCKING/P01-REPORT.md",
+      "raw_sha256": "797e9d96f36f97136960ad048eff58b4b546ab0b84c625826559d7e164222b23"
+    },
+    {
+      "run": "MRO-P01",
+      "status": "reviewed-native-independent-family-with-authoritative-reference",
+      "judgment": "Active 11/11 new plus correct construction denial, fixed refuses, BFS and local super wrong. Exact ordinary ties; public C3 no joint acquisition needed.",
+      "freeze": "db28f6b74ecc1f0b8a8bfae8e9c07e738246f866",
+      "report": "cycles/INDEPENDENT-CONDITIONAL-QUESTION-AND-OBSERVATION/P01-REPORT.md",
+      "raw_sha256": "e8d3cc6680ec3ead82629443ac045c692bc3202b5e9e3b57e790f12878cdb540"
+    },
+    {
+      "run": "CSV-P01",
+      "status": "reviewed-native-contrast-driven-edit-assay",
+      "judgment": "Stateless old representation fails 14/16. Local and exact ordinary learn 4 edits in two scoped dialects, exact 16/16, including 3 native errors. Stale branch selectively denied.",
+      "freeze": "f121adaec1513c88c7e59df591a8986784f38510",
+      "report": "cycles/CONTRAST-DRIVEN-REPRESENTATION-REPAIR/P01-REPORT.md",
+      "raw_sha256": "1a9693b6b59a18db0d996e090353ca34c7f9f626252d1b4e3704bf42a9abf09b"
+    },
+    {
+      "run": "RESID-P01",
+      "status": "reviewed-native-state-topology-and-physical-ledger",
+      "judgment": "Actual purchased CPython replies identify 6/4 states, all 2916 each holdout exact. Fewer membership calls but each successful policy spends fully charged 728 native parse calls. Low budget refuses contextual cases.",
+      "freeze": "4d92783b0441f3ca73571a2033f17d4c0e203fd5",
+      "report": "cycles/OBSERVABLE-RESIDUAL-STATE-INDUCTION/P01-REPORT.md",
+      "raw_sha256": "8db372d60e2c55ebf1d7588864e6306aa9ed40048d98b9b96502ef2f7766e105"
+    },
+    {
+      "run": "PROOF-P01",
+      "status": "reviewed-native-proof-conditional-verification-and-stale-negative",
+      "judgment": "90 versus 728 actual development native reader calls; valid arms both 2187/2187. Blind stale bound gets one authored counterexample wrong; qualified guard refuses. Ordinary W explains saving, growth and total economics untested.",
+      "freeze": "60118228cc8c072cc27ad792dc44d159cdb3910a",
+      "report": "cycles/PHYSICAL-COST-PROOF-BOUNDED-CONFORMANCE/P01-REPORT.md",
+      "raw_sha256": "d0112318447082ad68219e3dac997c84c20f1eedef522146f5d92fc0871b517b"
+    },
+    {
+      "run": "STREAM-P01",
+      "status": "reviewed-actual-physical-acquisition-no-opaque-growth",
+      "judgment": "200/198 fresh native calls from physical savings, all preserve 2187 old. No new acquired callable; inherited hard horizon stops both while funds remain. Supplied standard passes all 243 at 0 new calls.",
+      "freeze": "e891a0b3c3ea90eeabc8d56edb0ff750a2e76ab9",
+      "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P01-REPORT.md",
+      "raw_sha256": "1a63b46340dec269c66e2263843736a1f7dc926b56b7c63d7c5c86566b8207d1"
+    },
+    {
+      "run": "STREAM-P02",
+      "status": "reviewed-controlled-same-budget-native-contract-addition",
+      "judgment": "Actual suffix 90+254, ordinary prefix 90+272; both learn five states, preserve 2187 and independently pass 729. Same-family depth-5 controls refuse with cash left, full stalls by actual budget. Standards prior solves with zero new observations.",
+      "freeze": "f748dee3b93911732e3dd3d6c97c32ba4f4e024b",
+      "report": "cycles/REINVEST-PHYSICAL-SAVING-STREAMING/P02-REPORT.md",
+      "raw_sha256": "280ecdc8b9d0dd0b34cf9c154f3ac5f0cb09d5338e45c8f74504bfbd54b18903"
+    },
+    {
+      "run": "BRIDGE-P01",
+      "status": "reviewed-actual-native-shift-and-new-executable-composition",
+      "judgment": "2 native paired probes per scope, old/new 16 exact each; ordinary exact ties; real change blind wrong 3, no-validity wrong 1 each, guarded seven refuse. No new hypotheses induced.",
+      "freeze": "6155898a6bf839dc05d89b250c24d4d3f4dbb1bb",
+      "report": "cycles/NATIVE-EMISSION-BRIDGE-COMPOSABILITY/P01-REPORT.md",
+      "raw_sha256": "0fbbe901cfc757ce02528b2c9ad069e21676abc5827286275b030cf90df64a16"
+    },
+    {
+      "run": "EQ-P01",
+      "status": "reviewed-generated-native-join-equality-witnesses-and-scope-control",
+      "judgment": "Generated 390 new collision probes from 35 retained hypotheses without SQL, spent 7/5/1 actual native calls and scored 24/24 in old/changed plus 24 correct scope refusals. Ordinary ties, global wrong ten, stale wrong eight changed.",
+      "freeze": "d31a344de3a94485f3cdb45afbf08df24f96c907",
+      "report": "cycles/INDUCED-CROSS-LAYER-WITNESS-FAMILY/P01-REPORT.md",
+      "raw_sha256": "b057501a0bcc395142ec21dce250eee7cea174987d2f6c024079ef7797a7c67f"
+    },
+    {
+      "run": "FK-P01",
+      "status": "reviewed-native-transaction-owner-and-two-hop-cascade",
+      "judgment": "Two paid deferred writes distinguish owner; validate 12 held-out insert outcomes and 12 exact chained update outputs without additional acquisition. Ordinary matches; raw transfer wrong three; off-scope refuses.",
+      "freeze": "474491246dde79d7a339be919b80e1fe1226670f",
+      "report": "cycles/NATIVE-COLLATION-CONSTRAINT-ROLE-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "6fa750b5d44a76b4d92b4ed5b91657bf8737a0352822bc21b9950312a3bf935f"
+    },
+    {
+      "run": "MIGR-P01",
+      "status": "reviewed-file-backed-real-migration-and-old-reopening",
+      "judgment": "C rebuilt, P/G exact DDL and original values survive; selective one vs full five, all ten exact; local-only two wrong and bad/missing refuses. Exact ordinary ties.",
+      "freeze": "b343b15193cbea8d8c177e6788ed9c60a1551efe",
+      "report": "cycles/SELECTIVE-NATIVE-CASCADE-REQUALIFICATION/P01-REPORT.md",
+      "raw_sha256": "36b4573bffc94810aa48d766772a79c2dc47ca3e27fefcf24c84c8ab79650468"
+    },
+    {
+      "run": "NS-P01",
+      "status": "reviewed-native-delayed-namespace-composition",
+      "judgment": "Real ZIP marker activates exact old payload only after refresh; 8/8 new paired orders, only-save/repeat/blind remain unavailable at matched cap, standard ordinary ties.",
+      "freeze": "eeeafedccccd30e158959e5aba9c9a4b5f5b2240",
+      "report": "cycles/NEW-NATIVE-LATE-COMPOSABILITY/P01-REPORT.md",
+      "raw_sha256": "941e005c8b0aee45374eb2c85e26cfe97630d6c3902e813a4f97d845f2c68a14"
+    },
+    {
+      "run": "OBJ-P01",
+      "status": "reviewed-native-object-lifetime-and-byte-qualification",
+      "judgment": "Old native module remains while raw finder sees different approved regular package. Fresh qualified scope 8 exact, refresh-only wrong seven; matching ordinary ties and unsupported refuse.",
+      "freeze": "2f701ea190e5675dd753439d5c2e06835f30cc7b",
+      "report": "cycles/NATIVE-IMPORTED-OBJECT-LIFETIME-VS-LOOKUP/P01-REPORT.md",
+      "raw_sha256": "8050b736af15e6770c2b8fc3e358851d31274141ff91f73f3430801f9a922d1a"
+    },
+    {
+      "run": "PYPI-P01",
+      "status": "reviewed-authentic-provenance-and-pre-registered-stop",
+      "judgment": "1850+ actual timestamped receipt fields, 30 release units. Both modes match exact independent selection; only 1 late later, gate failed and no policy fit.",
+      "freeze": "182ca270a04a577e95448d37ce0a8ec37222bbde",
+      "report": "cycles/OBSERVED-ARRIVAL-PRIOR-PROVENANCE/P01-REPORT.md",
+      "raw_sha256": "be95d6515a9199e9cac642dbb95cdcde4ef75687637a7609e733e8def5166966"
+    },
+    {
+      "run": "RUST-P01",
+      "status": "reviewed-native-dated-snapshot-verification-not-fit",
+      "judgment": "28 metadata GETs, 14 official complete dates with matching exact sidecars and receipts, no availability switches and no predictive comparison.",
+      "freeze": "1af3ecf6dfcda423b029cdfca961eed50c777087",
+      "report": "cycles/INDEPENDENT-TEMPORAL-OBSERVATION-SOURCE/P01-REPORT.md",
+      "raw_sha256": "70326f2a74a44b5eeb7c8977f17a65321fbb61cbfc794a9d6ae230046f62d3ce"
+    },
+    {
+      "run": "LINEAGE-P01",
+      "status": "reviewed-cross-lineage-not-efficacy-experiment",
+      "judgment": "All 12 raw and freeze identities plus byte-identical scorer reruns; no pooling/app-specific metrics counted as independently confirmed unique advantage.",
+      "freeze": "2ff09015e0d8f9face756942697c61b683d7538d",
+      "report": "cycles/LINEAGE-CLAIM-AND-COST-AUDIT/P01-REPORT.md",
+      "raw_sha256": "df19295fa3d995b9267f77b15309b9b0162f16786633572ddb11758c279b3ef2"
+    },
+    {
+      "run": "GATE-P01",
+      "status": "reviewed-causal-verification-timing-under-engineered-credit",
+      "judgment": "Six controlled remedies verified 24 exact vs after-spend refuses, all 8 fallback-less refused correctly, hash-only eight wrong scope, ordinary early ties with lower subprocess cost.",
+      "freeze": "fd57e05d0524511d8e779686f0d7417d057c0fd2",
+      "report": "cycles/CAUSAL-INDEPENDENT-PREUSE-GATE/P01-REPORT.md",
+      "raw_sha256": "e600865e5ca6ffdb52bfe46e013874e9a80b530904fc5ed4b978a2442744347d"
+    },
+    {
+      "run": "RESERVE-P01",
+      "status": "reviewed-native-scope-expiry-and-positive-reserved-control",
+      "judgment": "32 qualified historical outputs and 24 current, 8 current wrong-role refusals. Actual moving ref stale despite some exact numbers; ordinary ties. Budget nonbinding.",
+      "freeze": "95d223e60cdcb4208260e1f3a597d3c9e92318c3",
+      "report": "cycles/NATIVE-VERSION-BOUND-PROOF-RESERVATION/P01-REPORT.md",
+      "raw_sha256": "688a3b23ff11f05b949eeb17d4c3b510c313967feeb399b83f6ae6459ee92ae4"
+    },
+    {
+      "run": "QID-P01",
+      "status": "reviewed-actual-proposal-gate-null",
+      "judgment": "426 real old stems ->280 candidates ->144 independent native encode calls per paid arm -> zero qualified new questions. No terminal score; no causal rank win or failure generalization.",
+      "freeze": "f93c3c59bcac8b21e777ad736fa0bad914140738",
+      "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P01-REPORT.md",
+      "raw_sha256": "568783c78e397df5d74b0a826c48d6b351c9bc0a65846fb7e1c82d72c35923e4"
+    },
+    {
+      "run": "QID-P02",
+      "status": "reviewed-distinct-native-query-policy-matched-retained-yield",
+      "judgment": "Genuine 11 exclusive paid queries per rank with 144 native calls, same shared stem reversal on two profile edges verified 8 unique framed local results, ordinary exact ties. Close local line.",
+      "freeze": "66e400cf07ced2150fbe8265490a2c33549ffac1",
+      "report": "cycles/RELATION-TO-QUESTION-NATIVE-CANONICALIZATION/P02-REPORT.md",
+      "raw_sha256": "c924ac1d0426593581611e60903857fab86c87e1af30adc021fb5dfb259bf1c9"
+    },
+    {
+      "run": "BYTE-P01",
+      "status": "reviewed-native-separate-learned-validator-on-physical-boundary",
+      "judgment": "2181 cumulative cap incl. 1665 common, actual 91/92 new vs full reaches 63/64 and refuses. Both keep six old and retained/new eight each. Ordinary ties; direct native 48 best.",
+      "freeze": "6ec45b57fd8e9548ffbe54e955ce73cfd3cb2d96",
+      "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P01-REPORT.md",
+      "raw_sha256": "2975ad0478de3ce373bcc1ae62c44088a50a5950873ec82cffd010880a99dd21"
+    },
+    {
+      "run": "BYTE-P02",
+      "status": "reviewed-cold-checkpoint-probe-margin-erased-ordinary-direct-wins",
+      "judgment": "40 fresh children/execution; metered compressed 215+215 B vs 446 B re-read. Neither funds all four observations, ordinary zlib-direct preserves six old and returns eight new both worlds. Digest does not restore.",
+      "freeze": "c3e8aba32e7dd70ea725665f7296ac8a4562f063",
+      "report": "cycles/WHOLE-COST-NATIVE-CAPABILITY-TRANSFER/P02-REPORT.md",
+      "raw_sha256": "9c0c12bb6f04f74c22d5426bddd65782f49910aafd909c828221c9a46b61fdc1"
+    },
+    {
+      "run": "GEO-P01",
+      "status": "reviewed-native-rotated-coordinate-capability-ordinary-equivalent",
+      "judgment": "Actual rotated GTiff 2 Affines × two tag types, six arms. New nested call 12/12 on both changed Point scopes vs stale 4/12, old 4/4. Exact ordinary ties; native metadata one call and fewer pixel reads. CLI independent path and replay exact.",
+      "freeze": "d7561791bf78bea6b5539fb523b2da8bba3baa1c",
+      "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P01-REPORT.md",
+      "raw_sha256": "acd4bdb05c5ec9aea6fbb95d11fcd3ddfc5cd8b55acc0e798026bab454ce1928"
+    },
+    {
+      "run": "GEO-P02",
+      "status": "reviewed-real-sidecar-native-alias-and-safe-refusal-closed",
+      "judgment": "Two real compensated sidecar aliases, same immutable TIFF. Single answer wrong 9/12 per changed geometry. Separate source or further sample refuses; current GDAL metadata exact 12/12, and all old 4/4. First non-equivalent run rejected and preserved.",
+      "freeze": "2f13ac52d4f14d93c076e56457be3814c359fe23",
+      "report": "cycles/NATIVE-COORDINATE-RELATION-GROUNDING/P02-REPORT.md",
+      "raw_sha256": "31591152ec084752ba6a3146a39e926e71b4478cfdd8dd00b7a23fed2cf2aea5"
+    },
+    {
+      "run": "FUSION-P01",
+      "status": "reviewed-typed-local-fusion-natively-executed-ordinary-parity",
+      "judgment": "Separate branch fits from native samples; scoped both four exact, original twenty; untyped 422 negotiation fails all four while 420 exact. Ordinary central ties; unsafe twelve unauthorized each despite numerical parity.",
+      "freeze": "8f2766290823789ac15d10fdadacbc617defc935",
+      "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "472034d3a793246221262410a96ecf317fb46124c7cec8da0cf52377b8d0208f"
+    },
+    {
+      "run": "FUSION-P02",
+      "status": "reviewed-native-actual-semantic-update-ordinary-parity-closed",
+      "judgment": "Four real authored FFmpeg worlds, active + ordinary exact each old 4+4 and new 4/4, costs 288+120/84, cheap-first pays nonidentifying frame then quote denies, blind old wrong 4/4 on each changed scope.",
+      "freeze": "88de75a15a0e1f1646f002d431a9a579f90845fe",
+      "report": "cycles/NATIVE-TYPED-FORK-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "ae2e440c8b8c369aaa4bf0922d8a2b8e5ce673182778b56ce6de31a152d01382"
+    },
+    {
+      "run": "DYADIC-P01",
+      "status": "reviewed-native-exact-representation-affords-orientation-ordinary-parity",
+      "judgment": "Same old 97/97; exact lifted and mature ordinary both orientation 46/46; rounded-only wrong 15, including genuine lost components, both refuse invalid five. Three native training receipts; independent Decimal and raw-bit exact audit.",
+      "freeze": "5e7d09a3b73aac2d4d5ca8f0414b5c5464788e9d",
+      "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P01-REPORT.md",
+      "raw_sha256": "1a42fbf63e14c9b998049d7236422fcff0424df3d9c6e021ea0d7fdb03bcf9d7"
+    },
+    {
+      "run": "DYADIC-P02",
+      "status": "reviewed-real-cold-scope-specific-ordinary-wins-two-closed",
+      "judgment": "192 B cold checkpoints, real write read. Repeated canonical 24 records in 82 B vs ordinary semantic 166 B. Ordinary zlib best coverage in two independent structural cohorts. Wrong-scope refusals; lossy direction four wrong signs.",
+      "freeze": "659b03309eb05f4930f4eb1b75cbef644a609b2b",
+      "report": "cycles/NATIVE-REPRESENTATION-EXTREME-DIRECTION/P02-REPORT.md",
+      "raw_sha256": "6563376503cf7f5b9c23bf46da5a6de28f7c08e865a396f97329beabe8551c5f"
+    },
+    {
+      "run": "MO-P01",
+      "status": "reviewed-real-catalog-legal-menu-identifiability-null",
+      "judgment": "Four real glib20 catalog donors predict old60/60 but neither active method admits any target broad formula; legal distinguishing witness absent. Conventional metadata exact232/232. Copy Ukrainian58 but Poland/Romania wrong30. Independent libc path confirms 232 rendering comparisons.",
+      "freeze": "d8419bfaa26c6777448f614554b07be6673b2798",
+      "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P01-REPORT.md",
+      "raw_sha256": "bb5f1dee2b68bcadee6df8cec071d30e56be74b9bd02b5366cf5c5d7b1ecc5f1"
+    },
+    {
+      "run": "MO-P02",
+      "status": "reviewed-prospective-native-separation-with-false-coverage-closed",
+      "judgment": "38/15 blocked equivalence upfront, one granted split makes four false admissions (three perfect sampled). Exhaustive post-run truth catches all; actual header sampled300/300. Both active controls identical.",
+      "freeze": "30d25e62cbeb018ddd742deec008d06ae96a4aaf",
+      "report": "cycles/NATIVE-GETTEXT-PLURAL-TRANSFER/P02-REPORT.md",
+      "raw_sha256": "0637bc3e806848ed490741b79b34e15249ac0708e9eb413173ab9955766adbdb"
+    },
+    {
+      "run": "CAL-P01",
+      "status": "reviewed-native-typed-ordinal-full-cycle-ordinary-parity",
+      "judgment": "19,200 exact inner + 7 exact boundary and old3 from three native receipts; ordinary direct ties, before-filter large wrong, clip/count two each though all inner pass.",
+      "freeze": "2c504a7e46bd7cfd06d5bbe207ec3ce3c38506ad",
+      "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P01-REPORT.md",
+      "raw_sha256": "cb4cb74f7785b8e5da981c1186d5e39663435103f158ec8bc669c17bcafd6214"
+    },
+    {
+      "run": "CAL-P02",
+      "status": "reviewed-native-anchored-joint-cycle-ordinary-parity-closed",
+      "judgment": "124830 exact and 8/8 views for both native and persistent phased reuse; 3/3 added tested scopes with 1/1 divisor retained. Unsafe wrap 25052 wrong and stale anchor 31802 wrong. Recovery preserved.",
+      "freeze": "88be0a57e7316eead863a6b59c9557b59170929f",
+      "report": "cycles/NATIVE-CALENDAR-ORDINAL-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "ec9c0263a82d1ad0ad3cf08aa88fe6fb247f288c035b1c3c86b2b89e4a512e17",
+      "audit_sha256": "0e7c97185c91615220fbbf7b8efd60155dc5bb98bf0bfd61e6e44c1279f15873"
+    },
+    {
+      "run": "DOMAIN-P01",
+      "freeze": "a0334caad169264746f0d054758d331839a9f811",
+      "raw_sha256": "07f67934288b4e8c7b3d4a7adfd35f5d6cd70ac27793434823d1b437ba4ed230",
+      "audit_sha256": "dba652bfb988f02e046ce06e278a474030abd5af95c27c5fb5b11142745c770a",
+      "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/CYCLE-REPORT.md",
+      "status": "reviewed-native-reinvestment-causal-in-design-ordinary-parity",
+      "judgment": "Two late genuine SymPy witnesses under 160 B shared per-path cap. Reuse and ordinary 2 new, four old retained, zero wrong; no-reinvestment and full review zero new; unsafe erasure five wrong. Missing or wrong version refuse. Detached audit exact."
+    },
+    {
+      "run": "DOMAIN-P02",
+      "freeze": "9d9e1cbce3d96455d409f65833b0ac3a7bcfc6f6",
+      "raw_sha256": "a2308aff56d60dff2e02fc7ac311a0121c68718951833525fcc0ce1916cd4fad",
+      "audit_sha256": "5e8098a716e3988797265ba75eacacd4170c5f43aafa2177564d44685110d36f",
+      "report": "cycles/NATIVE-PARTIAL-DOMAIN-COMPOSITION/P02-REPORT.md",
+      "status": "reviewed-closed-range-gates-real-reinvest-ordinary-parity-symbolic-closed",
+      "judgment": "Two old actual artifact domains differ. With restricted square range, explicit reachability reallocates expenditure to calibrated new scope in one world versus always-buy; strongest ordinary exact method ties. Closed edge loses both answers when unsafe; missing and stale correctly refuse. Independent audit plus detached replay."
+    },
+    {
+      "run": "BUILD-P01",
+      "status": "reviewed-native-static-closure-ordinary-parity",
+      "freeze": "35b0b7b0499ca495d9dd68405edc32ed70463a4a",
+      "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/CYCLE-REPORT.md",
+      "raw_sha256": "fa10e126410fccac75a0c8de5d8183ca82e820840809fe660596dbb5afc30922",
+      "audit_sha256": "7b8c4884f14cfa2bc97ea9b13ac1f470c3384d745696531d615b09c0cc3981c7",
+      "judgment": "Actual archive static link and independent execution: scoped closure and ordinary 6/6. Wrong root-only closure fails changed child and admits 3 exact outdated. Naive first DFS fails due shared transitive GMP order. Old native leaves retained."
+    },
+    {
+      "run": "BUILD-P02",
+      "status": "reviewed-ordinary-direct-strictly-cheaper-build-line-closed",
+      "freeze": "8f9cdcf2b6e48957900e4791b399067000c35978",
+      "report": "cycles/NATIVE-BUILD-DEPENDENCY-COMPOSITION/P02-REPORT.md",
+      "raw_sha256": "7b7e44f8316e27240114d4c5bad7d6815d01f77f4b9049f55d382dc6e92cdff9",
+      "audit_sha256": "9057dbaa76ab9aa06cbbd7a0464e46d65ab9e09786734c506bdcf03801b6a9f8",
+      "judgment": "Real expanded C++ tasks and both actual codecs: scoped history and ordinary native both exact6/6 under80 B. Ordinary 57/75 B vs 78/78 B; full review zero due blocked new payload. Preserve all version negatives and old. Closed."
+    },
+    {
+      "run": "CL-EVIDENCE-FRONTIER-AUDIT",
+      "freeze": "4d5e8c03afbf34cecdf83b270218763e66405d7f",
+      "report": "cycles/CL-EVIDENCE-FRONTIER-AUDIT/CYCLE-REPORT.md",
+      "raw_sha256": "fe6be110a64ddd9d54abbf49ed66ae58a012115acf79cec53310477e3c0669cf",
+      "status": "retrospective-recount-complete-no-new-experiment",
+      "judgment": "P0, CL, D1-R1 and D2 archived auditors reproduced byte-exact; native checksums verified separately. Sparse reinvestment effect +1 vs save-only; tied or behind strongest controls. D2 new semantics but unchanged acquisition topology. Retrospective only."
+    },
+    {
+      "run": "TZ-TOPO-P0",
+      "freeze": "1e3760b7a3feef4a1204e160cb5b0a12ad30b675",
+      "status": "native-development-gate-read-no-policy-comparison",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/CYCLE-REPORT.md",
+      "raw_sha256": "4def1ae98e542338d8218f753929da3404c300913dda60e15cb7a55af8d27548",
+      "audit_sha256": "afcc77ae175e477fac8fc6554b7c98ebf2aecf82416c23bf4fd73bd906492bef",
+      "judgment": "Real IANA offset graph. 89 dev zones and 223 unopened, 545 explicit concordant transitions, 258 year ranges endpoint-equal despite interior. Direct complete annual native fits 88/89 at 96 B; no held policy run."
+    },
+    {
+      "run": "TZ-ROUTE-P0",
+      "freeze": "bb43a78b5d51fec5826f0c3bdfa102dc0056e397",
+      "status": "native-conditional-route-receipts-verified-no-held-comparison",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/ROUTING-REPORT.md",
+      "raw_sha256": "720b29ab9f0213e2a4a4d1fc157bf77292d234de4883035326e4d38ab7b421e2",
+      "audit_sha256": "a3bee446681071699d25d1a9699ea93e4e28db09932ef8ae457e664f356be648",
+      "judgment": "Native targeted authority feasible both cost directions (7 bulk cheaper, 9 separate cheaper). Exact ordinary optimal partition independently recomputed. This is chosen development structure and quotes, not matched held strategy result."
+    },
+    {
+      "run": "TZ-HELD-P1",
+      "freeze": "ea4747e0ce8b0baa90c5a1930537e231e9695d0b",
+      "status": "held-native-same-cap-same-exact-output-cheaper-than-bulk-ordinary-parity",
+      "report": "cycles/CL-INDEPENDENT-ACQUISITION-TOPOLOGY/HELD-REPORT.md",
+      "raw_sha256": "40d7e52679324691f7fff74cb066b83a04e15ee3fdf35649d3717b6f17827871",
+      "audit_sha256": "63f6b00417505120e46ec28287d102126bf29c4bb7aea75a5c3463f842db5dd2",
+      "judgment": "Native held secondwise union, restored inverter, actual acquisition scope changes. Candidate/ordinary 16 exact and 8 refused; bulk same endpoints +103 B. No cap denial, no added capabilities vs matched ordinary, unsafe controls expose 4 wrong and 8 unauthorized."
+    },
+    {
+      "run": "UCD-GOAL-P0",
+      "freeze": "f2a593dee84aa723e3626f014c7969a3a34450b8",
+      "status": "real-corpus-data-nominated-operator-development-no-new-capability-yet",
+      "report": "cycles/CL-DATA-NOMINATED-GOAL/CYCLE-REPORT.md",
+      "raw_sha256": "a9fb9d1e3530e6936c2228f5d73b4f1c539873e279129790a767e906fff41404",
+      "audit_sha256": "e570f3cb00f0b0536fd8b9b0ae669de21c07c649a2845e3489807660ff94c065",
+      "judgment": "259 official NFC split diagnostics; 194 nominations from measured actual append failures (172 composition/22 permutation), all vs independent ICU exact. Complete ordinary batch much smaller. No held policy run or autonomous capability claim."
+    },
+    {
+      "run": "UCD-ONLINE-P1",
+      "freeze": "fc1b2136519359fdf1a9a4fe3f502b4d34438c02",
+      "status": "held-irreversible-streamed-capability-ordinary-icu-parity",
+      "report": "cycles/CL-DATA-NOMINATED-GOAL/ONLINE-REPORT.md",
+      "raw_sha256": "163cfe8c022a5c8bd3df5d1fd122263917c2606d39c32aec6e315611db94bfeb",
+      "audit_sha256": "89ca1c483100f1fd5c446950009b4ae0c25fd15ea67185856b48edb6886a4c96",
+      "judgment": "Append-only native streaming: 25 exact, 3 refusals each safe; boundaries emit 215 B before EOF, full buffer zero. Enforced 48 B carry cap; unsafe 26 wrong. Ordinary ICU ties."
+    },
+    {
+      "run": "CN-V0",
+      "freeze": "a03fa880c900adb40f8d83be4437eaa11d1cad85",
+      "status": "runnable-vertical-slice-reviewed-engineering-only",
+      "report": "architecture/CORE-NEXT/vertical/REPORT.md",
+      "raw_sha256": "a0c6624b2ebc581d7649d9e7bbc65b831673bc15b25dfe1296f723aa941b8679",
+      "audit_sha256": "234c2c73cbc5c269e9f4f780ad468767bbbe7a46f3dc1370890b978e018379bd",
+      "judgment": "Actual first architecture path: residue leads to sealed set-valued reverse contract; authentic reused old role via 512 held calls, exact581; typed scope, stale/revoke, forced wrong33, low cap and vacuous-support controls. Only one novel orientation; not open discovery or superiority."
+    }
+  ]
+}

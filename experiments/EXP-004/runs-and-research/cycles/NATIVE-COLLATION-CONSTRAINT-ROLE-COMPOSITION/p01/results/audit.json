@@ -1,0 +1,201 @@
+{
+  "arms": {
+    "bytes": {
+      "inserts": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "paid": 2,
+      "roles": [
+        "P"
+      ],
+      "selected": [
+        [
+          0,
+          1,
+          "A",
+          "a"
+        ],
+        [
+          1,
+          0,
+          "A",
+          "a"
+        ]
+      ],
+      "sql_calls": 23,
+      "updates": {
+        "correct": 9,
+        "refused": 0,
+        "wrong": 3
+      },
+      "wire": 135229
+    },
+    "child": {
+      "inserts": {
+        "correct": 8,
+        "refused": 0,
+        "wrong": 4
+      },
+      "paid": 0,
+      "roles": [
+        "C"
+      ],
+      "selected": [],
+      "sql_calls": 0,
+      "updates": {
+        "correct": 10,
+        "refused": 0,
+        "wrong": 2
+      },
+      "wire": 68168
+    },
+    "fixed": {
+      "inserts": {
+        "correct": 8,
+        "refused": 4,
+        "wrong": 0
+      },
+      "paid": 2,
+      "roles": [
+        "P",
+        "C",
+        "AND",
+        "OR"
+      ],
+      "selected": [
+        [
+          0,
+          0,
+          "A",
+          "a"
+        ],
+        [
+          1,
+          1,
+          "A",
+          "a"
+        ]
+      ],
+      "sql_calls": 23,
+      "updates": {
+        "correct": 10,
+        "refused": 2,
+        "wrong": 0
+      },
+      "wire": 135210
+    },
+    "indexed": {
+      "inserts": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "paid": 2,
+      "roles": [
+        "P"
+      ],
+      "selected": [
+        [
+          0,
+          1,
+          "A",
+          "a"
+        ],
+        [
+          1,
+          0,
+          "A",
+          "a"
+        ]
+      ],
+      "sql_calls": 23,
+      "updates": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "wire": 135231
+    },
+    "noproof": {
+      "inserts": {
+        "correct": 8,
+        "refused": 4,
+        "wrong": 0
+      },
+      "paid": 0,
+      "roles": [
+        "P",
+        "C",
+        "AND",
+        "OR"
+      ],
+      "selected": [],
+      "sql_calls": 0,
+      "updates": {
+        "correct": 10,
+        "refused": 2,
+        "wrong": 0
+      },
+      "wire": 68114
+    },
+    "ordinary": {
+      "inserts": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "paid": 2,
+      "roles": [
+        "P"
+      ],
+      "selected": [
+        [
+          0,
+          1,
+          "A",
+          "a"
+        ],
+        [
+          1,
+          0,
+          "A",
+          "a"
+        ]
+      ],
+      "sql_calls": 23,
+      "updates": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "wire": 135233
+    },
+    "source": {
+      "inserts": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "paid": 0,
+      "roles": [
+        "P"
+      ],
+      "selected": [],
+      "sql_calls": 0,
+      "updates": {
+        "correct": 12,
+        "refused": 0,
+        "wrong": 0
+      },
+      "wire": 68169
+    }
+  },
+  "held": [
+    12,
+    12
+  ],
+  "sqlite": "3.46.1",
+  "terminal_exposed_sql": 307
+}

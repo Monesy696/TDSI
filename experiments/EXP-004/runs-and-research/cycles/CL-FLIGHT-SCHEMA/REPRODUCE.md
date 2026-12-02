@@ -1,0 +1,3 @@
+# Reproduce F01
+
+Use two checkouts of `58d7df470a1d90a3250baa1e1d9219e9acae846d`, with W00 bubblewrap/libseccomp and system Python available. From each set `p=experiments/EXP-004/runs-and-research/cycles/CL-FLIGHT-SCHEMA` and run `(ulimit -v 524288; ulimit -f 4096; LC_ALL=C PYTHONHASHSEED=0 timeout 45s python "$p/controller.py") > NAME.json`. `python "$p/audit.py" primary.json replay.json` recomputes results without the learner. Archived data are recoverable with `base64 -d "$p/results/NAME.json.gz.b64" | gzip -dc > NAME.json`; verify `results/run-status.txt`. The data projection is embedded; no R or external packages needed for reproduction of the core study.

@@ -1,0 +1,1131 @@
+{
+  "external_confirmation": false,
+  "ipc": {
+    "from_child": 60294,
+    "processes": 60,
+    "to_child": 50740
+  },
+  "logical_replay_equal": true,
+  "physical": [
+    {
+      "child_rss_kib": 10140,
+      "cpu_s": 0.334902,
+      "rss_kib": 14208,
+      "wall_s": 1.6715132360000098
+    },
+    {
+      "child_rss_kib": 10236,
+      "cpu_s": 0.297133,
+      "rss_kib": 14336,
+      "wall_s": 1.6394257240003753
+    }
+  ],
+  "source": {
+    "sha": "a3520d985ecd0d15340efb54dcb13b784533aea95f71ddae31860af2550640a2",
+    "size": 325
+  },
+  "worlds": {
+    "partial": {
+      "candidate": {
+        "byte_costs": {
+          "snapshot_reads": 2311,
+          "snapshot_writes": 3432
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "full": {
+        "byte_costs": {
+          "snapshot_reads": 2286,
+          "snapshot_writes": 3402
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "byte_costs": {
+          "snapshot_reads": 2345,
+          "snapshot_writes": 3478
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 3457,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "ordinary_index_build": 16,
+          "ordinary_index_read": 160,
+          "ordinary_index_update": 8,
+          "primitive_row_scan": 2048,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "save-only": {
+        "byte_costs": {
+          "snapshot_reads": 2311,
+          "snapshot_writes": 3432
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 16,
+            "old_stable_exact": 48,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "sparse": {
+      "candidate": {
+        "byte_costs": {
+          "snapshot_reads": 2515,
+          "snapshot_writes": 3879
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 16,
+            "observations": 17,
+            "phase_spent": 20,
+            "targeted": true,
+            "validation": 3
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 10,
+            "observations": 17,
+            "phase_spent": 20,
+            "targeted": true,
+            "validation": 3
+          }
+        ],
+        "logic_units": 9138,
+        "operation_breakdown": {
+          "candidate_tests": 40,
+          "candidate_values_built": 352,
+          "core_contract": 192,
+          "formation": 3,
+          "lower_call": 242,
+          "lower_update": 2,
+          "observation_record": 34,
+          "offer": 144,
+          "primitive_row_scan": 7744,
+          "proof_check": 4,
+          "revoke_candidate": 1,
+          "upper_execution": 32
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 16,
+            "goals": {
+              "exact": 24,
+              "refuse": 24
+            },
+            "lost": [],
+            "newly": [
+              2,
+              3
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "full": {
+        "byte_costs": {
+          "snapshot_reads": 2286,
+          "snapshot_writes": 3402
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "byte_costs": {
+          "snapshot_reads": 2549,
+          "snapshot_writes": 3925
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 16,
+            "observations": 17,
+            "phase_spent": 20,
+            "targeted": true,
+            "validation": 3
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 10,
+            "observations": 17,
+            "phase_spent": 20,
+            "targeted": true,
+            "validation": 3
+          }
+        ],
+        "logic_units": 3637,
+        "operation_breakdown": {
+          "candidate_tests": 40,
+          "candidate_values_built": 352,
+          "core_contract": 192,
+          "formation": 3,
+          "lower_call": 242,
+          "lower_update": 2,
+          "observation_record": 34,
+          "offer": 144,
+          "ordinary_index_build": 16,
+          "ordinary_index_read": 178,
+          "ordinary_index_update": 1,
+          "primitive_row_scan": 2048,
+          "proof_check": 4,
+          "revoke_candidate": 1,
+          "upper_execution": 32
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 16,
+            "goals": {
+              "exact": 24,
+              "refuse": 24
+            },
+            "lost": [],
+            "newly": [
+              2,
+              3
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "save-only": {
+        "byte_costs": {
+          "snapshot_reads": 2311,
+          "snapshot_writes": 3432
+        },
+        "credits": 30,
+        "ledger": [
+          {
+            "cumulative": 15,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 15,
+            "targeted": true,
+            "validation": 3
+          },
+          {
+            "cumulative": 30,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 15,
+            "targeted": true,
+            "validation": 3
+          }
+        ],
+        "logic_units": 8383,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 2,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "proof_check": 4,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 8,
+            "old_stable_exact": 56,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "wide": {
+      "candidate": {
+        "byte_costs": {
+          "snapshot_reads": 2311,
+          "snapshot_writes": 3432
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "full": {
+        "byte_costs": {
+          "snapshot_reads": 2286,
+          "snapshot_writes": 3402
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "byte_costs": {
+          "snapshot_reads": 2345,
+          "snapshot_writes": 3478
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 3457,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "ordinary_index_build": 16,
+          "ordinary_index_read": 160,
+          "ordinary_index_update": 8,
+          "primitive_row_scan": 2048,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "save-only": {
+        "byte_costs": {
+          "snapshot_reads": 2311,
+          "snapshot_writes": 3432
+        },
+        "credits": 40,
+        "ledger": [
+          {
+            "cumulative": 20,
+            "denied": 1,
+            "dependent_probe_calls": 12,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          },
+          {
+            "cumulative": 40,
+            "denied": 1,
+            "dependent_probe_calls": 4,
+            "observations": 12,
+            "phase_spent": 20,
+            "targeted": false,
+            "validation": 8
+          }
+        ],
+        "logic_units": 8393,
+        "operation_breakdown": {
+          "candidate_tests": 26,
+          "candidate_values_built": 224,
+          "core_contract": 192,
+          "formation": 2,
+          "lower_call": 224,
+          "lower_update": 16,
+          "observation_record": 24,
+          "offer": 144,
+          "primitive_row_scan": 7168,
+          "revoke_candidate": 1,
+          "upper_execution": 24
+        },
+        "rejected": [
+          1
+        ],
+        "terminals": [
+          {
+            "dependent_heldout_calls": 0,
+            "goals": {
+              "refuse": 48
+            },
+            "lost": [],
+            "newly": [],
+            "old_changed_exact": 0,
+            "old_stable_exact": 64,
+            "usable": []
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 8,
+              "refuse": 40
+            },
+            "lost": [],
+            "newly": [
+              0
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0
+            ]
+          },
+          {
+            "dependent_heldout_calls": 8,
+            "goals": {
+              "exact": 16,
+              "refuse": 32
+            },
+            "lost": [],
+            "newly": [
+              2
+            ],
+            "old_changed_exact": 48,
+            "old_stable_exact": 16,
+            "usable": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
