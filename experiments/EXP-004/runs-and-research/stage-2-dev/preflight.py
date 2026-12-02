@@ -157,7 +157,7 @@ def world(high,length,mode):
     offers={}
     source_records={}
     for key,(s,n) in demand.items():
-        xs=rng.sample(range(101),n+1)
+        xs=rng.sample(range(97),n+1)
         faults=set(rng.sample(range(n),n-s))
         rows=[(x,(run_chain(recipe[key],x)+(i in faults))%101,reference(recipe[key],x))
               for i,x in enumerate(xs[:-1])]
@@ -179,6 +179,7 @@ def trial(high,length,mode,arm,w,adverse=False):
     awake=[]
     checked={}
     selected=[]
+    learning_inputs={}
     outcomes={}
     eligible=tuple(sorted(cert))
     assert eligible == ("A","B")
@@ -192,6 +193,7 @@ def trial(high,length,mode,arm,w,adverse=False):
     ledger.work["scored_paths"]+=len(eligible)
     assert ledger.pay("review/"+review,1)
     x,fault=offers[review]
+    learning_inputs[review]=[x]
     pred=(run_chain(cert[review],x)+fault)%101
     eps[review]+=str(int(pred==reference(reference_recipe[review],x)))
     ledger.work["stage_path_evals"]+=1
@@ -209,9 +211,11 @@ def trial(high,length,mode,arm,w,adverse=False):
     ledger.stage=1
     v=[]
     vf={3,19,25} if high else {19,25}
+    learning_inputs["V"]=[]
     for j in range(27):
         assert ledger.pay("V/"+str(j),1)
-        x=(11*j+4)%101
+        x=(11*j+4)%97
+        learning_inputs["V"].append(x)
         y=(run_chain(reference_recipe["V"],x)+(j in vf))%101
         v.append(str(int(y==reference(reference_recipe["V"],x))))
         ledger.work["stage_path_evals"]+=1
@@ -268,9 +272,11 @@ def trial(high,length,mode,arm,w,adverse=False):
             # Deliberate executor mismatch despite legal receipts.
             path=(a,(b[0],b[1]+1))+reference_recipe[key][2:]
         bits=[]
+        learning_inputs[key]=[]
         for i in range(TESTS):
             if not ledger.pay(key+"/"+str(i),1): break
-            x=(7*i+13)%101
+            x=(7*i+13)%97
+            learning_inputs[key].append(x)
             bits.append(str(int(run_chain(path,x)==reference(reference_recipe[key],x))))
             ledger.work["stage_path_evals"]+=1
         checked[key]="".join(bits)
@@ -297,7 +303,7 @@ def trial(high,length,mode,arm,w,adverse=False):
                 signal=awake if has_lau else [],selected=selected,checked=checked,
                 outcomes=outcomes,obs=ledger.obs,reserve=ledger.reserve,
                 tx=ledger.txn,rejected=ledger.reject,bytes=ledger.peak_store,work=ledger.work,
-                answers=[blind_before,blind_after]),inputs,[reference_recipe[k] for k in KEYS]
+                answers=[blind_before,blind_after],learning_inputs=learning_inputs),inputs,[reference_recipe[k] for k in KEYS]
 
 def main(dest, adverse=False):
     dest.mkdir(parents=True,exist_ok=True)
