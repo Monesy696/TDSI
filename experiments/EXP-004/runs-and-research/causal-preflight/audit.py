@@ -54,6 +54,11 @@ for k,res in zip(grades["order"],grades["received"],strict=True):
     active=r["final_cert"]
     expected={x for x in q["events"] if x not in q["stale"] and all(active[d] for d in q["deps"][x])}
     assert expected==set(r["menu"])
+    if family=="grqc":
+        persisted=read(root/(k+".early.json"))
+        restores=[x for x in trace if x[0]=="restore_early_receipt"]
+        assert len(restores)==1 and restores[0][1]==h(persisted)
+        assert persisted["source"]==r["snapshot"] and 0<r["bytes"]<=4096
     if r["select"]:
         c=next(x for x in trace if x[0]=="receipt")[1]
         assert c[0]==r["select"] and all(active[a] and ver==1 for a,ver in c[3])

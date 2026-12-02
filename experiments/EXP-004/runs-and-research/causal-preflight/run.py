@@ -12,7 +12,7 @@ def write(p,record):
     q.write_bytes(packed(record)+b"\n")
     os.replace(q,p)
 
-def worker(spec, graph, source, arm, book):
+def worker(spec, graph, source, arm, book, early=None):
     start=time.process_time_ns()
     work=Counter()
     au=Authority(spec,graph,book)
@@ -21,6 +21,10 @@ def worker(spec, graph, source, arm, book):
     # Public policy input, not the private audit probes or holdout.
     pub={k:spec[k] for k in ("deps","events","pri","stale","revoke")}
     store={k:tuple(q["prefix"]) for k,q in sorted(spec["triples"].items())}
+    if early is not None:
+        raw=dict(prefixes=store,source=digest(source),stage=0)
+        write(early,raw)
+        del store
     initial=all(au.cert.values())
     ranks=[min(("A","B"),key=lambda k:(tscore(au.bits[k],w),k)) for w in (False,True)]
     slot=1
@@ -34,6 +38,11 @@ def worker(spec, graph, source, arm, book):
     after_review=dict(au.cert)
     au.change()
     packets=au.offer()
+    if early is not None:
+        raw=json.loads(early.read_text())
+        assert raw["source"]==digest(source) and raw["stage"]==0
+        store=raw["prefixes"]
+        au.trace.append(["restore_early_receipt",digest(raw),early.stat().st_size])
     # Both ordinary and LAU use a real event index. One stores by receipt ID;
     # the other also indexes dependency/version, updating one set per key.
     index={}
@@ -81,6 +90,7 @@ def worker(spec, graph, source, arm, book):
         if len(legal)>1:
             rejected=next(x for x in sorted(legal) if x!=selection)
             assert au.buy(legal[rejected]) is None
+    assert peak <= 4096
     records=[]
     groups={}
     for key in ("A","B","P","X","Y"):
@@ -142,7 +152,8 @@ def execute(family,root,job,job_id,source_hash):
                     def book(epoch,amount,action):
                         f.write(json.dumps([epoch,amount,action])+"\n")
                         f.flush(); os.fsync(f.fileno())
-                    row=worker(spec,graph,saved["bits"],arm,book)
+                    row=worker(spec,graph,saved["bits"],arm,book,
+                               j/(key+".early.json") if family=="grqc" else None)
                 row["tx_sha"]=digest(log.read_text())
                 write(out,row)
             got=json.loads(out.read_text())
