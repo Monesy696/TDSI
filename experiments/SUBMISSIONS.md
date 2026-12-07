@@ -2,7 +2,11 @@
 
 [首页](../README.md) · [任务看板](../TASKS.md) · [正式结果账本](RESULTS.md) · [当前断点](../CURRENT_STATE.md)
 
-## 最新开发进展 · EXP-005 依赖因果预检
+## 最新核对 · EXP-005 公开因果复验已归档
+
+[PR #7 固定审定包](https://github.com/Monesy696/TDSI/blob/74d1a431fbc9b9bac84ecac12febdb8dc83a7687/experiments/EXP-004/runs-and-research/causal-preflight/FINAL-ADJUDICATION.md) 已收录 Wiki-Vote 和 GrQc 实跑、独立复算及恢复副本控制。每批 7/8 复查反转、2/8 证书与下游结果变化；W1 相对 ADAPT 7 平 1 负，LAU 索引同动作。两批开发作业完成，建议暂不冻结主实验。复核细节见[盘点](../docs/reports/2026-12-07-tdsi-review-and-small-model.md)。
+
+## 历史开发进展 · EXP-005 依赖因果预检
 
 [PR #7](https://github.com/Monesy696/TDSI/pull/7) 固定提交 `1cf96429d75469f7f9adee86610dc6fb01bd54b6` 的 [开发预检](https://github.com/Monesy696/TDSI/blob/1cf96429d75469f7f9adee86610dc6fb01bd54b6/experiments/EXP-004/runs-and-research/stage-2-dev/PREFLIGHT-REPORT.md) 报告 A1 反转 12/24、净增长 24/24 平局，B1 注入负控 4/4 候选落后。复查结果尚未传递至后续取证；LAU 索引和普通扫描选相同菜单。[EXP-005 依赖因果预检长任务](EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md)已发布，等待新公开任务族实跑、复算与冻结建议。
 

@@ -88,3 +88,7 @@
 ## EXP-005 · 复查与后续合规取证的因果作用
 
 [EXP-005 依赖因果预检](experiments/EXP-004/EXP-005-CAUSAL-PREFLIGHT-TASK.md) 在同源快照及同资源下检验复查选择是否能改变实际证书、可购回执与净新增能力，并在同条件下比较 LAU 和普通事件索引、普通联合规划。A1/B1 是历史诊断。新主实验结论待公平区分力和独立终评证据。
+
+## 2026-12-07 · EXP-005 收口后的开放问题
+
+什么实际版本漂移和互补证据会让复查权重带来可重复收益，并保持旧能力？LAU 能否在普通索引有同样留存和预算时改变后续决策？以固定任务族和同资源四组比较检验，考虑可审计的动作轨迹是否提升小模型在新任务族中的计划和拒答。见[预检审定包](https://github.com/Monesy696/TDSI/blob/74d1a431fbc9b9bac84ecac12febdb8dc83a7687/experiments/EXP-004/runs-and-research/causal-preflight/FINAL-ADJUDICATION.md)及[开发候选](docs/reports/2026-12-07-tdsi-review-and-small-model.md)。
