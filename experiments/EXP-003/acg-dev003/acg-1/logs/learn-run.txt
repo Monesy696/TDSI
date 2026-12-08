@@ -1,0 +1,286 @@
+{
+ "cells": {
+  "F": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 2,
+   "finalHeld": 2,
+   "used": 415928.25,
+   "usedAtBatch1": 155917.91666666666,
+   "searchTotal": 415826.25,
+   "multi": 0,
+   "paths": 4.833333333333333,
+   "learned": 0,
+   "recursive": 0,
+   "l2ProbeCalls": 0,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 780.0535833333333,
+   "wallMs": 539.8469958333333,
+   "rssMiB": 59.139322916666664
+  },
+  "E": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 3.4166666666666665,
+   "finalHeld": 2.75,
+   "used": 294383.75,
+   "usedAtBatch1": 156591.33333333334,
+   "searchTotal": 292457.1666666667,
+   "multi": 0,
+   "paths": 12.833333333333334,
+   "learned": 8,
+   "recursive": 0,
+   "l2ProbeCalls": 0,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 810.5353333333334,
+   "wallMs": 529.76603025,
+   "rssMiB": 61.839518229166664
+  },
+  "A": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 5.416666666666667,
+   "used": 382850.9166666667,
+   "usedAtBatch1": 159204.58333333334,
+   "searchTotal": 373330.25,
+   "multi": 0,
+   "paths": 8.083333333333334,
+   "learned": 8,
+   "recursive": 0,
+   "l2ProbeCalls": 0,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 771.93925,
+   "wallMs": 478.50014116666665,
+   "rssMiB": 60.677083333333336
+  },
+  "K1": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 5.416666666666667,
+   "used": 382850.9166666667,
+   "usedAtBatch1": 159204.58333333334,
+   "searchTotal": 373330.25,
+   "multi": 0,
+   "paths": 8.083333333333334,
+   "learned": 8,
+   "recursive": 0,
+   "l2ProbeCalls": 0,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 774.6508333333335,
+   "wallMs": 483.33271475,
+   "rssMiB": 60.917643229166664
+  },
+  "R0": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 5.416666666666667,
+   "used": 529495.5,
+   "usedAtBatch1": 263328.6666666667,
+   "searchTotal": 519905,
+   "multi": 0.5833333333333334,
+   "paths": 8.666666666666666,
+   "learned": 8,
+   "recursive": 0,
+   "l2ProbeCalls": 0,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 773.9965000000001,
+   "wallMs": 489.5979998333334,
+   "rssMiB": 61.1904296875
+  },
+  "R1": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 6,
+   "used": 527493,
+   "usedAtBatch1": 263328.6666666667,
+   "searchTotal": 519905,
+   "multi": 0.5833333333333334,
+   "paths": 8.666666666666666,
+   "learned": 6.75,
+   "recursive": 2.75,
+   "l2ProbeCalls": 5,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 801.1058333333334,
+   "wallMs": 503.0489263333334,
+   "rssMiB": 62.432291666666664
+  },
+  "R1-first": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 6,
+   "used": 527387.4166666666,
+   "usedAtBatch1": 263294.8333333333,
+   "searchTotal": 519895.5,
+   "multi": 0.5833333333333334,
+   "paths": 8.666666666666666,
+   "learned": 6.666666666666667,
+   "recursive": 2.6666666666666665,
+   "l2ProbeCalls": 5,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 775.1714166666667,
+   "wallMs": 496.8542614166667,
+   "rssMiB": 59.944986979166664
+  },
+  "R1-random": {
+   "n": 12,
+   "coldHeld": 2,
+   "batch1Held": 6,
+   "finalHeld": 6,
+   "used": 527396.1666666666,
+   "usedAtBatch1": 263297.75,
+   "searchTotal": 519897.4166666667,
+   "multi": 0.5833333333333334,
+   "paths": 8.666666666666666,
+   "learned": 6.666666666666667,
+   "recursive": 2.6666666666666665,
+   "l2ProbeCalls": 5,
+   "inductionAborts": null,
+   "byFamily": {
+    "new_parameter": "NaN/NaN",
+    "new_composition": "NaN/NaN",
+    "heldout_structure": "NaN/NaN",
+    "low_shared_control": "NaN/NaN"
+   },
+   "cpuMs": 767.8615,
+   "wallMs": 485.05406133333344,
+   "rssMiB": 61.860026041666664
+  }
+ },
+ "contrasts": [
+  {
+   "a": "R1",
+   "b": "R0",
+   "final": 0.5833333333333334,
+   "ci": [
+    -0.25,
+    1.5
+   ],
+   "b1": 0,
+   "used": -2002.5,
+   "search": 0
+  },
+  {
+   "a": "R1",
+   "b": "R1-first",
+   "final": 0,
+   "ci": [
+    0,
+    0
+   ],
+   "b1": 0,
+   "used": 105.58333333333333,
+   "search": 9.5
+  },
+  {
+   "a": "R1",
+   "b": "R1-random",
+   "final": 0,
+   "ci": [
+    0,
+    0
+   ],
+   "b1": 0,
+   "used": 96.83333333333333,
+   "search": 7.583333333333333
+  },
+  {
+   "a": "R1-first",
+   "b": "R1-random",
+   "final": 0,
+   "ci": [
+    0,
+    0
+   ],
+   "b1": 0,
+   "used": -8.75,
+   "search": -1.9166666666666667
+  },
+  {
+   "a": "R1",
+   "b": "A",
+   "final": 0.5833333333333334,
+   "ci": [
+    -0.25,
+    1.5
+   ],
+   "b1": 0,
+   "used": 144642.08333333334,
+   "search": 146574.75
+  },
+  {
+   "a": "R1",
+   "b": "F",
+   "final": 4,
+   "ci": [
+    3.3333333333333335,
+    4.833333333333333
+   ],
+   "b1": 4,
+   "used": 111564.75,
+   "search": 104078.75
+  },
+  {
+   "a": "R0",
+   "b": "K1",
+   "final": 0,
+   "ci": [
+    0,
+    0
+   ],
+   "b1": 0,
+   "used": 146644.58333333334,
+   "search": 146574.75
+  }
+ ]
+}
+
+real	0m57.461s
+user	1m15.178s
+sys	0m8.760s

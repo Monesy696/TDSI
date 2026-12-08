@@ -1,0 +1,71 @@
+{
+ "source": "fe3d90dd6904172225a3ecec3df7e8a2168ddf05",
+ "runs": 48,
+ "objects": 321,
+ "uniqueObjects": 77,
+ "byLevel": {
+  "L1": 58,
+  "L2": 19
+ },
+ "checkedBindings": 1347,
+ "harnessMismatch": 0,
+ "buildUnits": 1530,
+ "instances": 934,
+ "instanceKinds": {
+  "satisfy": 192,
+  "feature_violate": 192,
+  "sample_consistent_wrong": 192,
+  "param_cross": 162,
+  "compose_fail": 192,
+  "synonym": 4
+ },
+ "predictors": {
+  "type": {
+   "n": 934,
+   "precision": 0.20985010706638116,
+   "recall": 1,
+   "falseRecommend": 0.7901498929336188,
+   "falseReject": 0,
+   "undetermined": 0,
+   "meanCost": 1
+  },
+  "table": {
+   "n": 934,
+   "precision": 0.5012787723785166,
+   "recall": 1,
+   "falseRecommend": 0.49872122762148335,
+   "falseReject": 0,
+   "undetermined": 0,
+   "meanCost": 5
+  },
+  "contract": {
+   "n": 934,
+   "precision": 0.5029239766081871,
+   "recall": 0.2471264367816092,
+   "falseRecommend": 0.49707602339181284,
+   "falseReject": 0,
+   "undetermined": 0.28051391862955033,
+   "meanCost": 7
+  }
+ },
+ "storage": {
+  "bodyOnly": 4538,
+  "table": 9523,
+  "contract": 80556,
+  "n": 77,
+  "tableBits": 76184,
+  "contractBits": 644448,
+  "overflow": 48,
+  "tableBytesPerObject": 123.67532467532467,
+  "contractBytesPerObject": 1046.1818181818182,
+  "bodyBytesPerObject": 58.935064935064936
+ },
+ "drift": {
+  "objectsChanged": 74,
+  "objects": 77,
+  "revalidateUnits": 11462,
+  "staleSatisfyPredictedApplicable": 192,
+  "staleSatisfyTotal": 192
+ }
+}
+realism {"type":{"tasks":1296,"predYes":36369,"predYesTrue":324,"predYesFalse":36045,"predUnd":0,"predNo":0,"cost":36369,"firstYesWrong":1248,"firstYesRight":48,"firstNoAnswer":0,"falseRecommendRate":0.9910913140311804,"meanCostPerTask":28.0625},"table":{"tasks":1296,"predYes":328,"predYesTrue":324,"predYesFalse":4,"predUnd":0,"predNo":36041,"cost":181845,"firstYesWrong":3,"firstYesRight":196,"firstNoAnswer":1097,"falseRecommendRate":0.012195121951219513,"meanCostPerTask":140.3125},"contract":{"tasks":1296,"predYes":327,"predYesTrue":323,"predYesFalse":4,"predUnd":70,"predNo":35972,"cost":254583,"firstYesWrong":3,"firstYesRight":195,"firstNoAnswer":1098,"falseRecommendRate":0.012232415902140673,"meanCostPerTask":196.4375}}
